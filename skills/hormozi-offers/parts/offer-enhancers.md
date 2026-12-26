@@ -23,13 +23,25 @@ Splitting one big service into a core offer plus named bonuses makes the same th
 ### Ways to use them
 
 - State the price first, then stack the bonuses.
-- Hold one or two back to offer when an objection comes up.
+- Hold one or two back to offer when an objection comes up. Each time a buyer names a real obstacle, build a tidy fix once and keep it. In a one-to-one sale, bring out only the fix for the obstacle this buyer just raised, so it feels made for them.
 - A bonus can be limited in number or tied to acting today, if that is true.
-- **Bonus before discount.** When a buyer hesitates, add an item and hold the price. A discount lowers what the offer is worth. A bonus raises it.
+- **Bonus before discount.** When a buyer hesitates, add an item and hold the price. A discount lowers what the offer is worth. A bonus raises it. If someone truly cannot pay, trade the lower price for something worth more to the business, such as introductions to three friends. The terms changed, so the same trade can be offered to anyone who hears about it. Never cut the core price for nothing.
 - **Make the stated value true.** The cleanest way is to sell each bonus on its own at a listed price that people really pay.
 - **Leftovers as bonuses.** Look at what the business already produces and throws away or never uses: offcuts, spare stock, recordings, templates made for one client. Something that costs almost nothing can be a welcome gift. His example: a coat shop made small accessories from scraps and gave them away to bring people in.
 - **The add-one-at-a-time test.** State the core offer and price to a few people from the target market. Add one bonus at a time and note the item at which most say "now it's worth it". That item goes near the top of the stack. Items nobody reacts to come out.
 - **Partner bonuses:** other businesses can add value at no cost to you. In rising order: include their product, get a discount for your customers, earn a commission as well, get an exclusive feature. Keep partners replaceable.
+
+### Each bonus must pay its own rent
+
+Buyers do not add up a list. They buy because one item, by itself, is worth the price to them. This is his later teaching and it trims the "feel like more" stack above: keep stacking, but only items that pass this test.
+
+1. For each bonus ask: "If everything else were removed and only this were sold, would people still buy at this price?" Cut what fails. Also cut any bonus that cannot be said in one short line. Explaining it spends the buyer's attention.
+2. Write one such bonus for each kind of buyer, naming their situation. Example for a debt-advice service: one for the person behind for years, one for the person hit by a sudden bill, one for the person splitting finances after a separation.
+3. Give each a specific result. Any speed or number in it must be what a typical customer gets.
+
+Use this to cut a long list, and "The add-one-at-a-time test" to order what is left.
+
+**The gap frame for a business buyer.** Show what they pay per year now for the task, the user's yearly price, and the difference they keep. All three figures must be real. A guarantee can sit beside it, priced first (see "Size the guarantee by net sales").
 
 ## 2. Guarantees
 
@@ -52,6 +64,28 @@ Build the conditions from the early actions your successful customers took and t
 
 Ideas for Z: refund more than they paid, keep working free until they get there, continue support at a lighter level, credit toward another program, extra one-to-one time, release from remaining payments, pause the next payment until an early milestone, or no payment until the first result.
 
+He rates "more time free if it fails" as weak in practice, because an unhappy customer does not want more of the seller. Keep it as an option, and prefer a remedy the buyer would actually want.
+
+### Size the guarantee by net sales
+
+A guarantee moves some of the buyer's risk to the seller. It does not have to move all of it. Buyers mostly want the result, not the money back. The guarantee only has to show the seller has something to lose.
+
+1. List the buyer's top fears. Aim the guarantee at those.
+2. Decide how much to put at risk. The goal is the most net sales: extra sales minus extra payouts. With high delivery costs a full refund can mean carrying more than the whole risk. If handing back a quarter persuades as well as handing back everything, hand back a quarter. Test downward to find the smallest amount that still changes behaviour.
+3. Size the payout so a failed job still does not lose money.
+
+Example in home services, where the fears are late, over budget, and disruption: "Done on time and on budget, or you get our profit on the job back."
+
+### When there is no guarantee, say why
+
+When a buyer asks for a guarantee and there is none, give the true reason plainly.
+
+**The control test.** List the steps to the result and mark who controls each. The more of the result the seller controls, the more can be guaranteed. The more it rests on the customer doing their part, the less. Guarantee only the stretch the seller controls, or tie the guarantee to the customer completing named actions.
+
+Pattern, in your own words. Example: "A big part of this result is work only you can do. It would not be fair for me to guarantee work I have no hand in. What I can stand behind is my part, which is A, B, and C." Then check the buyer is serious about their half.
+
+Say it as fairness, not as a challenge. Do not imply that wanting a guarantee makes someone a poor buyer.
+
 ### Conditions from your best customers
 
 A way to write the conditions so the guarantee also helps people succeed.
@@ -70,19 +104,7 @@ Why it works: the guarantee now pushes every buyer toward the same actions that 
 
 **Word it plainly.** "Results guaranteed" gets ignored. Name the exact result, the date, and what the user will do if it is missed. The word "guarantee" is not even needed. Example: "Follow the weekly plan and send your numbers each Friday. If your books are not fully up to date by day 60, we keep working at no charge until they are."
 
-### The extreme-offer exercise
-
-Use this to find how strong a guarantee the user can stand behind.
-
-1. Write the wildest version nobody could refuse, such as "free, and if it doesn't work I pay you."
-2. Step back one notch at a time until you reach a promise the user can truly honor for every buyer.
-3. Stop there. Aim for an offer most of the right buyers would say yes to.
-
-The other end of the scale is "pay me, and the result is your problem." If the user cannot stand behind any real guarantee, the product needs fixing before the wording does.
-
-### Performance pricing
-
-Pay per unit, a share of revenue or growth, or a share of profit. Only use it once you deliver reliably, and be strict about who qualifies.
+**How strong, and charging for it.** `parts/risk-reversal.md` holds "The extreme-offer exercise", when a guarantee can be dropped, guarantees sold as a paid extra, price locks, success fees, and performance pricing.
 
 ### Tips
 
@@ -145,6 +167,8 @@ For the few words on an ad image or banner, three parts are enough: **length + r
 - **Result:** the outcome said in a way they can picture, not the activity. "Two belt notches" beats "fitness classes". Stronger still is how they will look in other people's eyes.
 - **Container word:** challenge, sprint, blueprint, intensive.
 
+
+**Name it so the buyer feels big, not small.** If a name makes the buyer feel they have failed, they resist the offer even when they need it. His example: a service for struggling gyms first had a name that meant being saved, and owners bristled. Renamed as a kind of grand reopening, the same service sold without that objection. Check each name with: "How does a buyer feel about themselves when they say they bought this?" Swap words that imply repair or rescue for words that imply a start, an upgrade, or a next level. "Debt Fix Program" becomes "Fresh Start Plan". The new name must still describe what is delivered.
 Example for a bookkeeper: "14-Day Clean Books Sprint".
 
 The name is a title, not a promise. Do not word it as a guaranteed result. The page they land on should repeat the same length and result. Writing the rest of the ad belongs to `hormozi-leads`.
@@ -164,6 +188,15 @@ A believable headline claim can be built from the four parts of the Value Equati
 Example for a bookkeeper: "8 in 10 shop owners we work with have clean monthly books within 30 days, without touching a spreadsheet, when they send receipts weekly."
 
 It only works with records. Have the user track, for every customer: did they reach result X, by what date, and did they do the required steps. If the data does not exist yet, start tracking and use a smaller true claim until it does. Never fill the blanks with a guess. Using the claim in ads and pages belongs to `hormozi-leads`.
+
+**Track results so the claim has four parts.** Collect each customer's numbers at day 1, 30, 60, 90, and at the end. Measuring alone tends to lift results, and it shows where delivery needs work. Improve delivery until the numbers are worth stating. Then the claim needs:
+
+1. **Which customers:** the average, the middle one, or a stated share.
+2. **What result.**
+3. **In how long,** or after how many attempts.
+4. **Under what conditions.**
+
+Fewer conditions make a claim more believable, so a smaller result with few conditions beats a bigger one with many. Report the bottom group too, such as what the weakest fifth got, because every buyer silently asks "what if I'm the worst case?" A headline may be bold as long as it is true and the content backs it. The best customer's result is a story to tell with its context, not the claim. Ask: "What did your typical customer get, and can you show the records?"
 
 ### Rotate the name, keep the machine
 
@@ -191,6 +224,12 @@ Start at the top. Each step down is more work.
 - Bonuses that sound like homework.
 - Value figures nobody could justify.
 - Guarantees with no clear condition, or conditions nobody could meet.
+- A long bonus list where no single item would sell by itself.
+- Reading out every bonus to a buyer who raised one obstacle.
+- A full refund promised on a costly service without doing the payout sum.
+- Guaranteeing a result that rests on work only the customer can do.
+- A name that tells the buyer they have failed.
+- Using the best customer's result as the headline claim.
 - Mixing an all-sales-final rule with a refund promise.
 - A long list of conditions, or a condition picked because few people will meet it.
 - A vague "results guaranteed" with no result, date, or remedy.
@@ -208,3 +247,11 @@ Start at the top. Each step down is more work.
 3. One true scarcity limit and one true urgency trigger.
 4. Three name options and a pick.
 5. A list of what a lawyer should read before launch.
+
+## Guardrails
+
+- A guarantee must be honoured exactly as worded. Refund rights set by law apply whatever the terms say, including when the offer has no guarantee.
+- Claims about earnings or health are regulated in many places. Typical-result wording backed by records is the safe ground. Have such claims checked.
+- Figures in a "what you pay now" comparison must be the buyer's real figures, not guesses.
+- A lower price traded for referrals is fine. Do not trade it for reviews without checking: reviews must be honest, and many review sites and local rules restrict rewards for them.
+- His examples are his history. This is coaching, not legal, tax, or financial advice.

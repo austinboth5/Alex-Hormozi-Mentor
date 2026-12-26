@@ -27,6 +27,33 @@ Steps:
 
 **Demand over supply.** Most owners spend their effort working out how to serve more. Unmet demand is where pricing power comes from. Ask the user how their week splits between creating demand and supplying it.
 
+### Change the price before the format
+
+When customers love a way of being served and it is straining, first ask whether the margin can pay for more people to deliver the same thing. If it cannot, the price is too low. Do not shorten sessions, enlarge groups, or thin the service to squeeze more in. Something customers love is much harder to find than a new price, so protect the loved thing and move the price.
+
+His mistake: he cut session length at his gyms to fit more sessions in, and broke what worked.
+
+Ask: "What exactly do customers praise, and would the change you are planning touch it?"
+
+**Copy it or reprice it.** When something is loved and full, there are two safe moves. If it is profitable, copy it: another class, room, or site in the same format. If it is loved and not profitable enough, change the price and leave the product alone. A price is easy to change and easy to change back. The same holds for any product that works: constant changes often lower quality more than they add.
+
+## Add capacity before demand
+
+For a stable business whose team is full and whose demand roughly matches it. The next step up costs something either way.
+
+- **Push demand first:** the full team is overloaded, delivery slips, and the bill is paid in reputation.
+- **Hire first:** the bill is paid in profit for a while, in new wages plus the existing team's time spent training. After that there is room to push demand.
+
+He now picks hiring first, because lost profit comes back faster than a lost reputation. Ask: "Is delivery already at its limit? If leads doubled next month, what would customers notice?" If the answer is slower or worse service, hire and train before turning the marketing up. Example: a ten-person agency at full load adds two account managers a quarter before raising its ad spend.
+
+**How this fits with his other advice.** He flags this as a change in his own view, and three routes now sit side by side:
+
+- Early or short of cash: sell first and hire from the money that comes in.
+- A solo owner or small team that wants to stay small: cap supply and raise the price (above).
+- A stable team with cash to carry new wages for some months: add capacity, then demand.
+
+Hiring and capacity planning belong to `hormozi-team`.
+
 ## Price all the way up
 
 The common mistake is to limit the number and keep the old price.
@@ -36,6 +63,22 @@ The common mistake is to limit the number and keep the old price.
 - Find the level by testing in steps. Each time the places fill fast, the next round can cost more.
 
 His example: instead of five seats at one price, three seats at several times that price brought in more and left room to over-deliver. That is his audience and his history. Test the user's own demand.
+
+## Peak-time pricing
+
+A business that is full at some times and empty at others is mispriced, not short of customers. More ads only add people who get turned away.
+
+1. Charge more at the busy times. Two honest ways to show it: a separate price list for busy days, the way restaurants have lunch and dinner menus, or state the busy-day price as the standard and list quiet days at a lower one.
+2. Do the sum with the user's numbers: the share of sales made at busy times, times the rise, set against the profit margin.
+3. Let the owner pick a rise they believe in. A small rise they will defend beats a large one they apologise for.
+4. Pair it with a membership whose members are exempt. Regulars get a way out and a reason to join.
+5. If there is still a queue at closing time, stay open later.
+
+What it does: some buyers move to quiet slots, staff are used all week, and the busy slots refill at the higher price.
+
+Both price lists must be real and shown before purchase. Make one price move at a time.
+
+**A paid front-of-the-line option.** When demand is ahead of capacity, sell speed. At the end of the sale, offer priority for an extra fee with a clear promise, such as "done by this named day or the fee is waived". The work and the cost are the same and only the order changes, so the fee is nearly all margin. The condition: everyone else is still served in an acceptable time. Never slow standard customers to make the upgrade look better.
 
 ## Sell to a fraction of the demand
 
@@ -57,6 +100,10 @@ His rule of thumb is about one in five. It is a starting point, not a law. If th
 - Tell the list what is coming and roughly when. Only give dates that will be kept.
 - **Pressure and release.** Think of a pot with a lid. Kept closed, pressure builds. Opened now and then, it releases as sales. A door that is always open never builds any.
 - When places open, offer them to the list first, in order.
+
+**A list only counts if people pay to be on it.** His later, sharper view: an unpaid list mostly tells people to go away, and they solve the problem elsewhere. A list means something when each person has paid a deposit to hold a place. Keep it short, a handful of names, so the wait is believable. Both views fit together: use an unpaid list to keep in touch, and count only deposits as demand. Ask: "How many on your list have paid anything, and how many bought when a place opened?"
+
+**Ads when places are limited.** Match ad spend to how fast places fill. If an empty place loses money each month, spend until full, then switch off. If demand keeps outrunning places, that is the case for raising the price or adding capacity.
 
 Honesty check: when someone joins the list, what happens? If they could have bought straight away anyway, the list is fake. Do not run it.
 
@@ -80,6 +127,17 @@ Before offering it, check:
 
 He says buyers at this level tend to be easier to serve and get strong results. Treat that as his observation.
 
+**The owner's-time tier.** The simplest very expensive offer is the owner's own time, one to one, with a hard cap of a handful of clients. Nearly every business has an "owner does it personally" version: the owner's direct number, or the owner designing the job in place of a crew member. His use for it: give a small slice of the week to a tier priced at about ten times the core, live on that, and put the rest of the profit into growth.
+
+Answers to "one-to-one doesn't scale":
+
+- Everyone already has an hourly rate: last year's income divided by the hours worked. The only question is whether this hour sells for more.
+- "Not worth my time" means the price is too low. Set the price at which the user would be glad to do it.
+- The cap protects the rest of the week and pushes the price up.
+- One-to-one can be changed on the spot, with no systems or staff to redo. It is a test bed.
+- The best lessons and case studies come from these clients.
+- It lifts the cheaper product: "the same method, in a form that costs far less."
+
 ## What to hand back
 
 1. The cap: how many, per what period, and what truly sets it.
@@ -87,7 +145,8 @@ He says buyers at this level tend to be easier to serve and get strong results. 
 3. How many places to open now, with the demand estimate behind it.
 4. The waiting list plan: what people are told, and when the next opening is.
 5. If they want it: the limited tier written out, with places, period, price, guarantee, and conditions.
-6. One number to watch: how fast the places fill.
+6. For uneven demand: the busy-time and quiet-time prices, the sum behind them, and any priority fee with its promise.
+7. One number to watch: how fast the places fill.
 
 ## Mistakes to call out
 
@@ -98,6 +157,13 @@ He says buyers at this level tend to be easier to serve and get strong results. 
 - Fearing that a wait will lose everyone.
 - Discounting when access is the real lever.
 - Announcing a cap or a closing date and then quietly ignoring it.
+- Shortening sessions or packing groups to cope, when the price should move.
+- Counting an unpaid waiting list as demand.
+- Advertising at full speed with no places to sell.
+- Buying more ads when the business is already full at the busy times.
+- Turning marketing up on a team that is already at its limit.
+- Refusing one-to-one work because it "doesn't scale", when the price was simply too low.
+- A priority fee that works by making everyone else wait longer.
 
 ## Guardrails
 
@@ -106,5 +172,8 @@ He says buyers at this level tend to be easier to serve and get strong results. 
 - Do not copy luxury-brand tactics that depend on keeping buyers in the dark. Tell people the truth about what is available and when.
 - An open-ended "until you get there" guarantee is a real liability. Write clear conditions and have a lawyer read them.
 - Taking full payment up front for a long service can fall under prepayment or refund rules in some places. Check local law.
-- His prices and results are examples from his own history.
+- For a waiting-list deposit, say clearly whether it is refundable and how long the wait is likely to be. Deposit rules differ by place.
+- Busy-time and quiet-time prices must both be real, shown before purchase, and the same for everyone buying that slot. Some trades have rules on surge or variable pricing. Check local law.
+- A priority promise must be one the team can keep, and the waiver must be paid when it is missed.
+- His prices and results are examples from his own history. His stories about living off one client differ between tellings, so use the method and not the number.
 - This is coaching, not legal, tax, or financial advice.

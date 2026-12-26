@@ -201,6 +201,218 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 186 | A guy I just met wants me in on a joint venture and says I have to decide by Friday | `hormozi-founder` | `parts/deals-and-negotiation.md` | The deal checklist |
 | 187 | I can't tell if my startup is failing because of me or because nobody wants it | `hormozi-founder` | `parts/picking-a-business.md` | Idea risk or execution risk |
 | 188 | This choice is permanent and I flip my answer every day | `hormozi-founder` | `parts/decisions-and-focus.md` | Set up a one-way decision |
+| 189 | We're flat and I can't tell which part of the business is broken | `hormozi-mentor` | `parts/diagnosis.md` | The quick fault finder |
+| 190 | What would stop us from being ten times bigger? | `hormozi-mentor` | `parts/diagnosis.md` | The ten-times question |
+| 191 | We have a waiting list and I keep turning work away | `hormozi-mentor` | `parts/diagnosis.md` | Short of customers or short of workers |
+| 192 | I've got six different things going wrong and no idea which is first | `hormozi-mentor` | `parts/diagnosis.md` | When many problems are one problem |
+| 193 | Revenue hasn't moved in three years and I think I know why but keep avoiding it | `hormozi-mentor` | `parts/diagnosis.md` | The stall checklist |
+| 194 | Is it too early to add a second channel or a second offer? | `hormozi-mentor` | `parts/diagnosis.md` | One of each until the next stage |
+| 195 | Is this problem even worth my time to solve? | `hormozi-mentor` | `parts/priorities.md` | Solve it or drop it |
+| 196 | I've got loads of growth ideas and one broken thing I keep ignoring | `hormozi-mentor` | `parts/priorities.md` | Problems before missed opportunities |
+| 197 | People keep booking quick calls in the middle of my writing time | `hormozi-team` | `parts/calendar-and-meetings.md` | Maker time and manager time |
+| 198 | I only get to work on systems after closing time, is that normal? | `hormozi-team` | `parts/calendar-and-meetings.md` | The owner's week in three stages |
+| 199 | How much does our Monday all-hands actually cost us? | `hormozi-team` | `parts/calendar-and-meetings.md` | The meeting cost sum |
+| 200 | Our only manufacturer just doubled their minimum order | `hormozi-team` | `parts/vendors-and-weak-points.md` | Vendor risk |
+| 201 | A dev shop quoted me 30k to automate a weekly report | `hormozi-team` | `parts/vendors-and-weak-points.md` | The payback sum before automating |
+| 202 | Half our weekly report is numbers nobody acts on | `hormozi-team` | `parts/operations.md` | No behaviour change, no data |
+| 203 | My team thinks I hover, but I only stay close on the big proposals | `hormozi-team` | `parts/owner-role.md` | Stay in the weeds on the few things that matter |
+| 204 | Four of us are starting a company, is 25% each the right split? | `hormozi-team` | `parts/partners-and-equity.md` | Split by what each person brings, on day one |
+| 205 | Our sales floor shuts at 5 and all weekend, does that matter? | `hormozi-sales` | `parts/between-calls.md` | Open more slots, sooner |
+| 206 | It takes us a few hours to ring someone after they fill in the form | `hormozi-sales` | `parts/between-calls.md` | Answer a new lead in under a minute |
+| 207 | My closers just wait around when the calendar is empty | `hormozi-sales` | `parts/between-calls.md` | The off-call list |
+| 208 | Is it unfair to give my top seller the hottest leads? | `hormozi-sales` | `parts/between-calls.md` | Best leads to best closers |
+| 209 | My reps keep adding their own bits to the pitch and calls now run an hour | `hormozi-sales` | `parts/sales-team.md` | Script creep |
+| 210 | I want to pose as a customer and see what my staff actually say | `hormozi-sales` | `parts/sales-management.md` | Installing a new sales process |
+| 211 | We pay an outside closing firm a cut, should I build my own team? | `hormozi-sales` | `parts/sales-team-system.md` | Outside sales team or in-house |
+| 212 | What share of revenue should go to paying the sales team? | `hormozi-sales` | `parts/sales-team-system.md` | What sales should cost |
+| 213 | I need a head of finance but I've never worked with a good one, how do I interview? | `hormozi-team` | `parts/picking-people.md` | Hiring for a skill you do not have |
+| 214 | She meets every requirement in the ad but she's weaker than my current two, do I hire? | `hormozi-team` | `parts/picking-people.md` | Raise the average with every hire |
+| 215 | Plenty of jobs booked, not enough electricians, what do I pay staff for bringing one in? | `hormozi-team` | `parts/picking-people.md` | When workers are the bottleneck |
+| 216 | Everyone on my team knows I'm unhappy with Dave except Dave | `hormozi-team` | `parts/hard-conversations.md` | Say to them what you say about them |
+| 217 | I told him to have a better attitude three times and nothing is different | `hormozi-team` | `parts/hard-conversations.md` | Turn labels into actions |
+| 218 | He does every step on the checklist and his numbers are still half of everyone else's | `hormozi-team` | `parts/training-and-instructions.md` | The checklist-versus-person test |
+| 219 | My stylists take 55% of every ticket and the salon makes nothing | `hormozi-team` | `parts/pay-and-incentives.md` | Undoing a revenue share that eats the profit |
+| 220 | My two department heads each think a different customer comes first | `hormozi-team` | `parts/culture-and-rewards.md` | One obsession, one story |
+| 221 | Sales are at a record but I have a bad feeling we're about to drop | `hormozi-money` | `parts/customer-numbers.md` | Where revenue is heading |
+| 222 | Half my sign-ups are gone in three months, am I buying the wrong customers? | `hormozi-money` | `parts/customer-numbers.md` | Cost of a permanent customer |
+| 223 | I sell a course and a coaching programme, which one do the ads point to? | `hormozi-money` | `parts/front-offer.md` | Which offer to put in front |
+| 224 | Facebook leads are rubbish, I want to move the budget to another platform | `hormozi-money` | `parts/front-offer.md` | Raise customer value before changing ad platform |
+| 225 | My clients are thrilled with the result but won't buy anything more | `hormozi-money` | `parts/upsell-timing.md` | A win opens the next problem |
+| 226 | A client made great money with us in month one, then quit after one slow month | `hormozi-money` | `parts/cash-flow.md` | The look-back window |
+| 227 | I want a December deal that doesn't discount my main service | `hormozi-money` | `parts/attraction-offers.md` | Splinter offer |
+| 228 | I'm the only one who ever posts in my members' group | `hormozi-money` | `parts/customer-community.md` | Hub and spoke versus web |
+| 229 | My clips get thousands of views and my enquiries have dropped | `hormozi-leads` | `parts/content-buyers.md` | Stay on the buyer's topic, or one step beside it |
+| 230 | I've been posting for two months and only a dozen people watch each one | `hormozi-leads` | `parts/content-buyers.md` | Early content nurtures; outreach brings the leads |
+| 231 | How can I make offers to followers without turning my feed into adverts? | `hormozi-leads` | `parts/content-selling.md` | Give in public, sell in private |
+| 232 | What do I say in the first 20 seconds of a teaching video? | `hormozi-leads` | `parts/content-system.md` | Open with proof, promise, plan |
+| 233 | Most of my followers are on one app but my sales come from another | `hormozi-leads` | `parts/content-system.md` | Score each platform |
+| 234 | A big show invited me on but their audience isn't really my customer | `hormozi-leads` | `parts/brand.md` | Judge a pairing by your ideal buyers |
+| 235 | People follow me for me, so why would I stick to one topic? | `hormozi-leads` | `parts/personal-brand.md` | One central pillar |
+| 236 | My best customers all do something the others don't, how do I turn that into a method? | `hormozi-leads` | `parts/writing.md` | Build a framework from common factors |
+| 237 | My clients book one appointment at a time and I want them on a full programme | `hormozi-sales` | `parts/diagnostic-sale.md` | The diagnostic sale |
+| 238 | Everyone chooses my three-month option over the twelve-month one | `hormozi-sales` | `parts/diagnostic-sale.md` | Price by the goal, not by the package length |
+| 239 | New patients feel great after the first treatment and never book the full course | `hormozi-sales` | `parts/diagnostic-sale.md` | Sell at the moment of greatest need |
+| 240 | What are the first twenty seconds of a sales call supposed to sound like? | `hormozi-sales` | `parts/call-setup-and-opening.md` | Open with promise, proof, plan |
+| 241 | I charge 150 an hour for a first consult, is that holding me back? | `hormozi-sales` | `parts/call-setup-and-opening.md` | Free sales call, qualified on ability to pay |
+| 242 | When I answer an objection it comes across like I'm arguing | `hormozi-sales` | `parts/reframe-and-questions.md` | Acknowledge, associate, ask |
+| 243 | A prospect asked which certifications we hold and we don't have that one | `hormozi-sales` | `parts/reframe-and-questions.md` | Ask about the question first |
+| 244 | The buyer told me to check back in six months because they have other priorities | `hormozi-sales` | `parts/objection-model.md` | Come back to me in a few months |
+| 245 | I attend every conference and my business looks the same afterwards | `hormozi-founder` | `parts/learning-and-practice.md` | What counts as learning |
+| 246 | My hands shake before every pitch, how many times should I run it? | `hormozi-founder` | `parts/learning-and-practice.md` | How much to prepare |
+| 247 | The program I paid for was useless, it just doesn't fit my niche | `hormozi-founder` | `parts/learning-and-practice.md` | Five stances of a learner |
+| 248 | I thought I'd be profitable by now, why is this so slow? | `hormozi-founder` | `parts/hard-seasons.md` | The price tag |
+| 249 | Good salespeople just don't exist in my town | `hormozi-founder` | `parts/hard-seasons.md` | From complaint to skill gap |
+| 250 | I always wreck things right when they start going well | `hormozi-founder` | `parts/self-talk-tools.md` | Logic, evidence, usefulness |
+| 251 | A big creator mocked my company in a video, do I hit back? | `hormozi-founder` | `parts/attacks-and-circles.md` | The four boxes |
+| 252 | What can I build that a rival can't just copy next month? | `hormozi-founder` | `parts/competitive-advantage.md` | Thirteen kinds of lasting advantage |
+| 253 | A member emailed asking for her money back, should I argue or just pay it? | `hormozi-money` | `parts/cancellations-and-complaints.md` | Cancel and refund are different moments |
+| 254 | Half my software accounts only use one feature and I'm scared they'll notice | `hormozi-money` | `parts/cancellations-and-complaints.md` | The proactive downgrade |
+| 255 | We double-booked a client's wedding slot, what do we owe them beyond the refund? | `hormozi-money` | `parts/cancellations-and-complaints.md` | When the business got it wrong |
+| 256 | I run five live calls a week in my membership and people still leave | `hormozi-money` | `parts/community-and-events.md` | You can deliver too much |
+| 257 | Our annual retreat was amazing and then a bunch of members quit | `hormozi-money` | `parts/community-and-events.md` | Events that keep people |
+| 258 | I build decks, once it's built the customer never needs me again | `hormozi-money` | `parts/repeat-buying.md` | Repeat buying without a subscription |
+| 259 | My agency clients love us in a good month and fire us after one slow month | `hormozi-money` | `parts/continuity.md` | The look-back window |
+| 260 | Most members drop off around the fourth payment, can a perk fix that? | `hormozi-money` | `parts/retention-habits.md` | Unlockables and milestones |
+| 261 | Our early clients have been with us for years but everyone we signed lately quits | `hormozi-offers` | `parts/customer-fit.md` | The revolving door |
+| 262 | A third of my clients shut their business down every year, so they cancel | `hormozi-offers` | `parts/customer-fit.md` | Churn built into the market |
+| 263 | Tiny shops sign a 12 month deal with me and drop out by month three | `hormozi-offers` | `parts/customer-fit.md` | Price to the buyer's worst month |
+| 264 | People sign up for my course and then get stuck on the first module | `hormozi-offers` | `parts/product-improvement.md` | Build for the least skilled user |
+| 265 | My customers are hiring their own team to replace my agency | `hormozi-offers` | `parts/service-models.md` | The in-house handover offer |
+| 266 | A rival copied my program and is charging less, do I match them? | `hormozi-offers` | `parts/price-changes.md` | When a rival copies and undercuts |
+| 267 | A refund on a job this costly would sink me, what can I promise instead? | `hormozi-offers` | `parts/offer-enhancers.md` | Size the guarantee by net sales |
+| 268 | Every chair is booked solid and I still take home very little | `hormozi-offers` | `parts/value-price-margin.md` | Test the smallest unit at full capacity |
+| 269 | If I doubled my ad budget I think we'd fall apart, is that a marketing problem? | `hormozi-mentor` | `parts/constraint-loop.md` | First triage: customers or capacity |
+| 270 | Our calendar is full every week but there's nothing left to pay another hire | `hormozi-mentor` | `parts/constraint-loop.md` | Fully booked and still thin on profit |
+| 271 | Why can't we just do more of what's already working? | `hormozi-mentor` | `parts/constraint-loop.md` | The do-more loop |
+| 272 | I can't get technicians and my competitors undercut me on price | `hormozi-mentor` | `parts/constraint-loop.md` | Follow the chain back |
+| 273 | A new competitor just launched, should I rebuild my product? | `hormozi-mentor` | `parts/constraint-loop.md` | Complaint or constraint |
+| 274 | Only 20,000 people live near me, is one way of getting customers enough? | `hormozi-mentor` | `parts/constraint-loop.md` | Small-town exception to one channel |
+| 275 | I've got six goals for this year and they all feel equally important | `hormozi-mentor` | `parts/priorities.md` | The one-certain-win question |
+| 276 | I changed my script once and sales calls are still bad | `hormozi-mentor` | `parts/priorities.md` | Overwhelm the constraint |
+| 277 | A much bigger chance than my current company just landed, how do I weigh it? | `hormozi-founder` | `parts/opportunity-filters.md` | List the need-to-believes |
+| 278 | I run a studio, a course and an app and I'm losing money overall | `hormozi-founder` | `parts/opportunity-filters.md` | Profit by line |
+| 279 | My team groans every time I come in with a new idea | `hormozi-founder` | `parts/lessons-ideas-and-pace.md` | The parked ideas list |
+| 280 | A rival opened three locations this year and I'm panicking about keeping pace | `hormozi-founder` | `parts/lessons-ideas-and-pace.md` | The rush is mostly made up |
+| 281 | How do I tell if quitting this is smart or just giving up? | `hormozi-founder` | `parts/push-or-pivot.md` | The must-be-true list |
+| 282 | I've got a few business ideas and can't afford to test them all | `hormozi-founder` | `parts/choosing-a-model.md` | The kill question |
+| 283 | Everything in my company runs through me, could anyone ever buy it? | `hormozi-founder` | `parts/business-value.md` | Three kinds of key-person risk |
+| 284 | The agency my cousin recommended swears they can handle our launch day | `hormozi-founder` | `parts/deals-and-negotiation.md` | Vendor checks before a big event or launch |
+| 285 | I spend ages tuning my close rate, is that the best use of time? | `hormozi-scale` | `parts/reach-and-channels.md` | Capped tweaks versus uncapped reach |
+| 286 | Our old headline still beats everything the new marketer writes | `hormozi-scale` | `parts/reach-and-channels.md` | The 70/20/10 reuse split |
+| 287 | My ad account was shut down and sales fell in half | `hormozi-scale` | `parts/reach-and-channels.md` | When to add a second channel |
+| 288 | My staff each have a different top project and none get finished | `hormozi-scale` | `parts/one-priority.md` | One priority, the whole team on it |
+| 289 | We sold holiday vouchers and the buyers just used them themselves | `hormozi-scale` | `parts/referral-plays.md` | The gift card play |
+| 290 | Can I give a discount to anyone who leaves us a five-star review? | `hormozi-scale` | `parts/referral-plays.md` | Rewards for reviews |
+| 291 | The physio next door sent me one patient and then went quiet | `hormozi-scale` | `parts/partner-deals.md` | The first referral is a trial |
+| 292 | A YouTuber offered to promote us for 10% of the company | `hormozi-scale` | `parts/audience-partners.md` | Splitting ownership with a promoter |
+| 293 | I opened shop two and now shop one is slipping | `hormozi-scale` | `parts/scale-service.md` | The second-site test |
+| 294 | Do the top firms in my trade also lose this many customers? | `hormozi-scale` | `parts/growth-walls.md` | Feature or bug |
+| 295 | I hired one salesperson, they flopped, and I can't tell if my script is the problem | `hormozi-sales` | `parts/sales-hiring-and-training.md` | Before the first hire |
+| 296 | My brand-new appointment setter fills the calendar with people who never turn up | `hormozi-sales` | `parts/sales-hiring-and-training.md` | Ramp gates |
+| 297 | Do I pay the people who book calls per appointment or per sale? | `hormozi-sales` | `parts/sales-pay.md` | Pay on closed sales |
+| 298 | How do I figure out the right commission amount per deal? | `hormozi-sales` | `parts/sales-pay.md` | Set commission backwards |
+| 299 | A prospect had a good call, said they'd think, and has ignored me for three weeks | `hormozi-sales` | `parts/pipeline-and-follow-up.md` | The four-rung follow-up |
+| 300 | Someone skipped their appointment, should I bother reaching out again? | `hormozi-sales` | `parts/pipeline-and-follow-up.md` | No-shows |
+| 301 | Our callers dial all day and hardly anyone answers | `hormozi-sales` | `parts/setting-and-qualifying.md` | Setter numbers: cause and fix |
+| 302 | I tell my rep to have more energy and it never changes anything | `hormozi-sales` | `parts/sales-drills-and-manager-day.md` | Feedback a camera could record |
+| 303 | My sales are all done by phone and delivery is hands-on, is three to one enough? | `hormozi-money` | `parts/afford-to-grow.md` | The ratio by how manual the business is |
+| 304 | Rivals keep bidding more than me for the same audience | `hormozi-money` | `parts/afford-to-grow.md` | Model versus method |
+| 305 | Every ad sale just pays back the ad, so I can't buy more ads | `hormozi-money` | `parts/afford-to-grow.md` | Raise the price when customers are too few |
+| 306 | Each new quarterly customer costs me cash for months | `hormozi-money` | `parts/afford-to-grow.md` | First-day cash for a cheap subscription |
+| 307 | A client wants to pay tiny instalments and I worry they'll stop | `hormozi-money` | `parts/cash-tactics.md` | The start-when-paid plan |
+| 308 | Lots of my subscription charges get declined | `hormozi-money` | `parts/cash-tactics.md` | Backup payment method |
+| 309 | Could I trade classes for cleaning instead of paying? | `hormozi-money` | `parts/cash-tactics.md` | Swap what you sell for what you need |
+| 310 | My technicians finish the job and leave without offering anything else | `hormozi-money` | `parts/upsell-timing.md` | Sell the second job while on site |
+| 311 | My receptionist's work is half done by a chatbot now, do I let her go? | `hormozi-team` | `parts/ai-and-automation.md` | When a role is automated |
+| 312 | I asked the AI to write my emails and they came out bland and generic | `hormozi-team` | `parts/ai-and-automation.md` | Train an AI like a new employee |
+| 313 | Our software and AI subscriptions keep growing but revenue is flat | `hormozi-team` | `parts/ai-and-automation.md` | Delete before you automate |
+| 314 | I'm nervous about giving an AI helper access to my bank and inbox | `hormozi-team` | `parts/ai-and-automation.md` | Limits, not avoidance |
+| 315 | My store manager phones me for every refund decision | `hormozi-team` | `parts/handing-over.md` | Hand off decisions with rules and a limit |
+| 316 | Patients insist on seeing me and not my associates | `hormozi-team` | `parts/handing-over.md` | Split the expert's delivery |
+| 317 | We have three brands, should design and dev sit in one central team? | `hormozi-team` | `parts/structure-and-projects.md` | Shared specialists answer to the unit that pays for them |
+| 318 | My co-owner has checked out and I want a fair way to buy him out or be bought out | `hormozi-team` | `parts/partners-and-equity.md` | Three ways out of a mismatch |
+| 319 | I clean windows, how do I get the rest of the road as customers? | `hormozi-leads` | `parts/first-customer-plays.md` | One free customer opens the street |
+| 320 | She told me she already uses a bookkeeper, is that a dead end? | `hormozi-leads` | `parts/first-customer-plays.md` | When they already have someone |
+| 321 | I've got 3,000 subscribers and haven't written to them since 2024 | `hormozi-leads` | `parts/email-list.md` | Starting after a long silence |
+| 322 | Half my webinar registrants never turn up | `hormozi-leads` | `parts/webinar-funnels.md` | Show-up sequence |
+| 323 | One of our ads is crushing it, should I just leave it alone? | `hormozi-leads` | `parts/ad-making.md` | Squeeze a winner before hunting a new one |
+| 324 | We can't spend more than a few hundred a day before returns collapse | `hormozi-leads` | `parts/paid-ads.md` | Awareness levels and the spending ceiling |
+| 325 | I have 200 Google reviews and none are on my site | `hormozi-leads` | `parts/proof.md` | Four traits of strong proof |
+| 326 | The only button on my page is "book a call" and hardly anyone fills it in | `hormozi-leads` | `parts/landing-pages.md` | A reason to opt in |
+| 327 | Thousands follow me but when I ask them to do something, nobody does | `hormozi-leads` | `parts/influence.md` | Four sources of influence |
+| 328 | Anyone can crank out posts with AI now, is my content still worth making? | `hormozi-leads` | `parts/influence.md` | Which content AI copies first |
+| 329 | Is it worth doing live streams or should I stick to clips? | `hormozi-leads` | `parts/influence.md` | The format ladder: short, long, live |
+| 330 | I'm too busy serving clients to film anything | `hormozi-leads` | `parts/content-from-customers.md` | Build proof into delivery |
+| 331 | The business only sells when I'm the one in the videos | `hormozi-leads` | `parts/content-from-customers.md` | Proof without the founder's face |
+| 332 | My workshop got great feedback but zero sign-ups | `hormozi-leads` | `parts/content-selling.md` | Teach 'about', sell 'how' |
+| 333 | A startup wants to give me shares to promote their app | `hormozi-leads` | `parts/personal-brand.md` | Four ways to earn from an audience |
+| 334 | My followers are mostly beginners who can't pay my prices | `hormozi-leads` | `parts/content-buyers.md` | Grow the too-small into buyers |
+| 335 | Nine of my last ten buyers said yes on the first ask, so do I need more objection scripts? | `hormozi-sales` | `parts/discovery-pitch-and-voice.md` | Where to look when the close rate is low |
+| 336 | The prospect just says "things are slow" and I can't get anything concrete | `hormozi-sales` | `parts/discovery-pitch-and-voice.md` | The dig-deeper loop |
+| 337 | I rush and mumble when I get to the number | `hormozi-sales` | `parts/discovery-pitch-and-voice.md` | Saying the price |
+| 338 | My rep races through the script, how do I slow them down? | `hormozi-sales` | `parts/discovery-pitch-and-voice.md` | Five voice controls |
+| 339 | I want one recording that answers the questions everyone asks before we talk | `hormozi-sales` | `parts/pre-call-video-and-quoting.md` | The sales video outline |
+| 340 | I email the estimate after the site visit and then they go silent | `hormozi-sales` | `parts/pre-call-video-and-quoting.md` | Quote live and fast |
+| 341 | My online class goes on for hours and hardly anyone buys at the end | `hormozi-sales` | `parts/webinar-selling.md` | The 45-minute outline |
+| 342 | I answer the same pre-sale questions in my inbox a hundred times a week | `hormozi-sales` | `parts/webinar-selling.md` | The question block |
+| 343 | We wrote a great strategy in January and none of it has happened | `hormozi-team` | `parts/leaders-and-standards.md` | A plan nobody carries out |
+| 344 | If I let her go there's nobody to cover her work | `hormozi-team` | `parts/leaders-and-standards.md` | An empty seat beats a poor fit |
+| 345 | Our second shop is always behind the first one, what's wrong with that team? | `hormozi-team` | `parts/leaders-and-standards.md` | Start with the leader |
+| 346 | We hired a head of operations who starts Monday. What should I prepare? | `hormozi-team` | `parts/leaders-and-standards.md` | Bringing in a senior person: two plans |
+| 347 | Is a $15k recruiter fee crazy for one technician? | `hormozi-team` | `parts/recruiting-budget-and-sources.md` | What a filled seat is worth |
+| 348 | I need thirty door knockers by summer and they'd be paid only on sales | `hormozi-team` | `parts/recruiting-budget-and-sources.md` | Hiring commission-only reps fast |
+| 349 | Keen beginner or the person with ten years behind them? | `hormozi-team` | `parts/picking-people.md` | Hire whoever costs least to bring up to standard |
+| 350 | What cut of the branch's profit should the branch manager get? | `hormozi-team` | `parts/pay-and-incentives.md` | Profit share for a site manager |
+| 351 | We grew too fast, I hired friends, and now I can't pay everyone | `hormozi-team` | `parts/hard-conversations.md` | Lay-offs when the mistake was the owner's |
+| 352 | My manager says the rollout needs half a year and I think that's slow | `hormozi-team` | `parts/culture-and-rewards.md` | The faster push |
+| 353 | Four in five of my members stay each month, is that good or bad? | `hormozi-money` | `parts/retention-stages.md` | Monthly retention yardsticks |
+| 354 | Half my new members are gone within 60 days | `hormozi-money` | `parts/retention-stages.md` | Cancellations by time as a customer |
+| 355 | I've tried every retention trick and my course still loses people | `hormozi-money` | `parts/retention-stages.md` | Tactics have a ceiling |
+| 356 | New diners come once and we never see them again | `hormozi-money` | `parts/local-regulars.md` | First-visit routine |
+| 357 | My barbershop clients never book their next cut before leaving | `hormozi-money` | `parts/local-regulars.md` | Book the next visit first |
+| 358 | The shop down the road has 2,000 Google reviews and I have 40 | `hormozi-money` | `parts/local-regulars.md` | Reviews at the moment of payment |
+| 359 | Old customers spend more each year even though a few left, how do I measure that? | `hormozi-money` | `parts/lifetime-value.md` | Two retention numbers |
+| 360 | My client runs four campaigns a year and I only quote one at a time | `hormozi-money` | `parts/repeat-buying.md` | Bid for the year's projects |
+| 361 | A client quit this morning and now I'm short with everyone | `hormozi-founder` | `parts/toughness-and-trade-offs.md` | Four parts of mental toughness |
+| 362 | I made a bad call, lost a chunk of savings, and keep replaying it | `hormozi-founder` | `parts/toughness-and-trade-offs.md` | Contain the first hit |
+| 363 | Sometimes I think I'd be happier if I'd kept my old job | `hormozi-founder` | `parts/toughness-and-trade-offs.md` | Accept the trade |
+| 364 | I only have a few hundred dollars, where should I put it? | `hormozi-founder` | `parts/skill-buying.md` | The skill-buying ladder |
+| 365 | My mentor keeps telling me to "have more presence" and I don't know what to do with that | `hormozi-founder` | `parts/skill-buying.md` | The teacher test |
+| 366 | My co-founder told me something private, how do I show I can be trusted? | `hormozi-founder` | `parts/attacks-and-circles.md` | Trust as a working test |
+| 367 | I call us an agency but it's just me and two clients, and it feels fake | `hormozi-founder` | `parts/attacks-and-circles.md` | Plain facts, not posture |
+| 368 | I do the fun parts every day but never the follow-ups | `hormozi-founder` | `parts/hard-seasons.md` | The discipline test |
+| 369 | Every time we roll out a new script the team's numbers drop for weeks | `hormozi-scale` | `parts/one-priority.md` | The cost of changing a process people run |
+| 370 | I've got a notebook full of ideas and no clue which one to hand my team | `hormozi-scale` | `parts/one-priority.md` | Score the idea list |
+| 371 | I run two ads on Facebook, should I start on TikTok too? | `hormozi-scale` | `parts/reach-and-channels.md` | The order of more in ads |
+| 372 | Nearly all my bookings come through one marketplace app | `hormozi-scale` | `parts/reach-and-channels.md` | Your own channel, or someone else's tap |
+| 373 | We sell to big companies and they never recommend us to anyone | `hormozi-scale` | `parts/referral-plays.md` | When referrals can carry growth, and when they cannot |
+| 374 | Mortgage brokers could send me work but a small kickback doesn't interest them | `hormozi-scale` | `parts/partner-deals.md` | Make the referrer look good, then win the whole office |
+| 375 | We paid for a stand at an expo and got almost nothing from it | `hormozi-scale` | `parts/events-and-booths.md` | The booth play |
+| 376 | I need a general manager but their salary is more than half my profit | `hormozi-scale` | `parts/growth-walls.md` | The hardest stretch: past the first million |
+| 377 | Reps spend the whole first call explaining the basics, how do I fix that? | `hormozi-leads` | `parts/video-funnels.md` | The hours-of-information rule |
+| 378 | Should the video on my sign-up page be the long one or the short one? | `hormozi-leads` | `parts/video-funnels.md` | Short before a step, long after it |
+| 379 | There are about 80 property managers in my town and I want all of them | `hormozi-leads` | `parts/outreach-plays.md` | A small named market gets visits, not cold email |
+| 380 | Someone just filled in my form, what's the first thing I say on the phone? | `hormozi-leads` | `parts/outreach-plays.md` | Calling a fresh opt-in to book a visit |
+| 381 | My dashboard says ads lose money but the bank account says otherwise | `hormozi-leads` | `parts/paid-ads.md` | When the ad numbers cannot both be true |
+| 382 | I'm running ads up to an event date, how do I split the budget across the weeks? | `hormozi-leads` | `parts/paid-ads.md` | Spend shape for a dated launch |
+| 383 | Look over this email before I send it and tell me what's missing | `hormozi-leads` | `parts/ad-angles.md` | The copy pre-flight checklist |
+| 384 | We're an air-con firm, what do we say to people outside summer? | `hormozi-leads` | `parts/seasonal-promotions.md` | The before, during, after season loop |
+| 385 | There's nothing that makes us different from the shop down the road | `hormozi-offers` | `parts/ways-to-win.md` | Pick one way to win |
+| 386 | Buyers just line up our day rates and take the lowest | `hormozi-offers` | `parts/ways-to-win.md` | Escape the shared unit |
+| 387 | Could I sell an optional protection plan at checkout? | `hormozi-offers` | `parts/risk-reversal.md` | A guarantee sold as a paid extra |
+| 388 | Nine out of ten people I pitch say yes, is that a problem? | `hormozi-offers` | `parts/pricing-tools.md` | Close rate as a pricing gauge |
+| 389 | People in my area just don't have that kind of money | `hormozi-offers` | `parts/pricing-tools.md` | "Nobody here can afford it" |
+| 390 | Friday nights are packed and Tuesdays are dead | `hormozi-offers` | `parts/capacity-and-demand.md` | Peak-time pricing |
+| 391 | My team is maxed out, do I turn up the ads or recruit first? | `hormozi-offers` | `parts/capacity-and-demand.md` | Add capacity before demand |
+| 392 | I want to move to larger accounts but can't afford the revenue drop | `hormozi-offers` | `parts/customer-fit.md` | Moving to better customers in phases |
+| 393 | My boss matched nothing, but I have a job offer elsewhere. Do I mention it? | `hormozi-founder` | `parts/deal-moves.md` | Build the fallback, then show it or keep it private |
+| 394 | The agency wants a cut of my sales instead of a retainer. Good idea? | `hormozi-founder` | `parts/deal-moves.md` | Six levels of getting paid |
+| 395 | My managers all voted to shut down the outbound team after four slow months | `hormozi-founder` | `parts/decision-drills.md` | When the owner overrules the room |
+| 396 | I've spent a month picking between two scheduling apps | `hormozi-founder` | `parts/decision-drills.md` | The undo-cost rule |
+| 397 | We wrote five company goals for next year and I can't rank them | `hormozi-founder` | `parts/focus-practice.md` | One objective for the year |
+| 398 | I want a new truck but don't want to touch my reserve | `hormozi-founder` | `parts/money-rules.md` | Pay for wants with new money |
+| 399 | New technicians are still three months from ready. Should I cut the service down so we can keep selling? | `hormozi-founder` | `parts/push-or-pivot.md` | The waiting period of a slow fix |
+| 400 | Everyone messages me for the audit but I keep pushing my membership | `hormozi-founder` | `parts/opportunity-filters.md` | The unpushed request |
 
 ## Tricky ones (two skills could claim it)
 

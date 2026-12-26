@@ -57,6 +57,10 @@ Rules to coach:
 
 This is about pricing to real value. It is never a reason to overstate what the product does or to hide information from the buyer.
 
+**Worth minus a discount.** Start from what the result is worth to the buyer. Then picture them knocking money off for doubt, for waiting, and for hassle. The seller's job is to shrink that discount. For a business buyer the worth is a money figure, so the work is making it surer, quicker, and easier. For a consumer, first put the worth into words (the status, the relief), then work on the same three. Example: two garden sheds both store tools. The costly one is sold on how the garden looks to visitors, delivered this weekend, and assembled for the buyer. The trap: charging the cheap price, then half-adding premium service the margin cannot carry.
+
+**The fraud feeling.** His view: feeling like a fake when naming a price shows up when the user is presenting themselves as more than they are. The fix is the plain truth about what they have, weak part included. Ask: "Which part are you sure works, and which part are you unsure of?" Sell only the first, and say so. His example: an agency owner who was excellent at winning clients and poor at running the agency felt false selling "how to build an agency". Selling only his client-getting method, and saying openly that operations were not his strength, removed the feeling and stayed believable.
+
 ## Whose prices to study
 
 Most owners look at a few small competitors and pick the middle. Most small competitors barely make money, so copying their price copies their problem.
@@ -90,13 +94,15 @@ Every seller sits in one of four places. Pick one on purpose.
 | Premium | Clearly better, at a clearly higher price |
 | Luxury | The top. The high price is part of what is being bought |
 
-- **Cheapest is a business design, not a price tag.** It only works when the whole company was built for low cost from the start: lean operations, automation, scale. Cutting price later to win customers is not that.
+Premium and luxury differ in kind. In premium, the value is a clearly better result or more done for the buyer. In luxury, the visible high price is itself part of the value.
+
+- **Cheapest is a business design, not a price tag.** It only works when the whole company was built for low cost from the start: lean operations, automation, scale. Cutting price later to win customers is not that. The cost tools and when it fits are in "Cheapest by design" in `parts/ways-to-win.md`.
 - **Second-cheapest wins nothing.** The buyer who wants the lowest price goes to the cheapest. Everyone else is choosing on something other than price.
 - A solo craftsperson with more demand than time can move up the positions by raising price, without adding jobs or staff (see "Fill up, raise, repeat" in `parts/price-changes.md`).
 
 Ask: "Which of the four are you now, and which was the business built to be?" If the answer is "a bit cheaper than most", that is the gap to fix.
 
-**Do not judge a price from your own wallet.** A price is high or low compared with what the buyer earns and what the result is worth to them. Something that is easy for the user after years of practice feels cheap to them and is worth a lot to someone who cannot or will not do it. When a high price looks silly, ask who buys it and why it makes sense for them.
+**Do not judge a price from your own wallet.** A price is high or low compared with what the buyer earns and what the result is worth to them. Something that is easy for the user after years of practice feels cheap to them and is worth a lot to someone who cannot or will not do it. When a high price looks silly, ask who buys it and why it makes sense for them. See "Nobody here can afford it" and "Typical price bands" in `parts/pricing-tools.md`.
 
 ### Serving buyers with more money
 
@@ -104,10 +110,10 @@ Buyers with money have the same problems as everyone else. They solve them diffe
 
 Ways to earn a premium price from them:
 
-- The same job in half the time.
-- Contact through whatever channel they prefer.
+- The same job in half the time, through whatever channel they prefer.
 - Every possible step taken off their side.
-- One named person looking after them from the first moment.
+- One named person looking after them from the first moment, and priority: first in line, first reply in an emergency.
+- A high price also lets the user pay suppliers and partners more than rivals do, so the user's customers get served first. Thin-margin rivals cannot copy that.
 
 **The same work is worth more to a bigger customer.** His illustration: a 10% lift in sales is worth 100,000 to a business selling a million a year, and a hundred times that to one a hundred times the size. Where the result can be measured, price on a share of what it is worth to that buyer.
 
@@ -115,9 +121,17 @@ Have the user look at which current customers pay several times what the others 
 
 Being willing to pay is not the same as being a good fit. If the price is a very large share of what someone has, taking it is often bad for them and for the user.
 
+**Why wealthier buyers are easier to please.** A buyer spending a large share of what they have expects a life-changing result. A wealthy buyer spending a small share barely notices the cost and is pleased with one good outcome. So the extra margin lets a small firm over-deliver without being efficient. The middle is the danger zone: mass pricing needs heavy money up front and systems built for volume, often with years of losses.
+
+- A shortcut to a premium offer: take something already sold to well-off buyers, deliver it in half the time, and charge about double. The half must be truly deliverable. Example: a bookkeeper closes the month in five days where rivals take fifteen, at twice the fee.
+- Sell time saved, not money saved.
+- They want it near-certain, fast, and with nothing for them to do. A real reputation does the work a guarantee does elsewhere.
+
+The exception, where smaller customers are the better pick, is in "Start at the top of the market and work down" in `parts/customer-fit.md`.
+
 ## The margin floor
 
-`parts/offer-builder.md` Step 6 gives the rule for services: direct delivery cost at 20% of price or less. This section explains it and shows how to reach it.
+`parts/offer-builder.md` Step 6 gives the rule for services: direct delivery cost at 20% of price or less. This section explains it and shows how to reach it. To build the floor into every custom quote, see "A quoting tool for custom jobs" in `parts/pricing-tools.md`.
 
 ### Gross margin and net margin
 
@@ -158,6 +172,20 @@ Margin steps are not even. Each step up near the top is a large change.
 
 So when a user says "it's only a few points", show them what it does to take-home using their own numbers.
 
+### The free-customer test
+
+A quick way to tell a pricing problem from a marketing-cost problem. Imagine the user stopped buying new customers and kept only repeat and word-of-mouth buyers, who cost nothing to win. Would the business make good money on them alone? If not, the cause is heavy fixed costs or prices that are too low.
+
+For a thin-margin product business, ask in order:
+
+1. Is profit thin per unit, or is volume too small for the fixed costs?
+2. Is stock made to order or held? Held stock ties up cash weeks ahead.
+3. What share of sales is repeat?
+4. Are fixed costs high?
+5. How are prices set, and when were they last reviewed?
+
+"Cost plus a margin, raised only when suppliers raise" is the usual answer in low-profit firms. Example: a gift maker with a third of sales from repeat buyers and modest overheads still earns little, so price is the problem. To test higher prices, see "Raising prices across a big catalogue" in `parts/price-changes.md`.
+
 ## How price sets the workload
 
 Divide the revenue goal by the price to see how many sales it takes. Each time the price drops by ten times, the number of sales needed rises by ten times, and so does the load on delivery and support.
@@ -166,6 +194,18 @@ Divide the revenue goal by the price to see how many sales it takes. Each time t
 - Hands-on selling, like one-to-one outreach and phone calls, only makes sense when each customer is worth enough to pay for that effort.
 - If the price must stay low, the customer has to buy many times for the math to work.
 - For a new owner, a higher-priced offer with fewer customers and more care is usually the easier start.
+
+### Test the smallest unit at full capacity
+
+Use this when the user says "we're full and still not making much, so I need another location, product, or hire."
+
+1. Take one unit with a full load: one coach with a full client list, one chair fully booked, one room, one team.
+2. Subtract its delivery cost and its share of overhead.
+3. Does it leave real profit? If not, more units multiply the problem.
+
+The fixes: cut delivery cost a lot or, far more often, raise the price.
+
+**The tenfold test for a solo owner.** For someone working every hour for a modest income: either charge about ten times more per client, or make delivery about ten times more efficient. Hiring into the current set-up cannot work, because the owner is the cheapest good worker it has. "Ten times" is a thinking tool to force a new design, not a target to promise. If buyers say no to the new price, that is the cue to improve the offer and the selling (`hormozi-sales`), not to retreat to the old sum.
 
 The full customer math lives in `hormozi-money`.
 
@@ -199,6 +239,11 @@ A shorter cycle, such as weekly or every four weeks, brings in a little more per
 - Treating a few margin points as minor.
 - A low price with no repeat purchase.
 - Costly hands-on selling for a low-value customer.
+- Adding a location, product, or hire when one full unit does not make money.
+- Hiring into a set-up where the owner is the cheapest worker.
+- Selling a broader promise than the part the user is sure works.
+- A cheap price with premium extras bolted on.
+- Blaming marketing cost when the business would be thin even with free customers.
 
 ## Guardrails
 

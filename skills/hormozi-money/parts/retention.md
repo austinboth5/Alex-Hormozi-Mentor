@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos on churn, recurring revenue, onboarding, and customer value (logged in `SOURCES.md`).
 
-Retention means customers keep buying. Churn is the share who leave each month. This part covers the math that shows where a business will stop growing, and the work that keeps people. For the design of the subscription offer itself, see `parts/continuity.md`. For the weekly routines that keep people (usage follow-up, exit interviews, the first 24 hours, check-ins), see `parts/retention-habits.md`.
+Retention means customers keep buying. Churn is the share who leave each month. This part covers the math that shows where a business will stop growing, and the work that keeps people. For the design of the subscription offer itself, see `parts/continuity.md`. For the weekly routines that keep people (usage follow-up, exit interviews, the first 24 hours, check-ins), see `parts/retention-habits.md`. For when people leave, benchmarks, and the limits of tactics, see `parts/retention-stages.md`. For walk-in businesses, see `parts/local-regulars.md`.
 
 ## Ask first
 
@@ -26,7 +26,14 @@ kept after a year      = (1 - monthly churn) multiplied by itself 12 times
 
 He often runs the lifetime sum on revenue because it is quick. Use lifetime gross profit for any choice about what to spend to win a customer, because revenue ignores the cost of delivering.
 
-The yearly figure shocks people. At 13% monthly churn, under a fifth of customers are still there after a year. A benchmark he quotes from business buyers is about four in five still there after a year. For monthly churn he has named 1 to 2% as the aim, and has also said most services will not get that low because they are easy to join and easy to quit. Treat these as a direction, not a pass mark.
+The yearly figure shocks people. At 13% monthly churn, under a fifth of customers are still there after a year. A benchmark he quotes from business buyers is about four in five still there after a year. For monthly churn he has named 1 to 2% as the aim, and has also said most services will not get that low because they are easy to join and easy to quit. Treat these as a direction, not a pass mark. His later yardsticks for monthly consumer services are much looser, and he now says tactics only go so far against the type of business. Both are in `parts/retention-stages.md`, Monthly retention yardsticks and Tactics have a ceiling.
+
+**Structural churn.** Some leaving is built into who the user sells to. Selling to brand-new or tiny businesses means many customers close down, and they cancel whatever the user does. The upside of that market is a steady supply of new ones.
+
+1. Ask: "Who are your customers, how many of them still exist a year later, and why did the last ten leave?"
+2. Split cancellations into "closed down or failed" and "chose to leave." Only the second is the user's to fix.
+3. Set the churn target for that market, not against firms that sell to stable buyers. His own benchmarks here are rough opinions.
+4. Consider a price shape that fits: a small entry fee for everyone plus a share of what flows through, so the survivors pay more as they grow. Any share must be stated clearly up front.
 
 ## The growth ceiling
 
@@ -87,6 +94,10 @@ Those versions break trust and can break the law. Recommend only the honest form
 
 On contracts: a set term with payments tends to hold people longer than "cancel any time," and it makes the sale harder. It works best with well-matched buyers. See `parts/continuity.md`, 3. Waived fee and Decide the cancel policy.
 
+**Contracts with consumers.** His later teaching adds a limit. A contract is worth only as much as the signer's willingness and ability to keep it. With larger companies, terms tend to hold. With individuals they often do not, and card companies frequently side with the buyer in a dispute. Buyers weigh the term when deciding to sign and ignore it when deciding to quit. So a 12-month term on a monthly bill adds friction to the sale and gives little protection after. Customers on a term do stay somewhat longer, so both teachings stand: use a term for business buyers and well-matched buyers who get something real for committing. For consumers, the same effort usually pays better in a better product, tighter targeting, or something stickier to sell. Ask: "Is your buyer a business or a person? Of those who broke the term, how many did you actually collect from?" Whether a term can be enforced differs by place and contract. Not legal advice.
+
+**More on community.** A free customer group, a paid community, events, meeting customers in person, and group buying power are in `parts/community-and-events.md`.
+
 ## Onboarding
 
 Customers decide whether they will stay long term at two moments:
@@ -109,6 +120,33 @@ He has also pointed to the first two days after payment as when that choice gets
 3. If it feels rushed, make it longer. This is one place not to be efficient.
 4. Plan every hand-off between staff, so the customer always knows what just happened and what comes next.
 
+### The one-to-one onboarding call
+
+An outline from a software company he worked with. It replaced a group welcome session that talked about the company, lost time to login problems, pitched hard, and gave no next step.
+
+1. Open by repeating the start of the sales call: why they bought, the problem, what they tried, and why the goal matters to them.
+2. Tie every next step to that reason: "These three things get you to X."
+3. Get a quick win on the call, such as logged in and set up.
+4. If a problem comes up, pull support onto the same call so they leave with it working.
+5. Say at the start that notes are being taken for them. Send the summary after.
+6. Link only the guides for the features they said they care about.
+7. Introduce their ongoing contact live.
+
+Value delivered today is the best evidence for value promised later, so a good call also makes the next offer easier. Two next offers fit almost any business: more of what they bought, or more help with it. Their lift in upgrades is one company's history.
+
+**Group or one-to-one.** His teaching allows both. For a low-priced membership, run one weekly group welcome session that each new member attends once. For a higher-priced product, go one-to-one. A group session still needs the seven points: their reason, a quick win, and a named next step.
+
+### A private on-ramp before the group
+
+Use when a group program has few people turning up and many cancelling. Fix attendance first, because low use comes before low renewal. Gyms show the pattern: people dropped straight into a big class quit, and people who get a few private sessions first learn the place and stay.
+
+1. The seller books the buyer straight into a personal onboarding call. Never send a "pick a time whenever" link.
+2. Add private sessions before the group. He suggests four to six. Start with two as a test, and raise the price if needed to pay for them.
+3. In the last five minutes of every session, everyone opens their calendar and books the next one.
+4. Send automatic reminders, plus a personal note from whoever runs the session.
+
+At the sale, offer a choice: "Start in the group, or privately with Dana first?" If they choose the group, include one or two private sessions anyway. The group then feels like something they moved up into. Private sessions add delivery cost, so check the margin.
+
 **Set expectations they can beat.** A customer with a good result can still feel let down if they were promised a great one. Show the typical result in marketing, not only the best cases, and say that typical means some do worse. Talk about the long-term change, not only the fast win. How to say this in a sales conversation lives in `hormozi-sales`.
 
 ## Keep delivering wins
@@ -127,7 +165,7 @@ Ask for the testimonial or review right when the result happens, not months late
 2. At each point, have a simple ask ready and a way to capture it on the spot.
 3. Get written permission to use their words, name, or image.
 
-Never script what they say, never offer payment for a good review without disclosing it, and never edit a testimonial so it claims more than happened. Asking for referrals at the same moment is covered in `hormozi-scale`.
+Never script what they say, never offer payment for a good review without disclosing it, and never edit a testimonial so it claims more than happened. Asking for referrals at the same moment is covered in `hormozi-scale`. For a local business asking for reviews as the customer pays, see `parts/local-regulars.md`, Reviews at the moment of payment.
 
 ## Best and worst customer study
 
@@ -164,7 +202,7 @@ Customer surplus is the gap between what the customer gets and what they pay. Wh
 1. Monthly churn, the share kept after a year, lifetime revenue, and lifetime gross profit.
 2. The ceiling at the current numbers, where they sit against it, and the ceiling with churn cut by half.
 3. The stickiness checklist scored, with two or three levers to push and the honest form of each.
-4. An onboarding plan: what happens between payment and start, and the steps of the first session.
+4. An onboarding plan: what happens between payment and start, the onboarding call outline, and the steps of the first session.
 5. A calendar of planned wins and the moments to ask for a testimonial.
 6. The best and worst customer study, with the entry requirements it suggests.
 7. One action for this week and the number that will show it worked.
@@ -182,6 +220,10 @@ Customer surplus is the gap between what the customer gets and what they pay. Wh
 - Taking any customer who will pay.
 - Cutting the price to stop people leaving.
 - Using lock-in in place of a service people want.
+- Blaming the business for customers who closed down, or hiding real churn behind "they all went bust."
+- Relying on a consumer contract nobody will ever enforce.
+- Dropping new buyers straight into a large group with no personal start.
+- Quoting one blended churn rate without looking at when people leave.
 
 ## Guardrails
 

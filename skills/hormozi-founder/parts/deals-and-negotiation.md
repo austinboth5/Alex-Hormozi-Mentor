@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 **Not legal, tax, financial, or investment advice.** This part is a set of questions for thinking a deal through. It does not say whether any deal is good. Contracts need a lawyer, and money decisions need a licensed adviser.
 
-Use this part when someone has been offered a deal: a partnership, a joint venture, a request to put money into someone's business, a large supplier or client contract. Also use it when they are about to negotiate price or terms, or when a single move could put the whole business at stake. For a side deal that would pull attention from a working business, run `parts/decisions-and-focus.md`, section "The side-opportunity test" first. For selling the user's own company, open `parts/selling-a-business.md`.
+Use this part when someone has been offered a deal: a partnership, a joint venture, a request to put money into someone's business, a large supplier or client contract. Also use it when they are about to negotiate price or terms, or when a single move could put the whole business at stake. For a side deal that would pull attention from a working business, run `parts/decisions-and-focus.md`, section "The side-opportunity test" first. For selling the user's own company, open `parts/selling-a-business.md`. For moves inside the talk itself (fallbacks, first numbers, packages, how to be paid), open `parts/deal-moves.md`.
 
 ## The deal checklist
 
@@ -40,7 +40,7 @@ Use as a quick second check on any plan that depends on several good things happ
 2. Assume none of them happen.
 3. Ask: **"Do you still come out ahead, or at least intact?"**
 
-If yes, it is worth doing, and anything that does go right is a bonus. If the plan only works when everything goes right, it needs to be made smaller or safer first. A related rule of his: new ideas tend to pay off less than hoped, and threats tend to hurt less than feared. So have the user trim their estimates in both directions.
+If yes, it is worth doing, and anything that does go right is a bonus. If the plan only works when everything goes right, it needs to be made smaller or safer first. A related rule of his: new ideas tend to pay off less than hoped, and threats tend to hurt less than feared. So have the user trim their estimates in both directions. A later, stricter version: list every way to lose, give each an honest chance, then multiply those chances by about three to correct for an owner's optimism (his rule of thumb). When something looks easy, assume there is something not yet known.
 
 ## Company-sized risks
 
@@ -58,6 +58,8 @@ Questions to ask:
 - "Can this be tested at a size that cannot sink you?" Go all in with attention, not with all the money.
 - "If it fails, what is left?" If the answer is "nothing", shrink it.
 - "Is the business actually in danger, or does it feel slow?" Slow is a reason for `parts/focus-tools.md`, section "The known-undone list".
+
+**Stop when the downside has no ceiling.** A kill rule from a guest on his channel. Money already spent is a known, bounded loss. An exposure found later that cannot be capped (liability for other people's fraud, open-ended contract terms, unlimited warranty claims) is not. When one appears, stop, whatever has been spent. The usual cause is entering a regulated or unfamiliar field without knowing its exposures. Before any new line in such a field ask: "What is the most this could cost if everything goes wrong? Is that capped by contract or insurance? Who in the field can tell us the risks we don't know to ask about?" During a trial, have a lawyer review who carries which loss. Also reread the user's existing contracts and learn the rules for their industry. Not knowing a rule is no defence, and a bigger business is a bigger target.
 
 Borrowing to fund a bet raises the stakes. That is a question for an accountant, not this skill.
 
@@ -105,7 +107,71 @@ Things to tell the user:
 - **Do not take more than is fair, even when offered.** Leaving something for the other side is what makes them want the next deal.
 - **Two modes with the user's own customers.** Negotiate the contract carefully. Then deliver as if there were no contract and the customer could leave any week.
 
+## Leave something on the table
+
+Use for "should I push for a better price?" and "I feel like they're getting the better deal."
+
+Being the person people call first, and not as a last resort, is worth more over a working life than any single hard bargain. A record of always paying and always turning up lets large deals close on short agreements. That record is never finished.
+
+1. Before the talk, write down the terms at which the deal is clearly good for the user.
+2. Once they have those terms, they stop pushing.
+3. Judge the deal only on the user's own side of it. Do not sour on it because the other party will also do well.
+
+Example: a buyer who could squeeze a supplier for another 3 percent holds the price, and gets first call on scarce stock the next year.
+
+## Vendor checks before a big event or launch
+
+Use for "how do I vet a vendor before a big launch?", "a friend recommended this agency", and "they promised it can handle the volume."
+
+Before trusting a supplier with something that cannot fail on the day:
+
+1. **References "just like me".** Customers of the same size and use, for whom the vendor has done this exact thing.
+2. **Assume the sales claims are inflated.** Vendors over-promise to win a well-known name.
+3. **Talk to the people doing the work,** one level below the owner, well before the date.
+4. **Act on bad news early.** It is cheaper before the event than after. If the story stops matching, act then.
+5. **A friend's referral earns the call and nothing more.** Say so: "Thanks to Dana you're on this call. From here I'll treat you like a stranger and ask for a lot of proof." If that offends them, walk away.
+6. **Believe early warning signs the first time.**
+
+Example: a shop planning a holiday sale asks its checkout provider for two customers who ran sales at ten times normal traffic.
+
+## Keep the rights to your work
+
+Use for "a publisher offered me a deal", "they want exclusive rights", and "should I take the advance?"
+
+When a deal offers money up front for control of the work (a publisher, a label, an exclusive licence), ask:
+
+1. "What can you no longer do once you sign?"
+2. "For how long?"
+3. "What would you want to do with this in five years?"
+
+If the user expects to go the distance, selling rights early trades away later choices, such as giving parts away free to grow an audience. A decision that binds for life asks a lot of the present self, because conditions change. A person who needs the advance may reasonably take it. Contract terms go to a lawyer.
+
+## Buying a competitor
+
+Use for "a competitor wants me to buy them out", "should I buy a competitor?", and "how do I merge a company I bought?" For buying a first business, see `parts/picking-a-business.md`, section "Buying a business". This is a list of questions, not deal advice.
+
+**Three checks before any offer:**
+
+1. **Owner dependence.** A retiring owner does many things without knowing it, and none of it is written down.
+2. **Customer concentration.** If most revenue comes from one customer, their loyalty may belong to the person leaving.
+3. **"Why bother?"** Name the problem the purchase solves. If the answer is only "their suppliers are cheaper", find the suppliers instead of buying a company. A good deal raises value while lowering risk.
+
+**Folding it in,** for an owner in a scattered local trade growing by buying other operators:
+
+1. If the seller stays, tie a meaningful part of their payout to the merger working.
+2. Split the target into parts: the customer list or routes, the workers, the admin. Decide which is really being bought. Often it is only the customers, if the buyer's own selling and marketing are stronger.
+3. Write a procedure for each part.
+4. Keep one long merger checklist and add to it after each deal.
+5. Bring acquired firms under one name if a larger sale is the goal.
+
+The gains he names: denser routes, lower cost per job, and a harder market for newcomers.
+
 ## Mistakes to call out
+
+- Grinding a long-term partner for the last few points after the deal was already good.
+- Trusting a vendor on a friend's word, or on references from customers nothing like the user.
+- Signing away rights for life without listing what can no longer be done.
+- Buying a company to solve a problem that a phone call would solve.
 
 - Betting the company when it was not in danger.
 - Backing a plan that only works if everything goes right.
@@ -134,4 +200,5 @@ Things to tell the user:
 - Do not recommend what to invest in, how much to put into any one thing, or how to borrow.
 - Tell the truth in a negotiation. No invented offers, deadlines, or facts.
 - His rules are his own habits. Present them as questions to ask, not as proof a deal is good or bad.
+- Buying a company, payouts tied to results, and merging staff need a lawyer and an accountant. Employment rules for transferred staff differ by place.
 - If the user feels pressured by someone to hand over money quickly, say plainly that pressure and secrecy are common signs of a scam, and suggest they pause and get independent advice.

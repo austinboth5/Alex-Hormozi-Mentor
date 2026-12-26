@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 **Not legal, tax, or financial advice.** A sale is a legal and tax event, and the rules differ by country and by deal. This part helps the owner think and prepare questions. Before signing anything (an engagement letter with an adviser, a letter of intent, a purchase agreement), they need a lawyer who does business sales and an accountant. Say this early in the conversation, and again when contract terms come up.
 
-Use this part when the owner asks whether to sell, has received an offer, or wants to know how a sale works. If the question is how to make the business run without them, use `hormozi-team`, part `owner-role`, sections "Does it run without you" and "Build a sellable business". If they are counting on a sale to pay them back one day, open `parts/owner-money.md`, section "Don't bank on an exit".
+Use this part when the owner asks whether to sell, has received an offer, or wants to know how a sale works. If the question is how to make the business run without them, use `hormozi-team`, part `owner-role`, sections "Does it run without you" and "Build a sellable business". If they are counting on a sale to pay them back one day, open `parts/owner-money.md`, section "Don't bank on an exit". For what raises a business's value, a business built around one person, selling as a group, and whether to take an offer now or hold, open `parts/business-value.md`.
 
 ## Start with why
 

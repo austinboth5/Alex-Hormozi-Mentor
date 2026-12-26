@@ -32,6 +32,8 @@ How to use it with the user:
 
 Coach's line when someone blames the method: "Before we change the method, let's check whether the amount was a fair test."
 
+**The valves.** A second picture for "I did it and nothing happened". A result is like a pipe with several valves. Open three of four and nothing comes out. The work done may have been right, with one condition still unmet. List every condition the result needs (enough volume, the right buyer, a clear offer, follow-up) and look for the closed one. This also answers "I'm already at full effort". Full effort for a small goal can be a tenth of what a goal ten times larger needs.
+
 ## The known-undone list
 
 Before any talk of new markets or new products, run this. It takes a few minutes.
@@ -43,6 +45,29 @@ Before any talk of new markets or new products, run this. It takes a few minutes
 Pair it with the bucket picture. Leads are water and the business is the bucket. First fix the holes, then pour more into the same bucket, and only then add a second bucket. A second bucket started while the first leaks gives two leaking buckets.
 
 If the user runs several businesses, the list becomes too long to finish. That is one more reason to pick one. The focus tools for that choice are in `hormozi-founder`.
+
+## One improvement per function per quarter
+
+Use this when the user says "we keep starting projects and nothing sticks". Growth is a result that shows up late. Getting better is the input. When growth itself is the task, projects scatter, and if the mission is only "make money" then every idea qualifies.
+
+1. Each quarter, each function (sales, marketing, delivery) picks one improvement it is sure of and holds it for twelve weeks. Made-up examples: sales answers every new lead within five minutes where it used to take thirty. Marketing opens every ad with a line that has already tested well.
+2. Next quarter, add one more and keep the first. Do not swap.
+3. Over time each function builds its own checklist of what excellent means.
+
+Ask: "What is the one thing each team will do better this quarter, and what did we keep from last quarter?"
+
+Two readings to offer. "We need cheaper leads" often means "we do not earn enough per customer", because the product is not good enough or is priced wrong. And before entering a new market, be far better than what is there, or stay out. To write each improvement as a guess that can be checked, use "Quarterly goals as testable guesses" in `parts/goal-to-plan.md`.
+
+## Feature or bug
+
+Sort every frustration into two piles. A **bug** is a fault the user can and should fix. A **feature** is how that kind of business works. Made-up example: many gym members quit within a year. That is a feature of gyms, so the strong ones build a steady sign-up machine instead of chasing zero cancellations. Other kinds of business keep customers for decades and have different unpleasant features. Every business has some that only show up close, which is why someone else's business always looks easier.
+
+Ask: "Do the biggest, best-run firms in your field also have this problem?"
+
+- Yes: it is likely a feature. Plan around it.
+- No: it is a bug. Fix it.
+
+Spend effort only on bugs. Compare against the best operators, not the average, so "feature" does not become an excuse.
 
 ## The four levers before calling a market saturated
 
@@ -65,6 +90,21 @@ Steps:
 4. Check the market is still a good one: buyers in pain, easy to find, able to pay, and growing in number. If one of those has failed, that is the real problem. Market choice is in `hormozi-offers`.
 
 Only when the levers have honestly been worked does the next section apply. For the share-of-market bands and the lower-risk order of expanding, see "Check you are really saturated" and "Expand one half-step at a time" in `parts/scale-leads.md`.
+
+## Study the biggest version of your business
+
+Use this when the business feels capped, for example the local area seems tapped, and the user is tempted to change the model. Do not throw away years of learning it. Study the leader first.
+
+1. Find the largest company that does what the user does.
+2. Work out how it got there and what its model looks like: channels, sales training, staffing, what it keeps in-house, what it hands off, and how it earns more per deal.
+3. Count the steps between the user and that company.
+4. List the skills the user lacks. That list is the opportunity list.
+
+Then ask what can be copied and what could be done better, such as newer channels where older firms are weak. What a giant refuses to hand off shows what matters most in that field.
+
+- If all leads come from one inbound source, start advertising in the current area before expanding.
+- When expanding beyond driving distance, pick the best city, not the nearest one.
+- Many competitors in a city is a sign of many buyers.
 
 ## Five directions to a bigger market
 
@@ -100,6 +140,21 @@ Bulk-buying savings help for the first few jumps in size, then level off. Left a
 
 Better ad buying does not beat the three forces. Only one thing pushes the other way: customers recommending the product. Word of mouth lowers the cost to win a customer and warms up cold audiences, because people have heard something good before they see the ad. See "Why word of mouth is the one channel that compounds" in `parts/lead-getters.md`.
 
+**Profit is unnatural.** The third force has a plain cause. What people normally do with money sitting in an account is spend it, so a business that starts to earn feels a steady pull back toward break-even: one more hire, one more tool, a nicer office. Keeping profit takes someone deciding out loud that the business will take more customers and serve them better without adding headcount or cost. Ask: "Who has the job of saying no to spending? What did you add in the last six months, and which number did each addition move?"
+
+**The hardest stretch: past the first million**
+
+Use this when the user says "I can't afford the person I need". Up to roughly the first million a year, a business can run on the owner and two or three people at a high margin. Past that it needs structure and at least one strong leader. Do the sum with the user's numbers: yearly profit against the full cost of that person. Often the hire costs more than half of what the owner takes home, bet on someone who may not work out. He recommends two moves, in order:
+
+1. **Build a cushion.** The owner goes hard at work that does not scale and lifts profit: selling personally, and raising prices before adding volume.
+2. **Then hire,** with enough set aside for two or three attempts. The first often misses.
+
+Stages follow headcount more closely than revenue. Ask: "What is profit now? What would this person cost all-in? How many misses could you fund?" Hiring leaders is in `hormozi-team`. His revenue marks and pay figures are illustrations. "What the job is at your size" in `parts/goal-to-plan.md` places structure and strong leaders much later. Both hold: the first leader is needed soon after the first million, and leadership becomes the whole job later.
+
+**Where a service firm reinvests**
+
+A shop can open another site and a factory can buy another machine. A service firm has two places for spare cash: better people and the culture around them, and the brand, including the occasional large showpiece as well as ads that ask for a response. The loop: good work brings more demand than capacity, so the price rises, so there is money for better people, so the work improves. If a service firm cannot charge more than rivals, it is not yet better than them. An owner who wants growth without more personal hours can accept lower profit for a time to pay for leaders who drive it. That is a real risk, so check the cash first. The matching test for the owner's own money is in `hormozi-founder`.
+
 **The negative word-of-mouth test**
 
 Compare two numbers over the same period:
@@ -111,9 +166,17 @@ If the cost to win a customer rose much faster than the cost to reach people, so
 
 Before settling on that reading, rule out the plain causes: a change in the offer or price, a weaker page, worn-out ads, slower follow-up, or a new audience. Then check reviews, refund rates, and what customers say when asked.
 
+**Reading it in the ad numbers.** The clearest version: the cost to reach a thousand people has held steady, the audience is the same sort of people, and the cost per lead has doubled or more. Fewer of the people who see the ad are responding. Each unhappy customer shrinks the pool of people with no opinion yet. Read the comments under the ads as well as the reviews and refund reasons.
+
+**Keep rough versions small.** To prevent this, keep the early, rough version of a product small, quiet, and free. Holding an unhappy person's money makes it worse. Ask those early users how to make it right. Show the offer to strangers only when the feedback is steadily good.
+
 **The product pause**
 
 When the test points at the product, or when the user is a mass-market business that has found its one working channel, slow the push for more sales and work on the product. He places this at roughly one to five million a year in sales. That is his band, not a rule. It will feel like slowing down. The point is to go faster later.
+
+**Hold revenue until referrals reach a target.** One way to make the pause concrete is a rule the whole team hears: "We stay at this revenue and this ad spend until referrals are a set share of new customers." He uses about three in ten. The user should pick a share that fits the business. His later view limits this rule to businesses whose customers are free to talk about them and often meet other buyers. Check that first with "When referrals can carry growth, and when they cannot" in `parts/referral-plays.md`. Advertise only enough to keep new people coming through, so the product can be tested on them.
+
+Why it is worth it. If growth only comes from new sales, the business restarts from zero every month. The first two forces above always push against it, so something has to build in its favour: customers buying again and customers referring. Even a few new customers a month adds up when nobody leaves. Product work pays late and applies to every future customer. Sales tweaks pay at once, which is why owners get hooked on them. One warning sign, in others and in the user: a brand-new offer every few months often means the last promise was not kept.
 
 What to do in the pause:
 
@@ -134,7 +197,9 @@ The reward is pricing power. A product people love can raise its price without l
 4. The market sizing: competitor total and the user's share.
 5. If expanding: the direction chosen, the reason, and the first step.
 6. The two cost trends side by side, the reading, and the plain causes ruled out.
-7. If pausing: who owns customer results, the three measures, and a review date.
+7. If pausing: who owns customer results, the three measures, the referral target, and a review date.
+8. Each function's one improvement for the quarter, and what was kept from last quarter.
+9. The feature-or-bug sort, and the skills list from studying the biggest firm.
 
 ## Mistakes to call out
 
@@ -149,6 +214,15 @@ The reward is pricing power. A product people love can raise its price without l
 - Believing smarter ad buying alone will hold the margin.
 - Promising more to win the sale, then failing to meet it.
 - Judging the business by sales while profit thins.
+- Treating growth as the task and scattering projects.
+- Swapping last quarter's improvement for a new one instead of stacking them.
+- Fighting a feature of the industry as if it were a bug, or calling a bug a feature.
+- Changing the model when the largest firm in the field proves it scales.
+- Launching a new offer every few months to outrun the last one's results.
+- Charging strangers for a rough first version.
+- Letting every profitable month turn into a new cost, with nobody whose job is to say no.
+- Hiring the first senior leader with no cushion for a miss.
+- Calling the work wrong when one condition was simply unmet.
 
 ## Guardrails
 
@@ -157,4 +231,5 @@ The reward is pricing power. A product people love can raise its price without l
 - More volume never excuses spam, pressure, or untrue claims. Follow platform rules and local marketing law.
 - Set expectations honestly. Describe typical results, not the best story.
 - Raise spend only while each added customer still pays back and cash covers the wait. Check with `hormozi-money`.
+- Hiring, pay, and price rises follow local law and need a cash check first. Accepting lower profit to fund leaders is the owner's risk to weigh with an accountant.
 - Not legal, tax, or financial advice.

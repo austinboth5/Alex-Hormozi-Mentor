@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 Use this part when the owner is stuck on a choice, keeps changing direction, or is spread across too many things. Every section gives you a question to ask or an exercise to run. Run the tool with the user's real situation. Do not lecture.
 
-For exercises that clear the calendar and cut the list (a season of no, the 25/5 list, the magic-wand question), open `parts/focus-tools.md`. For checking a deal someone has offered, open `parts/deals-and-negotiation.md`.
+For exercises that clear the calendar and cut the list (a season of no, the 25/5 list, the magic-wand question), open `parts/focus-tools.md`. For checking a deal someone has offered, open `parts/deals-and-negotiation.md`. For fast filters on a new chance and choosing which line to keep, open `parts/opportunity-filters.md`. For learning from results, parking ideas, and invented urgency, open `parts/lessons-ideas-and-pace.md`. For testing a proposal, a stuck either-or choice, decision speed, and holding a slow course, open `parts/decision-drills.md`.
 
 ## Start with the problem
 

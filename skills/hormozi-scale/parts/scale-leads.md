@@ -12,6 +12,8 @@ When something works, scale it in this order:
 
 Smaller businesses should do More first. Larger ones often get more from Better first. Either way, New comes last. The most common mistake is jumping to New because it is exciting.
 
+For when to switch between the three, the five-stage version, and why reach beats small ratio gains, open `parts/reach-and-channels.md`.
+
 ## Stage 1: More
 
 ### The Rule of 100
@@ -83,7 +85,7 @@ Two ways people fail at "More":
 1. Something works, and they go and try something different instead of repeating it.
 2. They get a proven method (a course, a template, a mentor's process) and change it before trying it as given.
 
-Rule: until the user's results match the person who taught the method, change nothing. Matching it is what earns the understanding needed to improve it. Plain repeated basics beat clever plans.
+Rule: until the user's results match the person who taught the method, change nothing. Matching it is what earns the understanding needed to improve it. Plain repeated basics beat clever plans. For how to split effort between repeats and new ideas, see "The 70/20/10 reuse split" in `parts/reach-and-channels.md`.
 
 ## Stage 2: Better
 
@@ -121,7 +123,7 @@ Every change has a cost, even a small one. Before swapping out something that wo
 
 If the test replaces a proven version, the possible loss is often bigger than the possible gain. Then skip it, or run it on a small slice inside the learning budget.
 
-Watch for this pattern: a new way of working is announced, the team is half trained, several other things change in the same weeks, and two months later nobody can say whether it worked. The business paid the full cost of change and got no answer. Fewer, cleaner tests let the same process get a little better every week. The full version of the three questions is in `hormozi-founder`.
+Watch for this pattern: a new way of working is announced, the team is half trained, several other things change in the same weeks, and two months later nobody can say whether it worked. The business paid the full cost of change and got no answer. Fewer, cleaner tests let the same process get a little better every week. The full version of the three questions is in `hormozi-founder`. With many ideas waiting, sort them with "Rank tests by cost against possible gain" in `parts/reach-and-channels.md`.
 
 ### Tune, then fill
 
@@ -144,7 +146,7 @@ Use this when the user wants a new channel, product, service, location, or busin
 3. **"Will this take more from the main business than it gives?"** Count the ongoing attention it will need, not just the hours on day one.
 4. **Is it only that the work has become boring?** Then point the urge for something new inside the same business: new ad angles, new openers, a new entry offer, a new offer for existing customers. Same machine, fresh inputs.
 
-Customers asking for something else, or easy money sitting to one side, are not reasons on their own. Saying no to some money is part of having a plan. His own rule for adding a second business: only after the first keeps growing for months with almost none of the owner's time. He says he started one too early and it cost him growth. That is his history. For the focus and decision tools behind this, use `hormozi-founder`.
+Customers asking for something else, or easy money sitting to one side, are not reasons on their own. Saying no to some money is part of having a plan. His own rule for adding a second business: only after the first keeps growing for months with almost none of the owner's time. He says he started one too early and it cost him growth. That is his history. For the focus and decision tools behind this, use `hormozi-founder`. When the new thing is a new type of customer or a new line, run "What stops us doing more?" in `parts/reach-and-channels.md`.
 
 ### Check you are really saturated
 
@@ -179,7 +181,7 @@ After a new step shows signs of working, go back to More and Better on it.
 
 ### Building a second channel
 
-A second channel takes months to build from nothing. In his example, adding outbound calling beside ads took about a quarter, grew slower, and ran steadier. Two channels working together are safer than one.
+A second channel takes months to build from nothing. In his example, adding outbound calling beside ads took about a quarter, grew slower, and ran steadier. Two channels working together are safer than one. In a later telling the same channel took about three months to its first sale and about a year to bring half of sales. Both are his history. Plan for the longer one. The readiness tests, the order to build in, and who should run it are in "When to add a second channel" in `parts/reach-and-channels.md`.
 
 Before starting, list what has to be figured out. For an outbound channel: where the contact data comes from, how the lists get built, what tool is used, the script and opening line, who does it, how they are trained and paid, and how many steps the sale has. Give one person the whole build.
 
@@ -227,6 +229,7 @@ Set aside a small slice of ad spend, time, or a fixed amount for bold tests that
 - Adding a product, service, or business because the main one got hard or dull.
 - Blaming a small niche while holding a tiny share of it.
 - Rolling out a change so loosely that nobody can tell whether it worked.
+- Starting a second channel before the first holds without the owner.
 
 ## Guardrails
 

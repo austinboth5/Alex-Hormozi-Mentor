@@ -110,6 +110,15 @@ He calls running too long on weak customer-tracking his biggest operating mistak
 
 Ask the user: can you see, today, how many leads came in last week, from where, and how many bought? If not, this is the next project. Keep customer data secure and follow privacy rules.
 
+**What to track first.** When data is missing, add it in this order, starting where the problem sits: (1) click to sale: click rate, sign-ups, bookings, show rate, offers made, close rate, cash collected. (2) Sale to repeat sale: how many start using it, time to first result, churn, gross profit by product, upgrade rate. (3) Lead source by channel. Reporting a number on a short regular beat tends to improve it.
+
+**No behaviour change, no data.** When there is too much data, run two tests on every number in a dashboard or meeting slide:
+
+1. "If this went to its best or worst possible value, would we do anything different?" If not, stop tracking it. Every tracked number should have a known action attached.
+2. "How does this number lead to more customers, or make each one worth more?" Use this when someone proposes a change because it improves a number. His example: a vendor wanted shorter content because more people finish it. That matters only if finishing can be shown to drive something that counts.
+
+Teams over-report to a boss who likes data, so the owner has to cut it back. Ask: "Which numbers in your weekly report have never changed a decision?"
+
 ## Simple scales
 
 A "best" method that is too complex to carry out loses to a simpler one that actually gets done.
@@ -142,7 +151,7 @@ Use when every improvement to the product or method still comes out of the found
 
 Roll out only changes worth the cost of changing. A keen former customer can make a strong head of product, because they know the problem from the inside.
 
-**Two questions before any meeting.** What problem are we solving? Who is actually needed to solve it? Everyone else leaves, and the meeting ends when the decision is made. He counts meetings among the largest hidden costs in a company.
+**Two questions before any meeting.** What problem are we solving? Who is actually needed to solve it? Everyone else leaves, and the meeting ends when the decision is made. He counts meetings among the largest hidden costs in a company. For pricing a meeting, pruning recurring ones, and making tasks stick, see `parts/calendar-and-meetings.md`.
 
 ## Choose your debts
 
@@ -161,6 +170,8 @@ No business avoids all four. The choice is which to carry and in what order. Pay
 2. Ask what each would cost to fix now, and what it would cost at double the size.
 3. Pick one debt to pay down this quarter. Name the ones being carried on purpose.
 
+**Self-funded pace versus funded pace.** Use when an owner is discouraged by a funded rival's speed. A self-funded owner carries management and systems debt: they do today's job and tomorrow's, bank the saved wages, then hire for the lower job and move up. A funded company buys leaders and systems at once and owes money or ownership for it. Ask which debt each side has taken on and which the user would rather hold. He thinks self-funding is sounder in the long run. That is his opinion.
+
 **Hiring top-down.** With enough cash, he would start with department heads who are better than the owner in their area and build beneath them. Without it, hire bottom-up and accept the management debt knowingly.
 
 His examples: he says fixing a customer database or messy books late can cost months of growth, and an inexperienced leadership team far longer. A hard-working manager who had never sized a team once hired several times the support staff needed, and the layoffs hurt the company's name as an employer.
@@ -174,6 +185,26 @@ His examples: he says fixing a customer database or messy books late can cost mo
 **Core first.** Support functions exist to enable getting customers and delivering the product. When he put operations ahead of sales, revenue fell and he reversed it.
 
 **Hub and spoke (larger companies).** Shared services sit in the center. Around them sit profit centers, one per product line, each with its own product, its own marketing and sales, and its own leader acting like a small-company head. Good new lines reuse people, skills, and systems already in place for something customers are already asking for.
+
+**The panic-hiring trap.** After very fast growth things feel like they are breaking, and the reflex is to hire many people and a layer of managers at once. In a case he discussed, the newcomers added process and said no, speed dropped, the founder's ideas stopped flowing, and revenue fell. The repair was removing layers and giving everyone left real work. Add structure one role at a time, each tied to a named problem. Ask: "What exact thing is breaking, and what is the smallest hire that fixes it?" and "How many people here manage but do not produce?" This does not cancel the advice above. It is about pace.
+
+**Local cost versus global benefit.** Every new step in a process costs someone extra work. That is the local cost. Keep the step only if the wider company gains more, and someone can say what the gain is. Example: sales staff typing call notes is a chore for them, and worth it if onboarding and support read the notes. Test existing steps too: "Who uses what this step produces? What breaks if we stop?" If nobody uses it, stop asking for it.
+
+**Do not write a procedure for everything.** He says this most about smaller companies: the business changes faster than the documents. Document what repeats and matters (see Simple scales). Past that, rely on capable people who share the values and can decide on the owner's behalf. For layers, product lines, new ideas, and big projects, see `parts/structure-and-projects.md`.
+
+## Fix a department by deleting first
+
+A five-step repair order he borrows from a well-known engineer-founder. Use when a department is a mess or slow.
+
+1. **Name the output.** What does this department exist to produce? Content: the amount and quality of pieces. Finance: information that changes decisions. Question every task against it.
+2. **Delete.** Cut tasks, meetings, reports, and approval steps that do not tie to the output, before adding people or tools. Cut further than feels safe and add back only what is missed. Anything can be put back.
+3. **Rank what remains** by result per hour or per dollar.
+4. **Pull deadlines forward** by asking the true hours each item takes. The reason to give the team: spare capacity today cannot be saved, and next week will bring something unplanned. The gap between true hours and delivery time is waiting, so ask for updates more often, from suppliers too.
+5. **Automate last,** and only what survived. With AI tools the common mistake is starting here. See `parts/vendors-and-weak-points.md`, The payback sum before automating, and `parts/ai-and-automation.md`, Delete before you automate.
+
+**Swap "we can't" for "what would it take?"** The answer names the resources needed and what they would be taken from. Then the owner can decide.
+
+Never delete checks required by law, safety, or customer contracts.
 
 ## Reshaping the staff day when the model changes
 
@@ -196,6 +227,7 @@ When the way the business delivers has to change:
 7. A one-page version of the process.
 8. The shortcuts the business runs on, sorted into the four debts, and the one to pay down first.
 9. For a stuck problem: the bar for "solved it", who clears it, and the date of the round table.
+10. For a messy department: its output in one line, the delete list, and the numbers that stay because they change an action.
 
 ## Mistakes to call out
 
@@ -213,6 +245,10 @@ When the way the business delivers has to change:
 - Every improvement waiting on the founder's ideas.
 - Rolling out one top performer's habit that the others never needed.
 - Meetings with no stated problem and too many people.
+- Tracking numbers that have never changed a decision.
+- Adding people or tools to a department before deleting what it does not need.
+- Hiring a layer of managers in a rush because things feel broken.
+- Process steps whose output nobody reads.
 
 ## Guardrails
 

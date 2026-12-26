@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 This part is for an owner or manager with one or more people selling for them, or about to hire the first. The conversation itself is in `parts/sales-call.md`. Concerns and closing language are in `parts/objections-and-closes.md`. General hiring, pay, and management belong to `hormozi-team`.
 
-Note for the coach: he has promised a full method for scaling a sales team in his talks but did not deliver it in the recordings studied. What follows is what he did teach. Do not fill the gap with invented steps and call them his. His later lessons do give more of the system. Roles, the promotion ladder, hiring, and onboarding are in `parts/sales-team-system.md`. Coaching, standards, and diagnosing the team's numbers are in `parts/sales-management.md`.
+Note for the coach: he has promised a full method for scaling a sales team in his talks but did not deliver it in the recordings studied. What follows is what he did teach. Do not fill the gap with invented steps and call them his. His later lessons do give more of the system. Roles, the promotion ladder, hiring, and onboarding are in `parts/sales-team-system.md`. Coaching, standards, and diagnosing the team's numbers are in `parts/sales-management.md`. Open slots, speed to a new lead, the rep's work between calls, show-up, and lead routing are in `parts/between-calls.md`.
 
 ## Ask first
 
@@ -46,6 +46,28 @@ Design the sales process so an ordinary, trained person can run it. A process on
 
 Hand back: a one-page script with CLOSER steps as headings and three to five questions under each.
 
+**One shared script first.** His later lessons make this step one of any turnaround: every rep follows the same script exactly. Without that, training cannot be measured and a change cannot be tested. With it, one edit changes everyone. The standard becomes "a rep who followed the script and lost did well." If everyone follows it and few close, the script gets changed, not the people.
+
+**"We have no sales process"** is usually untrue. Record about 50 of your own sales conversations (with consent), lay them side by side, write down the steps that repeat, and train on that.
+
+**Script creep.** Reps keep whatever they happened to say before a sale that closed: an extra question, a longer story. Over months the call grows with no gain, and longer calls mean fewer calls a day. Every month or so, compare the live call with the written script and cut back to the shortest wording that works. The owner taking five calls is a quick way to see what can go. A script is short: about a dozen questions, each with a follow-up or two. Reps should know it cold, because nobody listens well while hunting for the next line.
+
+**A bonus for following the script.** On top of commission, pay a small fixed amount for each call where the rep followed the script, closed or not. A rep who goes off-script and happens to close learns the wrong lesson. The size matters less than the signal that they did it right. Steps:
+
+1. Define "followed" as a short checklist that can be scored from a recording.
+2. Score a sample of each rep's calls weekly.
+3. Pay promptly.
+4. Review the script monthly using the scored calls.
+
+His amount was a few dollars a call in a high-volume chain. His example. The script must pass the honest rules above, or the bonus pays for pressure.
+
+**Clicks and checkboxes.** Use this when several sites or sellers close at different rates on the same in-person offer. It removes the person-to-person variation. Two formats:
+
+- A laptop turned toward the customer, with slides. The seller reads through and asks for the sale at the set point.
+- A clipboard with the script as a checklist. The seller ticks each step, circles the recommendation, and turns it round. The sheet is filed with the contract so a manager can see the steps were followed.
+
+Build either from what the best closer does every time. Test in one site, then roll out. One warning sign: a site where most customers pay nothing out of pocket never has to sell, so the skill fades and staff start calling paying prospects "bad leads". The cure there is training, not new leads.
+
 ## 2. Record and review calls
 
 - Record every sales call where the law allows and the buyer has been told. Reps keep closer to the script when calls are recorded, and recordings settle "the leads are bad" arguments with facts.
@@ -83,6 +105,17 @@ Train two skills: speaking (words, order, and tone without thinking) and listeni
 
 Untrained reps should not be making up answers to concerns on live calls. Drill first.
 
+**One fix at a time.** Details from his later lessons:
+
+- Practise one part a day: the opening, the close, or one concern.
+- Give one correction, then have the rep do it right three times in a row before moving on. Nine corrections at once discourage and fix nothing.
+- When reading the script aloud, a slip in wording or tone means restarting that part.
+- In a one-on-one the rep should be the one talking: ten to thirty repeats of one or two lines. If the manager talks for the hour, it is wasted.
+- In group tape review, the rep on the recording critiques themselves first. The team then names only what went well.
+- The test of learning is same situation, different behaviour.
+
+How to run a live role-play is in "Stop, show, redo" in `parts/sales-management.md`. His later fixed weekday rotation, a memorising drill, and feedback wording are in `parts/sales-drills-and-manager-day.md`.
+
 ## Closing rate = skill x conviction
 
 Two simple equations to coach with:
@@ -106,6 +139,8 @@ Conviction counts twice. It lifts the closing rate, and it drives activity, beca
 
 Belief must rest on the product truly fitting the buyer. Do not coach reps to act sure about something that does not work.
 
+**Consistency is a skill.** A rep who is strong one week and flat the next has not proved that sales is wrong for them. Keeping effort steady is a skill with a gap in it, and it can be trained. A "hot streak" is a set of specific behaviours (the pauses, the tone, asking for the sale) that can be done on purpose on every call. Find them in that rep's best recordings and drill them. Have each rep track their own funnel, not only closing rate: share booked, share who show, share given the offer, share closed, and cash collected. A lift at any step is worth as much as the same lift in closing.
+
 ## Train on the buyer's problem
 
 Most sales training is product facts. He would spend most of it on the buyer.
@@ -123,6 +158,8 @@ Most sales training is product facts. He would spend most of it on the buyer.
 - **Announce each sale as it happens:** a bell in the office, or a post in the team chat when remote. It builds a feeling of momentum.
 - **Contests:** about six weeks long, in small teams (he uses threes), not every person for themselves. Teams share what works and cheer each other on. Winner-take-all contests turn a team cutthroat.
 - **Prize budget:** his rule of thumb was about a quarter of one month's pay per person. His example, not a rule.
+- **Team stretch goal:** his later detail is a shared target about 10 to 15 percent above normal, with strong and weak reps mixed in each small team so rivalry stays friendly. Six weeks is long enough to believe in and short enough to feel near.
+- **Visible progress in a repetitive job:** small pay steps at set deal counts, and low-cost status markers earned at set totals. Praise in public, extra coaching time, and small perks count as pay too.
 - **Keep it clean.** Count only sales that stick. Take cancelled or refunded sales back off the board. A contest that rewards sales at any cost will get overselling. See "Numbers for each rep".
 
 ## Numbers for each rep
@@ -200,13 +237,18 @@ Present it as his practice, not a must. Before anyone acts on it:
 - Selling only one or two days a week.
 - Blaming customers for poor results.
 - Building a process only the owner can run.
+- Every rep saying something different, so nothing can be tested.
+- A script that grows every month and is never pruned.
+- Praising an off-script close.
+- Six corrections in one review.
+- Reading a rep's uneven weeks as proof they cannot sell.
 
 ## Guardrails
 
 - **Recording consent.** Tell buyers and reps that calls are recorded. Rules differ by place and some require everyone's agreement. Check local law, and protect the recordings.
 - **Honest selling is a team rule.** Reps must state prices clearly, make only true claims, and respect a no. Review calls for this, not only for closing. Do not reward a rep for sales won by overpromising.
 - **No pressure culture.** Leaderboards and contests should push effort and skill, not pushing buyers who said no.
-- **Pay, commission, contests, and prizes** can have tax and employment rules. Put terms in writing and have them checked.
+- **Pay, commission, contests, and prizes** can have tax and employment rules. Put terms in writing and have them checked. That includes a per-call bonus for following the script and pay steps at deal counts.
 - **Letting people go** is governed by employment law. Get advice before acting. Never single someone out for a reason the law protects.
 - **His numbers are his history.** Team lift, prize sizes, calls per day, and drill length are examples only.
 - This is not legal, tax, or financial advice.

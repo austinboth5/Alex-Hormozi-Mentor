@@ -16,14 +16,14 @@ There are eight. Start with `hormozi-mentor` if you aren't sure what your proble
 
 | Skill | Ask it things like | Covers |
 |---|---|---|
-| `hormozi-mentor` | "Mentor me." "Why isn't my business growing?" "Where do I start?" | Finds your biggest constraint, places you by stage, and sends you to the right skill |
-| `hormozi-offers` | "Why won't people buy?" "How much should I charge?" "How do I raise my prices?" "Name my offer." | Market and niche, pricing and price rises, the Value Equation, building an offer, delivery, menus and anchors, physical products, bonuses, guarantees, scarcity, urgency, naming |
-| `hormozi-leads` | "How do I get my first customers?" "What should I post?" "Write me a cold email." "My ads aren't working." | Lead magnets, warm and cold outreach, free content and the content system, writing, brand, paid ads, ad copy, landing pages, lead quality |
-| `hormozi-sales` | "How do I run a sales call?" "They said it's too expensive." "They need to ask their spouse." "My reps can't close." | Running a sales conversation, objections and closing language, trust and taking payment, building and managing a sales team |
-| `hormozi-money` | "I'm always short on cash." "What should I upsell?" "Customers keep cancelling." "How do I get recurring revenue?" | Customer math, cash flow, attraction offers, upsells, downsells, subscriptions, lifetime value, keeping customers |
-| `hormozi-scale` | "I've hit a plateau." "How do I get more referrals?" "What should I do each week to hit my goal?" "Should I franchise?" | More Better New, the Rule of 100, goal-to-plan math, growth walls, referrals, employees, agencies, affiliates, partners and launches, ways to scale a service business |
-| `hormozi-team` | "Who should I hire first?" "Should I give this person a raise?" "Nothing gets done unless I do it." "Should I take a partner?" | Hiring and pay, incentives, managing people, culture, operations and capacity, the owner stepping out, partners and equity |
-| `hormozi-founder` | "Should I quit my job?" "Which business should I start?" "I can't decide." "I keep chasing new ideas." | Decisions and focus, picking a business, leverage, deals, selling a business, skills and mindset, the owner's own money |
+| `hormozi-mentor` | "Mentor me." "Why isn't my business growing?" "Where do I start?" | Finds your biggest constraint, places you by stage, sorts what to fix first, and sends you to the right skill |
+| `hormozi-offers` | "Why won't people buy?" "How much should I charge?" "How do I raise my prices?" "Name my offer." | Market and niche, pricing and price rises, the Value Equation, building an offer, delivery, menus and anchors, physical products, customer fit, service models, ways to stand out, bonuses, guarantees and risk reversal, scarcity, urgency, naming |
+| `hormozi-leads` | "How do I get my first customers?" "What should I post?" "Write me a cold email." "My ads aren't working." | Lead magnets, warm and cold outreach, free content and the content system, writing, brand, paid ads, making ads, ad copy, landing pages, lead quality, proof, the email list, webinar and video funnels, seasonal promotions |
+| `hormozi-sales` | "How do I run a sales call?" "They said it's too expensive." "They need to ask their spouse." "My reps can't close." | Running a sales conversation, objections and closing language, trust and taking payment, the diagnostic sale, webinar selling, follow-up, building, paying and managing a sales team |
+| `hormozi-money` | "I'm always short on cash." "What should I upsell?" "Customers keep cancelling." "How do I get recurring revenue?" | Customer math, cash flow, attraction offers, upsells, downsells, subscriptions, lifetime value, keeping customers, cancellations and complaints, repeat buying, customer communities |
+| `hormozi-scale` | "I've hit a plateau." "How do I get more referrals?" "What should I do each week to hit my goal?" "Should I franchise?" | More Better New, the Rule of 100, goal-to-plan math, growth walls, referrals, employees, agencies, affiliates, partners and launches, events, one priority at a time, ways to scale a service business |
+| `hormozi-team` | "Who should I hire first?" "Should I give this person a raise?" "Nothing gets done unless I do it." "Should I take a partner?" | Hiring and pay, incentives, managing people, culture, operations and capacity, AI and automation, hard conversations, the owner's calendar, the owner stepping out, partners and equity |
+| `hormozi-founder` | "Should I quit my job?" "Which business should I start?" "I can't decide." "I keep chasing new ideas." | Decisions and focus, picking a business, leverage, deals, selling a business, what a business is worth, competitive advantage, skills and mindset, hard seasons, the owner's own money |
 
 ### How a skill finds the right answer
 
@@ -85,9 +85,9 @@ Two kinds of official, public material so far:
 - [$100M Leads course](https://www.acquisition.com/training/leads)
 - [$100M Money Models course](https://www.acquisition.com/training/money/context)
 
-**His YouTube channel**, studied oldest first. See `SOURCES.md` for how far it has got and the video-by-video list.
+**His YouTube channel**: every video on the Videos tab up to 2026-12-20 that has captions (526 of 535). See `SOURCES.md` for the video-by-video list.
 
-Not covered yet: the books themselves, newer YouTube videos, podcast episodes, the Sales Teams and Scaling Roadmap courses, and the Lost Chapters book.
+Not covered yet: the books themselves, YouTube Shorts and live streams, podcast episodes, the Sales Teams and Scaling Roadmap courses, and the Lost Chapters book.
 
 ## Please read
 

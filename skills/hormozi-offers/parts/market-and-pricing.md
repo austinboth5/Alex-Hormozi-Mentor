@@ -29,11 +29,17 @@ Ask for evidence on each. Rate good, okay, or bad.
 
 If any one is bad, fix that before anything else. A great offer in a shrinking market is like swimming against a current.
 
+**Two checks people skip.** Inside "can they pay" sit two more questions: does the person in front of you have the authority to spend the money, and do they feel a reason to fix it now? Ask: "Who signs off the spend, and why would they fix this now and not next year?"
+
 ### Start where you can give the most value
 
 Ask this before the four tests: "Which group's problem have you lived through or already solved?"
 
 If the market is flat or growing, the best pick is usually the one where the user's existing skill and experience give the most value. Someone who has felt the buyer's pain understands it, builds a better product, and is believed faster. Use the four tests to choose only when the user has no such edge, or to check the pick.
+
+**Pain, passion, or profession.** For a beginner with no market in mind, look in three places: a pain they beat themselves, a passion they are deep in, or a profession they have worked in. A problem lived with for years is the best of the three, because they already know how those buyers think and talk. Start with the narrowest group that can be helped the most. If torn between two, pick the one where the value added is largest in money terms. For turning the pick into a one-line offer, see "The one-sentence offer" in `parts/offer-builder.md`.
+
+**A few large buyers or many small ones.** Divide the income goal by the price. A hundred buyers at a high price reach the same total as ten thousand at a price a hundred times lower, and a hundred are far easier to find and serve. The sum ignores tax and cancellations. See "Start at the top of the market and work down" in `parts/customer-fit.md`.
 
 ### Which check is missing?
 
@@ -69,6 +75,13 @@ Two cautions to give:
 - A capable owner who keeps redesigning the business and stays stuck for years may have a weak opportunity, not a weak design. Raise it as a question. Whether to switch is a `hormozi-founder` decision.
 - Market size is a useful guide for the next few years and a poor one over decades, because owners widen what they do. That is not a reason to add a second kind of customer early. One kind of customer can be taken very far first.
 
+**Risk questions for the size sum.** A rough size is the number of possible customers times the lifetime gross profit from each, marked down for risk. The exact count is hard to know, so do not agonise over it. Spend the time on the risks that can be known:
+
+- On the customer count: Is this group growing or shrinking? Is the way of reaching them fragile, such as one platform? Does it depend on one key person?
+- On the profit: Can rivals undercut the user? Is the product good enough to hold its price? Do margins get better or worse with size?
+
+Each "yes, that could break it" is the thing to fix first. Example: a dog-grooming van has plenty of possible customers, but it depends on one person, so that is the work. This is a thinking aid, not a valuation.
+
 Use the user's own counts and costs. Do not supply market figures from memory.
 
 ### Same skill, better market
@@ -99,6 +112,10 @@ Then write the positioning sentence:
 
 > I help [specific kind of person] solve [specific problem] in [a different way] that gets past [their biggest objection].
 
+**Beating a funded giant.** Against a large, well-funded generalist, do not fight on breadth. Pick one underserved group that uses the product heavily. Give that group far more depth than the generalist can justify. Win it fully, then move to the group next door. The same rule covers bigger customers who turn up early: stay with the group the user can own, even if those customers are small and some leave, as long as the ones who succeed stay for good. Example: a small language app serves only nurses moving abroad and builds the medical vocabulary a big app will never bother with.
+
+**Serving a market the leader ignores** (a language, a region): first match the leader's model and features closely, and see whether the user's numbers match theirs. If they do not, one assumption about that market is wrong. Find it before changing anything else. Copy the approach only, never their brand, code, or content.
+
 ### Find your best customers
 
 Use this when the user already has customers and asks who to focus on, or says some customers are a nightmare.
@@ -114,6 +131,8 @@ Use this when the user already has customers and asks who to focus on, or says s
 What to tell the user to expect: sales count will probably drop. Judge the change by profit, support load, and results per customer, not by the number of sales alone. His example: after requiring a handful of traits, his monthly sales fell by about half, new-customer escalations fell to none, and the new customers paid more and needed less work. That is his history, not a forecast.
 
 For people who do not qualify, consider a lighter, cheaper, self-paced version instead of a flat no.
+
+For the deeper version (all customers, four columns, comparing customer types, cancellations caused by the customer pick, and what to say when the wrong buyer offers money), open `parts/customer-fit.md`. It also holds "Six warning signs", "The barbell rule", and "Moving to better customers in phases".
 
 ### Is the niche too small, or should I switch?
 
@@ -138,6 +157,10 @@ When the room really is used up, there are five ways to move. Example: someone w
 - Narrower is the only move that shrinks the market. It can still raise sales when the user reaches only a small part of the market today, because the message, the offer, and the results all get sharper.
 - To choose, ask: "Of these groups, who do we get the biggest result for?" Go there.
 - Move in one direction at a time, with the same playbook.
+
+**Widen when pulled.** The trigger for a wider market is demand that is already asking. Master one arena, then step to the next one out where the current strength still counts, when people in that group are offering to pay. His own path ran from personal fitness to a gym to helping gym owners to helping larger firms, each step following requests. Ask: "Who outside your current customers has asked to buy in the last three months, and what did they want?" If nobody has, stay narrow and get better known. A newcomer does not need to match a large rival across the board. Being clearly better at one narrow thing, with proof, is enough.
+
+On choosing between Up and Down: his later teaching is to start as high as the user can honestly serve and step down over time. See "Start at the top of the market and work down" in `parts/customer-fit.md`, which also covers the case where smaller customers are the better pick.
 
 ### Output for Part 1
 
@@ -197,6 +220,13 @@ Part 2 covers the thinking. For the working steps, open one of these:
 - `parts/price-changes.md`: the math before any price change, raising price for new buyers, raising price on existing customers, and the price increase letter.
 - `parts/value-price-margin.md`: value versus price versus cost, pricing far above cost, whose prices to study, and the margin floor.
 - `parts/capacity-and-demand.md`: what to do when fully booked, caps, and waiting lists.
+- `parts/pricing-tools.md`: close rate as a gauge, price bands, and quoting custom jobs. `parts/ways-to-win.md`: choosing speed, safety, ease, or price as the edge over rivals.
+
+## What to hand back
+
+1. For the market: everything in "Output for Part 1".
+2. For the price: how today's price was chosen, the low-price symptoms found, the cancel point, and a proposed price with what the extra margin pays for.
+3. One action for today, and the number that shows it worked.
 
 ## Mistakes to call out
 
@@ -208,6 +238,9 @@ Part 2 covers the thinking. For the working steps, open one of these:
 - Taking any customer who will pay, then drowning in support.
 - Panicking when entry requirements cut the sales count, without looking at profit and support load.
 - Jumping to a new niche because growth got hard.
+- Widening before anyone in the new group has asked to buy.
+- Fighting a large generalist on breadth.
+- Selling to someone with no authority to spend, or no reason to act now.
 - Buyers with no money, or buyers you can't reach.
 - Blaming ads or price when the market is shrinking.
 - Staying generic.

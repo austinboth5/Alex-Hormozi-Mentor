@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 to 2023 on critics, competitors, choosing advisers, networking, reputation, friends, and partners.
 
-Use this part when the owner is rattled by a critic or copycat, is choosing whose advice to trust, wants to meet people further ahead, or is struggling with a spouse or partner around the business, or is losing touch with old friends. Every section gives you a question to ask or an exercise to run.
+Use this part when the owner is rattled by a critic or copycat, is choosing whose advice to trust, wants to meet people further ahead, or is struggling with a spouse or partner around the business, or is losing touch with old friends. Every section gives you a question to ask or an exercise to run. For a public attack, whose voice to weigh at a big decision, and agreeing the cost of a goal with a partner, open `parts/attacks-and-circles.md`. For building something rivals cannot easily copy, open `parts/competitive-advantage.md`.
 
 ## Critics and complaints
 

@@ -47,9 +47,19 @@ Points to teach:
 - **A staged giveaway is a trick.** Listing something only so you can look generous by removing it is the dishonest version. Do not coach it.
 - His take-up numbers for this are very high. They come from in-person add-on sales right after a service sale. His history, not a forecast.
 
+## Show it working
+
+A demonstration raises the buyer's belief that it will work for them more than any claim. Ask the user: what could you do in front of the buyer, on their own problem, in a few minutes?
+
+- An agency plays a short recording of a real lead it produced, then asks whether the buyer could handle that many a month.
+- A software seller does the prospect's own task live on the call.
+- A bookkeeper cleans up one month of the prospect's messy accounts on a shared screen before talking fees.
+
+The demo must be typical of what the buyer will get, not a staged best case. Recordings of real customers or leads need their permission.
+
 ## Prescribe, don't list
 
-For recommending a set of items after the main sale. He calls it a prescriptive close. It works because the buyer can picture using each thing. It also makes the seller a better coach, since items that get used produce results.
+For recommending a set of items after the main sale. (For selling the main service itself as a personal plan, open `parts/diagnostic-sale.md`.) He calls it a prescriptive close. It works because the buyer can picture using each thing. It also makes the seller a better coach, since items that get used produce results.
 
 1. For each item, say the benefit in one line.
 2. Say exactly how to use it: how much, how often, when.
@@ -95,11 +105,16 @@ Many sales fall apart between "yes" and the payment going through. "I left my wa
 6. **Check intent directly.** "Do you still want to do this?" A clear yes means carry on with a fallback. Hesitation means payment is not the block.
 7. **If the hesitation is about the purchase,** step back from the paperwork. Tell them not to worry about signing for a moment, and return to why they came, what they want, and what they have tried. Then ask again, or let them go.
 
+**Trial to paid, said plainly.** When a free trial leads to a paid plan, say it in one clear sentence at the moment they agree: how long it is free, what it costs after, the date of the first charge, and how to cancel. Example: "The first two weeks are free. From the 15th it's forty a month on this card until you cancel, which you can do by text." Get their yes to that sentence. Nobody should be surprised by the first charge.
+
+**In person, at the door or the desk.** Keep it simple and free of errors. Use a card reader or a secure payment link. Read the plan and price back to them, and get a signature on the written terms. A small habit that helps when asking any stranger for something: use their name, be warm, and make the request small and specific.
+
 **What is changed from his version, and why:**
 
 - He asks for ID first because it gets the wallet into view, which makes "I have nothing on me" hard to say. Asking for a document you do not need, to corner someone, is a pretence. Ask for ID only when it is truly required.
 - He frames taking a fallback card as standard policy. Say "it's our policy" only if it is a written policy.
 - He has the buyer read bank details off their phone. Bank debit is fine when the buyer chooses it and enters or confirms the details through your payment system. Do not copy account numbers onto paper or into notes.
+- In one in-person story he copies the card details down by hand. That is risky and may breach card-handling rules. Use a reader or a secure link.
 - His figure for how often the routine settles the matter is his rough estimate. Do not quote it.
 
 **Mistakes here:** treating the missing card as the real problem, having one way to pay, letting someone leave with no next time agreed, and charging a card on a different day than the one you said.
@@ -122,6 +137,16 @@ These come from Robert Cialdini's book "Influence". He applied each in his gyms 
 **Your own mood is part of it.** Buyers respond to how the conversation feels. A seller doing many consults a day needs a way to reset between them. He kept something playful by his desk. Have the user pick their own.
 
 **The proof question.** When a buyer doubts, ask how much proof they would want to see, then show what you really have. It is also covered under "What the buyer must believe" in `parts/objection-model.md`.
+
+## Frame the price as a return
+
+Left alone, a buyer treats a price as a cost. The seller's side of any price talk should show it as money put in for something back. Not "it costs five thousand", but "for five thousand you save about fifteen thousand in upkeep over three years".
+
+Then back it with figures the buyer can check. Example: a window fitter gathers recent sale prices of nearby homes with and without new glazing. If the homes with it sold for about as much more as it costs, it nearly pays for itself and they enjoy it meanwhile. If the gain is half the cost, say half. Recent figures from the buyer's own area are strongest.
+
+Ask the user: "What does the buyer get back, in money or time, and where can they see proof of that?"
+
+Use only real, recent, relevant figures. A past pattern is not a promised return, so say that. Where no honest return can be shown, do not use this frame. How to say the number itself is in "Saying the price" in `parts/discovery-pitch-and-voice.md`.
 
 ## Getting practice fast
 
@@ -146,16 +171,21 @@ His advice for a new seller: work somewhere with a steady flow of customers and 
 - Treating "no wallet" as the problem when the buyer is unsure.
 - Saying "it's policy" when it is not.
 - Charging a card on file without a clear yes for that charge.
+- A free trial that turns into a charge the buyer did not expect.
 - Flattery, fake limits, or proof that is not real.
+- Claiming it works when it could be shown working, or staging a best-case demo.
 
 ## Guardrails
 
 - **True advice only.** "Cheaper elsewhere" and "you don't need it" must be true for this buyer.
 - **Price and terms out loud before payment.** What, how much, and when it is charged. Each charge to a card on file needs clear consent.
 - **Payment details are sensitive.** Take them only through your payment system. Do not write down or photograph card or bank details. Do not copy or keep ID unless the law requires it, and then store it safely. Rules on payment data and ID differ by place. Check local law.
+- **Free trials and renewals.** State the length, the price after, the first charge date, and how to cancel, and get clear consent to recurring charges. "Free" must be free. Trial and auto-renewal rules differ by place. Check local law.
 - **Delayed and dated payments** must be in writing and charged on the day stated. Payment plans can be regulated. Do not set someone up to pay what they cannot carry.
+- **Demonstrations** must show a typical result.
 - **Reviews, photos, and results** need the customer's permission and must be real and typical, or labeled if not. Health and income claims are regulated in many places.
 - **Limits and deadlines** must be real.
+- **Return figures** must be real, recent, and checkable, and never stated as a guaranteed return. This is not investment advice.
 - **A clear no ends it.** These moves are not for wearing people down.
 - **His numbers are his history.** Examples only.
 - This is not legal, tax, or financial advice.

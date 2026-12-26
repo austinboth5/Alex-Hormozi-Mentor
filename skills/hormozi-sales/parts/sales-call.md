@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos on sales conversations (logged in SOURCES.md).
 
-This part covers one conversation between a seller and a buyer, by phone, video, or in person. For what to say when they hesitate, open `parts/objections-and-closes.md`. For getting other people to sell, open `parts/sales-team.md`.
+This part covers one conversation between a seller and a buyer, by phone, video, or in person. For what happens before the call and in its first minute, open `parts/call-setup-and-opening.md`. For selling a whole plan instead of single visits, open `parts/diagnostic-sale.md`. For what to say when they hesitate, open `parts/objections-and-closes.md`. For getting other people to sell, open `parts/sales-team.md`.
 
 ## Ask first
 
@@ -49,6 +49,14 @@ On a sales call the seller says only these:
 
 **Don't teach.** Handing over tactics, fixing their pricing, or explaining your method feels generous. It does not help the buyer and it does not sell. They take notes, hang up, and rarely act. Coaching changes what a person believes through questions. Teaching hands them a to-do list they will not do alone.
 
+**Listen two to one.** Aim for the buyer to talk about twice as much as the seller. That ratio comes from his own companies' call reviews, so treat it as a guide. Buyers doubt what the seller says and believe what they say themselves, so let them say it.
+
+- **Use a gentle instruction in place of a stock opener.** "Tell me about your week" breaks the automatic "fine, thanks".
+- **A stray question gets a question back,** until you know which answer fits. See "Ask about the question first" in `parts/reframe-and-questions.md`. A direct question about price still gets a direct answer.
+- **If they contradict something they said earlier,** ask with real curiosity what changed. Do not trap them.
+
+**Stay high level.** Whoever asks the questions leads the call. A common slide: a rep has early wins, starts playing consultant, asks in-the-weeds questions, and the buyer starts asking technical questions back. Now the rep is answering and the call has no direction. Keep discovery to the few points tied to the biggest pain and the biggest payoff. In a recording, count who asks more questions in the first half. If it is the buyer, the rep should answer briefly and return with a question.
+
 **Script check.** If the user's script has paragraphs of explanation, it is wrong. It should be mostly questions and restatements, each one leading to the next. Any stretch where the seller talks for minutes straight is where the buyer drifts off.
 
 ## Step 4: Run the CLOSER structure
@@ -57,27 +65,40 @@ CLOSER is his six-step outline for a sales conversation. Write a few plain quest
 
 ### C: Clarify why they are here
 
-Ask what made them reach out now, what the goal is, and why that matters to them. Ask what life looks like in a year if it works. If they say "just looking for information", keep going: information to solve what? Early on, also ask who else is part of the decision. It saves trouble at the end.
+Ask what made them reach out now, what the goal is, and why that matters to them. Ask what life looks like in a year if it works. Nearly every lead took some step toward the business (booked, replied, filled in a form), so asking why they did puts the seller in the receiving seat. Early on, also ask who else is part of the decision. It saves trouble at the end.
+
+**"Just looking for information."** Do not start presenting. Nobody collects information for fun. Ask warmly whether this is research for its own sake or whether something is not working that they would like fixed. Example: "Fair enough. Is something not working that you'd like sorted, or is it more general curiosity?" They name the problem, and the call becomes about that. Said flatly this sounds like mockery, so keep it light. A problem has to be owned before a fix can be offered.
+
+How to word the first twenty seconds is in "Open with promise, proof, plan" in `parts/call-setup-and-opening.md`.
 
 ### L: Label the problem
 
 Say the problem back in one sentence and ask them to confirm. Pattern: "You've tried A and B, and the missing piece is C. Have I got that right?" They need to say yes out loud. You cannot solve a problem the person has not agreed they have.
 
+A tighter version from his later lessons: state where they are now, where they want to be, and the obstacle between, then ask "is that right?" No gap, no sale.
+
 ### O: Overview their past pain
 
 Ask what they have already tried, for how long, and how it went. Then ask "what else?" until nothing is left. He calls this the pain cycle. Sum it up back to them. Then be kind about it: each attempt was missing a piece, which is why they are here. Do not run down what they tried.
+
+- **Name the missing pillar.** When they describe a past attempt, credit what it had and name the piece it lacked (the pillars are under "S" below). Example: "So you had the ads and the website, but nobody calling the leads back. That's why it stalled." The buyer concludes they were close, which is kinder and more convincing than "the old way was wrong". Only name a piece that was truly missing, and do not call a past choice blameless if it was not.
+- **Link likes and dislikes.** Ask what they liked and disliked about each attempt. Later, tie what they liked to the offer and what they disliked to how this differs. Present only features you truly have.
+- **Put numbers on it.** Time, money, and effort spent so far, and what each month of leaving it costs.
+- **Ask about budget, who else decides, and timing here,** while it feels like fact-finding. Asked after the price, the same questions feel like squeezing.
 
 ### S: Sell the vacation
 
 Sell the place they end up, not the trip to get there. The trip is your process: calls, modules, steps. That sounds like work. The place is their result.
 
 1. Ask permission first: "Want to hear how we'd handle that?"
-2. Keep it short. About three minutes.
+2. Keep it short. About three minutes. (In a later lesson he says under two. Either way, the buyer's pain said back accurately does the selling, not the length.)
 3. Pick three pillars: the three things any good fix for this problem needs. His examples: for fitness, training, eating, and accountability. For a business that sells leads, fast, qualified, and exclusive.
 4. For each pillar, tell one short everyday comparison instead of listing features. His accountability example compares it to a parent reminding a child to brush their teeth until the habit sticks. Help the user write their own.
 5. After each pillar, tie it to the goal they named earlier and check agreement: "Does that seem fair?"
 6. No jargon. No list of what is in the box.
-7. If there are service levels, the destination is the same in each. The levels differ only in how comfortable the trip is.
+7. **Match the shape to who does the work.** If the buyer does the work, alone or with your help, make it look simple: three pillars, with six steps grouped into three. If you do the work for them, show the many real steps, so they think "this is thorough, and I'm glad it isn't me". A long list for something the buyer must carry out themselves overwhelms them.
+8. If they hesitate at a pillar's check question, tell the comparison. If they nod, move on.
+9. If there are service levels, the destination is the same in each. The levels differ only in how comfortable the trip is.
 
 The aim is agreement on what must happen to solve the problem. The mechanics can wait until they have bought, unless they ask. If they ask, answer plainly.
 
@@ -93,6 +114,12 @@ The sale is not finished at payment. In his view buyers decide in the first two 
 - A handwritten card or a small gift helps.
 - Tell them the next step and when, then do exactly that.
 - Most businesses go quiet right after taking the money. Do the opposite.
+- **Many small, exact promises.** "In 30 minutes you'll get an email with a link." Keep each one. Book the next meeting during this one.
+- **Pass the notes down the chain,** booker to closer to onboarding to delivery, so the customer never explains twice. Each person opens by naming who the customer spoke to and what they said. A solo owner rereads their own notes before each call.
+- **The buyer is won again** at onboarding, at the first check-in, and each time the work asks something uncomfortable of them. Plan those moments as part of the sale.
+- **Bring the head of customer support into a sales meeting** to list everything a new customer receives. Reps leave more convinced.
+
+**A webinar or sales video that is not converting.** Before rebuilding it, phone the people who registered and did not buy. A conversation is often the missing piece, and it can support a bigger first purchase. Call only people who agreed to be contacted. His returns from doing this are his history.
 
 ## Don't pitch until you expect a yes
 
@@ -100,6 +127,7 @@ The sale is not finished at payment. In his view buyers decide in the first two 
 - Do not ask for the sale until the problem has been named and agreed.
 - The best sign is the buyer asking "so how does it work?"
 - If they push for the pitch early, decline kindly and return to questions. Example: "I'd rather not guess. Two more questions and I can tell you if we're even a fit."
+- **Get invited to pitch.** After discovery, sum up their situation, their main challenge, and that this is the problem you solve for people like them. Then ask where they would like to go from here. Most ask to be walked through it, so the pitch arrives as something they requested. Example: "So you're at eight staff and the sticking point is quoting speed, which is the thing we fix. Where would you like to go from here?"
 - **Price is different.** If a buyer asks what it costs, do not dodge or hide it. Give the honest price or range, say the exact figure depends on what they need, then go back to questions. Holding the pitch is fine. Hiding the price is not.
 
 ## When the call is going badly
@@ -113,6 +141,8 @@ You can usually tell in the first five to ten minutes: short answers, polite sur
 For a buyer arguing that nothing can work, state their own position back plainly and ask if it is right: "It sounds like you've decided this can't work for you. Have I read that right?" Many will argue the other way. Only say it if it truly is what you are hearing. If they agree, accept that and end the call kindly.
 
 Do this early. Hard truths raised early do not come back as objections at the end. Once a buyer drops the polite answers and says what is really going on, most of the work is done, and you are on the same side of the table.
+
+**Right or rich.** In a tense moment (a rude remark, a mess made during the appointment, a side point the buyer has plainly wrong) the seller can win the argument or win the sale, rarely both. Before reacting, ask: "Does correcting this help them decide?" If not, let it pass, finish the sale, and deal with the rest after. Example: a homeowner's child draws on the estimator's folder mid-quote. He laughs it off and finishes the paperwork. This is about ego only. Never let a false belief stand if the buyer is relying on it to decide.
 
 ## Anxious buyers
 
@@ -138,9 +168,9 @@ When times are uncertain, people arrive already tense. They start below neutral,
 
 ## The damaging admission
 
-Trust is the real thing being decided. A buyer who fully believed the promise would buy. A damaging admission is openly stating a true weakness, cost, or effort needed.
+Trust is the real thing being decided. (To prove a claim live instead of stating it, see "Show it working" in `parts/trust-and-payment.md`.) A buyer who fully believed the promise would buy. A damaging admission is openly stating a true weakness, cost, or effort needed.
 
-- **Order matters.** What comes after "but" is what sticks. Put the downside first and the benefit second. Example: "It's two evenings a week for four months and the first month is dull, but people who finish stop dreading their monthly numbers."
+- **Order matters.** What comes after "but" is what sticks. Put the downside first and the benefit second. When buyers want the result but doubt it is real, open with the true downsides and who it will not suit, before any benefit. Example: "It's two evenings a week for four months and the first month is dull, but people who finish stop dreading their monthly numbers."
 - The more real the admission, the more the benefit is believed. Use things the buyer will find out anyway.
 - **Imperfect reviews help.** A large pile of mostly good reviews is more believable than a handful of perfect ones. Do not hide that some customers were unhappy.
 - **Warning-label version:** mention a real side effect of success as a caution. Only use one that truly happens to customers.
@@ -155,6 +185,10 @@ The same script gets different results in different mouths. A comedian's jokes r
 - **Delivery has two parts:** tone (pitch, speed, energy) and emphasis (which word is stressed and where the pauses fall). Stressing a different word changes what a sentence claims. Have the user try it on one line of their script.
 - **One tool to start with:** slow down and lower the voice for the part that matters.
 - **After a question, stop talking.** Wait for the answer.
+- **Lift toward curiosity on questions.** "What are your main concerns?" with a rising, interested tone invites an answer. A falling tone sounds like a challenge. A cheerful voice leaves room to recover from a concern. A flat one does not.
+- **Physical cues.** Say a curious "huh" before replying, which sets the tone and buys two seconds. Smile, and keep a mirror by the phone, because tone follows posture. Keep a note in view: "the person comes first".
+- **Aim to understand, not to win.** A sale closes when the buyer feels right, not when the seller is right. An upset buyer calms when the seller agrees the concern is reasonable, not when it is played down. Be the guide, not the hero of the call.
+- **A light tease for an awkward moment.** When a buyer contradicts what they said earlier, say it in a warm, joking voice, let them laugh, then drop the joke and ask what is really going on. Example: "Hold on, ten minutes ago you had three evenings free. Where did my evenings go? ... Seriously though, what changed?" It only works after real rapport. Never use humour to belittle. If unsure, skip the joke and just ask.
 - Sound like you want a yes. Keep it light and on their side: "let's find a way to make this work."
 - **Belief fixes tone faster than drills.** He describes a sale as a transfer of belief. You cannot pass on what you do not hold.
 - Belief is a scale, not yes or no. Tests: would you put your own money on it? Would you sell it to your own family?
@@ -209,6 +243,11 @@ Close rate alone can mislead. An easier first step can mean more total sales eve
 - Blaming the script when the issue is delivery or belief.
 - Going quiet after payment.
 - Taking each "no" personally.
+- The seller talking more than the buyer.
+- Playing consultant with in-the-weeds questions, then answering the buyer's technical questions for the rest of the call.
+- Presenting to someone who "just wants information" before they have named a problem.
+- A long step list for work the buyer must do themselves.
+- Winning a side argument and losing the sale.
 
 ## Guardrails
 
@@ -218,4 +257,5 @@ Close rate alone can mislead. An easier first step can mean more total sales eve
 - Buyers in distress or who plainly cannot afford it should not be pushed. Help them find a cheaper route or part kindly.
 - Recording a call may need the other person's consent, and the rules differ by place. Tell people the call is recorded and check local law.
 - Health, income, and financial claims are regulated in many places. Have a lawyer check them. This is not legal or financial advice.
+- Phoning people who registered for something is covered by consent and do-not-call rules that differ by place. Check local law.
 - His numbers and stories are his history. Use them as examples only.

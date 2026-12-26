@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 **Not financial, tax, or investment advice.** This part helps an owner think and ask better questions. It does not say what to invest in, how to borrow or lend, or how to handle tax. Those need a licensed adviser and an accountant who know the user's country and situation. Say this to the user whenever the conversation turns to moving real money.
 
-This part is about the owner's own money. For customer math, pricing, payment plans, and getting paid up front, use `hormozi-money`. For early-stage personal habits (living cheap, tracking, saving to learn) and the questions to ask before any debt, investing, or tax move, open `parts/personal-money-habits.md`.
+This part is about the owner's own money. For customer math, pricing, payment plans, and getting paid up front, use `hormozi-money`. For early-stage personal habits (living cheap, tracking, saving to learn) and the questions to ask before any debt, investing, or tax move, open `parts/personal-money-habits.md`. For paying for wants, money rules set in advance, and questions for a pitch, open `parts/money-rules.md`.
 
 ## Net free cash flow
 
@@ -51,6 +51,14 @@ Things to check with the user's accountant before starting: tax owed on money ta
 
 Much of the rush to grow comes from made-up targets and other people's expectations. Ask: "Who needs the business to grow this fast, and why?"
 
+**Three ways to set the amount.** His later teaching adds rules of thumb beside the floor above. Which fits depends on the owner's own comfort with risk. Ask first: "If the business stopped tomorrow, what would you personally have to show for it?"
+
+- **Bank-balance records.** Make a new personal high in the bank a regular goal, even by a small amount. It forces the business to throw off spare cash and the owner to spend less, and a fuller account makes for calmer decisions.
+- **Thirds.** A rough split for a business that needs capital to grow: about a third of profit to the owner, a third to growth, a third to reserves.
+- **Watermark.** For faster growth. Here the floor is set by what the next stage of growth costs, not by a few months of fixed costs. That level always stays in the business account and everything above it is paid out.
+
+Use the fixed-cost floor for a steady business and the watermark for one funding a known next step. His regret behind this: he once rolled every dollar into the next site, took nothing out, and lost it (his history). These are not financial or tax advice, and reserves needed vary by business. Be wary of the same advice from anyone paid on the money moved out.
+
 ## The return-on-capital test
 
 Use for "should I reinvest everything?", "should I open another location?", "should I put the profit into this project?"
@@ -74,11 +82,17 @@ More checks:
 - **Be wary of businesses that eat their own profit.** If everything earned must go back into costly equipment just to stand still, the owner never gets paid.
 - **Use it up or build it up.** Any resource can be spent now or grown for later. Ask which the user is choosing, on purpose.
 
+**Two levels of return.** Before copying a unit, check both. Level one is per customer: what a customer is worth over time against the cost to win one. Level two is per unit: what a whole location or line returns against everything it took to open (build-out, licences, hiring, systems), not only ad cost. A business can be strong on one and poor on the other. If the unit return is strong, the limit soon becomes people and operations, not cash.
+
+**Would an investor want this business?** His checklist: it is profitable now and pays out regularly, the path to growth is plain to see, the founder is focused on one type of customer and can say no, and the person running it is hardworking, honest, and capable, shown by knowing the numbers down to small costs.
+
 ### The attention test
 
 Use when an owner with spare cash is tempted by a side venture or by actively managing investments.
 
 Ask two things: "What could your attention add to the business's income this year?" and "What could the same attention add by managing your savings?" For most owners, for a long time, the business wins by a wide margin. If something takes head space, it is not passive. Rate any income stream from 0 (you do the work) to 10 (you forget it exists).
+
+**Return on time.** Replace "active or passive?" with "what does each hour return?" Last year's income divided by the hours worked (about 2,000 for a full-time year) gives the user's rate per working hour. Any activity paying above that rate is worth doing, even if it "doesn't scale". Fill the hours with the highest-paying activity first, then look for a higher one. Review the calendar regularly for hours that could be traded up. Example: someone earning 40 an hour who is offered weekend work at 90 an hour does better taking it than setting up a side project that might pay 5 an hour for a year. Any use of time is fine if the person would still choose it knowing its cost.
 
 The order he describes: skills first, then regular payouts into something that needs no thought, and attention on managing wealth only much later. What that "something" should be is a question for a licensed adviser, not for this skill.
 
@@ -162,7 +176,7 @@ What follows from that:
 
 Do not tell the user what multiple their business would get, and do not present his figures as typical. The multiple depends on size, industry, growth, risk, and the year. That is for a broker or adviser who can see the numbers. Tax on a sale or on money taken out is for an accountant.
 
-For turning value into cash without a sale, as a concept, open `parts/personal-money-habits.md`, section "Borrowing against versus selling". For the sale process, open `parts/selling-a-business.md`.
+For what raises or lowers the multiple, and a fix-list exercise, open `parts/business-value.md`. For turning value into cash without a sale, as a concept, open `parts/personal-money-habits.md`, section "Borrowing against versus selling". For the sale process, open `parts/selling-a-business.md`.
 
 ## Ways people state a business's size
 
@@ -200,6 +214,8 @@ Turn it around too: when the user describes their own business in marketing or t
 - Putting every spare dollar into the next location or project.
 - Leaving all the cash in the business and counting on a sale.
 - Reinvesting at a return no better than doing nothing with the money.
+- Opening another unit on good customer numbers without checking the return on the whole unit.
+- Dropping well-paid work because it "doesn't scale" for a side project that pays less per hour.
 - Letting side ventures or active investing eat attention the business needs.
 - Raising the lifestyle each time income rises.
 - Spending to look successful.

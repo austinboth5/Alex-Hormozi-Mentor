@@ -23,6 +23,15 @@ Ask the user: "Once someone decides to buy from you, what else do they usually g
 - Add-on gross profit counts toward paying back the cost of getting the customer (see `parts/money-model.md`, Client-financed acquisition).
 - Test the selling before buying stock.
 
+**Size the main upsell.** His reasoning: spending is uneven, and roughly the top fifth of customers can and will spend about five times more than the rest. So the main upsell is priced at around five times the core offer, not a fraction of it.
+
+- The sum to show: core at 1,000, upsell at 5,000, one in five takes it. Average revenue per customer goes from 1,000 to 2,000.
+- An add-on at a tenth of the core price, taken by the same fifth, adds 2%. Small add-ons still earn their place when they are nearly all margin and take no extra step in the sale. They do not replace a large upsell.
+- The same logic favours a bundle over a single extra: with a device, offer a year's supply of what it uses up, at a real saving, at the moment the buyer most believes they will use it.
+- Ask: "What is your base price, what is your biggest add-on, and what share take it?"
+
+The one-in-five figure is his rule of thumb. The upsell has to be worth five times as much to the buyer, not only priced that way. When to offer it is in `parts/upsell-timing.md`.
+
 ### Three ways it fails
 
 | Failure | Meaning |
@@ -105,7 +114,9 @@ Rules:
 - Make it a one-time offer for that conversation.
 - **A credit never replaces a refund that is owed.** Pay owed refunds promptly. The credit is an option on top.
 
-Variation: sell deeply discounted gift cards that must be given to someone else, then apply the card toward a main offer worth several times its value.
+Variation: sell deeply discounted gift cards that must be given to someone else, then apply the card toward a main offer worth several times its value. The steps are in `parts/attraction-offers.md`, Gift-card referral play.
+
+For crediting a cheap first purchase or trial toward the full service (spreading the credit, and when to ask), see `parts/upsell-timing.md`, Rollover from a small first purchase.
 
 ## Part 2: Downsells (after a no)
 
@@ -212,6 +223,15 @@ Tell the buyer about any referral fee where the law or plain fairness calls for 
 
 **For current customers:** contact people who use only part of what they pay for and offer a smaller plan before they cancel.
 
+### Free instead of a cheap downsell
+
+His later view, to test and not a blanket rule. Run the sum first: if a tenth of sales calls end in a downsell priced at a tenth of the main offer, revenue moves about 1%. For that little, he now often prefers to give the small product away free to many people and let it draw better buyers to the main offer (see `parts/attraction-offers.md`, 6. Free with consumption).
+
+When each applies:
+
+- **Keep the downsell** when it changes terms and not the product (payment plans), when it leads to the main offer later (the step-down ladder), or when the user's own sum shows it adds real gross profit.
+- **Consider free** when the downsell is a small separate product, few people take it, and it costs little to give away.
+
 ## What to hand back
 
 **Upsell:** the new problem after the first sale, one option in each direction, the type and script, the moment to offer it, and a target acceptance rate.
@@ -233,6 +253,9 @@ Tell the buyer about any referral fee where the law or plain fairness calls for 
 - A price cut with nothing traded for it, or a trade that is never collected.
 - Different prices for two people on the same terms.
 - No path at all for people who say no.
+- Only tiny add-ons, with nothing for the customers who would spend several times more.
+- A big upsell priced at five times the core without five times the value.
+- Keeping a small downsell product without checking how little it adds.
 
 ## Guardrails
 

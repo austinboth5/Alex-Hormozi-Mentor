@@ -102,7 +102,7 @@ Source: https://www.youtube.com/@AlexHormozi/videos
 Studied oldest first, from the auto-captions.
 Used in: all eight skills. The "Used in" column shows the main skills each video fed (short names: `offers` means `hormozi-offers`, and so on).
 
-**How far it has got:** the oldest 300 videos on the channel's Videos tab, 2018-07-20 to 2023-10-11. 292 were read in full. Eight could not be read:
+**How far it has got:** every video on the channel's Videos tab as of 2026-12-26 (535 videos, 2018-07-20 to 2026-12-20). 526 were read. Nine could not be read:
 
 | Video | Why |
 |---|---|
@@ -114,6 +114,9 @@ Used in: all eight skills. The "Used in" column shows the main skills each video
 | https://youtu.be/FKWEybUIda4 (2021-08-20) | No captions |
 | [$100M CEO teaches the quickest way to increase revenue](https://youtu.be/FXzDLLdxsCk) | No captions |
 | [$100M CEO shares the secret to the fastest road to financial freedom](https://youtu.be/OVhNSzFSoZs) | No captions |
+| [Why AI won't make you rich in 2026](https://youtu.be/WttZ6b-KUP4) | No captions |
+
+"Partial" in the table means the captions stopped early or parts were unclear (for example several speakers, or audience questions that the captions missed). Videos from late 2023 onward are long, and many repeat earlier lessons; only what was new went into the skills.
 
 "Little used" means the video was read but is mostly a personal story, dated news (such as 2020 gym closures), or off-topic (personal investing, tax, diet), so little or nothing from it went into a skill.
 
@@ -411,6 +414,235 @@ Used in: all eight skills. The "Used in" column shows the main skills each video
 | 2023-09-27 | ["What now?" (Ep 009)](https://youtu.be/Ktwv_uEW-uA) | Full | Little used (story, dated, or off-topic) |
 | 2023-10-04 | [I Doubled A Business in 60 Days to Show It's Not Luck (Part 1)](https://youtu.be/c_6BrF7jOGk) | Full | leads, sales, team |
 | 2023-10-11 | [I Tried This Simple Business Strategy for 60 Days. This is what happened](https://youtu.be/yPDQCfrwh8E) | Full | offers, money, team |
+| 2023-10-18 | [Brutally Honest Advice to My Younger Poorer Self](https://youtu.be/ln24y0FPJHo) | Full | leads, founder |
+| 2023-10-25 | [How to make SO much money it makes you sick](https://youtu.be/I64gYLBrics) | Full | scale, money, mentor, team, founder |
+| 2023-11-01 | [How to get rich this Black Friday](https://youtu.be/mHrAjWni65E) | Full | offers, scale, money |
+| 2023-11-08 | [If I Wanted to Become a Millionaire In 2024, This is What I'd Do (FULL BLUEPRINT)](https://youtu.be/VBoRLJimVzc) | Full | offers, leads, scale, team, founder |
+| 2023-11-15 | [My Full Body Workout (with Chris Williamson)](https://youtu.be/ABOd589OyTM) | Full | Little used (story, dated, or off-topic) |
+| 2023-11-22 | [81 Minutes of Money Making Advice You Needed to Know Yesterday](https://youtu.be/U_s0ekwPK5g) | Full | offers, leads, scale, money, sales, team, founder |
+| 2023-11-29 | [The Business Model That's So Simple, Anyone Can Try It](https://youtu.be/CaiLcj6tzBQ) | Full | leads, sales |
+| 2023-12-03 | [Why I Don't Go Home for the Holidays](https://youtu.be/OvEfWrDOfNk) | Full | founder |
+| 2023-12-06 | ["I'm Facing A Billion Dollar Decision" (Ep 012)](https://youtu.be/Tu6YDG0AZ5k) | Full | sales, founder |
+| 2023-12-09 | [How to Win (At ANYTHING)](https://youtu.be/MNll1BaskLA) | Full | scale, team, founder |
+| 2023-12-13 | [Charlie Munger Changed My Life (8 Lessons)](https://youtu.be/-NLqtk4F4oY) | Full | leads, founder |
+| 2023-12-20 | [Million Dollar Equations](https://youtu.be/QGcjweehrvU) | Full | offers, scale, money, founder |
+| 2023-12-27 | [Answering Juicy Questions About Our Relationship](https://youtu.be/hCgr7jT7JLA) | Full | team, founder |
+| 2024-01-03 | [The Alex Hormozi Cookbook (REVEALED)](https://youtu.be/hGX_z5rXRlU) | Full | Little used (story, dated, or off-topic) |
+| 2024-01-13 | [Brutally Honest Advice to my Poorer Younger Self](https://youtu.be/DiQ3N8F1Hl8) | Full | leads, scale, founder |
+| 2024-01-17 | [I Helped Business Owners Overcome Their Fear of Failure](https://youtu.be/0_Gf5v8DEMY) | Full | leads, scale, team, founder |
+| 2024-01-24 | ["Getting rich isn't fun" (Ep 014)](https://youtu.be/3aAbKVSFP6k) | Full | Little used (story, dated, or off-topic) |
+| 2024-01-31 | [Brutally Honest Advice to Build Your Confidence](https://youtu.be/pt50QF6al8g) | Full | leads, scale, founder |
+| 2024-02-07 | [If You Want to Start a Business in 2024, Watch This Interview](https://youtu.be/YZdE8U5eD_s) | Full | offers, scale, team, founder |
+| 2024-02-14 | [If I Were Single and Starting Over, This Is What I Would Do](https://youtu.be/jiCGLDhUCHY) | Full | team, founder |
+| 2024-02-21 | [If I Wanted to Get Rich and Famous, This Is What I'd Do](https://youtu.be/5JLqmQlGG0U) | Full | leads, founder |
+| 2024-02-28 | [Seriously, watch this before you go to college](https://youtu.be/nxL4ZfVqKLI) | Full | founder |
+| 2024-03-06 | [Money Lessons I Learned In Marriage.](https://youtu.be/oK2_u-uS_Bo) | Full | team, founder |
+| 2024-03-13 | [The Alex Hormozi Guide to Haters (REVEALED)](https://youtu.be/UxQJ64BNuco) | Full | leads, founder |
+| 2024-03-20 | [watch this if you want to find your purpose in life](https://youtu.be/M4evdxF5G0s) | Full | leads, founder |
+| 2024-03-27 | [I Lost $100 Million... Here's What I Learned](https://youtu.be/tdLLGKoBojo) | Full | offers, team, founder |
+| 2024-04-03 | [Advice I Wish Someone Gave Me When I Was Broke](https://youtu.be/oys_fv25SYM) | Full | founder |
+| 2024-04-19 | [54.1% of People Who Try This Make their 1st Dollar Online](https://youtu.be/IFpHasZ7jN4) | Full | leads, scale, money, team, founder |
+| 2024-04-20 | [$100M CEO Explains How to Build A Brand in 2024](https://youtu.be/VQM3DrnVTcs) | Full | leads |
+| 2024-04-24 | [7 Ways to Get People to Buy More Times](https://youtu.be/sPkMHh8zTMI) | Full | scale, money |
+| 2024-04-27 | [How I Gained 7.8 Million Followers In 40 Months (6 Key Lessons)](https://youtu.be/HVOubeXUcx0) | Full | leads, team |
+| 2024-05-01 | [How to 10x Your Business Overnight with Influencers](https://youtu.be/Z2tgZC_XkT4) | Full | leads, scale, team, founder |
+| 2024-05-04 | [If I Wanted to Monetize An Audience in 2026, This is What I Would Do](https://youtu.be/oRqnTOT9ZG8) | Full | leads, scale, team |
+| 2024-05-08 | [The Ultra Rich Playbook (Legal & Tax-Free)](https://youtu.be/6x3re5-Ms1E) | Full | founder |
+| 2024-05-11 | [13 Years Of Brutally Honest Business Advice in 90 Mins](https://youtu.be/KhFlD54nQrY) | Partial | offers, leads, scale, team, founder |
+| 2024-05-18 | [10x Revenue with 1 New Sales Process (You Can Steal It)](https://youtu.be/1UhvBSQFy6A) | Full | money, sales |
+| 2024-05-20 | [Business Owners: You're (Probably) Not Good Enough](https://youtu.be/Luvfw14pVx4) | Full | Little used (story, dated, or off-topic) |
+| 2024-05-22 | [You're Not Behind: My System for Outlearning Everyone](https://youtu.be/3Ju1I37jWUM) | Full | money, team, founder |
+| 2024-05-24 | [This Idea Will Make Your Business Unstoppable](https://youtu.be/m5ordaa7NN4) | Full | leads, sales, team, founder |
+| 2024-05-26 | [Your Business Is NOT What You Think It Is](https://youtu.be/rj7rzOdj84A) | Full | scale, sales, team, founder |
+| 2024-05-28 | [I Posted ONLY Business Content for 30 Days (STRATEGY REVEALED)](https://youtu.be/JOfsujnXxCg) | Full | leads, team |
+| 2024-05-29 | [She Turned 5800 Followers Into $1 Million Per Year](https://youtu.be/0S5xsICW8qg) | Full | offers, leads, scale |
+| 2024-05-31 | [13 Years of Marketing Advice in 85 Mins](https://youtu.be/reisEL_D7xc) | Full | offers, leads, scale, money |
+| 2024-06-01 | [If you're not unbelievably rich yet, this is why](https://youtu.be/h6y0nYVZgwE) | Full | leads, scale, money, sales, team |
+| 2024-06-03 | [You Made Your Customers ANGRY... Now What?](https://youtu.be/p39nLmVtOjc) | Full | money, team, founder |
+| 2024-06-04 | [10x Your Profit. 10x Your Pricing. 10x Your Business. (Here's how)](https://youtu.be/9unucIBuNio) | Full | offers, leads |
+| 2024-06-07 | [How to Build a Valuable Company You Can Sell Someday](https://youtu.be/VxKwz6hBVZU) | Full | scale, team, founder |
+| 2024-06-09 | [Make More Profit than 99% of People](https://youtu.be/41EvCgwPrDc) | Full | offers, money |
+| 2024-06-10 | [Stop Being Broke. Get Busy.](https://youtu.be/H_ZLs1-jOKQ) | Full | offers, scale, money, team |
+| 2024-06-11 | [This Email Campaign Generates Sales (Full Breakdown)](https://youtu.be/OpeN4O5myIg) | Full | offers, leads, money |
+| 2024-06-12 | [You're Wasting 80% of Your Time (here's how to fix it)](https://youtu.be/GIRkQQHzsxI) | Full | scale, team, founder |
+| 2024-06-14 | [7 Millionaires Asked Me How to Get Rich(er)](https://youtu.be/bgBIO6nZawg) | Full | offers, leads, scale, money, sales, founder |
+| 2024-06-18 | [7 Ways To Get Customers for Free](https://youtu.be/qpQvdBFW_yI) | Full | scale |
+| 2024-06-19 | [Your Failures Can Make You Rich (if you write them down)](https://youtu.be/SasEJE4FI-I) | Full | leads, founder |
+| 2024-06-21 | [Sales Was Hard Until I Understood These 9 Concepts](https://youtu.be/cy2k1GdA-9o) | Full | sales, team |
+| 2024-06-23 | [You Get Rich By Not Focusing On Getting Rich](https://youtu.be/Uki3IUkUu7Q) | Full | offers, leads, scale, money |
+| 2024-06-26 | ["I'm Broke, What Business Do I Start?"](https://youtu.be/nIk3DedjxJM) | Full | offers, leads, founder |
+| 2024-06-30 | [Business Owners: You NEED to Know This Number](https://youtu.be/jzKpAtzKQ54) | Full | scale, money, founder |
+| 2024-07-02 | [You're Not Behind: My System for Outworking Everyone](https://youtu.be/gD0X-PLax5I) | Full | scale, team, founder |
+| 2024-07-03 | [I Discovered The Easiest Million Dollar Business to Start in 2024](https://youtu.be/Rm4zRdLAyjw) | Full | offers, team, founder |
+| 2024-07-06 | [Sick of Shiny Object Syndrome? Watch This](https://youtu.be/07jC6ooRIHw) | Full | team, founder |
+| 2024-07-09 | [Business Owners, We Have a Problem](https://youtu.be/rhVxX5_8xUw) | Full | sales, team, founder |
+| 2024-07-10 | [58 Mins of Advice That Will Blow Up Your Business](https://youtu.be/rc7cxL7ql7Y) | Full | scale, money, sales, team, founder |
+| 2024-07-12 | [13 Ways to DESTROY Your Competition (Legally)](https://youtu.be/Lc8DNduiwKA) | Full | leads, scale, founder |
+| 2024-07-15 | [Business Was Hard Until I Understood These 4 Concepts](https://youtu.be/F84olnKkseM) | Full | offers, scale, money, team, founder |
+| 2024-07-17 | [GENIUS Strategy To Make Everyone Want to Buy Your Stuff](https://youtu.be/5MjjpB8SPMo) | Full | offers, leads, money, founder |
+| 2024-07-20 | [Learn Paid Ads in 30 Minutes!](https://youtu.be/fSbqaTlWaYI) | Full | offers, leads, money |
+| 2024-07-23 | [10 Millionaires Asked Me How to Get Richer](https://youtu.be/6m6DCQMASEM) | Full | offers, leads, scale, money, sales, team |
+| 2024-07-26 | [How To Actually Get Rich In Your 20s](https://youtu.be/aFoMYz_jWcs) | Full | sales, founder |
+| 2024-07-29 | [Building a brand, but it's on easy mode instead](https://youtu.be/UGEc9-7X3OQ) | Full | leads, scale |
+| 2024-07-30 | [4 Steps to Unf*** Your Business](https://youtu.be/kloJJeiysxg) | Full | scale, money, mentor, sales, team |
+| 2024-07-31 | [How to Sell Better than 99% Of People (4 HOUR ULTIMATE GUIDE)](https://youtu.be/JE2_7elAcxM) | Full | scale, sales, team, founder |
+| 2024-08-06 | [How the top 1% make their money](https://youtu.be/fD-sxKiB30M) | Full | team, founder |
+| 2024-08-09 | [13 Years of No BS Business Advice in 79 Mins](https://youtu.be/oRMG_HpOAN4) | Full | offers, leads, scale, money, sales, team, founder |
+| 2024-08-20 | [More Followers Won't Make You Rich, But This Will](https://youtu.be/lEIqyLE4iOY) | Full | leads, scale |
+| 2024-08-28 | [Watch this to keep more customers](https://youtu.be/afbP6sB_Atc) | Full | scale, money, sales, team, founder |
+| 2024-09-04 | [No BS Advice to Get Rich in the Next 10 Years](https://youtu.be/oZ-H_TjSzok) | Full | team, founder |
+| 2024-09-11 | [How to Articulate Your Thoughts More Clearly Than 99% of People](https://youtu.be/s6tkRztZwYc) | Full | leads, team, founder |
+| 2024-09-18 | [3 Hours of Money Making Advice You Needed To Know Yesterday](https://youtu.be/TooAB8Ow6cQ) | Full |  |
+| 2024-09-25 | [The REAL Reason You're Not Making as Much Money As You Want](https://youtu.be/zNiXk_3C_Io) | Full | scale, team, founder |
+| 2024-10-02 | [My Evidence Based Guide to Making Money Online (TIER LIST)](https://youtu.be/wR8KoE8u1p0) | Full | leads, scale, sales, team |
+| 2024-10-09 | [After Closing 4000+ Sales, I Discovered a New Method to Close Deals Faster](https://youtu.be/RVbvhPGFi6E) | Full | money, sales, founder |
+| 2024-10-16 | [If I Wanted To Become a Millionaire in 2026, This Is What I'd Do (FULL BLUEPRINT)](https://youtu.be/AN2KpRBsmRY) | Full | offers, leads, money, sales, team, founder |
+| 2024-10-23 | [If I Had To Start a Business From Scratch, I'd Do This](https://youtu.be/HsQeQM1jUeg) | Full | leads, scale, money, founder |
+| 2024-10-30 | [This Business Was Stuck. Here's How I Fixed It.](https://youtu.be/4GQLJjH9-oA) | Full | offers, leads, scale, sales, team |
+| 2024-11-06 | [Learn Email Marketing in 39 Minutes!](https://youtu.be/pLhQOYMGa88) | Full | leads |
+| 2024-11-13 | [It's Actually Pretty Easy to Get Ahead of 99% of People](https://youtu.be/TFxT3G5jwtU) | Full | scale, team, founder |
+| 2024-11-18 | [My Full Workout with Chris Bumstead (6x Mr. Olympia Champion)](https://youtu.be/7qy-EPc2gYU) | Full | Little used (story, dated, or off-topic) |
+| 2024-11-20 | [Why The Best Business to Start in 2026 is a Skool Community](https://youtu.be/rn5-yLUaNw0) | Full | Little used (story, dated, or off-topic) |
+| 2024-11-27 | [No BS Advice to Get Rich Like the 1%](https://youtu.be/oDK4g5na4Jw) | Full | leads, team, founder |
+| 2024-11-30 | [REVEALING Black Friday Secrets To Use In Your Business (feat. Shopify's President)](https://youtu.be/YUXLJauT4eY) | Full | offers, leads, money, team |
+| 2024-12-03 | [The 3 Fastest Ways I Know To Grow Any Business](https://youtu.be/ovL6Z5z0jxQ) | Full | offers, leads, team, founder |
+| 2024-12-04 | [You're WASTING Your Chance to Make INSANE Money](https://youtu.be/QTZsh3BgOwY) | Full | offers, scale, money, mentor, team, founder |
+| 2024-12-05 | [How to Make Money So Fast It Feels ILLEGAL](https://youtu.be/k-3PoOT4vOM) | Full | offers, money, founder |
+| 2024-12-10 | [How the Top 1% ACTUALLY Make Their Money](https://youtu.be/wtsX7WHQMFM) | Full | leads, team, founder |
+| 2024-12-11 | [How to Get SO Rich You Realize Money Has No Meaning](https://youtu.be/4Yz8ggEv0NU) | Full | leads, scale, team, founder |
+| 2024-12-14 | [If You Have Less Than $10,000 Saved. Please Watch This Video...](https://youtu.be/ymFWgFiKUvM) | Full | founder |
+| 2024-12-16 | [How To Get Customers So Fast It Feels ILLEGAL](https://youtu.be/FMzKk73iUhw) | Full | leads, scale, money, sales, team |
+| 2024-12-19 | [No BS Business Advice to Get Rich in 2026](https://youtu.be/cnbHgYYHzyE) | Full |  |
+| 2024-12-22 | [This Video Will Make Your Business Unstoppable](https://youtu.be/thDTmy7VGIw) | Full | offers, money, founder |
+| 2024-12-23 | [If you want 2026 to be the best year of your life. Please watch this video…](https://youtu.be/6KqndZuN_Yk) | Full | scale, team, founder |
+| 2025-01-02 | [How to Grow Your Business SO Fast in 2026 It Feels ILLEGAL](https://youtu.be/HxEQCHpZzHk) | Full | offers, leads, scale, founder |
+| 2025-01-04 | [The Ultimate Sales Training for 2026 (Full Course)](https://youtu.be/StVqS0jD7Ls) | Full | leads, scale, sales, team |
+| 2025-01-10 | [Give Me 47 minutes, And I'll Fix Your Small Business](https://youtu.be/sjt5G3YPjmY) | Full | offers, scale, team, founder |
+| 2025-01-13 | [This Video Should be REQUIRED Viewing For Business Owners](https://youtu.be/4twK8Yl4iUI) | Full | leads, scale |
+| 2025-01-17 | [Building a $1,000,000 Business for a Stranger in 56 Mins](https://youtu.be/nrounb8NlFQ) | Full | offers, leads, scale, mentor, team |
+| 2025-01-22 | [How to Become Ultra Wealthy (4 Methods)](https://youtu.be/BO_59sGxztY) | Full | scale, founder |
+| 2025-01-28 | [Breaking down Rihanna's Company (Real Tactics You Can Use)](https://youtu.be/eX3Ch_HuR70) | Full | offers, leads, scale, money, team |
+| 2025-02-11 | [Building a $5,000,000 Business for a Stranger in 42 Mins](https://youtu.be/sBJppqCeFGI) | Full | leads, scale, money, sales, team |
+| 2025-02-15 | [I Ranked the Best Superbowl Ads 2026 (TIER LIST)](https://youtu.be/npi7UeOE_0o) | Full | Little used (story, dated, or off-topic) |
+| 2025-02-25 | [Answering Your Top Business Questions for 1 Hour](https://youtu.be/QwEb78e5a8Y) | Full | scale, money, team, founder |
+| 2025-03-05 | [STEAL Ryan Reynolds' $1.3B Marketing Strategy (NO FAME REQUIRED)](https://youtu.be/HwPXctiw_rY) | Full | offers, leads, money |
+| 2025-03-10 | [Building a $3,500,000 Business for a Stranger in 51 Mins](https://youtu.be/BMF2fWHyDrg) | Full | offers, leads, scale, money, sales, founder |
+| 2025-03-17 | [$100M Investor Answers The Most Important Business Questions for 1 Hour](https://youtu.be/--9kOXNCUdE) | Full | offers, leads, scale, money, team, founder |
+| 2025-03-31 | [He Makes $600,000,000/Yr Selling Bacon](https://youtu.be/orMbq2LtzKE) | Full | offers, scale, money, team, founder |
+| 2025-04-03 | [Building a $3,000,000 Business for a Stranger in 57 Mins](https://youtu.be/n6SHLmKcY0E) | Full | leads, scale, money, sales |
+| 2025-04-08 | [Brutally Honest Truths That Give You an Unfair Advantage in Life](https://youtu.be/MzAIP_WJ-jE) | Full | Little used (story, dated, or off-topic) |
+| 2025-04-10 | [Why "Following Your Dreams" is Keeping You Poor](https://youtu.be/6uhd-FiCggg) | Full | scale, founder |
+| 2025-04-11 | [I Confronted a Stranger With a Failing Business...](https://youtu.be/6Fg4VXjRphQ) | Full | offers, leads, money, sales, founder |
+| 2025-04-15 | [The Top 1% of Business Owners Aren't Smarter Than You](https://youtu.be/q9OmYf_IlQ0) | Full | scale, sales, team, founder |
+| 2025-04-16 | [Watch These 51 Minutes if You Want to Grow Your Business in 2026 (Dave Ramsey Interview)](https://youtu.be/-HJg4TYBgtI) | Full | team, founder |
+| 2025-04-17 | [4 Ways To Get Ahead of 99% of People](https://youtu.be/s7QA1TJKlbQ) | Full | offers, scale, money, sales |
+| 2025-04-18 | [I Just Learned This After 14 Years of Business](https://youtu.be/uYds0zcAFWM) | Full | scale, money, team, founder |
+| 2025-04-22 | [The Biggest MYTH You Probably Still Believe](https://youtu.be/kQFSiEDvXws) | Full | scale, team, founder |
+| 2025-04-23 | [How to get what you want every time](https://youtu.be/Jc2UW3nlNBA) | Full | offers, sales, founder |
+| 2025-04-29 | [How to Buy Anything You Want Without Going Broke](https://youtu.be/by3ZEoo-Quc) | Full | money, founder |
+| 2025-05-01 | [Building a $3,500,000 Business for Two Strangers in 52 Minutes](https://youtu.be/h9UyQiLjSHg) | Full | offers, scale, money, sales, team |
+| 2025-05-02 | [Business is hard until you do this](https://youtu.be/CoPs-Bk8M9Y) | Full | offers, scale, money, team |
+| 2025-05-03 | [If you want to win in life, please watch this.](https://youtu.be/IYuiV4YuGB4) | Full | Little used (story, dated, or off-topic) |
+| 2025-05-06 | [Build Your Business Like Harvard](https://youtu.be/FiL0r5_dUvM) | Full | offers, money, founder |
+| 2025-05-07 | [14 Years of Marketing Advice in 35 Minutes](https://youtu.be/JDR-R--4HhM) | Full | offers, leads, sales |
+| 2025-05-09 | [How to Get Anyone to Do Anything You Want](https://youtu.be/aUnorufFIq8) | Full | scale, team, founder |
+| 2025-05-15 | [Why Being Fast Makes You Always Win (thank me later)](https://youtu.be/fcyIoN8CUOk) | Full | Little used (story, dated, or off-topic) |
+| 2025-05-16 | [Stop Caring What Others Think of You So Much](https://youtu.be/qqjGxVW-Ae0) | Full | founder |
+| 2025-05-17 | [How To Progress Way Faster Than Anyone Else](https://youtu.be/-UzJOk85OZI) | Full | team, founder |
+| 2025-05-20 | [Business is now on 'Easy Mode' in 2026 (here's why)](https://youtu.be/Ds_Qp2U5I8U) | Full | leads, sales |
+| 2025-05-22 | [Less is More: The Magic of a Simple Business](https://youtu.be/-JLN1d1ZKUU) | Full | offers, leads, money, founder |
+| 2025-05-29 | [How to Start a Business From Nothing (Thank Me Later)](https://youtu.be/unshZobTt6Q) | Full | offers, scale, money, sales, team, founder |
+| 2025-05-31 | [Building a $2,300,000/yr Business for a Stranger in 57 Mins](https://youtu.be/-Koq14DPXC4) | Full | offers, scale, money, sales, team, founder |
+| 2025-06-03 | [How to Grow Your Business So FAST it Makes Your Accountant Nervous](https://youtu.be/sGv2BTUCcCM) | Full | offers, scale, money, mentor, sales, team |
+| 2025-06-06 | [give me 14 minutes and you'll learn how to be absurdly happy with your life](https://youtu.be/UulLbNJMpTg) | Full | founder |
+| 2025-06-10 | [Why Doing More Is Actually Making You Less Money](https://youtu.be/hfwZwPGsbIo) | Full | scale, founder |
+| 2025-06-12 | [How I Would Build a Business in 2026 (If I Had to Start Over)](https://youtu.be/i7bLRKwKSms) | Full | leads, scale, money, team |
+| 2025-06-16 | [We Made a BIG Decision...](https://youtu.be/OUI12JmD-lM) | Full | money, team |
+| 2025-06-18 | [You'll Find This Video When You Need it Most](https://youtu.be/IFElGv5ZmRM) | Full | founder |
+| 2025-06-20 | [I Blew Up A Secret Business To Prove It's Not Luck](https://youtu.be/SmiOK8Yun4s) | Full | offers, leads, scale, money, team |
+| 2025-06-24 | [Dangerously Honest Advice to Create Generational Wealth](https://youtu.be/m-k0_pQJ1fY) | Full | offers, team, founder |
+| 2025-06-28 | [If you're ambitious and in your 20s or 30s, please watch this.](https://youtu.be/ub1D6RQocRU) | Full | founder |
+| 2025-07-02 | [My biggest announcement ever…](https://youtu.be/zgYQT-fdLL4) | Full | Little used (story, dated, or off-topic) |
+| 2025-07-03 | [Copy This Strategy, It'll Blow Up Your Business](https://youtu.be/DaRXece2ItE) | Full | scale, team |
+| 2025-07-09 | [Making Money is a Game (Here's the Cheat Code)](https://youtu.be/nSQdjim8CsE) | Full | leads, money |
+| 2025-07-17 | [You're Setting Goals Wrong](https://youtu.be/XwzU4RikbGs) | Full | scale, founder |
+| 2025-07-19 | [I Blew Up a Business Through 3 Small Changes (Just Copy Me)](https://youtu.be/3yAiVjcImQ4) | Full | offers, leads, money, sales, founder |
+| 2025-07-26 | [Your biggest advantage is no one knows who you are](https://youtu.be/prj1bnTAM8A) | Full | offers, scale, money, sales, founder |
+| 2025-08-13 | [$100M Money Models Rick Roll](https://youtu.be/c6wfunUDDOs) | Full | Little used (story, dated, or off-topic) |
+| 2025-08-15 | [My final update](https://youtu.be/tGhe3sBuk34) | Full | Little used (story, dated, or off-topic) |
+| 2025-08-23 | [If you're watching this, we did it.](https://youtu.be/q_4P7FOFEEI) | Full | Little used (story, dated, or off-topic) |
+| 2025-09-19 | [Give me 20 Minutes and I'll Give You Back 20 Years of Your Life](https://youtu.be/3SVksBB3_YY) | Full | team, founder |
+| 2025-10-03 | [If You Have a Hard Life, Watch This](https://youtu.be/Avp3xh3Y1Ic) | Full | founder |
+| 2025-10-13 | [Building a $1,000,000 Business for a Stranger in 69 Minutes](https://youtu.be/Wr6n_zNKvMk) | Full | offers, scale, money, sales, team |
+| 2025-10-18 | [My Actual Social Media Strategy For 2026](https://youtu.be/dMZ-n2KSlxE) | Full | leads |
+| 2025-10-20 | [how to force yourself to be consistent and do hard things](https://youtu.be/WOZGZK7K-Jo) | Full | Little used (story, dated, or off-topic) |
+| 2025-10-24 | [You can make way more money than you think](https://youtu.be/hnmBXTyMFKI) | Full | offers, scale, founder |
+| 2025-10-28 | [If You're in Your 20s or 30s, Here's How to Win (at Anything)](https://youtu.be/0lMn_-EXyhQ) | Full | scale, founder |
+| 2025-11-04 | [If I Wanted to Create a Business That Runs Itself, Here's What I'd Do](https://youtu.be/mr4Pw66_490) | Full | money, team, founder |
+| 2025-11-08 | [Watch This To Generate 1000s of Leads (In Any Niche)](https://youtu.be/Mst4hreQYl0) | Full | offers, leads |
+| 2025-11-12 | [How to Speak So Well People Give You Money](https://youtu.be/sGakuNs9mT4) | Full | sales, team |
+| 2025-11-17 | [15 Brutal Truths I Know at 36 That I Wish I Knew at 20](https://youtu.be/XGm2ERU9qtA) | Full | Little used (story, dated, or off-topic) |
+| 2025-11-21 | [Build a Mind So Strong It Scares People](https://youtu.be/SE9_1PYsaP0) | Full | founder |
+| 2025-11-30 | [Watch This To Get Ahead In 2026](https://youtu.be/spXH1kJ6q-Q) | Full | offers, leads, money, sales, team, founder |
+| 2025-12-06 | [If I Started A Business in 2026, I'd Do This](https://youtu.be/uWdIgftpvBI) | Full | offers, money |
+| 2025-12-12 | [If you're ambitious but inconsistent, please watch this](https://youtu.be/UDBkiBnMrHs) | Full | founder |
+| 2025-12-18 | [how to outlearn everyone](https://youtu.be/q9qBqnhdWKw) | Full | scale, founder |
+| 2025-12-21 | [26 Harsh Lessons I Learned in 2025](https://youtu.be/YONIUpk-kAs) | Full | scale, team, founder |
+| 2025-12-31 | [If you want 2026 to be the best year of your life, please watch this video...](https://youtu.be/vhOV_Od0A3M) | Full | scale, team, founder |
+| 2026-02-06 | [Why Ambitious People Stay Mediocre](https://youtu.be/A248pGXTSoY) | Full | scale, team, founder |
+| 2026-02-12 | [How the Top 1% Actually Think About Money](https://youtu.be/6BQ3whjWG3M) | Full | scale, founder |
+| 2026-02-17 | [It took me 36 years to realize what I'll tell you in 26 minutes…](https://youtu.be/_KlZoPxbStk) | Full | Little used (story, dated, or off-topic) |
+| 2026-02-23 | [Why you aren't making as much money as you want](https://youtu.be/ZuJryiwxjDw) | Full | offers, leads, money, sales |
+| 2026-02-28 | [Building a $12,000,000 Business for a Stranger in 25 Minutes](https://youtu.be/MH-IMJxbUY4) | Full | leads, scale, sales, team |
+| 2026-03-04 | [If I Wanted to Make My First $100K in 2026, I'd Do This](https://youtu.be/jfW6gL6hKhk) | Full | founder |
+| 2026-03-09 | [The 6 Levels of Making Money](https://youtu.be/rMJIOK_FgJk) | Full | offers, money, founder |
+| 2026-03-14 | [If I Wanted To Grow An Audience In 2026, I'd Do This](https://youtu.be/Jmkq5RLjm0U) | Full | Little used (story, dated, or off-topic) |
+| 2026-03-20 | [Watch This If You Have a Service Business](https://youtu.be/jqo0lVveh98) | Full | offers, scale, sales, team, founder |
+| 2026-03-24 | [How to Get Your Customers to Stay FOREVER](https://youtu.be/-j8_YCWZ05Q) | Full | offers, money |
+| 2026-03-27 | [Helping E-Commerce Business Owners Scale](https://youtu.be/8C_6qojTA78) | Full | offers, leads, scale, sales, team, founder |
+| 2026-03-31 | [How to Win With AI in 2026](https://youtu.be/9q5ojtkqsBs) | Full | offers, team, founder |
+| 2026-04-03 | [Helping 4 Educational Business Owners Build a $1M Business in 25 Minutes](https://youtu.be/BYpTRiRqS1Y) | Full | offers, leads, scale, money, sales, team, founder |
+| 2026-04-07 | [How to make progress faster than everyone](https://youtu.be/yb2cLMMuMdQ) | Full | Little used (story, dated, or off-topic) |
+| 2026-04-09 | [Reacting to My First Videos 10 Years Later](https://youtu.be/Q8xXSMe8E4Q) | Full | Little used (story, dated, or off-topic) |
+| 2026-04-14 | [Building a $1,000,000 Business for a Stranger in 26 Minutes](https://youtu.be/HGZOxBfnF-E) | Full | offers, leads, money, sales, team |
+| 2026-04-17 | [How Acquisition.com Makes Money](https://youtu.be/hHkdbr6_JJs) | Full | leads, money, sales, team, founder |
+| 2026-04-21 | [How to Use AI in Your Business in 2026](https://youtu.be/fr78adfAnuA) | Full | leads, team |
+| 2026-04-24 | [Helping 6 Business Owners Scale in 33 Minutes](https://youtu.be/0EqJD2o-Mnk) | Full | offers, scale, sales, team, founder |
+| 2026-05-02 | [What Makes The Perfect Business (5 Things)](https://youtu.be/3fsJFUvA6Ts) | Full | leads, money, founder |
+| 2026-05-08 | [Building a $2,500,000 Business for a Stranger in 36 Minutes](https://youtu.be/OQf2Ba-Lp_4) | Full | offers, leads, scale, team, founder |
+| 2026-05-18 | [How to Catch Up In Life (Using Logic)](https://youtu.be/EonibwnAEME) | Full | Little used (story, dated, or off-topic) |
+| 2026-05-26 | [The New Way of Making Content In The Age of AI](https://youtu.be/XsWSvz-aewA) | Full | leads |
+| 2026-06-04 | [If You Want To Create Wealth In 2026, Watch This (4 Paths)](https://youtu.be/sL16tsGafcQ) | Full | founder |
+| 2026-06-10 | [How The Top 1% Actually Think About Trust](https://youtu.be/k5-57282taI) | Full | team, founder |
+| 2026-06-22 | [I can't hide this anymore.](https://youtu.be/Z5rKn1ZIp3A) | Full | Little used (story, dated, or off-topic) |
+| 2026-06-26 | [Give Me 42 Minutes, I'll Show You How To Sell Like The Top 1% / Scale or Fail Episode 1](https://youtu.be/zzleYxkf39k) | Full | offers, leads, scale, money, sales, team |
+| 2026-07-10 | [Building a $3,000,000 Business for a Stranger in 31 Minutes / Scale or Fail](https://youtu.be/j2TZMFkj71Q) | Full | leads, scale, money, team |
+| 2026-07-24 | [If You Hate Selling, Please Watch This / Scale or Fail](https://youtu.be/8VqSFBMMS4M) | Full | leads, money, sales, team |
+| 2026-07-31 | [My honest advice to someone who wants to get rich.](https://youtu.be/aRVv5NLVRwE) | Full | Little used (story, dated, or off-topic) |
+| 2026-08-03 | [Learn 97% of How to Get Rich in 11 Mins](https://youtu.be/fj5uxdv_j5Y) | Full | team, founder |
+| 2026-08-07 | [$100M Worth of Marketing Knowledge in 32 Minutes / Scale or Fail](https://youtu.be/B-ogfFiQpXg) | Full | leads, scale, money, team |
+| 2026-08-11 | [3 signs you're going to be a successful entrepreneur.](https://youtu.be/138y93ywE_g) | Full | founder |
+| 2026-08-15 | [My Actual Social Media Strategy For 2027 - The Algorithm](https://youtu.be/ZTSI3DDP_4A) | Full | leads, sales, team |
+| 2026-08-19 | [It took me 37 years to realize what I'll tell you in 18 minutes.](https://youtu.be/OHu1FY1R-x0) | Full | Little used (story, dated, or off-topic) |
+| 2026-08-22 | [How to Get Rich for Service-Based Businesses (Thank Me Later)](https://youtu.be/mRlSb0O5QNU) | Full | offers, leads, scale, money, sales, team |
+| 2026-08-28 | [If I Started A Personal Brand In 2026, I'd Do This - Dolly Parton](https://youtu.be/SCi464zfAUM) | Full | leads |
+| 2026-08-29 | [How I Would Build a $10M Service Business (If I Had to Start Over)](https://youtu.be/o64cI6tebnU) | Full | offers, scale, money |
+| 2026-09-04 | [This Video Should Be Required Viewing for Business Owners](https://youtu.be/uaLNfijnp-8) | Full | offers, scale, money, sales, team |
+| 2026-09-11 | [Can I Save This Failing Theme Park in 90 Days?](https://youtu.be/xRxVpjeHmeA) | Full | leads, scale, money, team |
+| 2026-09-17 | [a video to watch if you're ambitious and in your 20s or 30s](https://youtu.be/P14HA83uNJE) | Full | scale, founder |
+| 2026-09-25 | [How to become rich with social media (my exact playbook)](https://youtu.be/21flGkcZO3A) | Full | leads |
+| 2026-10-02 | [8 Entrepreneurs Compete For $100,000](https://youtu.be/eq1bnI0JoXU) | Full | Little used (story, dated, or off-topic) |
+| 2026-10-16 | [If I could start over in business, I'd do this sooner](https://youtu.be/H8QfAfCbOXs) | Full | sales, team |
+| 2026-10-23 | [How I Would Build a Personal Brand in 2027 (If I Had to Start Over)](https://youtu.be/5rOIS7GHD5Y) | Full | leads |
+| 2026-10-30 | [Change My Mind, Win $10,000](https://youtu.be/Uzr0gv4N4-s) | Full | offers, team, founder |
+| 2026-11-07 | [If You Only Watch One Wealth Video, Make It This](https://youtu.be/Ys3o-iqGcoE) | Full | founder |
+| 2026-11-08 | [How To Make More Money Than You Deserve (My 2027 Framework)](https://youtu.be/pwZJcLZc3_Y) | Full | offers, founder |
+| 2026-11-16 | [The Most Valuable Sales Training You'll Ever Watch - $100M Sales Team](https://youtu.be/oVPXgRs0IdI) | Full | leads, sales, team |
+| 2026-11-22 | [How to Achieve More in 1 Week than Most People Do in 24 Months](https://youtu.be/rRI0iH-cpjg) | Full | leads, team, founder |
+| 2026-11-29 | [Give Me 21 Minutes and I'll Make You Disgustingly Good at Making Money](https://youtu.be/oUmxbNB6BH0) | Full | offers, leads, scale, money, mentor, sales, team, founder |
+| 2026-12-06 | [15 Brutal Business Lessons I Learned in 2026](https://youtu.be/Lrew77330hc) | Full | leads, scale, sales, team |
+| 2026-12-14 | [Making Money Isn't Hard. It's Misunderstood.](https://youtu.be/tHSsOquoU5U) | Full | scale, money, mentor, sales, team, founder |
+| 2026-12-20 | [How to Get So Rich in 2027 That It Feels ILLEGAL](https://youtu.be/D_Np8NOkkXA) | Full | leads, money, founder |
 
 ## Not covered yet
 
@@ -421,7 +653,8 @@ Used in: all eight skills. The "Used in" column shows the main skills each video
 | The free audiobooks | Not used (audio; sign-up required) |
 | $100M Sales Teams course | Not read |
 | The Scaling Roadmap course | Not read |
-| YouTube videos after 2023-10-11 | Next, continuing in date order |
+| YouTube videos posted after 2026-12-20 | Not read yet |
+| YouTube Shorts, live streams, and his podcast feed | Not read |
 | YouTube Shorts and live streams | Not started |
 | The Game podcast | Not started |
 | Worksheets and PDF downloads linked from lessons | Not opened |
@@ -445,3 +678,32 @@ Between the videos and the courses:
 - The Leads course teaches the order "More, Better, New". A later video teaches "Better, More, New" (fix the leaks, then do more). The skills keep the course order for lead-getting and use the later order when the product is leaking customers.
 - One video says to aim at very large goals; a later one says to set small goals that get hit each quarter. The skills use the later one.
 - He says to keep asking after an objection as many times as it takes. The skills keep one calm attempt per concern.
+
+Between earlier and later videos (late 2023 to 2026). Where he changed his mind, the skills keep both views and say when each fits:
+
+- Performance pay: earlier he carved variable pay out of target pay; later he adds it on top for existing staff and puts new hires on the new plan. The skills show both.
+- Referral rewards: earlier "keep the reward small"; later "most rewards are too weak to change behaviour". The skills say big enough to matter, small enough not to be gamed.
+- Data: one video says a lack of data stalls a business, another says most tracked data is a distraction. The skills say track the pipeline and drop any number that would not change an action.
+- Speed: he teaches both "move fast" and "rush is imaginary". The skills say fast on the one chosen priority, no invented hurry elsewhere.
+- Split-test order: earlier headline first; later the offer first and third-party tools last.
+- Capacity: earlier "sell first, hire from the cash"; a late-2025 video says add capacity before demand once the business is balanced. The skills say when each applies.
+- Downsells: in 2024 he says he now prefers giving low-priced products away over running downsells. Recorded as his later view, not a rule.
+- Calls to action in content: later he says no spoken plugs in short videos once ads are running. Recorded beside the earlier rotating call-to-action advice.
+- Value-to-cost ratio: the courses use 3 to 1; later videos say 3 to 1 only suits fully automated businesses and manual ones need far more.
+- Pricing a recurring offer: earlier "charge the most a buyer will say yes to"; later "price for the customer's worst month" for recurring services sold to cash-thin buyers.
+- Content reach: later he calls his own spell of wider topics a mistake and judges content by money, not views. This narrows the earlier reach-content advice.
+- Titles: earlier "tease"; later plain titles that say what the piece is.
+- New service order: later he prefers starting with done-for-you at the top and working down; the earlier direction was teach instead of do. He says both can work.
+- Referral growth: earlier every business should grow by word of mouth; later he says this holds only when customers have no reason to hide you and often talk to other buyers.
+- One channel until about $1M: later he adds an exception for small towns, where several channels are needed.
+- Diagnosing an under-performer: earlier three checks; later five in a fixed order. The skills use the fuller version.
+- Price rises: earlier tied to being full; later also used when short of customers, to pay for getting them.
+- Written procedures: later he plays them down in favour of capable people, except for fixed repeated work.
+- Refunds and cancelling: earlier a set term and an exit fee; later "refund on request, cancel easily". The skills keep the exit call as an offer, never a gate.
+- Guarantees: the courses teach a guarantee as standard; later he says it mostly helps a business with no track record and can fade.
+- Setter pay and who to hire for sales: earlier pay on meetings that show and hire experienced sellers; later pay everyone on closed sales and promote closers from inside. The skills say when each fits.
+- Tier price jumps: about 5 times in one place, 5 to 10 times in another. Taught as a range.
+- Giveaways: a later video tells every non-winner they "won second prize". The skills keep the honest rule and do not teach this.
+- Reviews: several later videos reward customers or staff for five-star reviews. The skills teach asking everyone for an honest review and checking the review site's rules.
+- His on-the-spot estimates in live Q&A videos (close rates, take-up rates) did not always come true when owners reported back. The skills treat them as guesses.
+- Many later videos come from live workshops with guests and audience members. Guest opinions are labelled as such or left out.

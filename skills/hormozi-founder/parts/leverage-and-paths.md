@@ -73,6 +73,36 @@ Things to tell the user:
 
 Unpaid work has legal limits in many places, and nobody should work for free in a way they cannot afford. Mention both if the user suggests it.
 
+**Three ways an employee earns more.** Weakest to strongest. Ask for more: a small bump at best. Change role: often better, and a move inside the company is underrated, because a raise in the same seat sets a precedent for everyone in it, while a new title does not. Take on risk: strongest. Offer to move part of pay onto a number the user controls that ties to revenue or profit. A job is a one-customer service business. A contractor does similar work for several, which makes that jump less frightening.
+
+## Is college worth it
+
+Use for "should I go to college or start working?" and "is a degree worth the debt?" This is his opinion, and it is centred on the United States. The person makes the choice. Loans and aid need a qualified adviser.
+
+Judge it like any purchase: the gain minus the full cost (fees, interest, and years of lost pay and experience). Average earnings by degree are not a promise.
+
+His rule of thumb:
+
+- **Go** if the career requires the degree (medicine, law, accounting, technical fields), if aid covers a large share of the cost for a family that is not well off, or if admitted to a world-famous school.
+- **Think twice** if it is a mid-ranked school at full price with no career that needs it, or if there is no plan. College will not hand one over.
+- If the real purchase is friends and fun, say so and know the price.
+
+**If going:** be a professional student. Heavy course load, summer terms, finish early, join groups to meet people.
+
+**If skipping:** run it as an education. Take a job where learning happens all day, spend pay and evenings on more learning, pay someone a step or two ahead for an hour a week, and treat the first four years of pay as tuition.
+
+## Steer by warmer or colder
+
+Use for "I don't know what I'm passionate about" and "what if I pick the wrong career?"
+
+Two false beliefs keep people stuck: that a passion is found (it is mostly built by getting good), and that the first choice is for life.
+
+1. Make rough either/or calls: words or numbers? People or things? Selling or building? Move toward whichever feels warmer.
+2. Learn what each department of a business does all day and match that to what the user likes doing. A favourite school subject rarely maps to a job.
+3. Try hard where they are, even if they expect to leave. Skills from earlier stops carry over and become an edge.
+
+Early dislike is often just the beginner stage. Liking tends to follow skill. Ask: "Of the last three things you worked on, which felt warmest, and why?"
+
 ## The job-to-business path
 
 Use for "how do I go from a job to my own business?" Seven steps, in order:
@@ -160,6 +190,22 @@ Related points:
 
 Taking a share of a client's business, or a share of their sales, is a contract. Any conflict with existing clients must be disclosed. Get a lawyer before agreeing terms. For partner and equity terms, use `hormozi-team`.
 
+## Should I raise outside money
+
+Use for "should I raise money from investors?", "bootstrap or raise?", and "investors are pushing me to grow faster." His view, not financial advice.
+
+**Two views, and when each applies.** Earlier in this part, other people's money is one of four kinds of leverage. His later teaching narrows when to use it, and for a first business he advises funding it yourself.
+
+The grid: whose money, and whose business? Other people's money in your business is raising. Your money in your business is bootstrapping, meaning the business grows on its own cash. Your money in others' businesses is investing. Other people's money in others' businesses is running a fund.
+
+**Raising fits two cases:** the business needs a very large amount of cash for a long time before it can earn (factories, drug development), or the market is truly winner-takes-all and being first is the whole game (marketplaces, networks). Ask: "Does your market punish being slow or short of cash more than it punishes giving up shares and control?"
+
+**Why he says to self-fund a first business.** A beginner has a lot of not-knowing to pay off, and should pay for those mistakes with their own money, not that of friends and family. The trade: self-funded firms cannot afford the best people or systems at first. Funded firms give up ownership and control.
+
+**Investors run a different business.** A fund is paid to put money to work, so everyone at the table is nudged toward bigger rounds and faster spending. Round size tends to follow "how much can you spend in two years", not what the business needs. The story the money was raised on can lock a founder into a model that is not working. Before raising, ask: "Can this be built from customer money?" A simple model near break-even can grow on its own cash. That is a real option against a "huge or nothing" pivot.
+
+Some businesses do need capital. Funding and share terms need a lawyer and a licensed adviser. For invented urgency, see `parts/lessons-ideas-and-pace.md`, section "The rush is mostly made up". For routes to a net-worth target, see `parts/business-value.md`, section "Four routes to a number".
+
 ## Mistakes to call out
 
 - Measuring work by hours or effort.
@@ -174,6 +220,9 @@ Taking a share of a client's business, or a share of their sales, is a contract.
 - Building a company the owner does not want to run, or assuming the owner must be the chief executive.
 - Charging a fee while producing most of the client's result, for years.
 - Running the old business and the new one side by side.
+- Buying a degree with no plan and no career that needs it.
+- Waiting to find a passion instead of building one.
+- Raising money for a first business that could grow on customer money, or taking it from friends and family to pay for beginner mistakes.
 
 ## What to hand back
 
@@ -190,5 +239,6 @@ Taking a share of a client's business, or a share of their sales, is a contract.
 - Do not tell anyone to quit a job, take a pay cut, or work unpaid. Run the gates and the budget, and let them choose.
 - Side work must respect the user's employment contract. Suggest they check it.
 - His pay figures, hours, and living arrangements are his history. Do not present them as what the user should do or expect.
-- Do not repeat statistics about how many businesses reach a certain size.
+- Do not repeat statistics about how many businesses reach a certain size, or about degrees and earnings.
+- College, student loans, and raising money are the user's choices. Give the questions, not the answer.
 - If the user describes serious money stress or distress, say you are concerned and suggest a doctor, a licensed therapist, or a local support line.

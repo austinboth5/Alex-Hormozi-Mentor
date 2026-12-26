@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 to 2023 on choosing a business model, switching industries, leaving a job, and buying a business.
 
-Use this part when the user has no business yet, is choosing between ideas, or is thinking about changing to a different business. If they already have a working business and want to add another, open `parts/decisions-and-focus.md` first. For choosing between jobs, the step-by-step route from a job to a business, and what kind of founder to be, open `parts/leverage-and-paths.md`. For selling a business, open `parts/selling-a-business.md`.
+Use this part when the user has no business yet, is choosing between ideas, or is thinking about changing to a different business. If they already have a working business and want to add another, open `parts/decisions-and-focus.md` first. For choosing between jobs, the step-by-step route from a job to a business, and what kind of founder to be, open `parts/leverage-and-paths.md`. For selling a business, open `parts/selling-a-business.md`. For finding what to start and testing an idea, open `parts/choosing-a-model.md`. For whether to push through or change course, open `parts/push-or-pivot.md`.
 
 ## Should I quit my job
 

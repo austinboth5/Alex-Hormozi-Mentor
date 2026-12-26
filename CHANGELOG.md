@@ -2,6 +2,19 @@
 
 What changed and when. Newest first.
 
+## 0.5.0 (2026-12-26)
+
+- Studied the rest of his YouTube channel (October 2023 to December 2026, 234 more videos). 526 of 535 videos read; the nine that could not be read are listed in `SOURCES.md`.
+- `hormozi-mentor`: now has its own parts on diagnosis, the constraint loop, and priorities.
+- `hormozi-offers`: new parts on customer fit, product improvement, service models, ways to win, risk reversal, and pricing tools.
+- `hormozi-leads`: new parts on buyer-focused content, selling from content, personal brand, influence, content from customers, first-customer plays, reaching bigger audiences, outreach plays, the email list, webinar and video funnels, seasonal promotions, making ads, ad angles, and proof.
+- `hormozi-sales`: new parts on the diagnostic sale, call set-up and openers, reframes and questions, discovery and voice, the pre-call video and quoting, webinar selling, work between calls, pipeline and follow-up, setting and qualifying, sales hiring and training, sales pay, and drills and the manager's day.
+- `hormozi-money`: new parts on customer numbers, the front offer, affording growth, cash tactics, upsell timing, retention stages, cancellations and complaints, repeat buying, local regulars, and customer communities and events.
+- `hormozi-scale`: new parts on reach and channels, one priority, referral plays, partner deals, audience partners, and events and booths.
+- `hormozi-team`: new parts on AI and automation, picking people, recruiting budget and sources, leaders and standards, hard conversations, training and instructions, calendar and meetings, structure and projects, handing over, and vendors and weak points.
+- `hormozi-founder`: new parts on opportunity filters, choosing a model, push or pivot, business value, lessons and pace, learning and practice, buying skills, hard seasons, toughness and trade-offs, self-talk tools, attacks and circles, and competitive advantage.
+- Where his later teaching differs from his earlier teaching, both are kept with a note on when each fits. The list is in `SOURCES.md`.
+
 ## 0.4.0 (2026-12-26)
 
 - Studied the next 148 YouTube videos (November 2021 to October 2023). 292 videos read so far.

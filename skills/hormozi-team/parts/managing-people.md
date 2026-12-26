@@ -35,6 +35,16 @@ Use when someone is not doing what the owner wants. Start from the stance that t
 
 He calls the third case the hardest. Only after all three checks come up clean is it a question of whether the person fits the role.
 
+**Five reasons, not three.** His later version of the list has five causes, checked in order. More than one can apply. Use the three checks above as the quick version and this one when the quick version comes up clean.
+
+1. They did not know **what** was wanted. Say it clearly, in writing.
+2. They did not know **how**. Train.
+3. They did not know **by when**. Every request gets a date. Ask how long they think it will take.
+4. They had no **reason** to. Explain how the job feeds the whole, and tie a reward or a consequence to it.
+5. Something was **blocking** them. Remove it.
+
+The fifth is often the real cause and the one managers skip. His example: editors would not work from the office because uploads there were slower than at home. The fix was a faster line, not a talk. To use the list as a script: state the fact without blame, say the aim is to find the cause, then offer each reason as a question, starting with your own instructions. If all five are clear and it still does not happen, it is a fit question. Ask about the first four before mentioning blockers, because once a blocker is on offer most people pick it. When there was one, clear it, then ask how hard it would have been for them to remove it, which shows initiative. Do not ask "were you not motivated?". Motivation is what is left when the five are ruled out.
+
 **The manager triangle: sharper versions of the three checks**
 
 - **What.** People read importance from how often you ask. A number raised in every meeting feels vital. A line in a quarterly slide feels minor. Something never mentioned does not get done. So say it, repeat it, write it in more than one place, and put it in a daily or weekly report.
@@ -52,7 +62,7 @@ His example of the layers: sellers logging call notes. The notes give the onboar
 
 **Moving them to another seat.** Tempting when you like the person. He thinks it is usually wrong: for any open role you would want the best candidate you can find, and someone coming off a failure rarely is that. Weigh it case by case.
 
-For rewarding the behavior once it shows up, see `parts/culture-and-rewards.md`, Reward what you want.
+For rewarding the behavior once it shows up, see `parts/culture-and-rewards.md`, Reward what you want. For the words to use in a hard talk, see `parts/hard-conversations.md`. For instructions and training that fit the person's level, see `parts/training-and-instructions.md`.
 
 Culture is telling people what to do and why. Training is how. Together they let other people decide the way the owner would.
 
@@ -66,6 +76,8 @@ Standards are whatever the leader accepts. His short version: you get what you t
 
 **The lowest tolerance sits at the top.** Whoever runs a unit should be the person least willing to accept less-than-excellent work in it. The standard thins out at each level below. If someone lower down holds a higher bar than their boss, he would swap the roles. The owner applies this to themselves first.
 
+**Choosing a lead by standard.** Pick the person who puts up with the least sloppiness in that function, not the longest-serving or the best-liked. Signs: they notice errors others walk past, redo work nobody asked them to redo, and the team already follows their corrections. When this passes over a longer-serving person, tell them exactly why and what would earn it next time. Example: a clinic owner picks as front-desk lead the newer hire who rewrote the booking script after spotting dropped calls, over a friendly five-year veteran who lets things slide. A high standard with rough people skills still needs coaching. See `parts/hard-conversations.md`, Turn labels into actions.
+
 **The manager who lowers the bar.** One sentence from a middle manager ("nobody bothers with that") can undo all the owner's training. Ask:
 
 1. Is there a manager telling new people the standard is optional?
@@ -77,7 +89,7 @@ Standards are whatever the leader accepts. His short version: you get what you t
 
 **A strong team sorts itself.** Clear shared habits (his example: early starts, practice, reviewing yesterday's work) mean new people either adopt the standard or leave quickly.
 
-**Say hard things to the person first.** His own rule: if he has something negative to say about someone, that person hears it from him before anyone else does.
+**Say hard things to the person first.** His own rule: if he has something negative to say about someone, that person hears it from him before anyone else does. Steps and wording are in `parts/hard-conversations.md`, Say to them what you say about them.
 
 **No competitor gossip.** Ask the team not to bring news of what a rival said. Redirect to the work: are we selling, are we making ads, are we looking after customers today?
 
@@ -105,6 +117,11 @@ Do not manage a role by one number. Give it two that pull against each other: on
 | Production | Units finished | Redo requests |
 
 Report both numbers together. If someone can hit one and not the other, train them.
+
+**Two worked pairs**
+
+- **Cleaning crew.** Pay per home cleaned (speed), with a rule that a poor job is redone (quality). The same redo rule becomes the promise to the customer: not happy, we come back and do it again. Check wage law before making redo time unpaid.
+- **Support.** Count issues fully solved and time to solve. Either one alone gets gamed.
 
 Management is steering between two ends, such as watching too closely and handing off too loosely. Neither end is right. Lean one way or the other as needed.
 
@@ -134,6 +151,26 @@ A three-level grid for grading yourself, each person, and each department.
 
 His rough marker: somewhere around a few million a year, level-3 leaders become the thing needed to break through. Treat the figure as his experience.
 
+## Stay close enough to ask the second question
+
+The owner does not need to know everything. The owner does need to know what each department is struggling with right now, and be able to ask one layer deeper than "everything's fine". If you cannot ask a second question, you are too far away.
+
+1. **Hand off with a budget and a definition of done.** Not an open goal such as "make sure we're compliant". People spend the company's money more freely than their own.
+2. **Scan the expense lines each month,** or have a finance person do it. Ask about any large bill that repeats.
+3. **Tie each pay rise to something the person did, and say why.** See `parts/hiring-and-pay.md`, What a person is worth.
+4. **Decide who is allowed to change pay.**
+
+His cautionary stories: a mass pay rise sent out without sign-off, and an open-ended legal review that billed every month while nobody read the notes. For how far to step back, see `parts/owner-role.md`, Stepping out.
+
+## Which way to point your trust
+
+A common owner habit is quick trust for outsiders (vendors, would-be partners) and slow trust for their own staff. He would reverse it.
+
+- **Staff:** once someone has passed the hiring checks, give full trust at once. Withdraw it quickly if they break it. Trust given tends to be returned.
+- **Outsiders:** go slowly and check. For an outside partner with a record of dishonest dealing, he does not offer a second chance. Plenty of people have a clean record.
+
+Ask the user: "Who do you check up on more, your team or your suppliers?" The no-second-chance line is about outsiders with a history of dishonesty. It is not about staff who make an honest mistake.
+
 ## Judge a team by the number it moves
 
 For any team or role ask: what number was this meant to move, and did it move?
@@ -149,6 +186,8 @@ For any team or role ask: what number was this meant to move, and did it move?
 2. Pull that number from before the team existed and now.
 3. If it did not move, ask why before deciding: wrong people, wrong process, or a problem that did not need a team.
 4. Decide: fix, shrink, or stop. Check local rules before changing anyone's job.
+
+When the whole team is weak, see `parts/hard-conversations.md`, Replace a weak team by contrast.
 
 ## Market to your team
 
@@ -179,10 +218,16 @@ For ongoing recruiting math, see `parts/hiring-and-pay.md`, Recruiting run like 
 4. A grid grade (1, 2, or 3) for each department, and the bottleneck.
 5. For each team: the number it should move and whether it did.
 6. The empty box on the four-box calendar and one recurring activity for it.
+7. For a hand-off: the budget, the definition of done, and the second question the owner will ask.
 
 ## Mistakes to call out
 
 - Blaming the employee before checking what, how, and why.
+- Skipping the "blocked" check and giving a talk when the fix is a tool or a rule.
+- A request with no date.
+- Making the longest-serving or best-liked person the lead by default.
+- Handing off an open-ended goal with no budget.
+- Quick trust for outsiders and slow trust for the team.
 - Spoken-only instructions, or saying it once and assuming it is obvious.
 - Taking "I was too busy" at face value.
 - Attacking the person when the fix is the process.

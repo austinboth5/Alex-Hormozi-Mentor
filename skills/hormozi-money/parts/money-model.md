@@ -26,6 +26,8 @@ Count everything: ad spend, marketing pay, sales pay and commissions, and the so
 
 To lower it, improve the offer first, so more people respond and more buy. Cutting pay or software comes last.
 
+**Two errors that flatter the ratio.** One is counting only ad spend. The other is setting the cost against revenue. Example: an item sells for 10 and costs 9 to supply. A buyer who buys ten brings 100 of revenue and 10 of gross profit, so paying 50 to win them is a heavy loss that looks like a bargain. Software firms can blur revenue and gross profit because nearly all of their price is margin. Most businesses cannot. If the user's ads "look profitable" and there is no money, have them redo the sum with wages and tools in the cost, and gross profit on the other side.
+
 ### Gross profit
 
 ```
@@ -71,6 +73,12 @@ Three to one is a floor for survival, not a target. Use gross profit, never reve
 
 The cost side can only fall to zero. What a customer is worth has no ceiling, so that is where the bigger gains are. A business that earns more per customer can outspend rivals to get them.
 
+When he looks at a business as an investor, he says this ratio is the first thing he checks. A poor one ends the look. A very strong one makes up for weaker numbers elsewhere. That is his habit, not a buying rule. Buying or selling a business is covered in `hormozi-founder`.
+
+Three to one suits a business with no people in the loop. One that relies on people for outreach, selling, or delivery needs a wider gap before scaling (see `parts/afford-to-grow.md`, The ratio by how manual the business is).
+
+More sums that build on this one are in `parts/customer-numbers.md`: where revenue settles, quick lifetime figures, the cost of a customer who stays, and comparing two prices. Choosing which offer to advertise is in `parts/front-offer.md`.
+
 ### Payback period
 
 ```
@@ -107,6 +115,8 @@ cash collected in the first 30 days  >  2 x (cost to get the customer + cost to 
 If the user fails the test, there are three fixes: collect more up front (an immediate add-on, prepayment, a higher price), lower the cost to get a customer, or lower the cost to deliver.
 
 Spending on credit before the cash arrives is a real risk. If the 30-day cash comes in late or lower than planned, it turns into costly debt. Have the user prove the 30-day number on a small spend first. Not financial advice.
+
+Judging these numbers (why ads "don't work", the four reasons growth costs too much, first-day cash for a cheap subscription) is in `parts/afford-to-grow.md`.
 
 ### Return by day
 
@@ -167,6 +177,8 @@ New customers often buy several related things in a short burst. If you say noth
 
 Offer when they feel the need most, not when they are already satisfied.
 
+How to use each window (the burst of buying at the start, what to offer after a win, and what to do with a no) is in `parts/upsell-timing.md`. Whether a cold buyer needs a smaller first offer before the main one is in `parts/front-offer.md`, How much front end you need.
+
 ## Part 2: The four kinds of offer
 
 | Kind | Job | When |
@@ -187,6 +199,8 @@ Each has its own skill: `parts/attraction-offers.md`, `parts/upsells-downsells.m
 
 Draw the whole thing, then launch **one piece at a time**, like coats of paint. Running several new offers at once breaks things. Use as few offers as the job needs. Simple scales.
 
+With a long list of services, advertise only the one to three that bring strangers in at a profit and sell the rest once people are inside (see `parts/front-offer.md`, One to three front doors).
+
 ### Build in this order
 
 1. Get customers reliably.
@@ -201,6 +215,7 @@ Draw the whole thing, then launch **one piece at a time**, like coats of paint. 
 - Before discounting for payment up front, check how long customers normally stay. If they would have stayed that long anyway, you gave away money.
 - A partner's product can fill a gap without extra delivery work.
 - Any first offer can roll into ongoing payments with a clear renewal term.
+- When a test shows two prices earning about the same, his later view is to keep the lower one if the margin holds (see `parts/customer-numbers.md`, When two prices earn the same).
 
 ## What to hand back
 
@@ -220,6 +235,8 @@ Draw the whole thing, then launch **one piece at a time**, like coats of paint. 
 - Counting lifetime value while running out of cash this month.
 - Cutting the price to fix a problem that was never about price.
 - Blaming the leads when the offers after the first sale are missing.
+- Advertising every offer instead of the one with the best return.
+- Switching ad platform before raising what a customer is worth.
 - Hidden fees, pre-ticked extras, or prices that grow at checkout. These lose trust and can break consumer law.
 
 ## Guardrails

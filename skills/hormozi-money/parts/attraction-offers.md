@@ -43,6 +43,21 @@ Offer a big prize for entering. Award it. Then privately offer everyone else a t
 - **Never tell non-winners they won.** Give them an honest reason for the offer.
 - For ongoing services, spread the discount over time instead of giving free months.
 
+**Giveaway as a dated campaign.** His later, fuller run of this play:
+
+1. The prize is the full main product, stated at its real price.
+2. Send every source (the email list, ads, people on site) to one simple entry page.
+3. Run it for 7 to 10 days, with a countdown on the page and a short daily message.
+4. On the thank-you page, give a share link. Each friend who enters earns another entry. This suits things friends buy together.
+5. Draw on the stated day, name the winner, and film it.
+6. Offer everyone else a time-limited deal, with the true reason for it.
+7. Sellers phone every lead.
+8. Afterwards, switch the ads back to the standing offer.
+
+**Check calling capacity first.** Compare expected leads per day with the calls each seller can make, and add sellers or cap entries before launch. In his example a small team could not reach the thousands who entered. In a cash emergency, run this one play alone, timed to when buyers are already deciding.
+
+In one later video he has every non-winner told they "won second prize", valued above the normal price. Do not teach that. The rule above stays: non-winners are told they did not win, and the offer uses the real price. Paying entries with referrals can change how a draw is treated in law, so check local rules.
+
 ### 3. Decoy offer
 
 Advertise a stripped-down free or cheap version. When people ask, show it next to the full version. Most pick the full one.
@@ -54,6 +69,19 @@ Advertise a stripped-down free or cheap version. When people ask, show it next t
 - Ask a sorting question first: are they after the free thing or lasting results?
 - Stay matter-of-fact. No pressure.
 
+**Splinter offer.** A way to run a promotion without cutting the price of the whole service. Unlike a decoy, it is one real piece of the service sold alone.
+
+1. List every piece of what the user sells as separate items.
+2. Pull out one piece. Ask: "Which single part could stand alone, is easy to understand, and costs you little to deliver?" Best is one whose normal price people already know.
+3. Put a very deep discount on that one piece and advertise only that.
+4. When people come in for it, offer the rest: "Most people who get this also want help with X and Y."
+
+The reason someone came in does not have to be how the user earns. A small loss on the piece is fine if enough of the people it brings buy the main thing. Before running it, work out the loss per unit and how many buyers must move up to cover it.
+
+Example: a tutoring centre splits out its exam-practice pack, sells it for almost nothing before exam season, and offers weekly tutoring to each family who collects it.
+
+The price it is discounted from must be one the user really charges. His very deep discount figures are his examples.
+
 ### 4. Buy X, get Y free
 
 Buy some, get more free. "Free" in the message beats a percentage.
@@ -63,6 +91,17 @@ Buy some, get more free. "Free" in the message beats a percentage.
 - The paid part must be at your real normal price. No inflating to fake a deal.
 - **Prepayment rules:** keep the money in a separate account and pay yourself as you deliver. Never sell prepayment to survive. Limit how many customers prepay.
 - Prepaid customers are good buyers of the next thing.
+
+**Buy X, get Y details.** Refinements from his later teaching:
+
+- **Make the free amount bigger than the paid amount.** "Buy one, get two" pulls harder than "get one free".
+- **For services, sell months.** "Buy six, get six", with the free part given only for payment up front. No payment plan on this deal.
+- **Cap the number of buyers.** It limits how much delivery the user owes, and it makes the scarcity true.
+- **Protect full-price customers with a distinct level.** Take the standard service, add one or two extras that cost little, give that level its own higher list price, and run the deal on it. A newly launched level suits this because nobody has an old price to compare. The list price must be one the user goes on to sell at.
+- **Grand opening.** "First fifty, buy six get six" can help cover opening costs (see `parts/cash-flow.md`, Pre-sell before opening).
+- **Use it in bursts.** A business that needs this deal running all year has a deeper problem.
+
+The cash arrives now and the cost to deliver comes later, so set money aside for it. Refund rules for prepaid services differ by place.
 
 ### 5. Pay less now or pay more later
 
@@ -94,6 +133,24 @@ These sit beside the six plays. Each needs its conditions stated in the ad itsel
 - **Free month for a longer commitment.** The first month is free in return for signing a longer term. It is an easy yes and raises the total value of the contract, but it puts more weight on delivery. State the term, the price after the free month, and how to leave. See `parts/continuity.md`, 2. Continuity discount.
 - **Thin free version, then an upgrade.** Covered by 3. Decoy offer. If they decline the upgrade, a trial with a penalty is the fallback (see `parts/upsells-downsells.md`).
 
+## Gift-card referral play
+
+A way to turn current customers into a source of new ones. `parts/upsells-downsells.md` mentions it under 4. Rollover upsell. These are the steps.
+
+1. Make a gift card worth one full unit of the service, stated in money.
+2. Offer it only to current customers.
+3. Sell it at a steep discount.
+4. Limit it, for example two per customer.
+5. Set the rule: it is a gift for a friend or family member, not for the buyer.
+6. At the sale, ask who it is for. The cleanest route is for the buyer to introduce that person, for example in a three-way message. Take the friend's contact details only with their agreement.
+7. When the friend comes in, hold a proper sales conversation and put the card's value toward a larger package.
+
+Why it works: the user is paid a little for a lead they would have given a free trial anyway, and that lead arrives sent by a friend who already likes the business.
+
+Example: in December a salon sells each client up to two 100 cards at 15 each.
+
+Gift card rules on expiry, unused balances, and what must be disclosed differ by place, so check local law. Money from cards not yet used is still owed service. Do not plan around it. His discount sizes and his claim that referred people buy more are his examples.
+
 ## Sell the stay, not just the trial
 
 Agreeing to try is not agreeing to stay. A card on file and a signed form do not change that.
@@ -123,6 +180,8 @@ The lower rate must be a real saving against a price others pay. Do not count a 
 | Product that people buy several of, or time-based | Buy X get Y |
 | Need cash now with low friction | Pay less now or pay more later |
 | Expensive offer, cold audience | Free with consumption |
+| A seasonal promotion without cutting the main price | Splinter offer |
+| Current customers who could bring friends | Gift-card referral play |
 
 Pick one. Launch it alone. Then add the next piece of the model.
 
@@ -142,11 +201,17 @@ Pick one. Launch it alone. Then add the next piece of the model.
 - Inflated "normal" prices.
 - A free offer with nothing to sell after it.
 - Prizes too small to matter.
+- A giveaway that brings more leads than the team can phone.
+- Telling people who did not win that they won a prize.
 - Refusing refunds or credits that were promised.
 - Spending prepaid money before delivering.
 - Selling only the trial, then billing people who never agreed to stay.
 - Leaving conditions out of the ad.
 - An offer that takes a paragraph to explain.
+- Running a loss-making piece without knowing how many buyers must move up.
+- A buy-and-get-free deal that never ends.
+- A big deal on the standard service that leaves full-price customers feeling cheated.
+- Treating unused gift cards as free money, or collecting a friend's details without their agreement.
 
 ## Guardrails
 
@@ -157,5 +222,8 @@ These offers are heavily regulated, and rules differ by place.
 - Charging people to enter a random draw can be an illegal lottery. Giveaways may need registration.
 - Advertising something you won't really sell is bait and switch.
 - Trials and auto-renewals need clear terms and real consent before taking payment details.
+- Caps and deadlines must be real. If fifty places are offered, the deal stops at fifty.
+- Gift cards and prepaid services have their own rules on expiry, refunds, and disclosure.
+- Contacting someone a customer named needs care under privacy and marketing rules.
 
 Tell the user to have a lawyer read the terms before launch, and to honor every refund and credit they promise.

@@ -30,6 +30,8 @@ This skill covers the left column. Start with warm. It costs time, not money, an
 
 Do not ask them to buy. Say you are taking on a few people for free and ask whether they know anyone with the problem. Some will say "me." The short pitch covers: the result, how long, how little effort, and proof.
 
+For a done-for-you service, two softer ways in ("how do you find time for X?" and "do you have someone who does X?") are in `parts/first-customer-plays.md`, "The time bridge". That part also covers door knocking, the answer to "I already have someone", and a daily routine for people who have run out of contacts.
+
 ### Ways to raise belief that it will work
 
 Your own results, similar customers' results, lots of good reviews, credentials, research, an expert vouching, a new method they haven't already failed with, a clear guarantee, describing their pain accurately, and showing it live. Get permission before quoting anyone.
@@ -40,7 +42,9 @@ Offer five free spots in exchange for three things: they use it, they give hones
 
 Why: you are less nervous, early users forgive rough edges, you get practice, and free customers give strong testimonials. Thank critics. Remove hidden hassles, since extra calls and busywork make people quit.
 
-Be honest that the user is new. Take no more than five at once as a beginner. Free clients still pay with time and effort, and they give the three most useful things a new business can get: reviews, referrals, and some become paying customers.
+Be honest that the user is new. Take no more than five at once as a beginner. Free clients still pay with time and effort, and they give the three most useful things a new business can get: reviews, referrals, and some become paying customers. A fourth payoff: they tell the user what was bad, so it gets fixed. Say both outcomes in the invitation: "If it's good, leave a review. If it's bad, tell me so I can fix it."
+
+If free clients do not follow through, or the user is scared to charge, see `parts/first-customer-plays.md`, "Free must still cost them something".
 
 **Invitation patterns.** Fill in the brackets with true details.
 
@@ -64,6 +68,8 @@ When a paying customer wants a spot that a free client holds, tell the free clie
 
 Ask a happy customer to start a group message with you and the person, instead of handing you a name. The trust carries over.
 
+**Get it on the spot.** "I'll introduce you later" rarely happens. The moment someone names a person, ask them to start the group text now, while you are still talking. Hand them the words if they hesitate: "Just say: this is Sam, they helped me with X, thought you two should talk." Reply in the thread within minutes, then move to a private message. The new person is also more polite and quicker to answer with a mutual friend in the thread. Example: a mobile car detailer finishes a job, asks who else on the street cares about their car, and gets the three-way text started before leaving the driveway.
+
 ### Building relationships with people ahead of you
 
 For meeting people the user wants to know: possible partners, mentors, or well-connected owners. The aim is a real relationship, not a quick favor.
@@ -75,6 +81,8 @@ For meeting people the user wants to know: possible partners, mentors, or well-c
 5. **Do not ask for anything.** If help is needed, just describe the problem being worked on when catching up. If the rapport is real, they will offer.
 
 **Getting near someone good.** Offer free work to an owner a step or two ahead in the same field, not to a famous name. Offer something they need done, such as admin or front desk. "I'll work for free" with nothing specific gets ignored. While there, watch how the business runs.
+
+For pitching someone with a much bigger audience, sending finished work with no ask attached, and building a list of creators or partners, open `parts/bigger-audience-outreach.md`.
 
 ### Raise the price in steps
 
@@ -88,6 +96,8 @@ For meeting people the user wants to know: possible partners, mentors, or well-c
 | 26 and up | Full price, then raise it in steps |
 
 Start charging when referrals show up or your time fills.
+
+**When to stop raising.** Watch money per sales conversation: close rate times price. Keep stepping the price up while that number rises. Stop when it starts to fall. (He has also described the steps as roughly a fifth more after every five sales. It is the same idea as the table.)
 
 ### What to expect
 
@@ -135,7 +145,7 @@ Have someone check that each business, number, and email is real before the samp
 
 Example: "We've been talking with a few studios near you about empty weekday slots. Could I book you 30 minutes tomorrow with Sam, who'll show you the fix that's working for them?"
 
-Every part must be true: the conversations, the problems, and the free help. If the booked meeting will include an offer, say so. For building a calling team and what happens on the booked call, see `hormozi-sales`.
+Every part must be true: the conversations, the problems, and the free help. If the booked meeting will include an offer, say so. For calling a fresh opt-in, visiting a short list of named accounts, or texting a big partner list, open `parts/outreach-plays.md`. For building a calling team and what happens on the booked call, see `hormozi-sales`.
 
 ### 3. Get volume
 
@@ -173,6 +183,17 @@ Getting the lead works the same way. What changes is how many people must agree.
 - **Reframe the timeline.** A long deal is really a fixed number of meetings. Example: "This is about a dozen meetings. We can spread them over a year or over two months. Which suits you?"
 - **Gated reports work at this level.** When someone downloads an industry report, ask what project it was for, what the goal is, and who else is involved. Work across the company from that person.
 - **People from inside the buyer's world help.** One approach he passes on from a friend: hire people who worked in the target department. They bring know-how and relationships. Growth then comes from spreading to the customer's other regions and divisions.
+- **Senior buyers want numbers.** The higher up the buyer, the less the story matters. Lead with the figures, the return, and one named comparable customer (with permission).
+- **Say the process up front.** If the sale takes two calls, put it in the ad or message: the first call is only a fit check, no payment is taken, there is a minimum size, and smaller firms get free material instead. That honesty filters people and relaxes the ones who fit.
+- **Let the doers make the first call.** For a service done by people, such as assistants or callers, have those people make the first contact. The call is the demonstration.
+
+**Going after bigger clients**
+
+When every client comes by referral and the user wants larger ones, waiting will not bring them. Pick one or more:
+
+1. List the named target companies and contact them directly.
+2. Publish narrow content written only for that buyer.
+3. Run an ad that names the exact buyer and tells everyone else it is not for them. A professional network suits this buyer.
 
 ## Part 3: Promotions to your own list
 
@@ -186,6 +207,8 @@ The list is everyone the user can already contact: email, text, messaging contac
 4. Go back to giving value until the next quarter.
 
 Between promotions, keep the list warm: check in like a person, and share results and customer stories.
+
+For testing a promotion on a small slice first, aiming it at people who passed last time, regular emails between promotions, and follow-up emails to people who did not buy, open `parts/email-list.md`. For a sale day in a shop or online store, open `parts/seasonal-promotions.md`. For a webinar or live event as the promotion, open `parts/webinar-funnels.md`.
 
 ### The one-line check-in
 
@@ -201,7 +224,7 @@ Replies are engaged leads. Answer them using "When they reply" above.
 
 **List promotion:** the offer, the true reason and end date, the four-day message plan, and the one-line check-in.
 
-**Large companies:** who else must agree, the next meeting to book, and the timeline reframe line.
+**Large companies:** who else must agree, the next meeting to book, the timeline reframe line, and for bigger-client hunting a named target list.
 
 **Cold:** the target buyer and list source, a small test plan, one personalization line, the high-value free offer with a short simple opener, manual or automated delivery, the follow-up schedule, daily volume, and the numbers to track weekly.
 
@@ -222,6 +245,9 @@ Replies are engaged leads. Answer them using "When they reply" above.
 - Leaving a meeting with a large company with no next meeting booked.
 - Buying new leads while the existing list sits untouched.
 - A "deadline" promotion that never ends.
+- Accepting "I'll introduce you later" instead of asking for the group text now.
+- Waiting for referrals to bring bigger clients.
+- Raising the price past the point where money per conversation falls.
 
 ## Guardrails
 

@@ -74,13 +74,87 @@ Other points to raise:
 
 Whether to start a product business at all belongs to `hormozi-founder`. Subscription and customer math belong to `hormozi-money`.
 
+### One product that carries the rest
+
+Buying ads to sell several products that nobody can protect works up to a point. Past it, the cost of each customer rises, margin thins, supply problems grow, and copycats undercut on marketplaces. The end state is large sales, thin profit, and tight cash. People who buy companies pay for brands, not for a list of products.
+
+1. Spend as little as possible on testing until one product stands out.
+2. Find the one that carries the rest. Drop the others.
+3. Put everything into making it a name people ask for, promoted by creators who truly like it.
+4. Make sure the product lives up to what the brand says.
+
+**Brand before legal.** If a product cannot be protected, the brand is the only difference. Even with a patent, his view is that a small firm usually does better growing first and enforcing later, because legal fees can sink it. That is an opinion. Patent and enforcement choices need a lawyer.
+
+Ask: "Which one product would you keep if you could keep only one? Do buyers ask for it by name?"
+
+### Your own spec or a re-labelled generic
+
+Two routes to a product under the user's own name:
+
+- Put a label on a maker's existing product. Faster and cheaper.
+- Have it made to the user's own specification. Slower and dearer.
+
+He prefers the custom route. If anyone else can sell the identical item, the user has no control over the price, and buyers think less of a generic with a new sticker. If the user is taking the risk of owning a product, set it up to get the full benefit. Ask: "Could a rival order this exact item from the same maker next week? What about yours could they not copy?" Custom runs need more cash up front and larger minimum orders, so test demand first.
+
+### The rebuy test
+
+Before spending on shelf space or marketing, find one number: of ideal customers who try the product once, what share buy again without being pushed? Without repeat buying, no amount of marketing fixes the sums. Low sales per store means stock is sitting on shelves. It is not demand.
+
+For flavoured products, taste and habit drive rebuying. For products with no taste, brand and distribution do most of the work.
+
+If it does get rebought, list the possible paths and what each needs:
+
+| Path | What it needs |
+|---|---|
+| Big brand | Large funds, often a well-known partner |
+| One region | In-store sampling several times a week, for years |
+| Niche | An odd feature used as an advantage. One large contract can fund the rest |
+
+Compare each path with the owner's money, skills, and drive. If none fits, set one last all-out attempt with a clear end date, so years are not wasted. Whether to stop belongs to `hormozi-founder`.
+
+## Where and how to sell it
+
+### Marketplace or own store
+
+A large trusted marketplace gives less control but lends its trust. The user's own store gives control but starts with none. For a seller with no name, borrowed trust usually wins. He reports the same product selling far better on a major marketplace than on his own site. That is his result.
+
+Ask: "Does anyone know your name yet? Where do your buyers already shop with a saved card?"
+
+**The standard product page.** The biggest marketplaces have arrived at nearly the same layout: a video, a run of images, reviews, a buy button, and a few bullet points. They have the most data, so use that layout on the user's own page.
+
+Marketplaces charge fees and can change their rules. Work out the margin after fees.
+
+### Sell first, choose the stock after
+
+Three lessons from a subscription box company.
+
+1. **Sell a "maker's choice" bundle.** The user does not have to guess demand and hold costly stock. Once orders are in, decide with the supplier what goes in the box. Say plainly at sale that the contents are the maker's pick.
+2. **Show the draft offer page to people before launch,** and change the product from what they say.
+3. **Know profit per unit shipped,** and make sure everyone in the company knows it. Load every cost in: product, box, packing labour, shipping, cooling, tape, card fees. Then bargain on every line.
+
+A warning: one fixed price with free choice of items means the margin depends on what customers pick and on input costs the user does not control. Either limit the choices or price the costly items separately.
+
+### Sold out: pause the ads and fix supply
+
+When a product seller cannot ship fast enough, more advertising makes it worse. Delivery times stretch and complaints pile up. Once the marketing works, the supply chain is the business.
+
+Ask: "How long is delivery now compared with three months ago? How many suppliers could fill an order tomorrow?"
+
+1. **Raise supply.** Offer suppliers more money to move up their queue. Add a second and third supplier so no single one can stop the business.
+2. **Raise cash for stock** by selling existing buyers something that cannot run out: a warranty, a partner's app or service for a share of the sale, or an add-on service. Keep this short-term and light. It should need no more than an email to the list, and must not grow into a second business.
+
+Tell every buyer the real delivery time before they pay. If it slips, tell them and offer a refund.
+
 ## What to hand back
 
 1. The main job the product is hired for, and the buyer it is for.
 2. A score for each of the four parts, with the first fix for the weakest.
 3. The five enhancers in product form: which exist, which are missing, which to add first.
 4. If choosing a product: the four-point checklist filled in with real costs and prices.
-5. One number to watch: the share of product-page visitors who buy.
+5. If the product is on shelves: the rebuy share, and the path that fits the owner.
+6. Profit per unit shipped with every cost loaded in.
+7. If supply is short: today's delivery time, the supplier plan, and the stop-gap sale to fund stock.
+8. One number to watch: the share of product-page visitors who buy, or the share of first-time buyers who buy again.
 
 ## Mistakes to call out
 
@@ -91,6 +165,15 @@ Whether to start a product business at all belongs to `hormozi-founder`. Subscri
 - A product that depends on the buyer remembering to use it.
 - A thin markup that leaves nothing for ads, partners, or returns.
 - Leaving shipping out of the cost.
+- Paying for shelf space or ads before knowing whether people rebuy.
+- Reading "in many stores" as demand.
+- Running ads at full speed while orders ship weeks late.
+- Relying on one supplier.
+- A spread of unprotected products with no brand behind any of them.
+- A small firm spending its cash on legal fights before it has grown.
+- A re-labelled item any rival can order next week.
+- Starting on an unknown own store when buyers already shop elsewhere with a saved card.
+- One fixed price with free choice, so buyers pick the costly items.
 
 ## Guardrails
 
@@ -98,5 +181,10 @@ Whether to start a product business at all belongs to `hormozi-founder`. Subscri
 - Reviews must be real and from real buyers. Rules on reviews and endorsements exist in many places.
 - Returns, trial-then-charge, and subscription billing are regulated in many places. State the terms clearly before purchase and check local law.
 - Health, safety, and performance claims for a product need proof and may need approval. Flag them for a lawyer.
-- His figures here are illustrations from a thought experiment. Use the user's numbers.
+- Use a marketplace's page layout as a model. Never copy another seller's images, text, or brand.
+- A "maker's choice" bundle must be described truthfully before purchase, and taking payment before stock exists can fall under pre-order and delivery-time rules. Check local law.
+- Never take money for goods without stating the real delivery time. Late-delivery and refund rules apply in many places.
+- A warranty sold as an extra can be a regulated product. Check local law.
+- Creator promotion must be honest and disclosed as paid where it is. Endorsement rules apply.
+- His figures here are illustrations and guesses, including the sales level at which a product spread stalls. Use the user's numbers.
 - This is coaching, not legal, tax, or financial advice.

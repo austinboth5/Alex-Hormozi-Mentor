@@ -16,6 +16,12 @@ If referrals beat departures, the business grows without ads. If they are equal,
 
 Referrals fail for two reasons: the product isn't as good as the owner thinks, and the owner never asks.
 
+**The referral-to-churn ratio.** The same two numbers as one figure: share who referred ÷ share who left, over the same period. One means flat. Above one, the customer base grows unaided. Well below one, which is the usual case, the business must keep buying customers just to stand still. Ask: "Last month, what share of customers brought someone in, and what share left?" Made-up example: a studio with 200 members gets 6 referred sign-ups and loses 20. That is 3% against 10%, a ratio of 0.3, so the work is the product and the asking, not the ad budget.
+
+- Rule: improve the product until referrals beat departures, then add advertising. While the product is only average, advertise just enough to cover the bills. More ads only tell more people it is average.
+- "We need cheaper leads" and "should I spend more on ads?" get this check first.
+- It also tests a company the user might join or endorse: does it grow with the ads off?
+
 ### Why word of mouth is the one channel that compounds
 
 There are six ways to get customers: paid ads, an audience you have earned, your own contact list, reaching out to strangers, partners who promote you, and word of mouth. The first five work roughly in line with what you put in. Double the spend or the people and you get about double the customers, often a little less. Word of mouth feeds on itself, because each happy customer can bring more than one.
@@ -59,6 +65,8 @@ Goodwill is what the customer feels they got, minus what they paid. Raise what t
 6. **Ongoing soft asks:** "bring a partner" language everywhere.
 7. **Referral plus testimonial:** a perk for doing both.
 
+Full plays and wording for these (the gift card play, the card-and-event play, a gift to send, getting reviews) are in `parts/referral-plays.md`.
+
 ### When to ask
 
 How much a person values help is highest right after they get it, and fades from there. Two rules follow:
@@ -84,6 +92,7 @@ Meaning to ask is not a system. Make the ask a fixed step.
 - Always ask after the sale.
 - Match the reward to what you sell.
 - Keep any reward small enough that the numbers still work (see `hormozi-money` (`parts/money-model.md`)).
+- His later point pulls the other way: the reward must also be big enough to change what people do. Both apply. See "Three mistakes with referral programmes" in `parts/referral-plays.md`.
 
 ## Part 2: Employees
 
@@ -106,6 +115,8 @@ Expect each hire to produce about a half or a third of what the owner does on th
 The owner should be able to do the lead work before hiring it out. Then they know what good looks like, what it should cost, and when a hire or agency is not being straight with them.
 
 Entry-level lead work mostly needs persistence through rejection. Hire for that and teach the rest. If someone properly trained is still below standard after a few weeks, it usually won't change (follow local employment law).
+
+**Teach recruits the method most of them can do.** For a team whose members find their own customers (agents, advisers, reps), the choice is between handing leads to the team and recruiting more people who find their own. Lean toward recruiting. A lead handed out is used once. A trained producer keeps producing. The limit is a training system that reliably gets a new person bringing in their own business. Teach the single method the largest share of recruits can succeed with, such as calling a defined list. Do not teach the owner's personal method, such as networking, which needs contacts a recruit does not have. One content stream can serve both aims: keep the topics the same and alternate the closing line between "become a client" and "join the team".
 
 ### Measure payroll like ad spend
 
@@ -173,6 +184,20 @@ The same two tests work for any outside expert. Both must pass.
 
 If forced to choose, solid intent with good skill beats top skill with doubtful intent.
 
+**Choosing an agency: talk to about ten.** Picking from two is an uninformed choice. Keep going until the calls stop teaching anything new.
+
+- **Good sign:** without being asked, they talk about what happens after the lead. Which page and offer the lead sees, how fast to call, the script, how to get more people to show up. Some will work the leads for the user. One that never raises this is a warning.
+- **State the deal up front.** If nothing shows in the first month, the user leaves. If it works, the user stays for years. Say the user wants to learn everything and will pay for a handover later. If they refuse, ask the next one.
+- **By channel, for a local firm.** His view in 2024, and platforms change: use a vendor first for search ads and search ranking. Bring local social ads in-house early, with a keen junior on an incentive, because local ads wear out within weeks and vendors rarely refresh them fast enough for small accounts.
+
+**Give an agency a target number.** Agencies tend to set ad budgets by what a typical client in the trade can afford. If the user's customer is worth far more than the trade average, for example because they sell packages where others sell single visits, the agency will underspend unless told otherwise.
+
+1. Give a target cost per customer or per lead and say: "Spend as much as you can while staying under this."
+2. Keep two numbers: the one told to the agency and the true limit, with a cushion between, because spend tends to overshoot. Narrow the cushion as trust grows.
+3. Ask them to widen the search terms or audiences.
+
+Being able to pay more per customer than rivals can raise volume by much more than the extra cost, since the user now outbids most of them. While returns are strong, do not bring the work in-house. It is not the priority. The limit must come from real customer value and cash timing. Work it out in `hormozi-money`.
+
 ## Part 4: Affiliates
 
 Affiliates are other businesses with audiences who promote your offer for a share. Adding new ones each month stacks, where one-off customers level off.
@@ -188,7 +213,7 @@ Affiliates are other businesses with audiences who promote your offer for a shar
 
 Start with a small group, refine with their feedback, then widen.
 
-For designing the deal in depth (two offers, rewards that also serve the partner's audience, keeping partners active, placement inside a partner's welcome process) and for the launch timeline, open `parts/partners-and-launches.md`.
+For designing the deal in depth (two offers, rewards that also serve the partner's audience, keeping partners active, placement inside a partner's welcome process) and for the launch timeline, open `parts/partners-and-launches.md`. For what to pay a referral partner and how to get more from each one, open `parts/partner-deals.md`. For deals with creators and people with audiences, open `parts/audience-partners.md`.
 
 People act in their own interest. Set the terms so that what is best for the partner is also what is best for the business.
 
@@ -220,6 +245,10 @@ Whichever part was run:
 - Giving ownership for work that could be paid for by results.
 - A referral ask that lives in the owner's head, not in the process.
 - Hiding from an agency the plan to bring the work in-house.
+- Adding ad spend while far fewer customers refer than leave.
+- Choosing between only two agencies.
+- Letting an agency set the budget by the trade average.
+- Teaching recruits a method that depends on the owner's contacts.
 
 ## Guardrails
 

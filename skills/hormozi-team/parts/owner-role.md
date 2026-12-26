@@ -56,7 +56,7 @@ Growth is a series of handovers. Each hire buys back time and costs some control
 
 **Time study for delegation.** If the owner cannot list their tasks, have them log one week in 15-minute blocks (see `parts/operations.md`, Time study and utilization). Then hand off the single largest block that costs the least to replace. A task does not have to fill a full-time job to be worth handing off. His example: an owner kept a role that took 10 to 15 hours a week because it was not 40. Those hours were still two working days back.
 
-For choosing the very first hire, see `parts/hiring-and-pay.md`, Who to hire first.
+For sorting the list, handing over decisions with spending limits, and getting an expert out of delivery, see `parts/handing-over.md`. For choosing the very first hire, see `parts/hiring-and-pay.md`, Who to hire first. For hours at home and for protecting blocks of time in the week, see `parts/calendar-and-meetings.md`.
 
 **The usual handover order** (his rough sequence, not a rule):
 
@@ -89,6 +89,8 @@ The stuck question at any stage: "What am I holding onto that I need to give up?
 **Know each department's problems.** Every department has some. If the owner cannot name them, or hears only good news, they are too far away. The fix is more visibility, not taking control back.
 
 **"I can't trust anyone" is the owner's problem to solve.** Nothing large gets built without trusting others. Sensible checks (reviews, two people on money) are how trust is made safe.
+
+**Replace a rare person with specialists.** A star, or the founder, is rare because of a mix of three or four skills. Searching for a copy fails. Ask the user to write what the person does in a week, group it into three or four skills, and hire one specialist for each. Each can match the star in one area.
 
 Expect it to be slow and costly. Hires will make mistakes and the owner absorbs that cost.
 
@@ -124,6 +126,12 @@ Run these tests with the user. Each yes or no points to the next handover.
 
 **Hat audit.** Write down everything the owner does, including the small scattered bits. For each: write the process, give it to someone, watch the result, improve, repeat.
 
+**Turn what is in your head into a loop.** Getting more skilled makes the owner harder to replace, so the next skill after learning something is passing it on. Even judgment work can be handed over if it is written as a cycle. Ask: "What cycle do you run in your head when you do this?"
+
+- Example for improving a service: ask customers for their problems and have them rank them, build a fix, test it on a fair sample (not only favourites), give the winners to everyone, repeat monthly. Hand over that loop, not a list of past answers.
+- When demonstrating, do only what is on the checklist. Anything done off-list gets added to it. The less experienced the learner, the more steps the list needs.
+- **The delegation test:** it worked only if the results of that function hold or improve after the handover. Handing off with no way to check results is walking away. Expect to repeat the cycle, because the owner is also learning to teach.
+
 **Three seats.** A business that grows without the founder needs an outstanding leader in each of: getting customers, delivering what was promised, and operations. His takeaway from a mentor: most owners are a few great hires away from the growth and free time they want. If things fall apart when the owner steps back, the usual cause is missing talent more than missing process. See `parts/hiring-and-pay.md`, Senior hires.
 
 **After stepping out**
@@ -151,6 +159,14 @@ He calls this the most common error: people at a small size ask to step out befo
 - **He suspects a business tends to stall near the level where the owner stopped running it.** He says he may be wrong. Treat it as a caution.
 - **The margin has to afford it.** Replacing one owner can take several well-paid hires. Small firms often need to get bigger first.
 - **Timeline:** years, not months. Expect some wrong hires on the way.
+
+**Stay in the weeds on the few things that matter.** Close involvement is not always micromanaging. Two levels away from the work, the owner decides on second-hand accounts and cannot tell why something failed. So:
+
+1. List everything the owner still touches.
+2. Mark the two or three items where a mistake is costly and the owner's judgment is truly better.
+3. Stay hands-on there, and tell the team why. Hand off the rest fully.
+
+Example: an owner stops approving expense claims but still reads every word of the proposal going to the top five accounts. This sits beside "nose in, hands out" in Stepping out: step back from what is not the constraint (the thing holding growth back), stay close to what is.
 
 **Checklist before starting**
 
@@ -190,7 +206,7 @@ His example: a business showing $3M profit, where replacing the owner's work wou
 - **Marketing without the owner's face.** Hand over in stages: owner alone, owner and successor together, both in separate ads, successor alone. His took about a year.
 - **Delivery without the owner.** Do not look for one clone. Replace the owner with several people who each cover one part, and build each up in front of customers as the named specialist for that part. An all-rounder becomes a new face who can leave.
 - **More than one reliable way of getting customers.** One platform ban should not take revenue to zero. For when and how to add a channel, use `hormozi-scale`.
-- **Customer concentration rule.** No single customer above about 20% of revenue. He prefers about 5%. A customer worth a quarter of revenue can be all of the profit. When a very large customer appears, decide two things: take it at all, and if yes, go after more like it on purpose or return to smaller ones. Half of each is the weak spot.
+- **Customer concentration rule.** No single customer above about 20% of revenue. He prefers about 5%. A customer worth a quarter of revenue can be all of the profit. When a very large customer appears, decide two things: take it at all, and if yes, go after more like it on purpose or return to smaller ones. Half of each is the weak spot. For the fuller set of options and the other weak points (key person, single channel, single vendor), see `parts/vendors-and-weak-points.md`.
 - **Accounting levels.** (1) Books exist, kept by an outside bookkeeper. (2) An accountant, and a move from counting money when it arrives to spreading it over the period it is earned. (3) Audit-ready: an outside party checking the books reaches the same profit figure the owner claims. "I don't know where the profit goes" means the finance function is missing.
 - **Steady growth and enough size.** Buyers project the recent trend forward, up or down. Large institutional buyers rarely look at small companies, and owners tend to overrate theirs because of the years they put in.
 
@@ -201,6 +217,8 @@ For the sale process, deal terms, and what the owner keeps, use `hormozi-founder
 **The best bargaining position is not needing the deal.** A business that pays well without the owner's effort can walk away from any offer.
 
 **One business at a time.** He says running more than one as the acting head cost him years. People who "own many companies" usually made their money in one and now hold stakes in others run by someone else. The cost of a second business is split attention.
+
+Changing industry does not change the destination. Every business that works ends with the same job for its owner: managing a handful of capable department heads.
 
 **Name the gap as a question.** For example: "How do I find, hire, and manage a head of marketing?" Working on that question beats starting something new.
 
@@ -233,6 +251,9 @@ For the sale process, deal terms, and what the owner keeps, use `hormozi-founder
 - Keeping a part-time task because it does not fill a full-time job.
 - An operator who adds checklists and removes nothing.
 - Building the company around one giant customer.
+- Stepping back from everything, including the two or three things where the owner's judgment matters most.
+- Handing off a function with no way to check its results.
+- Searching for one copy of a rare person.
 
 ## Guardrails
 

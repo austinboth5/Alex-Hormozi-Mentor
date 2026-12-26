@@ -20,7 +20,8 @@ This part covers what to say live. What a downsell, payment plan, or add-on shou
 
 - **A concern is not an attack.** Sensible people have concerns before spending money. A question after an offer usually means interest. Brushing it off kills the sale.
 - **Ask for the sale on every call.** Then be quiet and wait.
-- **Find the real one.** Ask: "What's your main concern?" Handle that one, then ask again.
+- **Find the real one.** Ask: "What's your main concern?" Handle that one, then ask again. The full set of questions is "Five questions before any close" in `parts/reframe-and-questions.md`.
+- **Acknowledge before you answer.** Say back what they said and credit it before any reply below. Without that, a prepared answer sounds like arguing. See "Acknowledge, associate, ask" in `parts/reframe-and-questions.md`.
 - **He sorts concerns into three kinds:** price, stall, and decision-maker. Prepare an answer for each. His fuller map, with time and fit added and the reasons behind each, is in `parts/objection-model.md`.
 - **Prepare the answers ahead.** The closing moment is a bad time to invent words. The seller should know two things by heart: the short stories from the pitch and the answers to the common concerns. Drill them until they come without thinking.
 - **Let the buyer do the talking.** The strongest answers are questions that let the buyer reason it through. Do not argue.
@@ -55,6 +56,8 @@ Note for the coach: his fullest talk on this framework has the price answer cut 
 4. If a fear is left, ask what they are most afraid of. Often it is paying and getting nothing. Answer that fear directly with true facts: the guarantee if there is one, typical results, what happens in the first week.
 5. If they still want time, give it. Agree a day to talk again and keep it.
 
+Two concerns look like stalls and are not: "come back to me in a few months" and "I'll just use your free material". Both are under "Time" in `parts/objection-model.md`.
+
 ### 3. Decision-maker
 
 "I need to ask my partner" or "my business partner has to agree."
@@ -63,7 +66,12 @@ Note for the coach: his fullest talk on this framework has the price answer cut 
 2. Lean on what is already agreed. Example: "Does your partner know the books have been a headache? Would they be glad to see it sorted? What do you think they'd want to know first?"
 3. Help them carry the conversation home: offer a short summary, or a quick three-way call.
 4. A delayed close can work when it is honest: a deposit now, the rest on a set later date, and a full cancel if the partner says no. Put it in writing and honor it without argument.
-5. Never push someone to hide a purchase from a partner or to go around a business partner who has a say. He jokes about asking forgiveness instead of permission. Leave that out.
+5. **If it still comes up, ask in this order** (from his later lessons):
+   - "What would happen if they said no?" Some buyers say they would go ahead anyway. Then the partner was never the block. Ask what is.
+   - If they would not go ahead: "What do you think their main concern would be? What would make it a clear yes for them?" Buyers often voice their own worry through the absent person. Answer that worry directly.
+   - Check what is already agreed: does the partner know they are here, and know they are unhappy with the problem? Have they bought things like this before? If so, go to step 3.
+6. **Size matters.** For a smaller consumer purchase, one call is usually enough. A larger business sale may truly need other people. If both people must be present, as with a house, no wording helps. Involve both earlier, and rebook if needed.
+7. Never push someone to hide a purchase from a partner or to go around a business partner who has a say. He jokes about asking forgiveness instead of permission, and in later lessons tells buyers they need "support, not permission". Leave both out. If shared money is involved, encourage the conversation.
 
 ## Cheaper competitor
 
@@ -83,6 +91,19 @@ When the buyer says someone else does it for less. Keep the patterns. Soften the
 - **Do not panic or match.** Some buyers will go cheap and some will come back. A rival charging very little also has little money to spend on finding customers. Send pricing strategy to `hormozi-offers`.
 
 Only compare on things that are true. Do not make claims about a competitor that you cannot back up.
+
+## Sell the position you hold
+
+For "why you and not the bigger firm?" and for the reverse. Every position has an upside and a downside. Name the true upside of yours and the true downside of the other.
+
+Ask the user: "Are you the small one or the big one in this sale? What does that let you promise that the other side cannot?"
+
+- **New and small:** one of very few clients, the owner's full attention and a direct line to them, flexibility. At a large firm the buyer may be one account among hundreds, handled by a junior. So the true comparison is the owner against whoever would be assigned, not firm against firm. Have the user write down one factual edge the leader could not dispute.
+- **Big and established:** a proven record, lessons from many accounts, a specialist for each job, cover when demand surges, and good odds of still being here in years.
+
+Example: a two-person web studio wins a clinic by offering the owner's mobile number and same-day changes.
+
+Promise only what is true and can be kept. If "you'd be one of three clients" is said, it must stay true. Describe the other side fairly, with no invented faults.
 
 ## Trade, don't drop
 
@@ -217,6 +238,9 @@ The pieces of the offer are built in `hormozi-offers`. Any reason to act now mus
 - Half-pitching to an audience.
 - Matching a cheap rival's price.
 - Finding out about the partner at the very end.
+- Treating "come back next quarter" as a stall instead of asking what comes first.
+- Arguing with "I'll use your free stuff" instead of agreeing.
+- A small firm pretending to be big, or a big one pretending to be personal.
 - Charging different people different prices for the same terms.
 
 ## Guardrails

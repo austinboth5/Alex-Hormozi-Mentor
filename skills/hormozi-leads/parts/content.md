@@ -34,6 +34,15 @@ Recent, relevant to the viewer, involves someone known, close to home, has confl
 
 Match what already works on that platform. Each one has different habits.
 
+**Make the bold claim true**
+
+A bold title is fine and often needed. The job is to back it with content stronger than the claim.
+
+- Do not tease or hold the answer back. Say plainly what the piece is, then deliver exactly that.
+- The opening seconds must confirm what the title and image promised, the way a landing page matches its ad. For how to open, see `parts/content-system.md`, "Open with proof, promise, plan".
+- Test a title and image on two numbers together: how many people click, and how long those people stay. Clicks with fast exits mean the opening did not match.
+- A dry topic travels further tied to something in the news that week. The lesson stays the same. Example: a pricing lesson becomes "why the sold-out concert tickets cost what they did." Never use a news hook that misleads about what the piece covers.
+
 ### Three ways to keep attention
 
 | Structure | What it is | Note |
@@ -65,6 +74,19 @@ Every viewer silently asks: "Why should I listen to you?" If the user has no ans
 - **Pick a topic narrow enough to be the clear best,** with proof. Then widen a step at a time: the task, running that kind of business, local business, and so on.
 - **Beginners:** the true material is what you are trying and what happened. Document each step as you go.
 - **No story yet? Go earn one.** His client example: an agency owner selling leads to a trade he had never worked in kept losing clients. Doing the customer's job himself showed him what was wrong with his own leads. Do the customer's work before selling to them.
+- **Proof first, then people listen.** Who is speaking, and what they have done, counts for more than the wording. His own show stayed small for years and grew after he had a much bigger result to point to (his history). If content is not landing, ask: "What have I done that makes this worth hearing?" If the answer is thin, go get a result, document it, and talk about that. Pointing at a record also takes the sting out of critics. For the four things that make people act on advice, recording proof as it happens, and doing one-to-one help on camera, open `parts/influence.md`.
+
+**The ladder for earning the right to teach**
+
+Rank the user's claim, strongest first, and build pieces from the highest rung they truly hold:
+
+1. I helped many people like you do this.
+2. I did the thing you want, and I am like you.
+3. I did a large amount of work you will not do, and here is what it showed. Example: "I tested forty subject lines on my own list. Here are the lines and the open rates."
+4. None of those: study someone well known whose numbers are public and connect the dots. Credit them, and never imply the work was the user's.
+5. Nothing yet: document what is being done now.
+
+Teaching content sells a return on time: the viewer trades minutes for the user's years or money. So show the cost paid (time, money, number of attempts), then give the lesson with no wasted seconds. **Test for a valuable post:** does it save the reader time, money, or risk because the user already spent it? Title pattern: "six ways I helped this client do X," not "six tips for X."
 
 ### When they freeze or have nothing to say
 
@@ -80,7 +102,7 @@ People stop paying attention once they can predict the next line. If the look, s
 - Share the two to four real beliefs or interests that do not fit the usual "uniform," and any odd background that is true.
 - Take in less of competitors' material. What goes in becomes what comes out.
 - Copy skills, not identities. Sit beside the best caller and copy how they call. Do not copy someone's story, look, or pages. Copying a person means accepting second place at being them.
-- His short test, "one of one": say what only you can say, and show what only you can show.
+- His short test, "one of one": say what only you can say, and show what only you can show. For an exercise that finds this material, see `parts/personal-brand.md`, "The guess-breaker exercise".
 
 ### Score the action, not the result
 
@@ -105,6 +127,8 @@ Every piece either gives value or asks for something. Asking in public slows gro
 
 A good sign you are giving enough: people message you asking what you sell.
 
+For how to ask in private messages, where an ask may sit in each format, and what to offer, open `parts/content-selling.md`.
+
 ### Goodwill is a bank balance
 
 Every free, useful thing is a deposit. Every ask is a withdrawal.
@@ -120,6 +144,7 @@ Most followers will never buy. Giving them real help still builds goodwill and w
 
 - Share the actual method, not a teaser. People pay for help doing it, for speed, and for someone watching their progress.
 - If giving it all away feels scary, the material may not be deep enough yet. That is a push to get better, not a reason to hold back.
+- In a setting built to sell (a talk, a webinar), his later teaching leads with a different kind of knowledge. See `parts/content-selling.md`, "Teach 'about', sell 'how'".
 
 ### Two ways to ask
 
@@ -133,6 +158,7 @@ Built-in asks suit long pieces (videos, podcasts, articles). Keep them to a tiny
 - **The ceiling.** Big media settled on roughly three parts content to one part ads. Treat that as the most an audience will bear, never as a target.
 - **More asks do not mean more money.** Each extra ask earns less than the one before, and past a point the audience shrinks. An ask spends goodwill. It does not create it.
 - **If income is needed now,** still ask, but far below the ceiling. He suggests around thirty gives for each ask.
+- **Count impressions, not posts.** Of all the times someone sees the user, ads included, his guide is that at least about seven in ten should be giving. The damage from too much asking shows late: results hold for a quarter or two, then slide, and repair is slow.
 - **Give until they ask.** When people start asking how to work with the user, note the most common request. Ask "If I built this, would you want it?" or run a poll. Then build that.
 
 ### The first post: say what you do now
@@ -173,12 +199,34 @@ A couple of times a month: gather topics from the five sources, record a batch o
 5. Free value keeps paying customers loyal too.
 6. People don't leave because it's long. They leave because it's boring.
 
+**Repeat the message, change the wrapper**
+
+The owner tires of a message long before the audience notices it. Most followers see a small part of what is posted, and new ones have seen none of the old material. Ways to repeat without boring:
+
+- A new format: written, audio, video, drawn.
+- A new setting: the same idea applied to a service, a product, a shop.
+- A new story with different people.
+- Make more of whatever did well.
+
+For fresh topics, prefer the user's own news (what they did and learned this week) over commenting on trends. Hold sensitive stories for a few months and tell them once solved. No results yet? Report the work done and what it taught.
+
+**No hacks**
+
+Follow-for-follow, follower giveaways, trend hopping, and profile tricks all use a gap the platform will close. Line up with what every platform wants: people click, watch, keep watching, and share.
+
+- The easiest way to be interesting is to talk about what truly interests the user.
+- Volume first, because volume teaches how much work quality takes. After that, quality pays out of proportion to the extra effort.
+- Measure value per second, not hours of material. "Look how much I give them" is the wrong yardstick when free material is endless. The worth is in boiling it down.
+- Time helps twice: skill grows with each piece, and old pieces keep bringing people in.
+
 ### Measure once a month
 
 - **Size:** followers and reach.
 - **Growth speed:** new divided by where you started.
 
 Compare only with your own past. Keep the amount you post steady, or the numbers mean nothing.
+
+Size and growth say nothing about whether buyers are watching. For that, and for "views are up but sales are not," open `parts/content-buyers.md`.
 
 ## What to hand back
 
@@ -201,9 +249,13 @@ Compare only with your own past. Keep the amount you post steady, or the numbers
 - Copying a popular creator's look and lines.
 - Stopping the routine as soon as some money arrives.
 - Learning "more asks, more money."
+- A bold title the piece does not back up, or an answer held back as a tease.
+- Tip lists and opinions from someone with no stated reason to be heard.
+- Growth tricks in place of better pieces.
+- Dropping a message because the owner is bored of it.
 
 ## Guardrails
 
-Never promise more than the piece delivers. Speak from real experience, not borrowed claims. Client stories need permission and changed details. Free spots and limits in any ask must be real.
+Never promise more than the piece delivers. Speak from real experience, not borrowed claims. Client stories need permission and changed details. Free spots and limits in any ask must be real. Never invent or inflate results to create proof, and credit anyone whose public work is being studied. Record people only with consent.
 
-For running content as an operation (phases, testing, cost), open `parts/content-system.md`. For stories and plain writing, open `parts/writing.md`. For brand, open `parts/brand.md`.
+For running content as an operation (phases, testing, cost), open `parts/content-system.md`. For content that is watched but does not sell, open `parts/content-buyers.md`. For stories and plain writing, open `parts/writing.md`. For brand, open `parts/brand.md`. For content made from customers and delivery, open `parts/content-from-customers.md`.

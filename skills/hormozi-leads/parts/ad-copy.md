@@ -51,6 +51,8 @@ Use this when the result needs the customer to change a belief or do real work (
 
 The entry offer must be honest and deliver something real. It is a doorway, never a bait-and-switch.
 
+For finding more angles (what goes away, what continues if they wait), turning features into felt moments, a claim only this business can make, how to word the price, a reason why, the P.S., and a twelve-point check for finished copy, open `parts/ad-angles.md`.
+
 ## Headline formula: duration + result + power word
 
 For the short headline that sits on the image or video.
@@ -66,6 +68,35 @@ For the short headline that sits on the image or video.
 - **Keep it short on the image.** The longer supporting line goes in the written copy.
 - **The picture and headline do not have to match.** The picture's only job is to stop the scroll. Kinds worth testing: a group doing the thing together, the owner talking to camera, a face looking straight at the viewer, a customer story. The same headline can sit on any of them.
 
+## Open with proof, promise, plan
+
+The opening few seconds decide whether anyone sees the rest. It is the shortest part and the biggest multiplier, so most of the writing time belongs there. This holds for an ad, a video, an email, or a call.
+
+**Why the opening earns the effort**
+
+- The sums: a later step such as show-up rate can only improve by so much, while a click rate can multiply several times, and that multiplies everything behind it.
+- The opening sets the frame for all that follows. Changing only a headline or the first half minute can change results with nothing else touched.
+
+**The three beats**
+
+1. **Proof.** Why believe this person: a result, a number, a credential.
+2. **Promise.** What the viewer will get.
+3. **Plan.** How this piece will get them there.
+
+Example: "I've booked 400 kitchen refits in this town. By the end of this you'll know what a fair quote looks like. I'll walk through three real quotes line by line."
+
+**Rules that go with it**
+
+- Check both hooks: what is seen first and what is said first.
+- Cut any warm-up before the hook. A few seconds of throat-clearing loses many viewers.
+- The first seconds must deliver what the title or thumbnail promised, or people leave.
+- Keep reusing proven hooks. Do not assume a new one will beat them.
+- Write for a hurried stranger, at a young child's reading level.
+
+**Call-outs: as specific as possible.** A call-out names who the ad is for. They run from very broad to very specific. Aim for the most specific one that still catches all the right people; specific call-outs often bring better-fitting leads. Three easy forms: name a problem they have, ask a question they will answer yes to, or name the group and place ("Dog owners in [town]"). Collect call-outs from rival ads that have run a long time, and from complaints in rivals' reviews.
+
+Which kind of opening suits which viewer depends on how much they already know. See "Awareness levels and the spending ceiling" in `parts/paid-ads.md`.
+
 ## The written copy, in order
 
 For the text that goes with the image (feed-style ads).
@@ -78,6 +109,13 @@ For the text that goes with the image (feed-style ads).
 6. **Call to action** that repeats the result.
 
 **Find the "not for" list in the user's own customers.** Look at who is worth the most and stays longest. Write the opener to attract them and turn away the rest. His example: his own ads turned away part-timers and asked for full-time owners above a minimum client count, because his records showed those buyers did best.
+
+**Upgrades for video and image ads**
+
+- **Call-out before the hook,** so the right person knows in the first second. It can be spoken ("homeowners in Leeds") or shown: the setting, the clothes, the props.
+- **Name several different pains,** including a status pain (what visitors or peers will think). The first pain may not be the one they feel.
+- **Put the guarantee right beside the pain it answers.**
+- **Record many openings for one ad body** and swap only the first few seconds, since that is where most people decide. See `parts/ad-making.md`.
 
 **Describe the group, not the reader.** Ad platforms tend to reject copy that points at a reader's personal traits. "For salon owners with a team" is safer than "Are you a struggling salon owner?"
 
@@ -107,6 +145,8 @@ Everyone in a market makes the same promise. The user's own tracked results let 
 
 If the user tracks nothing, the first action is to start recording results. That is the fix, not better wording.
 
+For ranking testimonials, using unused reviews, and what to ask a customer on camera, open `parts/proof.md`.
+
 **Claim formula: result + share + time + without**
 
 A strong claim puts four true things in one line: the result, what share of customers got it, how long it took, and the disliked task they avoided. Add the honest condition.
@@ -128,6 +168,14 @@ Belief is the real limit on most ads. One way to earn it: say the true costs out
 - **Warning-label version.** Present a real side effect of success as a caution, such as needing to plan for a busier schedule. Only use a consequence that truly happens.
 - **Where to use it:** just before the call to action in ads and pages.
 
+**Stack real weaknesses, then the strength**
+
+A sharper version of the rule above. The basic form gives one downside, then the benefit. This form stacks two or three true weaknesses, then one strength joined by "but", and the strength is the flip side of those weaknesses. Use the basic form for the costs of the work itself. Use the stacked form when the business is small, new, or limited and buyers can see it anyway. Saying it first lets the user set the story.
+
+Being small is often a plus: real scarcity, the owner's attention, buying local.
+
+Example: "We're a two-person shop, there's a three-week wait and we don't do weekends, but the person who quotes your job is the person who does it."
+
 ## Show the problems they haven't met yet
 
 Quickly name a few small, specific problems the buyer will hit later, and how the user already handles each. It shows knowledge beyond what the buyer can judge for themselves, so they trust the advice. Best for selling to businesses.
@@ -142,6 +190,16 @@ Colors and lettering send a signal before the words do. A harsh, hard-edged look
 
 When two groups need different words and a different look, run a separate ad and page for each.
 
+**Show several kinds of buyer**
+
+The person in the ad pulls in people like them. If every customer looks like the owner, the owner is probably the only face in the ads.
+
+- One product shown on four or five different kinds of people lets each viewer pick out "that one is me". It widens who the ad works on without making the message vague.
+- Adding two to four different real people is a cheap way to widen who responds.
+- Use the real owner or staff, not a model. Buyers like buying from the people behind the product.
+
+This sits beside the separate-ad rule above. Different faces in one ad work when the message is the same for everyone. Separate ads are for when the words must change.
+
 ## What to hand back
 
 - The one big idea, with the three tests answered.
@@ -151,6 +209,7 @@ When two groups need different words and a different look, run a separate ad and
 - If results data exists: five versions of one fact from the three wheels, and the pick.
 - One downside-then-benefit line.
 - A note on the look and which audience it is for.
+- An opening in proof, promise, plan, and three call-outs from broad to specific.
 - The rule each piece follows.
 
 ## Mistakes to call out
@@ -165,6 +224,9 @@ When two groups need different words and a different look, run a separate ad and
 - Stating a real result in its weakest form.
 - Hiding the downside, or putting it last.
 - Skipping these basics because they feel too simple.
+- A warm-up before the hook.
+- An opening that does not deliver what the thumbnail or title promised.
+- One pain named, one face shown.
 
 ## Guardrails
 
@@ -173,3 +235,7 @@ When two groups need different words and a different look, run a separate ad and
 - Scarcity and openings must be real.
 - Customer stories and reviews need permission.
 - The entry offer must deliver what it says. No bait-and-switch.
+- Guarantees in ads must be real, clear about their terms, and honored.
+- Every stated weakness must be true.
+- Choosing faces or call-outs by protected traits can break ad platform rules in some categories (housing, jobs, credit). Check before running.
+- His test results from one headline or intro change are single examples, not forecasts.

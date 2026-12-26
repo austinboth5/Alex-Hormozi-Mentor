@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos (logged in the repo's SOURCES.md).
 
-Use this part when the user wants other businesses or people with audiences to send them customers, when partners have signed up and gone quiet, or when the user is planning a launch (a product, an event, or a new location). The six basic affiliate steps are in "Part 4: Affiliates" in `parts/lead-getters.md`. This part goes deeper on designing the deal, keeping partners active, and timing a launch.
+Use this part when the user wants other businesses or people with audiences to send them customers, when partners have signed up and gone quiet, or when the user is planning a launch (a product, an event, or a new location). The six basic affiliate steps are in "Part 4: Affiliates" in `parts/lead-getters.md`. This part goes deeper on designing the deal, keeping partners active, and timing a launch. Two neighbours: `parts/partner-deals.md` covers what to pay a referral partner and how to get more from each one, and `parts/audience-partners.md` covers deals with creators and other people with audiences.
 
 ## Start with three questions
 
@@ -82,6 +82,17 @@ For a campaign or contest, use two levels. This sits beside the three payout tie
 
 The second tier answers "why bother, I will never win". Without it, small partners do nothing. Keep the bar low enough that a person with a small audience can reach it.
 
+**Prizes instead of commission**
+
+On a low-priced product a percentage is pennies, so prizes can pull harder than cash and spare the user from paying thousands of small sums.
+
+1. **Build the ladder as one great thing, then thinner versions of it.** The top prize is very appealing and cannot be scaled, such as time in person with the founder. The next step down is a small group session. The lowest is the recording plus a bonus for everyone who reaches the minimum.
+2. **Add a draw.** Everyone who reaches the minimum gets a ticket for a few spare seats at the upper prize. Small senders then have a real chance and a reason to try.
+3. **Set the minimum by how hard the action is.** The easier the action, the more of them to ask for. His examples: about two for bringing someone in person, four or five for a text introduction, ten or more for an email sign-up.
+4. **Keep it simple enough to explain in one breath.**
+
+Prize draws are regulated. Check local rules and publish the terms.
+
 ## Paid or unpaid
 
 | | Paid (money, or promoting each other) | Unpaid (cause, prize, or access) |
@@ -106,6 +117,8 @@ Treat the partner's steps like a product. Make them quick, easy, and obviously w
 
 **Recruiting partners from the user's own audience.** Customers and followers can become partners. Ask sparingly: two or three messages across a whole campaign. Write them knowing customers will read them. Talk about why the thing is worth sharing. Never talk about how much will be sold.
 
+**The partner page and where partners come from.** A program has four pieces, in order: the offer to the partner, a page that sells joining, promotion of that page, and follow-through so they send people. Miss one and it stalls. The page needs three blocks: the rewards, exactly what to do, and how the user will help. Beyond the messages above, three more sources: one or two extra messages to past partners, a button on the thank-you page after someone buys or registers ("have friends or an audience?"), and one public video explaining the program. The thank-you button means normal product ads feed the program at no extra ad cost. Use the word the user's trade uses: affiliate, referral partner, creator, joint venture.
+
 ## Keep affiliates active
 
 Signing partners up is the easy half. Most sign up and never post. Fix that with a rhythm set on day one and kept.
@@ -119,6 +132,8 @@ Signing partners up is the easy half. Most sign up and never post. Fix that with
 7. **Afterwards:** announce the winners and deliver every reward, on time.
 
 Accept that some partners join only to watch. Do not chase them. Put the effort into the ones who act.
+
+**Two reasons partners stall.** Doubt that they will get credit, and too much work. For the first, prove the tracking link works with a live leaderboard they can check any time. For the second, write the material for them: tested emails, posts, ads, and short messages for group chats, with a starter pack first and a pack of proven winners once results come in. "Make a campaign" is too big an ask. Writing it yourself also keeps the claims true. Add plain rules: facts only, no exaggeration. Cover each kind of promoter (video followings, email lists, people who buy ads well), and have a team member contact the leaders to help them send more.
 
 ## Launch timeline: whisper, tease, shout
 
@@ -139,6 +154,38 @@ Rules:
 - Make the launch pieces worth watching on their own.
 - The weeks are his rough timings. Adjust for the size of the launch.
 
+**Three checks before a launch**
+
+1. **Something for sale that pays back the ads as they run.** Then the rule is to spend as much as possible while at break-even or better, with no fixed ceiling. With nothing to sell, ads are pure cost and need a hard cap. Check cash timing in `hormozi-money`.
+2. **Earned trust.** A big launch is the pay-out of earlier over-delivery. Each release sells on the trust the last one built, so a first launch from nothing will be small. That is normal, and it is why his results are not a fair comparison.
+3. **Preparation matched to reach.** Ask: "How many people will see this, and does the prep time fit?" A list of assets to check off: partner sign-up video, partner welcome video, sales page, thank-you pages before and after the event, onboarding, and the main presentation.
+
+Assume nobody knows about the launch. The user is less known than they think. Expect a dip in energy afterwards, and line up the next project.
+
+## A contest as a launch engine
+
+Use this when people hold back from starting because it feels costly or confusing, or when the product is hard to get anyone to talk about. A public contest can remove the block.
+
+The shape: anyone can enter by starting to use the product on a set date. After a fixed period, the best result wins a notable prize.
+
+Why it can work:
+
+- It gives outsiders a simple story to tell, which is easier to share than a list of features.
+- Every entrant becomes a user.
+- People who finish well down the list still got a real result, so few lose.
+
+Design questions for the user:
+
+1. What result will be measured?
+2. Can it be measured fairly, and who checks it?
+3. How long is the period?
+4. What do non-winners walk away with?
+5. What is the prize? It can be an experience, such as time with someone admired, instead of cash.
+
+Made-up example: a bookkeeping app runs a 90-day "cleanest books" challenge for new shops. The prize is a day with a respected founder.
+
+Fund or secure the prize before announcing it. In the story he tells, the company announced a prize it could not yet pay for. Do not copy that. Publish the rules, who can enter, and how the winner is chosen. Run "Launch timeline: whisper, tease, shout" toward the start date.
+
 ## Pre-sale launch for a new location
 
 Use this when the user is opening a site (a gym, a studio, a clinic, a shop with memberships). Check "Prove one location before copying it" in `parts/scale-service.md` first.
@@ -152,12 +199,25 @@ The idea: sell memberships before the doors open, so the site opens close to ful
 5. **Plan the first weeks of service** so the opening crowd gets a strong start. Many of them arrive at once.
 6. **Know the replacement number.** Once open, members × monthly churn = members to replace each month. See "Inflow planning: holding a customer count" in `parts/goal-to-plan.md`.
 
+**Test candidate areas before signing a lease**
+
+A lease lasts years, so buy cheap information first.
+
+1. Pick five to ten candidate areas.
+2. Run the same ad and offer in each, with the same small budget, for the same period.
+3. Record leads and cost per lead for each area.
+4. Shortlist the best two, then check rent, parking, and access.
+5. Pre-sell from the chosen site as above. Costs only start on opening day.
+
+Ask: "Which areas are you choosing between, and what would a wrong choice cost over the lease?" Say plainly in the ad that the site is not open yet. Take no payment from anyone in an area that will not be served, and tell leads in the areas not chosen. His test budgets are examples.
+
 Be straight with early buyers. Tell them the planned opening date, what happens if it slips, and how refunds work. Charge on the terms stated, and keep the money available until the service starts.
 
 ## What to hand back
 
 - **Partner program:** the ideal partner and their problem, the two offers, the shape, where the user sits in the partner's process, the three-incentive check, both reward tiers, paid or unpaid and why, the sign-up steps, and the weekly rhythm.
 - **Launch:** the date, what happens in each of the three phases, the normal content that keeps running, and the measure of success.
+- **Contest:** the result measured, how it is checked, the period, the prize and proof it is funded, what non-winners get, and the published rules.
 - **New location:** pre-sale start date, member target, the weekly lead and sales numbers, the launch budget, and the terms told to early buyers.
 
 ## Mistakes to call out
@@ -174,6 +234,12 @@ Be straight with early buyers. Tell them the planned opening date, what happens 
 - Asking at the end with no value given first.
 - Dropping normal content during a launch.
 - Opening a new site with no pre-sale.
+- Announcing a contest prize before it is funded.
+- A contest where only the winner gains anything.
+- Leaving partners to write their own material, or to wonder whether their link tracks.
+- Launch ads with nothing for sale to pay them back, and no cap.
+- Comparing a first launch with one built on years of trust.
+- Signing a lease without testing demand in the area.
 
 ## Guardrails
 

@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2021 to 2023 on attention, saying no, and staying with one business.
 
-Use this part when the owner knows they are spread thin and needs an exercise to fix it, or when they are about to jump to something new. Each section is a tool to run with the user's real calendar, list, or numbers. For the case for running one business at a time, and for judging a single side offer, open `parts/decisions-and-focus.md`.
+Use this part when the owner knows they are spread thin and needs an exercise to fix it, or when they are about to jump to something new. Each section is a tool to run with the user's real calendar, list, or numbers. For the case for running one business at a time, and for judging a single side offer, open `parts/decisions-and-focus.md`. For parking a flood of ideas, open `parts/lessons-ideas-and-pace.md`. For pricing a hard problem before jumping, open `parts/push-or-pivot.md`. For one objective for the year, laying out the day, and doing the known thing, open `parts/focus-practice.md`.
 
 ## Season of no
 
@@ -174,7 +174,54 @@ Steps:
 
 For turning a goal into weekly numbers, use `hormozi-scale`.
 
+## A work day needs a finished thing
+
+Use for "I'm busy all day but nothing gets done." In a job, people are paid for being there. Working for themselves, they are paid only for what they produce.
+
+- **End-of-day test:** "What finished thing can you point at?" If nothing, it was not a work day, however busy it felt.
+- **Time the main thing.** Start a timer when working on it, stop when stopping. Most people find far fewer true hours than they thought.
+- **Know the normal rate** for a task (pages, calls, drafts per hour). When it clearly drops, stop. Poor work gets redone, and that hour is better traded for family or rest.
+- **A routine must earn its place.** A small time cost for a clear lift in output is fine. A ritual that takes hours and leaves no energy for work is not.
+
+## The weekend sum
+
+Use for "should I work weekends?" and "every Monday feels like starting over." This is a question, not an order to work every weekend.
+
+The sum: there are about a hundred weekend days a year. If habits slide and leads go unanswered on them, Monday and part of Tuesday go to getting back to level, so only about three days a week move things forward. Leads that arrive Saturday start the week cold. The same applies to any break in a good run: the time off plus the time to recover.
+
+Ask: **"What is the smallest thing that stops you sliding back?"** Answering leads, one short work block, keeping the usual sleep. Think of balance across seasons of years, not inside each week. Rest that leaves someone able to do more is productive.
+
+## Let small fires burn
+
+Use for "everything feels urgent" and "everyone wants a meeting." It adds calendar rules to "Season of no".
+
+Very few things can kill a business within hours (losing the ability to take payments is one). A refund, a bad review, or a slow support queue can wait until the afternoon. If everything is urgent, nothing comes first.
+
+1. Keep the first several hours of the day for the single highest-value task. Pick it with: "What one thing, if it were true, would make most of my other problems go away?"
+2. Meetings only in the afternoon. When an urgent one must happen, book from the end of the day backward, last slot first, so the open block stays whole.
+3. To say no kindly, tie it to a large commitment that is real: "I'm not taking meetings until the launch is done." It is easy to accept because it is not about the other person.
+4. Staff try the obvious fix before calling the owner.
+
+The split to know: a maker's best day is empty blocks. A manager's best day is full of people work, and interviewing counts as high-value work.
+
+## The calendar-and-card audit
+
+Use for "how do I make next year different?" and "I say it's a priority but nothing changes."
+
+To predict next year, look at two records from this one: the card statement (where money went) and the calendar (where hours went). Stated priorities do not count. Spending does.
+
+1. Describe the person the user wants to be in a year.
+2. List what that person would spend time and money on.
+3. Go through last month's statement and calendar. Mark each item as matching or not.
+4. Change the budget and the calendar to match, starting today. Needing a special date to begin is a sign of waiting.
+
+Example: an owner who says sales is the priority finds two hours of selling and eleven hours of meetings in the week, and moves four meetings.
+
 ## Mistakes to call out
+
+- Counting a busy day with nothing finished as a work day.
+- Treating every refund, review, or message as an emergency.
+- Naming a priority the calendar and card statement do not show.
 
 - Calling several things "the priority".
 - Adding habits and tasks when the fix is removing them.
@@ -197,7 +244,8 @@ For turning a goal into weekly numbers, use `hormozi-scale`.
 4. The known-undone list, sorted, with the first three items.
 5. For a new-line idea: the survey question and who it goes to.
 6. The quarterly target the owner is sure of.
-7. One action for today and how they will know it worked.
+7. For the audit: the items that do not match, and what changes today.
+8. One action for today and how they will know it worked.
 
 ## Guardrails
 

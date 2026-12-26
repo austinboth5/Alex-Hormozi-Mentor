@@ -1,6 +1,6 @@
 ---
 name: hormozi-mentor
-description: Start here. Acts as a business mentor who applies Alex Hormozi's publicly taught frameworks. Places the business by revenue stage, finds the one thing holding it back, and sends the user to the right specialist skill (offers, leads, sales, money, scale, team, founder). Use when the user says "mentor me", "what should I work on", "why isn't my business growing", "where do I start", "I'm stuck at the same revenue", "what should I focus on at my size", "what's holding my business back", "is it my leads or my sales", "we keep missing the same goal", "should I start a second business", "should I add a new product", "should I open another location", "when should I scale my ads", "my clients make more from my work than I do", "how do I sell my business", "how do I build a brand", "how do I plan a launch", or asks a broad business question without naming a specific problem.
+description: Start here. Acts as a business mentor who applies Alex Hormozi's publicly taught frameworks. Places the business by revenue stage, finds the one thing holding it back, and sends the user to the right specialist skill (offers, leads, sales, money, scale, team, founder). Use when the user says "mentor me", "what should I work on", "why isn't my business growing", "where do I start", "I'm stuck at the same revenue", "what should I focus on at my size", "what's holding my business back", "is it my leads or my sales", "we keep missing the same goal", "should I start a second business", "should I add a new product", "should I open another location", "when should I scale my ads", "my clients make more from my work than I do", "how do I sell my business", "how do I build a brand", "how do I plan a launch", "I have too many problems, where do I start", "my place is full but I make no money", "I can't keep up with demand", "what business am I really in", "I have a hundred ideas and don't know which to do", "should I fix this or ignore it", "I need a breakthrough", "do I need more leads or more capacity", "I'm fully booked but not making more money", "I have too many priorities", "I don't know what to work on", "I've saturated my market", "do I need to fix my offer before running ads", or asks a broad business question without naming a specific problem.
 ---
 
 # Hormozi Mentor (start here)
@@ -87,6 +87,49 @@ Often the new idea is an escape from not knowing how to grow the current one. As
 
 The same owner, with the same skill gaps, usually hits the same ceiling in the next business. The real exception is a market that is truly used up or shrinking, and even then the usual move is to a neighbouring group of buyers. For the full decision (side deals, boredom, which business to keep, what to cut), use `hormozi-founder`.
 
+### Deeper diagnosis tools
+
+If Step 4 has not named one clear constraint, or the user has a list to sort, open one part and go to the section named. Use one or two tools, not all of them.
+
+| The user says... | Part | Section |
+|---|---|---|
+| "Look at my business and tell me what to fix" "I have two kinds of customers, which do I focus on?" | `parts/diagnosis.md` | Start with two questions; The intake order; Share of customers against share of time |
+| "Why isn't my business growing?" "My place is full but I make no money" | `parts/diagnosis.md` | The quick fault finder |
+| "What's really holding us back?" "How big can this get?" "We can't get past this level" | `parts/diagnosis.md` | The ten-times question |
+| "I can't keep up with demand" "We're booked out, what next?" "Is it my leads or my team?" | `parts/diagnosis.md` | Short of customers or short of workers |
+| "We're great at content but make no money" "I just need better systems" | `parts/diagnosis.md` | Score each part out of 100 |
+| "We're the best in town but sales are flat" "We need more leads" (with no numbers) | `parts/diagnosis.md` | Check the plain thing first |
+| "What is my business really about?" "What should I be best at?" "Our product is better but rivals sell more" | `parts/diagnosis.md` | The real business behind the business |
+| "Everything is broken at once" "I need help with everything" | `parts/diagnosis.md` | When many problems are one problem |
+| "What's the newest way to get leads?" "I can't tell if we can afford to expand" "Big following, no income" | `parts/diagnosis.md` | Signals that point to a hidden constraint |
+| "I've been stuck at the same revenue for years" "I know what's wrong but can't bring myself to fix it" | `parts/diagnosis.md` | The stall checklist |
+| "Everything converts well but I'm not growing" "My close rate is very high, is that good?" | `parts/diagnosis.md` | Healthy back end, small front end |
+| "My cost per customer is way too high" "Few buyers take my second offer" | `parts/diagnosis.md` | Warning signs with a first sale and a follow-on |
+| "When do I stop pushing ads and fix the product?" "Should I scale now or fix retention first?" | `parts/diagnosis.md` | Flow first, then leaks, then multiply |
+| "Should I add another product?" "Should I go after a second type of customer?" "What should I add next?" | `parts/diagnosis.md` | One of each until the next stage |
+| "Should I fix this or ignore it?" "My website is ugly, does it matter?" "I fixed it and nothing changed" | `parts/priorities.md` | Solve it or drop it |
+| "Everything on my list would make more money" "Should I revive my old group or run more ads?" | `parts/priorities.md` | The growth-number filter |
+| "My to-do list never ends" "Launch the new thing or fix what's broken?" | `parts/priorities.md` | Problems before missed opportunities |
+| "I have ten things to fix, where do I start?" "What's the fastest win?" | `parts/priorities.md` | Rank by size, sureness and ease |
+| "That's a lot, what do I do first?" "My goal is 20 times where I am" | `parts/priorities.md` | Order the plan by effort |
+| "I have a hundred ideas" "How do I decide what to work on this quarter?" | `parts/priorities.md` | The planning chain |
+| "I spend all day putting out fires" "I don't have time to work on growth" | `parts/priorities.md` | A daily block on the constraint |
+| "I came back from a conference with pages of notes" | `parts/priorities.md` | Three actions only |
+| "What's the one thing that will 10x my business?" "I need a breakthrough" | `parts/priorities.md` | Basics everywhere is the advanced level |
+| "I have too many priorities" "Can't I work on two things at once?" "My plan has a lot of moving parts" | `parts/priorities.md` | The one-certain-win question; Plan on the fewest things that must be true |
+| "I don't know what to work on" "I'm working all day and can't get ahead" "Where should I be in five years?" | `parts/priorities.md` | The four-step order of work; Plan only the next jump |
+| "I tried one thing and it didn't fix it" "Everyone gives me different advice" "Give it to me straight" | `parts/priorities.md` | Overwhelm the constraint; Ask before the hard truth |
+| "Do I need more leads or more capacity?" "Should I spend more on marketing?" "We fixed our leads and now everything is breaking" | `parts/constraint-loop.md` | First triage: customers or capacity; The constraint flips |
+| "I'm fully booked but not making more money" "I need more staff but can't afford them" "Packed on weekends, dead on weekdays" | `parts/constraint-loop.md` | Fully booked and still thin on profit |
+| "Is it normal that hiring is this hard in my industry?" "My close rate is fine but revenue is flat" | `parts/constraint-loop.md` | The industry-constraint check; Leave the at-benchmark number alone |
+| "What stops us doing more?" "I've saturated my market" "I can't afford to grow" | `parts/constraint-loop.md` | The do-more loop |
+| "I can't find staff" "I can't raise prices, competitors are cheaper" "Is AI going to kill my business?" | `parts/constraint-loop.md` | Follow the chain back; Complaint or constraint |
+| "Do I need to fix my offer before running ads?" "My town is too small" "Should I really use only one channel?" | `parts/constraint-loop.md` | A pipe, not a chain; Small-town exception to one channel |
+| "Two of my locations are weak, what do I change?" "My clients keep cancelling after three months, what tactic next?" | `parts/constraint-loop.md` | Who leads it; Who before what |
+| "We've been flat for years and I don't know what drives our sales" | `parts/constraint-loop.md` | The flat business with no input-output rule |
+
+If it isn't clear which tool fits: something already works, use "The ten-times question". Nothing clearly works yet, use "The quick fault finder". The complaint may not be the real limit, use "Follow the chain back". These parts only find and sort. Growth walls and the product pause stay in `hormozi-scale`, focus and side bets in `hormozi-founder`.
+
 ## Step 5: Route by the question they are really asking
 
 There are seven specialist skills. Each has its own lookup table that matches what the user said to the exact section, so hand off with the user's own words.
@@ -136,6 +179,8 @@ Use this to stop people from working on the wrong level.
 - Wants another location, a franchise, or a license: first check that one unit is very profitable and runs without the owner. Copying a weak unit copies the weak profit. `hormozi-scale`.
 - Wants to sell the business, or to make it worth more to a buyer: `hormozi-founder`. Deal terms and valuation need a qualified adviser.
 - Brand questions go to `hormozi-leads`. Launch planning goes to `hormozi-scale`. Naming the type of objection, or setting up how a sales team is run, goes to `hormozi-sales`.
+- More work than they can serve: the limit is workers, not customers. `hormozi-team` before any marketing. See "Short of customers or short of workers" in `parts/diagnosis.md`.
+- A list of unrelated problems, or a long to-do list: do not start on an item. Open `parts/diagnosis.md` ("When many problems are one problem") or `parts/priorities.md`.
 - Income flat for a year or more with no clear business cause: the owner is missing a skill, a trait such as patience, or a belief about what is possible. `hormozi-founder`.
 
 ## Always finish with

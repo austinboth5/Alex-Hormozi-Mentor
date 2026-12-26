@@ -18,6 +18,8 @@ Ask first: is there a partner already or only a plan for one, what each person d
 
 Wanting company, or getting along well, is not a business reason. It means two people now own less each.
 
+**Spell out the contribution.** A partner is paid in ownership on day one, before anything is proven. So having money, skill, or time is not enough. Write the contribution in exact terms: how much money and when, how the experience will be applied, which hours on which work. A check on motive: "Do I want this partner for what they bring, or because I am nervous about doing it alone?"
+
 **Questions to ask the user**
 
 1. Which of the three does this person bring?
@@ -26,6 +28,24 @@ Wanting company, or getting along well, is not a business reason. It means two p
 4. Do the two of you love the same side of the business? If both are sellers, one is not needed. Splitting it "half each" is two people doing one job.
 
 **Equity is the most expensive thing to give away.** Half on day one is the biggest cut to future earnings if the business works. His default for someone starting out: go solo, learn the skills, keep the ownership. He says most of his own partnerships failed and that he may have been the common cause. That is his history, not a law.
+
+**Split by what each person brings, on day one.** The largest piece of ownership most founders ever give away goes at the start, by head count ("three friends, so thirds"). Ownership need not be equal.
+
+- Add up what each person brings in time, money, and skill, and split to match, even if it comes out lopsided. Have that awkward talk before starting. Better someone walks then than later.
+- **Ownership and a job are separate.** An owner who works in the business gets a market wage for the job on top of their share. One who does not work in it gets the share only.
+- **Core test.** Does this person bring customers in, or deliver what they bought? If not, hire or contract for it. If the business cannot run without you but can without them, you hold the larger share.
+- Do not sell a slice of a working business for what it cost to set up. Price it on what it earns.
+
+This sharpens "Fair both ways" in Before you sign: generous means fair to what each brings, not equal by default.
+
+**When a partner beats a hire.** His default above is for someone starting out. Later, some experience cannot be hired as an employee: a person at the founder's own level joins as a partner or not at all. Signs it fits:
+
+- Rebuilding their experience in-house would take many years.
+- You already call them about every major decision.
+- They have done the next stage and you have not.
+- You would gladly have dinner with them. If a meal with someone is a chore, do not give them part of the company.
+
+After a good partner or senior person joins, the owner's load should feel lighter. If it feels heavier, it is not working. Easy final terms usually mean the hard alignment (trust, values, expectations) was done first. A deal that breaks on terms often had an earlier problem. Before you sign still applies in full.
 
 **Married couples often work well** because they usually have different strengths already. A simple first split is front end (winning customers) and back end (everything after).
 
@@ -70,6 +90,9 @@ Have the hard conversations while both sides still like each other.
 - What happens if someone stops doing their part.
 - What happens if someone wants out or leaves.
 - How the business is split up if it ends.
+- What happens if one of you dies, if you disagree on where money goes, and if you disagree on selling.
+
+If this talk cannot be had now, while stakes are low, expect a dispute later. Loose deals between friends tend to turn into disputes years on, once there is money to argue over. A way to open: "I'd like it all written so neither of us is let down by something the other never knew was expected."
 
 **Also agree working style:** hours, weekends, time off, how fast each replies. Most partnerships end over expectations nobody said out loud.
 
@@ -81,7 +104,17 @@ Have the hard conversations while both sides still like each other.
 - **Pride test.** Would you be proud to introduce this person as your partner, not just fine with it?
 - **Same-data test.** Given the same information, would the two of you make the same decision? If yes, expect far less conflict.
 - **Fair both ways.** Do not squeeze the best possible deal. Think a few years ahead. If the split will feel unfair once the work is done, fix it now and lean generous. A lopsided deal gets reopened later, in resentment.
-- **Willing to write it down.** The contract exists to force the hard talks early. You hope never to read it again. If someone refuses a written agreement, he would walk away. His order: get the paper right, then trust the person.
+- **Willing to write it down.** The contract exists to force the hard talks early. You hope never to read it again. If someone refuses a written agreement, he would walk away. His order: get the paper right, then trust the person. Be wary of anyone who presses to skip the contract "on trust". Trust means expecting someone to act as they have reliably acted before, so it has to be earned by a record. A friend you have only shared talk and ideas with is not yet someone you have made, lost, and spent money beside.
+
+**Bad partnership or bad partner.** A bad partnership is good people in a poor structure, and it can be restructured. A bad partner is someone who will harm you, and the only fix is distance. Warning signs before signing:
+
+- The pitch is mostly about how much money you are leaving on the table.
+- They ask you to personally guarantee a lease or loan because of their own credit trouble.
+- You put up all the cash and do all the work, for half.
+- A past fraud charge is waved off as a misunderstanding.
+- One person could empty the shared bank account alone.
+
+Do not argue a red flag away. Ask: "Who signs for the debt? Who can move money without the other? What does their last partner say?" Example: a café owner is offered a second site by someone who needs her to sign the lease alone. She declines. Protections such as two signatures on the account and limits on personal guarantees belong in the agreement.
 
 **Use lawyers.** Best: each side has their own. On a tight budget: start from a standard template and pay a lawyer to review it and point out what is missing. Going through this step also shows how the other person behaves when you disagree.
 
@@ -93,6 +126,19 @@ Have the hard conversations while both sides still like each other.
 2. **Fast partner, careful partner.** Both are useful. The careful one often carries the daily workload, so growth costs them more. The fast one asks: "What would you need to see to feel good about doing this?"
 3. Turn the answer into a checklist. Confirm that meeting the same list next time also earns a yes.
 4. Work the list. Do not try to out-argue.
+
+**Do not give in, and argue in writing.** "Fine, do it your way" feels like keeping the peace. Often it is a way to avoid owning a frightening decision. The no-agreement rule only works if both people really engage.
+
+- The one who disagrees shows the reasoning step by step, not just the conclusion. The other asks: "Show me how you got from here to there."
+- When a talk is going badly, stop and continue in writing. Writing makes each person think the point through and reread the other's. After a break, many issues drop, because the cause was tiredness.
+- **Agreements, not expectations.** Write down what both have agreed. Change an item only when both agree.
+- Read a partner's weak side as the price of their strength, not as a lack of care.
+
+**Criticism, not insult.** Use when a partner's area has stalled. It often gets presented as a tactics problem ("our outreach isn't working") when the real issue is that one partner is content and has stopped pushing. That is fine only if both agree to it. First make sure one person clearly owns the area (see Split the work by ownership). Then have the talk.
+
+- An insult attacks character: "you're lazy". A criticism states the gap between what was agreed and what happened, and what could close it.
+- Pattern: you own this area. The result is this. That gap is the problem. I want to grow, and the work that grows us is not happening. Part of this is on me for not being clear, so I am being clear now. Either it changes, or we find a way to work on separate things.
+- Do not soften it into hints. If nothing changes, see Ending a partnership.
 
 ## Pay for results instead of equity
 
@@ -108,6 +154,8 @@ When someone asks for a share of the company, ask them plainly: "What do you act
 - Define in writing how results are counted, when payment is made, and what happens when the agreement ends.
 
 **Profit share and ownership are separate.** Someone can share profits without owning, or own without sharing profits. Decide each on its own.
+
+**No shares if the plan is never to sell.** A decision rule from a guest on his channel who runs a large company that is not for sale. Ownership bundles four things: risk, control, profit, and a share of any sale. Most staff want only the profit part. If a sale or listing is planned, sharing stock is less of a problem, because everyone cashes out together. If the plan is to own the business indefinitely, shares that leave with a departing leader are a lasting problem. Then give no ownership and pay leaders a generous share of the profit of the unit they run. Ask: "Do you ever plan to sell? What does this person actually want from ownership?"
 
 **Why share at all.** His view: a bigger pie with more people doing well beats a bigger slice of a small one. A mentor of his pays company heads a share of profits and lets them buy in over time. He says he was too generous early, then too tight, and now gives small, proportionate stakes to key people only.
 
@@ -138,11 +186,23 @@ When someone asks for a share of the company, ask them plainly: "What do you act
 
 Other tools exist too, such as bonus plans and staff share plans. A professional can compare them.
 
+**Staff shares in a company that will never sell.** If staff hold shares and there is no plan to sell, raise money, or list, the shares mean little unless holders can turn them into cash. One founder's approach he discussed: use part of yearly profit to buy shares back at a value set by an outside party. That founder's warning: after heavy buybacks his margins fell and he wished he had kept the cash. So cap buybacks at what the business could spare in a bad year, and say honestly to staff that a buyback is not guaranteed unless it is.
+
+**No ongoing ownership for one-time work.** The same founder gave advisers large stakes for one-off help when the company was worth little, then paid far more to buy them out. Pay a fee for one-time work.
+
 ## Ending a partnership
 
 **How hard it is depends on whether the business makes real money.** If it makes little, agreeing to go separate ways is usually simplest.
 
 **Open the hard talk with facts and a question.** Say to the person what you have been saying about them to others. Pattern: "We agreed you'd run sales and I'd run delivery. No sales have come in for six months, and we both still owe on the loan. What do you think is fair?" People often suggest the fair answer themselves.
+
+**Three ways out of a mismatch.** Use when one partner works and the other does not, or one wants to move faster, and the business makes real money.
+
+1. **Stay partners, pay the job.** The working partner gets a market salary or a larger profit share for the manager's job. Best agreed at the start, since the business will need a paid manager one day.
+2. **A two-way offer.** One partner names a price and terms at which they would buy the other out, and commits to accept the same price and terms in reverse. It is fair because the one naming the price does not know which side they will end on.
+3. **Swap units.** Where the same people co-own several sites or units, each takes full ownership of some and gives up the rest. No monthly payment is left to resent.
+
+A clean break often protects the friendship better than renegotiating splits, and he would take the worse half to be free. For a partner already half out, consider a buyout that gives them about a year of stability in return for help replacing themselves. All three have legal and tax effects, so each needs a lawyer and an accountant.
 
 **Deal with two things separately**
 
@@ -160,6 +220,8 @@ Other tools exist too, such as bonus plans and staff share plans. A professional
 5. For a key person: a performance agreement or phantom equity outline in plain words (terms only, not a contract).
 6. For an exit: the opening line for the conversation, and separate lists for ownership and debt.
 7. The questions to take to a lawyer and an accountant.
+8. For a mismatch: which of the three ways out fits, and the opening line.
+9. For a split: what each person brings in time, money, and skill, the wage for any owner who works in the business, and any red flags found.
 
 ## Mistakes to call out
 
@@ -178,10 +240,24 @@ Other tools exist too, such as bonus plans and staff share plans. A professional
 - Ignoring a partner's personal chaos.
 - Squeezing a partner on the split and calling it a win.
 - Pushing a decision through over a partner's no.
+- Splitting ownership by head count.
+- Treating an owner's share as their pay for working in the business.
+- Arguing away a red flag because the deal sounds big.
+- Signing a personal guarantee for a partner's debt without advice.
+- Saying "fine, do it your way" to dodge the decision.
+- Hinting at a problem, or attacking the partner's character.
+- Giving advisers shares for one-off help.
+- Handing staff shares with no way to turn them into cash.
+- A partner whose contribution was never written in exact terms.
+- Skipping the contract because "we trust each other".
+- Renegotiating splits for years when a clean break would serve both.
 
 ## Guardrails
 
 - Partnership agreements, equity, phantom equity, profit share, promissory notes, and closing a company are legal and tax matters. Rules differ by country and state. The coach gives plain-language outlines only. The user needs their own lawyer and accountant to draft and check anything before it is offered or signed.
+- Buyouts, two-way offers, and swapping units have legal and tax effects that differ by place. Anything he says about how his own were taxed is his history, not advice.
+- Personal guarantees, shared bank accounts, share buybacks, and how an owner-worker is paid are legal, tax, and financial matters too. Same rule: outline only, then a professional.
+- The partner sections are about business decisions. For a couple who work together, do not give relationship counselling.
 - Never state how something will be taxed. Say "ask an accountant where you live".
 - Promises made to staff about ownership or payouts can be binding. Do not make them casually or out loud only.
 - Be truthful with a partner or key hire about the business's numbers and what the terms really give them.

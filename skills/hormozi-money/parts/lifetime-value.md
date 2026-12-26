@@ -55,6 +55,15 @@ Example: 150 customers at 4% churn means replacing 6 a month. At 400 to win each
 
 The strongest form of recurring income: with no new customers at all, next month's income is still higher, because the customers who stay pay more than the leavers took away. It works best where the price rises as the customer grows (more seats, more usage, more volume). Ask a business-to-business user: "What do your customers pay more for as they get bigger?" The price steps must be stated up front, so a bigger bill is never a surprise.
 
+**Two retention numbers.** A yearly check for any business, with or without subscriptions. List every customer the business had a year ago and total what they paid that month. Total what the same names paid last month.
+
+```
+customer retention  = how many of those customers still buy / how many there were
+revenue retention   = what that group pays now / what that group paid then
+```
+
+Revenue retention can hold or pass 100% while some customers leave, because the rest spend more. That needs an obvious way for stayers to spend more. Watch revenue retention first. He treats a group that keeps paying and grows its spend as the mark of a strong business, and retention as the standard every business can chase, where word of mouth is a bonus only some get. These two figures are counted in revenue. Lifetime value is still counted in gross profit.
+
 ### Product-mix check
 
 1. For each thing sold, list three numbers: gross profit in money, gross margin as a percent, and share of all sales.
@@ -62,6 +71,14 @@ The strongest form of recurring income: with no new customers at all, next month
 3. Rework the order things are offered so that item is shown first and most often. Give the low-profit items less room.
 
 On a menu or in a sequence of offers, lead with what earns the most. A buyer has only so much to spend, so let it go first to the items that keep the business healthy. The same idea applies to defaults: the option presented as standard is the one most people take, so make the standard one a good choice for both sides. Every option and price must still be shown clearly. Never hide the cheaper choice, and never design the product so people use or pay for more than they meant to.
+
+**Three priorities for a price list.** For any business with a list of options, from a cafe to a repair shop.
+
+1. **Higher prices first.** The top price makes the rest look reasonable.
+2. **Within each section, most gross profit per item first.** Two items at the same price can cost very different amounts to supply.
+3. **One marked pick per section for newcomers** ("First visit? Start here"). Ideally it is the item that is both best loved and most profitable. Many people would sooner be told what is good than choose.
+
+Ask: "What does each item cost you to deliver? Which item do regulars rave about? What is first on the list today, and why?" If the user has no cost per item, getting those figures is the first task. Mark as a favourite only what customers really favour. His guess at the profit this adds was for one restaurant, so measure it.
 
 ## Part 2: Premium tier
 
@@ -148,6 +165,14 @@ If the product promises to pay for repair or replacement, it may count as a warr
 
 It costs almost nothing and is worth something real to the customer. Keep the claim true: if a value is stated for the gift, it should be a price it is actually sold for. The gift must not come with a surprise charge.
 
+**Recombine what you already pay for.** Sawdust can become a whole new product, not only a bonus.
+
+1. Write down, in detail, everything the business already does and pays for: the space and the hours it sits empty, staff time not fully used, calls made, events attended, checklists and procedures.
+2. Ask how these could be combined into something valuable at no extra cost.
+3. Favour the one move that does several jobs at once.
+
+Example: a dance studio that is empty on weekday mornings, with a senior teacher who has spare hours, runs a paid teacher-training morning. It brings cash, content, and future hires. A small version: turn internal checklists into free guides that bring in leads. Expect to adjust who is let in. An entry bar set too low draws the wrong people.
+
 ### Buyer financing as a design choice
 
 When buyers can spread or borrow the cost, more of them buy, and at higher prices. He points to how lending holds up whole markets, such as education. Treat this as part of designing the offer, not only a rescue at the end of a sale.
@@ -157,6 +182,21 @@ When buyers can spread or borrow the cost, more of them buy, and at higher price
 - When judging a new market, how easily buyers can pay over time is one thing to weigh.
 
 This is the area to be most careful in. Lending is regulated. Show the cash price, the total cost, and any interest or fees before the buyer agrees. Never push someone into debt they cannot carry, and never treat "everyone can find the money" as a reason to press. When someone says they cannot afford it, first check whether the value was made clear. Then take a real "no" as a no. Check local law. Not financial advice.
+
+### Make the add-on easy to use
+
+### Two upgrade rates
+
+Track upgrades as a pair:
+
+- **Share of qualified customers who upgrade.** This shows how good the upgrade conversation is.
+- **Share of all customers who upgrade.** This shows how the whole model is working.
+
+High on the first and low on the second means too many buyers who can never qualify, or a core product that does not get people to the qualifying point. Fix that before retraining sellers.
+
+To make upgrade conversations happen at the right moments (see `parts/money-model.md`, When to offer the next thing), he splits the pay: the account manager earns a flat fee for spotting the moment and handing over cleanly, and a seller earns commission on the sale. Where a renewal needs a real selling conversation, commission fits. Where it renews in the background, a percentage of a book of accounts tends to breed coasting. Asking only at the very end is the worst timing. Pay design belongs to `hormozi-team`, and pay must never reward pushing an upgrade the customer does not need.
+
+For repeat orders from marketplace buyers, past-buyer emails, and care plans, see `parts/repeat-buying.md`.
 
 ### Make the add-on easy to use
 
@@ -187,7 +227,11 @@ An add-on that sits unused is not bought again. When designing one, tie its use 
 - A downsell that costs a lot of time or money to deliver.
 - Ignoring the cost to deliver.
 - Leading with the lowest-profit item.
+- A price list ordered by habit, with no cost figure per item.
+- Counting customers kept and never checking what the same group now spends.
 - Treating financing as free money, for the buyer or for the business.
+- Watching only one upgrade rate.
+- Space, staff hours, and materials already paid for that nobody has tried to sell.
 
 ## Guardrails
 

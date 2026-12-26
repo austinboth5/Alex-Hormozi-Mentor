@@ -35,7 +35,20 @@ Use these when the four scores alone do not show what is wrong.
 - **Say the outcome the way the buyer pictures it.** Ask what job the purchase really does for them. It is sometimes not the obvious one. His example: a certification company found many buyers mainly wanted to belong to a group of like-minded people. Have the user ask five recent buyers why they really bought.
 - **Time you spend is not value.** A specialist who has done the job thousands of times is worth more than a beginner, and takes less time. Never price or pitch by hours spent. Proof and track record raise how sure the buyer feels.
 - **Effort and sacrifice are two lists.** Effort is what they must start doing and would rather not. Sacrifice is what they enjoy and must give up. Write both lists for the product, then remove what you can.
-- **Work the bottom half.** Bigger promises and more testimonials are what everyone does. Cutting the wait and the work is harder to copy and more convincing. If a rival is free, win on speed.
+- **Work the bottom half.** Bigger promises and more testimonials are what everyone does. Cutting the wait and the work is harder to copy and more convincing. If a rival is free, win on speed. For choosing one advantage to lead with, open `parts/ways-to-win.md`.
+- **Time is two lists as well.** Minutes a day the buyer must give, and months until the result. Hidden costs such as calls, travel, and waiting are often the dearest part of the price for the buyer. List which of them the offer removes.
+
+**The friction list.** A companion to the four parts, for a product people want but find unpleasant to use. Once a buyer wants the result, the remaining work is removing what makes getting it unpleasant. Five buckets:
+
+| Bucket | Meaning |
+|---|---|
+| Delay | How long it takes |
+| Effort | New things they must do |
+| Sacrifice | Things they must give up |
+| Risk | Extra cost or exposure they take on, such as ad spend on top of an agency fee |
+| Inconsistency | It works only some of the time |
+
+A tool that fails one time in twenty is resented however much it can do. To use it: list every way the product falls into the five buckets, rank them, take the list to the team, and work on number one until it is gone before touching number two. Value is hard to define. Problems are easy to spot.
 
 ### Quick score against a rival
 
@@ -99,12 +112,24 @@ If the answer is no, questions about scale, delivery load, or a ladder of offers
 
 Do not over-polish the list of inclusions. Buyers rarely remember it. They remember whether the user understood their problem and whether the fix seemed clear and believable.
 
+### The one-sentence offer
+
+A five-step intake for someone with no idea what to sell.
+
+1. **What.** Pick from three sources. Pain: a problem they went through and solved. Profession: a skill from a current or past job, sold as contracting, consulting, or teaching others in the trade. Passion: what they read and watch in spare time. A narrow problem is enough.
+2. **Who.** People like them, people they have already helped, or a group they think is underserved. He recommends people like them, because they already know the troubles and will care more. Narrow it with at least three of these: age group, profession, pains, interests, life stage. Test: picture a room of only these people. Would the user be glad to walk in and help?
+3. **The good stuff.** The result, and how much faster, easier, and surer it comes.
+4. **The bad stuff avoided.** Risk, slowness, and effort. Effort has two halves: liked things they get to keep, and hated things they never have to start.
+5. **Combine:** "I help [who] get [good stuff] without [bad stuff]."
+
+Do not wait for a perfect pick. Choose the best of the imperfect ideas, talk to customers, and make it less wrong each week. Whether to start a business at all belongs to `hormozi-founder`.
+
 ## Three tests for a finished offer
 
 An offer is everything given in exchange for money: the product or service, the price, the terms, and what the buyer must do. It is the bridge between a stranger and a customer, so it should show them what being a customer will be like.
 
 1. **Believable.** An offer that sounds too good gets ignored. Give the true reason it exists, such as real spare capacity or a real opening. If there is no true reason, shrink the claim.
-2. **Fits in a sentence or two.** A customer should be able to explain it to a friend. If it takes a paragraph, it is not clear yet.
+2. **Fits in a sentence or two.** A customer should be able to explain it to a friend. If it takes a paragraph, it is not clear yet. **The one-text test:** have the user write the offer as one text message to a friend who fits the customer type, with what they get, the price, and the terms, then ask "would you reply 'I'm in'?" Rewrite until that is an easy yes. The user should be able to state it, stop talking, and point to where to pay. An offer that only works after a long build-up is leaning on persuasion.
 3. **Makes money.** The business behind it must still profit after a generous front end. Check Step 6.
 
 ### Promise what a typical customer gets
@@ -135,6 +160,17 @@ Write out each small step the customer takes on the way to the result. For each 
 Add things specific to their world that could get in the way. Add what they need right before starting, and what they need right after succeeding. Aim for five or more problems per step.
 
 List what buyers *believe* will stop them, not only what truly would. You don't know which one stops a given person, so cover them all.
+
+**Buyer interview questions.** If the user is not their own customer, have them interview buyers like a relaxed sales call:
+
+- What are you struggling with? For how long? What makes it painful?
+- Describe a time it went wrong. Describe the ideal.
+- What have past fixes made you give up that you liked?
+- What did they make you start doing that you hated?
+
+The last two feed the "without" half of the offer sentence. Small, specific annoyances get past people's filters better than big vague promises.
+
+**A named method.** Later, the fix can be written as a checklist (do all, any order) or as steps (in sequence) and given a short name. Beginners can skip the name until they have done the work a few times. The name must describe a real process that the user really follows.
 
 ### Step 3: Turn each problem into a solution
 
@@ -167,7 +203,9 @@ Rate every item on value to the buyer and cost to you.
 - Cut every low-value item, even the cheap ones. Filler hides the good stuff.
 - Check that every objection from Step 2 still has an answer.
 - Swap costly items for cheaper ones that do nearly the same job.
-- Spend the costly effort only on the biggest sticking point.
+- Spend the costly effort only on the biggest sticking point. When the offer looks like every rival's, his later teaching keeps a second set of high-value, medium-cost items: see "The worth-the-cost bucket" in `parts/ways-to-win.md`.
+
+**Show the work you already do.** A stronger offer does not always need more in it. Often the buyer cannot see how much is already included. Write out every job carried out to produce the one result: setup, pages, copy, follow-up, testing, fresh versions, reporting. Present that list in the offer so the price sits beside visible work. Example: an ads agency turns "we run your ads" into fourteen named jobs done each month. List only work that is really done every time.
 
 ### Step 6: Check the margin
 
@@ -202,10 +240,16 @@ Then send them to `parts/offer-enhancers.md` for bonuses, a guarantee, real urge
 - Pricing or pitching by hours spent.
 - Showing only best-case results, so good outcomes feel like a letdown.
 - An offer too good to believe, with no reason given.
+- Adding more to an offer when the buyer cannot see what is already in it.
+- Working on five friction points at once and removing none.
+- A method name with no real process behind it.
+- Waiting for the perfect idea before talking to a single buyer.
 
 ## Guardrails
 
 - Results shown to buyers must be real and typical, with records kept. Results and income claims are regulated in many places. Have them checked.
 - The "reason why" behind a generous offer must be true.
+- Age, sex, and similar traits are for picturing the buyer. Check advertising and discrimination rules before targeting or excluding anyone by them.
+- A list of included work must match what every customer really receives.
 - His examples are his history, not a forecast for the user.
 - This is coaching, not legal, tax, or financial advice.

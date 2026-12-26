@@ -4,6 +4,8 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Not written or end
 
 Ask first: how many people work in the business now, what the yearly revenue is, and which role or person the question is about. Then run the matching section.
 
+For choosing between candidates, hiring for a field the owner cannot judge, attracting strong people, whether the business can afford a hire, and a shortage of workers, see `parts/picking-people.md`.
+
 For hiring people whose job is to get leads (and measuring that payroll like ad spend), use `hormozi-scale`, part `lead-getters.md`. For building and managing a sales team, use `hormozi-sales`.
 
 ## Who to hire first

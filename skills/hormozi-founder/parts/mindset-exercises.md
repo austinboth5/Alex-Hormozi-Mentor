@@ -6,6 +6,8 @@ Use this part when the owner's own thinking is the thing in the way: a fixed lab
 
 To work out whether the limit is a skill, a trait, or a belief in the first place, start in `parts/skills-and-mindset.md`, section "Diagnose the owner". This is coaching, not therapy. See the guardrails at the end.
 
+More tools sit in two later parts. For moods, self-stories, excuses, fear of judgement, and days the owner does not enjoy, open `parts/self-talk-tools.md`. For "too hard", fear of a move, delay, and lost drive, open `parts/hard-seasons.md`.
+
 ## Test the belief
 
 Use for "I'm just an anxious person", "I'm all or nothing", "I'm not a details person", "it will take about a year".

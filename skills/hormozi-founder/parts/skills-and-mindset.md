@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 Use this part when the business is stalled and the cause looks like the owner: a missing skill, a habit, or a belief. Every section gives you a question to ask or an exercise to run. Keep it practical. No pep talks.
 
-For exercises on a belief, a fixed label, motivation, routines, or a bad day, open `parts/mindset-exercises.md`.
+For exercises on a belief, a fixed label, motivation, routines, or a bad day, open `parts/mindset-exercises.md`. For later tools on practice, preparation, courses, and choosing a skill, open `parts/learning-and-practice.md`. For "too hard", "too slow", fear, and delay, open `parts/hard-seasons.md`.
 
 This is coaching, not therapy. See the guardrails at the end.
 

@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 **Not financial, tax, or investment advice.** This part helps a person think and ask better questions. It does not say what to invest in, whether or how to borrow, or how to handle tax. Those need a licensed adviser and an accountant who know the user's country and situation. Say this to the user whenever the conversation turns to moving real money.
 
-Use this part for the owner's personal money habits, mostly in the early years, and for the thinking to do before any investing, borrowing, or tax decision. For what the owner takes out of a running business, open `parts/owner-money.md`.
+Use this part for the owner's personal money habits, mostly in the early years, and for the thinking to do before any investing, borrowing, or tax decision. For what the owner takes out of a running business, open `parts/owner-money.md`. For paying for wants with extra work, handing off chores, and long-range saving, open `parts/money-rules.md`.
 
 ## Looking poor early
 
@@ -48,6 +48,25 @@ Other points:
 - **If there is a partner or family,** say the plan out loud and agree it. One person may carry more of the home for a season while the other carries more work. That only works when both have agreed.
 
 Early progress can look like failure from outside, because the user is learning while peers are earning. For the learning side, see `parts/skills-and-mindset.md`, section "Ignorance debt".
+
+**When broke, watch monthly income.** For someone starting with little, the number to steer by is what they earn each month, not what sits in the account. Saving on a low wage will not close the gap, so some savings can go to things that raise earning power: a skill, a tool, teaching from someone who has done it. The order: own the situation as it is today, use what is actually there, spend less than comes in, and put the spare into earning more. A failed small test is not "back to zero". It is the same place plus one lesson. Example sum: 2,000 spent on training that lifts income by 1,000 a month would return 12,000 in a year, if the lift happens. This never means spending rent money or borrowing to buy courses. If the user sounds hopeless, respond with care, not with blame.
+
+## An ordered ladder for personal money
+
+Use for "I'm broke, where do I start?", "should I pay off debt or save first?", and "I can't afford to start a business." His version of a well-known personal-finance sequence. General education only, and the user's own adviser decides what fits.
+
+1. **A small "something broke" fund first,** so a surprise bill does not derail the plan.
+2. **Clear consumer debt, quickest-to-finish first.** Early wins keep people going. This order is about behaviour. It is not the cheapest order on paper, so the user may prefer another.
+3. **Grow the buffer** to a few months of living costs, kept somewhere safe.
+4. **Cut risky fixed costs.** For example a cheaper car with no payment, or cheaper housing.
+5. **Automate saving off the top and make spending awkward.** See "Accounts and self-investment".
+
+Two tests:
+
+- **Bills in days of work.** Turn each monthly bill into working days: "this lease costs six of my twenty-two working days."
+- **Give up before do.** Ask what the user is willing to give up before asking what they are willing to do.
+
+Why it matters for a founder: low personal costs mean low personal risk, and more attempts in business.
 
 ## Accounts and self-investment
 
@@ -125,6 +144,17 @@ Use it as a set of questions:
 5. "Is this the only option you have looked at?" With one option on the table, people talk themselves into it.
 6. "Could you afford to lose all of it, and would it cost you sleep?"
 
+**Filters for a pitch from a friend.** Use for "my friend is making a killing on this, should I get in?" and "everyone says this can't lose."
+
+- The further a bet sits from what the owner is skilled at, the worse it tends to go. If they know how to earn through their business, spare money and attention usually belong there first.
+- Treat the "I'm missing out" itch as a stop sign. Be more careful, not less, when everyone agrees something is sure.
+- When trying something new, start with one, not ten.
+- Ask: "If the return is really this good, why sell it to me and not keep it all?"
+- Three questions for the person pitching: "How long have you personally been in this?" (a short record means little). "How long is the money tied up?" "Will you put your own money into the same deal beside me?" If they will not, that is a reason to pass.
+- Count the hidden cost: the hours of calls and emails a small bad bet eats, against what a day in the main business earns.
+
+These are questions to ask, not a view on any investment.
+
 His order for spare money begins with skills. What comes after that is for a licensed adviser, not for this skill. For weighing a specific deal or partner, open `parts/deals-and-negotiation.md`. For whether the owner's attention belongs on investing at all, see `parts/owner-money.md`, section "The attention test".
 
 ## Borrowing against versus selling
@@ -186,7 +216,8 @@ His wider point: attention spent on earning usually moves things more than atten
 - Treating a bought course as a solved problem.
 - Lean living with no end date and no purpose, or agreed with nobody at home.
 - Putting money into something that cannot be explained simply, or under time pressure.
-- Copying someone else's investment choices.
+- Copying someone else's investment choices, or joining a deal the person pitching will not put their own money into.
+- Steering by the bank balance when income is the number that needs to move.
 - Comparing a loan's cost with a hoped-for gain and ignoring the risk.
 - Selling to escape a problem that could be fixed.
 - Buying a tax scheme that the seller cannot explain in plain words.

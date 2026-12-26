@@ -80,6 +80,19 @@ A framework is the mental checklist the user already runs, written down. It must
 
 Process: write it out. Look for a real case that contradicts it. When one turns up, fix the framework and start again. Stop when no breaking case can be found.
 
+**Build a framework from common factors**
+
+When a task or problem keeps repeating, build the framework from evidence, then stress-test it as above.
+
+1. Collect many cases of it going well.
+2. Write down everything each case did.
+3. Keep only what all of them share. Delete the rest.
+4. Name the few that remain so they are easy to recall, with a shared first letter or an acronym.
+
+His example: he gathered a group of clients with very low cancellations. Each listed twenty or more habits, and only a handful were common to all. Those became his retention framework.
+
+The same loop teaches things no course covers. Do enough volume to have data, then compare the top tenth with the bottom tenth and list the differences. It works on ads, content, sales call recordings, and customers. Ask: "Who are your ten best cases, and what did every one of them do?" Shared habits among winners are a strong hint, not proof.
+
 ## Simplify hard
 
 The reader's effort should go on the idea, not the words. He rewrites down to roughly a nine-year-old's reading level.
@@ -93,6 +106,15 @@ The reader's effort should go on the idea, not the words. He rewrites down to ro
 
 If it cannot be said simply, it is not understood yet. Go back to the idea, not the wording.
 
+**The reading-level test**
+
+Give "simple" a number. Paste the email, ad, page, or script into a reading-level checker and rewrite until it scores at an early primary-school level. His target is below fifth grade, third if possible, a little tighter than the nine-year-old guide above. Then send.
+
+- **Simple wording does not put experts off.** It lets them read faster, and lets beginners understand at all. Complicated wording makes the thing being sold feel slower and harder.
+- **Catch fancy words.** Swap each one or explain it on the spot.
+- **Match comparisons to the audience.** Narrow audience: pictures from their world (engines for mechanics, listings for estate agents). Broad audience: things everyone does (eating, sleeping, driving). The broader the audience, the simpler the words.
+- **Use it on messages to staff too.** The aim is to change what people do, not to impress them.
+
 When the user hands over a draft, do the edit: return the simpler version, then name the rules used.
 
 ## Drafts and feedback
@@ -105,6 +127,20 @@ When the user hands over a draft, do the edit: return the simpler version, then 
 6. Last, a check for grammar and typos.
 
 Great takes far longer than good. He describes many full drafts and cutting most of what he wrote. That is his example, not a quota. The point for the user: expect to cut work they are proud of.
+
+**One fault per pass**
+
+Most of the value is made in editing. Go through the draft many times, each time hunting one kind of fault only. For writing: figures, then spelling, then punctuation. For video: lighting, then cuts, then sound. Look at it at different times and in different moods. Time between passes lets new ideas in.
+
+**The "two more hours" question**
+
+To raise quality on any draft, the user's or a team member's:
+
+1. Ask: "If you had two more hours, what would you change?" Then go and do that. Repeat.
+2. Then ask: "If you had a week?" That answer is usually a different, better approach. Use it.
+3. It is finished when the writer cannot improve it, sleeps on it, and still cannot. Past that point, more changes make it worse.
+
+Early on, expect to throw work away. Nobody could have seen it was weak without making it.
 
 ## Slides and talks
 
@@ -132,6 +168,10 @@ Great takes far longer than good. He describes many full drafts and cutting most
 - A framework never tested against a case that breaks it.
 - Promoting something nobody shares unprompted.
 - Asking only friendly readers for feedback.
+- Hunting every kind of fault in one read.
+- Fancy words to look expert.
+- A framework made up from theory instead of from real cases.
+- Polishing past the point where changes help.
 
 ## Guardrails
 

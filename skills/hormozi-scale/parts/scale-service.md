@@ -23,6 +23,49 @@ More sites multiply whatever one site earns. Thin profit per site, copied, becom
 
 Once one site is very profitable without the owner, the user has a real asset and real choices: keep it, sell it, or copy it by one of the four ways.
 
+**The second-site test**
+
+An owner who is well liked can make one local shop work just by being in it. The business is only proven when a second site, run by other people, matches the first. Opening a second site a few months after the first turned a profit is the common mistake. The usual result: site one dips because the owner left, costs double, and profit stays where it was. Run two checks first.
+
+1. **The money check.** Service chains that grow usually put an operator in each site who earns a share of that site's profit. Site one must earn enough to pay that person well and still pay the owner. If it cannot, it is not ready. (His share figures come from US businesses he has seen. Work out the user's own.) **Count the manager's wage.** If the owner runs the site unpaid, its profit is flattering. Subtract what a capable manager would cost before judging the site or the return on the next one. A healthy-looking profit can shrink to a fraction. An owner doing several part-time jobs across sites needs the roles reorganised before anything is copied.
+2. **The absence check.** The site holds or grows with the owner fully away. Being out of selling and serving while still managing does not count. Start with a trial of a few weeks, then a full month. His stronger bar is about six months of flat or rising numbers with no involvement, to the point where the owner is bored. Step 4 above says this can take a year or two. Both are his tellings. The point is the same: proof first, then copy. A later telling sets two levels. The baseline is a month away with nothing falling apart. The real target is about three months away, no calls, and a bigger business on return. A site that only holds flat while the owner is away will likely slip once attention moves to the next one. Run it as a stress test: go away, see what breaks, fix that with a person, a process, or a one-time project, and go again. For a small firm, a shorter staged version is a sensible start.
+
+**Three more signs it is time**
+
+- **The first site is squeezed.** More seats, shorter sessions, gaps in the timetable closed, longer hours. If the reason for opening is "to make more money", ask: "If one site could earn twice as much, why have two?"
+- **More good people than one site can reward.** The sign is a star who will leave without a bigger role.
+- **More cash than the owner can use,** with a new site clearly the best use of it.
+
+Rushing gets site two sooner and site ten later. Picture the finished business too. If it would not have dozens of different side partners, do not open sites through one-off partner deals now.
+
+**The operator deal.** The operator gets a profit share, or a path to part-ownership, in exchange for one thing: the owner's phone does not ring. Test that the deal is understood with a role-play: "A pipe bursts on a Saturday. What do you do?" If the answer is "call you", it is not understood yet. Ownership deals need a lawyer. Stepping out as the owner is covered in `hormozi-team`.
+
+If the user is already stretched over too many sites: hire a strong operator, usually paid for out of the owner's own pay, or cut back to one site and get it right. For a service with several lines, the core offer must make money alone before lines are added.
+
+**Online or a second site: the ping-pong trap**
+
+Some owners think they must move online to be free. Freedom comes from handing the site to good people, and a physical business can run without its owner. The trap is running the shop and a new venture together. The new thing gains, the shop dips, the owner runs back, the new thing dips, and it repeats. Make the user choose: grow the shop, or cut shop time to the minimum and commit to the other thing. Both paths start the same way, by handing off site one and passing the absence check. A second site also reuses knowledge the owner has already paid to learn. A new field does not.
+
+**Owner magic fades at later sites**
+
+The first site carries the owner's fingerprints. Regulars know them and the staff grew up with them. Later sites lack that, so leads and standards feel less steady there. Tell the user to expect it. The fix is process and people, not a new strategy.
+
+- If the same model makes money in some sites and not in others, the lever is the people running each site, not the model.
+- For a chain, ask whether the sites were bought or built. Each brings different problems.
+- **Lift each site before adding sites.** Fixed costs barely move when a site sells more, so higher sales per site can reach a profit goal with no new openings. Choose changes the current team can carry out at low risk: a written sales script, paperwork done before the visit, more spend on the channel that already pays.
+
+**Unwinding growth that outran delivery**
+
+Over-expansion in one line: customers were sold faster than good people were hired and trained to serve them. Selling then has to continue just to cover the wages of under-trained staff, while service and reputation slip. It often begins because one unit earns too little, so the owner adds units. Use this when the user says "we grew too fast" or "I have to keep selling to make payroll".
+
+1. Slow new sales on purpose.
+2. Put the freed time into interviewing and training. Consider paying more for people who already know the job.
+3. Fix delivery and the reasons customers cancel.
+4. Fund it from the owner's pay where possible. Ask first whether the owner has savings. With no cushion, the slowdown has to be gentler.
+5. Expect profit to dip before it recovers. As customers stay and referrals return, it can pass the old peak. This can take a long time.
+
+Rule to give the user: aim for better and bigger tends to follow. Aim for bigger and quality tends to fall. Years spent getting one unit right are not wasted.
+
 ## Productize before you multiply
 
 This is the requirement under all four ways. To productize a service means to turn it into the same defined thing every time, so someone else can deliver the same result.
@@ -31,6 +74,29 @@ This is the requirement under all four ways. To productize a service means to tu
 - Cut the variation. Write the steps down.
 - Lower the skill needed to deliver it well.
 - Test it: can a trained person who is not the owner get the same result? If not, keep working here before expanding.
+
+**Find the simple, repeatable job**
+
+Among everything a service firm does, look for the one job that is easy to explain and sell, wanted by many people, quick and cheap to deliver, and nearly the same each time. His handle for it is the "shower door", after a glass fitter who dropped long custom projects to fit only shower doors, several in a day. Score the simple job against the custom work on four things:
+
+- Profit from a customer compared with the cost of winning one.
+- Size of the market.
+- How fast a job starts and finishes.
+- How standard it is.
+
+A lower price per job can still win on all four. If the owner says the simple job is less interesting: in a large company every owner's day looks much the same, managing the people who run sales, marketing, and finance. Pick the path most likely to get there.
+
+**From a handful of sites to many**
+
+Going from a few sites in one town to many across new towns is a different game. Nobody knows the name there, so each opening needs a real launch plan.
+
+1. **Strip the model to its smallest form.** Least floor space, fewest staff, shortest menu.
+2. **Build a launch team.** Its only job is to fill a new site before opening and hand it to that site's managers. See "Pre-sale launch for a new location" in `parts/partners-and-launches.md`.
+3. **Do not rest the plan on one ad channel.** Every channel gets more costly over time.
+4. **Run the no-new-customers test.** "If nobody new joined for three or four months, would the business be fine?" If not, fix retention before copying.
+5. **If profit per site is thin, run a margin project first.** Aim to find about one percentage point of profit margin a month for a year: trim the menu to the best sellers, buy as a group, renegotiate suppliers.
+
+A model can be good for the customer and still not be good enough for whoever pays for the next site. If franchise buyers are not signing, check per-site profit before the sales pitch.
 
 For training people to deliver it, see "Train with document, demonstrate, duplicate" in `parts/lead-getters.md`. For handing work off and stepping back as the owner, use `hormozi-team`.
 
@@ -103,6 +169,22 @@ When the choice is between owning more sites and franchising, run four checks wi
 
 Build it as something a buyer could take over, whether or not a sale is planned.
 
+**Return on the money put into expanding**
+
+Before adding capacity (a site, a machine, a team), count the full cost: the build-out, launch marketing, recruiting, and wages until it pays its way. Then ask three questions:
+
+1. How fast does the money come back?
+2. What is the return in the first year?
+3. What does it earn each year once it is full?
+
+Set the bar well above what hands-off investing pays, because this money comes with the owner's time and worry attached. His own bar, from service chains, is several times the money back each year once a site is full. That is his example, not a standard.
+
+- Two things drive payback speed: how costly the build-out is, and how good the user is at launching.
+- Spending more up front to open full usually beats opening quietly and filling slowly. If a new site is filling slowly, look at the launch before the location.
+- Prefer a model with more profit per site. Every site brings hassle, and fewer are then needed.
+
+The matching test for the owner's own money is in `hormozi-founder`.
+
 ## The franchise and license line
 
 As he describes the US rules, a franchise is three things together: the brand name, the business systems, and a fee. A license uses only two of the three, for example name plus fee with no required systems, or systems plus fee under the operator's own name. Using all three and calling it a license can be treated as an illegal franchise.
@@ -115,8 +197,9 @@ This is a rough picture, not legal advice. The rules are technical and differ by
 2. The productize check: what still depends on the owner, and what to fix.
 3. The answers to the four decision questions and the way chosen. For own versus franchise, the four checks with the user's numbers.
 4. The main downside of that way, said plainly.
-5. The first step this month.
-6. Who to speak to first (a lawyer for franchise or license, an accountant for the funding).
+5. For a second site: the money check, the absence check, and the operator deal.
+6. The first step this month.
+7. Who to speak to first (a lawyer for franchise or license, an accountant for the funding).
 
 ## Mistakes to call out
 
@@ -131,10 +214,21 @@ This is a rough picture, not legal advice. The rules are technical and differ by
 - Franchising a business whose sites pay back fast, just to grow quicker.
 - Choosing own or franchise by taste without the per-site sums.
 - Wanting more locations for the status of it.
+- Opening site two a few months after site one first made a profit.
+- Counting "I only manage now" as proof the site runs without the owner.
+- Running the shop and a new venture together, and bouncing between them.
+- Blaming the model when some sites make money and others do not.
+- Adding units because each one earns too little.
+- Selling faster than people can be hired and trained.
+- Keeping custom work because it is more interesting than the simple job.
+- Judging a site's profit while the owner manages it for free.
+- Opening site two when site one only holds flat without the owner.
 
 ## Guardrails
 
 - His costs, timelines, and results are his history and his rules of thumb. Do not present them as what the user should expect.
 - Franchising and licensing are regulated. Leases, loans, and investor money carry real risk. Send the user to a lawyer and an accountant before they sign or sell anything.
 - Any earnings claims made to people buying a franchise or license must be true and backed by records.
+- Profit shares and ownership for operators are legal and tax matters. Cutting the owner's pay or slowing sales needs a cash cushion. Check both with a lawyer and an accountant.
+- Expansion sums are planning tools, not investment advice.
 - Not legal, tax, or financial advice.

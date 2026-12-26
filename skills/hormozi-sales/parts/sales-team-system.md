@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos on building and scaling sales teams (logged in SOURCES.md).
 
-This part covers how a sales team is put together: the three-role outbound system, the promotion ladder, who to hire, how to test them, and the first two weeks. The weekly habits (script, recordings, drills, contests) are in `parts/sales-team.md`. Coaching, meetings, standards, and reading the team's numbers are in `parts/sales-management.md`. Pay design and general hiring belong to `hormozi-team`. Writing the cold call or message itself belongs to `hormozi-leads`.
+This part covers how a sales team is put together: the three-role outbound system, the promotion ladder, who to hire, how to test them, the first two weeks, who should lead the team, using an outside sales team, and what sales should cost. The weekly habits (script, recordings, drills, contests) are in `parts/sales-team.md`. Coaching, meetings, standards, and reading the team's numbers are in `parts/sales-management.md`. Pay design and general hiring belong to `hormozi-team`. Writing the cold call or message itself belongs to `hormozi-leads`.
 
 **Honest versions only.** His description of the hand-off between roles includes staged moments: a closer who pretends to be too busy, and a qualifier who says "I don't normally do this" when they always do. Those are left out. The honest hand-off is below.
 
@@ -31,6 +31,17 @@ His later view: great salespeople are mostly found, not built. Effort put into c
 - **For the owner who dislikes selling:** learn it anyway. It is a core skill in a small business, and it is how you learn to recognise a good seller.
 
 **How this differs from the rest of this repo.** `hormozi-scale` teaches a train-by-showing method: write the task down, do it in front of the person, then watch them do it. That treats skill as something you build. For sales roles he leans the other way: choose for natural ability, and use training to pass on the process. Hold both. Use train-by-showing for the process, the script, and the buyer's problem. Be honest that it will not turn everyone into a closer. `parts/sales-team.md` also records his earlier preference for hiring believers such as past customers over experienced closers. The common thread is belief plus early proof of ability.
+
+**Group interviews and the smallest skill gap.** A later lesson, for roles with a short sales cycle:
+
+- **Past sales experience on paper predicts little** for these roles, and screening by it slows hiring.
+- **Group interviews.** Bring many applicants onto one call and give each a minute or two. Pick the ones who speak up, speak clearly, and encourage the nervous people.
+- **Hire for the smallest skill gap.** Words like "kind" and "hardworking" are bundles of many small skills that take years to build. A script takes a few weeks. So hire people who already have the slow-to-teach traits, and teach the script.
+- **It flips for rare senior expertise.** There, teaching your ways is quicker than teaching the craft, so hire the craft.
+- **Pay.** Higher pay draws people with smaller gaps. Changing the pay plan later rarely changes behaviour, because the reward arrives too late. The exception he names is "Pay on cash collected" in `parts/sales-management.md`.
+- **Fast, small feedback does change behaviour.** Post each win from the payment system the moment the sale is processed, not when the seller announces it.
+
+How this sits with "Where to look" above: for a long or complex sale, experience in the same kind of sale still counts. For a short, scripted sale, traits beat the resume.
 
 **Cautions for the coach.** The first-cycle rule is his experience, not a law. Before acting on it, check the rep had a fair shot: real leads, a script, recordings to learn from, and coaching. A product or lead problem looks the same as a weak rep. Ending someone's job is covered by employment law.
 
@@ -108,6 +119,54 @@ The small milestone raises for closers (a little more per deal at set counts of 
 
 The pay figures he quotes for each role are his history. Do not hand them to the user as targets.
 
+His later teaching adds smaller steps, lead tiers as a reward, rungs set by deal count, and promoting closers only from setters. See "Career path: small steps and better leads" and "Setters first, closers from inside" in `parts/sales-hiring-and-training.md`, which say when each version applies.
+
+## The profile of a sales leader
+
+`parts/sales-management.md` says the best closer rarely makes the best manager. His later lessons say why, and who does.
+
+- **The hard-driving closer** wants to win personally. Last week's rivals resist their coaching.
+- **The attentive closer** also sells well, wants teammates to win, and enjoys one-on-ones. This type sometimes manages well.
+- **The pure process person** with no feel for selling gets mediocre results too.
+
+**The profile that worked for him** (on his third try): likes people, understands selling, enjoys watching reps improve, is organised, tracks numbers, and can repeat the same instruction endlessly without losing energy. The team's output is a diluted copy of this person.
+
+- **If a promoted closer is failing as manager,** offer a return to the old role. Any change to someone's job needs the same care as in the guardrails below.
+- **Finding one.** Senior people rarely answer job ads. Reach out directly or through a recruiter, to many people, with a short honest note saying the role looks like a fit and asking to describe it.
+- **The owner must understand selling** in a company that lives on sales. Otherwise whoever runs sales holds all the cards on pay.
+
+Interview questions for a sales leader are in "The manager's job" in `parts/sales-management.md`.
+
+## Outside sales team or in-house
+
+An outside closing team (a firm paid a share of what it sells) is a fair stopgap when nobody inside can sell and cash is needed now. Three costs to weigh:
+
+1. **The fee.** A large share of collected revenue.
+2. **Weaker results.** An outside team guards its own hourly earnings, so it tends to pitch only the sure things.
+3. **A lower sale value for the company.** A buyer of the business marks down revenue that depends on an outsider.
+
+**Order for bringing sales in-house:**
+
+1. Hire the sales leader first.
+2. Rebuild pay.
+3. Rebuild the process one funnel number at a time. See "The five numbers" in `parts/sales-management.md`.
+4. Hire and train reps in volume: recruiters screen, the leader gives final sign-off, and new reps study recordings and role-play before live calls. Decide on each new rep within about two weeks. See "The first two weeks".
+5. End the outside contract only after the in-house team reliably beats it.
+
+Training on live buyers is the most expensive training there is, so keep new reps off real leads until they pass the role-play test. His hiring speed and dollar results are his history. Read the contract terms and get advice before ending an outside agreement.
+
+## What sales should cost
+
+Ask first: what share of revenue goes to sales today, who supplies the leads, and how hard is this sale?
+
+- **His target.** Total sales cost, management included, under about a tenth of revenue when the company supplies the leads. If reps find their own leads they are doing marketing too, and their share is higher. His target, not a rule.
+- **Pay for how rare the skill is.** An easy sale to warm customers does not need star closers or star pay.
+- **Pay setters and closers both on results.** A lift in show rate is worth the same as an equal lift in closing rate. Closers earn somewhat more because the skill is rarer.
+- **Stepped commission.** Set bands by closing rate. A minimum band keeps the job. The next earns recognition. Higher bands raise the commission rate. He expects the lowest band to turn over. Pair each band with a refund or cancellation check so higher rates are not won by overselling.
+- **Add the non-cash column:** praise, coaching time, status markers.
+
+Any band percentages should come from the user's own margins. The ones he mentions are illustrations. Pay design in general is in `hormozi-team`.
+
 ## The first two weeks
 
 His onboarding for a new closer.
@@ -128,6 +187,8 @@ His onboarding for a new closer.
 
 **After:** hit the minimum standard (for example, a minimum closing rate) and they move to a full calendar. Tell them the standard on day one.
 
+His later setter version and the gates for opening a calendar are "The setter bootcamp" and "Ramp gates" in `parts/sales-hiring-and-training.md`. How to set pay is in `parts/sales-pay.md`.
+
 Teach the buyer more than the product in these two weeks. See "Train on the buyer's problem" in `parts/sales-team.md`.
 
 ## What to hand back
@@ -138,7 +199,8 @@ Teach the buyer more than the product in these two weeks. See "Train on the buye
 4. A ladder for one role: rungs, the published number for each, the raise, and the move-down rule.
 5. An interview plan with the four tests.
 6. A two-week onboarding calendar and the pass test.
-7. A list of what needs a legal check: pay terms, trials, demotions, ending a job, recording consent.
+7. If asked: a sales-leader profile to hire against, an in-house plan in order, or sales cost as a share of revenue with a band outline.
+8. A list of what needs a legal check: pay terms, trials, demotions, ending a job, recording consent.
 
 ## Mistakes to call out
 
@@ -154,6 +216,12 @@ Teach the buyer more than the product in these two weeks. See "Train on the buye
 - Giving a new rep a full calendar on day one.
 - Over-screening callers when training is short and leads are cheap.
 - The owner never letting anyone else take a sales call.
+- Screening short-cycle sales hires by resume alone.
+- Hiring for script knowledge and hoping to teach work ethic.
+- Promoting the hardest-driving closer to manager.
+- Ending an outside sales contract before the in-house team has beaten it.
+- Star pay for an easy, warm sale.
+- Changing the pay plan and expecting behaviour to change by itself.
 
 ## Guardrails
 
@@ -161,7 +229,8 @@ Teach the buyer more than the product in these two weeks. See "Train on the buye
 - **Cold contact is regulated.** Calling and texting rules, do-not-call lists, caller ID rules, and consent rules differ by place. Showing a local number that misleads people about who is calling may be illegal. Check before starting.
 - **Pay by results** (per meeting, per sale) must still meet wage law. Whether someone is an employee or a contractor is a legal question. Put pay and ladder terms in writing.
 - **Trials, demotions, and letting people go** are governed by employment law. Publish the rules, apply them the same way to everyone, and get advice before acting.
-- **Hiring tests** must be about the job and applied the same way to every candidate.
+- **Hiring tests** must be about the job and applied the same way to every candidate. That includes group interviews: same time, same questions, and no judging on anything the law protects.
+- **Commission-only pay, stepped bands, and outside closers** all sit under wage, contractor, and contract law that differs by place. Get local advice before setting them up or ending them.
 - **Reward sales that stick.** Count refunds and cancellations against the number so the ladder does not reward overselling.
 - **Recording calls** for training needs consent in many places. Tell buyers and staff.
 - **His numbers are his history.** Call counts, booking rates, pay levels, and time to promotion are examples only.

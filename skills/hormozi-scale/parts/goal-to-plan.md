@@ -79,6 +79,8 @@ For each activity in the chain ask four things: how long does one take, how many
 
 Made-up illustration: 12 new customers a week × a 30-minute first session = 6 hours a week of first sessions. That needs a name and a slot on the calendar, or it will not happen.
 
+To choose which block is protected first, and how many hours it gets, see "Four hours a day on the one growth lever" in `parts/one-priority.md`.
+
 When two activities clash, one of them matters more. Decide which and schedule that one first. Designing roles and deciding who to hire belong to `hormozi-team`.
 
 ## The growth ceiling
@@ -117,6 +119,16 @@ Ask: **"What one thing, other than revenue, would have to triple for the busines
 - Treat that number as the trend and daily sales as noise around it.
 - A source that brings a small, dependable number of customers each month is worth starting. Several of these stack.
 
+**Plan inputs, read revenue as feedback.** When the target is a revenue figure, people do strange things to force it. Write the plan as inputs: how many pieces, calls, or hires, on what schedule. Read the result only as feedback on those inputs. When the user says "I'm growing too slowly", set the results aside and ask which inputs are not happening fast enough. "Why hasn't it worked yet?" is a thought about results. The answer is more of the input, aimed at getting better at it, not just more hours. Change focus rarely. Once the right limit is chosen, stay on it until something else breaks. Usually it only narrows inside the same lever: still leads, now a second source of them.
+
+**Track the small steps on a new channel.** A beginner sees only sold or not sold. Someone skilled tracks the markers in between, so they can see progress and find the broken step. When a new channel has no sales yet, write out the chain and check whether the earlier links are improving. For outbound calling: does the list reach the right people, do they pick up, do they stay past the opening line, do they agree to a next call, do they show, do they buy.
+
+- When it is not working and nobody can say why, look for a smaller step.
+- Judge by "moving the right way", not win or lose. One sale in four months can be real progress if each earlier link was fixed in turn.
+- Nobody can act on a late number such as revenue or cancellations. Only on the steps before it.
+- Set a limit before starting, so "the early steps are improving" does not become a reason to never stop. Pair it with "Check the sample size before quitting" in `parts/scale-leads.md`.
+- The same idea tests an expert or a hire. Ask what they measure. A strong one names several markers without being prompted.
+
 ## When the same goal keeps being missed
 
 If a goal has been set two or three times and never happens, stop pushing the person who owns it. Trace the chain.
@@ -128,7 +140,7 @@ If a goal has been set two or three times and never happens, stop pushing the pe
 5. Fix the step where the sums break. That is the real limit.
 6. Ask of that step: "Why do we do it this way?"
 
-Ask the question with a number in it: "We are at X a month. What exactly stops us being at five times X?" Until that has a clear answer, work on nothing else. Only one thing is the limit at a time. When it is fixed, the next one appears. If the user cannot find it, send them to `hormozi-mentor`.
+Ask the question with a number in it: "We are at X a month. What exactly stops us being at five times X?" Until that has a clear answer, work on nothing else. Only one thing is the limit at a time. When it is fixed, the next one appears. To put the whole team on that one thing, and to decide how long to wait before judging the fix, open `parts/one-priority.md`. If the user cannot find it, send them to `hormozi-mentor`.
 
 ## Quarterly goals as testable guesses
 
@@ -158,7 +170,13 @@ Rules that go with it:
 - **Pass it down.** Company goals sit at the top. Each team lead writes the guesses that would make them true. Each person can then say how their week links to customers.
 - **Give it real time.** A sheet filled in within minutes was not thought through. About a day a quarter is fair.
 - **Early on, starting to measure can be the goal.** With no baseline there is nothing to guess against.
+- **Spend real time on the problem line.** Tie it to the current limit on growth. One way to solve a problem is to decide it is not one.
+- **Write the input so it can be answered yes or no.** "Ran one page test every Monday" can be checked. Write the output as a number against today's.
 - In a larger business most growth comes from many small gains at each step, not one big idea. This format finds them.
+
+**Plan twelve weeks, not twelve months.** Keep one or two year-end targets, and put the planning effort into the next twelve weeks. In his telling about half of any detailed yearly plan is stale within the year. Test each planning item: "Does this change what we do now?" If not, drop it. Expect growth as a staircase: flat, work something out, jump, flat again. For a bold target, ask "what would have to be true for us to be first in our market?" Assume the end state, name the one or two big things that must have happened, price each, and check whether the business already holds the means. If it does, ask why they are not all pointed there now. Keep chaining with "and for that, what would I need?"
+
+**Pilot an expensive change on a slice.** Before rolling a costly fix out to everyone, try it on a small share of customers. Agree in advance which numbers would justify the full rollout. At the end keep the two review questions apart: was it done properly, and did the number move. If it was done properly and nothing moved, the problem is still open and needs a new guess. For the rollout decision, compare what the extra hire costs a year with what the fix saves or adds. Early weeks of any change look messy. Treat early numbers as a to-do list, not a verdict. Small slices give noisy numbers, so check the sample size. Made-up example: a membership tests a personal welcome call on every fifth new member for 60 days, having agreed that a clear drop in first-month cancellations justifies hiring for it.
 
 **Small goals that get hit.** Owners often aim to double every quarter and keep missing. His later view: steady growth of a tenth or a fifth each quarter is strong and adds up quickly. Set a target the team is confident of reaching, beat it early, then reset. Repeated hits build belief and stop risky moves made to meet a made-up deadline.
 
@@ -200,6 +218,10 @@ Plateaus often come from doing a later stage's work too early. Ask for yearly re
 - Still chasing the target on an input after the output did not move.
 - Blaming the team when the guess was wrong.
 - Goals so large they are missed every quarter.
+- Forcing a revenue number instead of planning the inputs.
+- Seeing only "sold or not sold" on a new channel.
+- A detailed twelve-month plan that changes nothing this quarter.
+- Rolling a costly fix out to everyone before a small trial.
 
 ## Guardrails
 

@@ -4,6 +4,8 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Not written or end
 
 Use this part when the user already sells something and asks how to deliver it differently, add a level above or below it, stop selling hours, or make the product itself better. For building an offer from scratch, use `parts/offer-builder.md`.
 
+Two neighbouring parts go deeper: `parts/service-models.md` (which level of help to sell first, scaling a hands-on step, paid communities, core versus edge, clients going in-house) and `parts/product-improvement.md` (what to fix, cut, and test in the product).
+
 ## Ask first
 
 1. What do you sell now, and how is it delivered? (Who does the work, to how many people at once, through what channel.)
@@ -58,6 +60,8 @@ Big businesses exist at each point. The user should pick knowing which hard part
 3. Remove the pieces that do not scale, one at a time, keeping what customers valued.
 
 It is better to be limited by delivery (too many customers) than by demand (too few). Customers give the user something to learn from.
+
+The full top-down order, with prices and wording for each step down, is "Start a new service at the top and work down" in `parts/service-models.md`.
 
 **Pick the method that works best.** Ask: "If someone you love depended on this customer succeeding, which delivery method would you choose?" Sell that one, and price it to match.
 
@@ -116,6 +120,8 @@ Use this when the user sells teaching and worries about looking like a scam, or 
 
 How it builds: fewer, better-chosen students get better results. Their results bring both new applicants and the people who want to hire or work with graduates. More demand than places supports the price (see `parts/capacity-and-demand.md`).
 
+Questions to put to the user: "Who can you not accept? What must someone do to pass? What do graduates get from each other?" At a respected school the real product is a hand-picked group of peers under a trusted name, and a name in teaching is built by turning people away.
+
 Tell the user plainly: this is harder to sell at first and takes a year or more to pay off. And the old rule still stands. Do not teach something only weeks after first doing it (see "Teach it instead of doing it" above).
 
 ## Who carries the refund
@@ -135,14 +141,18 @@ Have a lawyer read any agreement like this.
 - **A model, not a method.** A method is one technique. Once learned, the customer has no reason to stay. A model is an ongoing way of running things that the seller keeps updating as tactics change. If customers buy once and leave, ask whether the offer is a single method, and what ongoing thing could sit around it.
 
 - **Split one-time parts from repeat-use parts.** A skill is used up once it is learned, which is why teaching businesses lose customers fast. Community, being held to account, and help with the next problem get used again every month. Build the ongoing offer around those.
+- **Graduating is not cancelling.** If a twelve-month program is paid monthly and people stop at month twelve, they finished. That was a payment plan, not ongoing revenue. Do not count it as recurring, and do not treat the leavers as a failure.
 - **Each solved problem shows the next one.** A customer who fixes one thing meets a new problem. That next problem is the natural next thing to offer.
 - **No free forever.** Unlimited free support or community after a paid program is an open-ended cost against one payment. With no end in sight, customers also act more slowly. Give the included support a clear end, and a paid way to stay.
+- **Plan for clients who take the work in-house.** See "The in-house handover offer" in `parts/service-models.md`.
 
 Retention mechanics live in `hormozi-money`.
 
 ## Ask customers before building something new
 
 Before adding a new product line or a new high-priced level, survey current customers with two choices: the new thing, or more of what they already buy. His example: a large majority asked for more of the same. Build what they pick, not what is exciting to build. If the core work feels dull, that is often a sign the user is good at it.
+
+Two more ways to learn before building, both in `parts/product-improvement.md`: "Pay the people who said no" and "Test a new play on a mixed sample".
 
 ## Three product questions
 
@@ -161,6 +171,8 @@ Imagine every other way of getting customers is switched off. New customers can 
 The user does not need a new category. They need a product that is truly better, and that comes from many small, dull improvements: onboarding, follow-up, support. Product improvements are mostly one-time work that keeps paying. Campaigns have to be redone forever.
 
 If growth only continues with heavy marketing spend, read that as a sign the product is not yet good enough. Referral systems live in `hormozi-scale`.
+
+For the working methods (smaller steps for beginners, what to cut, which improvement style to use, asking what job the product does, and testing each feature alone), open `parts/product-improvement.md`.
 
 ## What to hand back
 
