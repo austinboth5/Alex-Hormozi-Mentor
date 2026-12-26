@@ -83,7 +83,7 @@ Why it matters: everyone advertising to the same kind of buyer is bidding for th
 |---|---|---|
 | 1. Leads cost too much | Cost per lead is far above others in the same trade | The page, the offer, the targeting, cheaper sources. Fix the worst one. Ads belong to `hormozi-leads`. |
 | 2. Selling is weak | Lead cost looks normal, but few buy, or leads wait days for a reply | Speed of reply and the sales conversation (`hormozi-sales`) |
-| 3. Too little profit per customer | Leads and closing look fine, yet rivals can outbid the user | Usually nothing is sold after the first sale. If the first sale only breaks even, finding the next thing to sell is the job (`parts/upsells-downsells.md`). |
+| 3. Too little profit per customer | Leads and closing look fine, yet rivals can outbid the user | Usually nothing is sold after the first sale. If the first sale only breaks even, finding the next thing to sell is the job (`parts/upsells.md`). |
 | 4. Cash comes back too slowly | Profitable on paper, paid months late | Change the terms, restructure the offer, or bring cash forward (`parts/cash-flow.md`, Payment terms ladder) |
 
 Use trade averages only to spot a number that is far off. Never use them as the target. The average firm in most trades is not doing well.

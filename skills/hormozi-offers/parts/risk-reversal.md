@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Not written or endorsed by him or Acquisition.com. Source: lessons from his public YouTube videos and the free $100M Offers course.
 
-Use this part after "2. Guarantees" in `parts/offer-enhancers.md`, which covers the four types, the wording, the conditions, and how much to put at risk. This part covers how strong a guarantee to give at each stage, and the ways to charge for carrying the buyer's risk.
+Use this part after "2. Guarantees" in `parts/guarantees.md`, which covers the four types, the wording, the conditions, and how much to put at risk. This part covers how strong a guarantee to give at each stage, and the ways to charge for carrying the buyer's risk.
 
 ## Ask first
 
@@ -22,7 +22,7 @@ The usual path:
 3. **Reliable:** pay tied to results, which works as a built-in guarantee.
 4. **Well known:** none needed, because enough people know it works.
 
-He notes that much of what he sells has no guarantee. That is his position, not a rule. If the user drops theirs, see "When there is no guarantee, say why" in `parts/offer-enhancers.md`.
+He notes that much of what he sells has no guarantee. That is his position, not a rule. If the user drops theirs, see "When there is no guarantee, say why" in `parts/guarantees.md`.
 
 **Same every time.** After the sale, risk is lowered by being the same on every job. A provider who never misses keeps the client even when a rival is cheaper. To get there, list every condition that affects the customer's result, control each one, and add to the list as new causes of a miss turn up.
 

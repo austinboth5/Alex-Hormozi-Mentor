@@ -95,7 +95,7 @@ His rule of thumb: about one buyer in five will pay about five times the base pr
 
 One in five and five times are his rules of thumb, not a forecast. For a very high stretch option he expects far fewer takers, perhaps one in twenty. Measure the user's own take rate.
 
-How to present a premium option before the main one is in `parts/upsells-downsells.md`, 3. Anchor upsell. Selling a few premium places fast when cash is short is in `parts/cash-flow.md`, 1. A few premium places, paid up front.
+How to present a premium option before the main one is in `parts/upsells.md`, 3. Anchor upsell. Selling a few premium places fast when cash is short is in `parts/cash-flow.md`, 1. A few premium places, paid up front.
 
 ### Where the middle price sits
 
@@ -111,7 +111,7 @@ Decide which option the business most wants to sell and can deliver well, then p
 For a young business selling by conversation, he argues against a low, medium, and high menu on the first sale. The seller is unsure which to push, the buyer is unsure which to pick, and unsure people do not buy. A long product list also strains delivery. Test: if the user's own team cannot list everything on sale with prices, customers cannot either.
 
 1. Sell one thing that solves the whole problem.
-2. Fit different budgets with terms, not products. The question changes from "which one?" to "how would you like to pay?" (See `parts/upsells-downsells.md`, 1. Payment plans.)
+2. Fit different budgets with terms, not products. The question changes from "which one?" to "how would you like to pay?" (See `parts/downsells.md`, 1. Payment plans.)
 3. Add a second product later, and offer it in a separate, later conversation, when the next problem shows up. Buyers who paid ahead are often ready sooner.
 
 This sits beside the premium tier rule without clashing. Start with one core offer. The premium tier is an upsell for the buyers who want more, not a menu that every first-time buyer must sort through.
@@ -178,7 +178,7 @@ Example: a dance studio that is empty on weekday mornings, with a senior teacher
 When buyers can spread or borrow the cost, more of them buy, and at higher prices. He points to how lending holds up whole markets, such as education. Treat this as part of designing the offer, not only a rescue at the end of a sale.
 
 - Ask: "Is outside financing normal in your field? Could you offer terms yourself?"
-- Options: the user's own payment plan (see `parts/upsells-downsells.md`, 1. Payment plans) or an outside lender who pays the user up front (see `parts/cash-flow.md`, Prepay and pay in full).
+- Options: the user's own payment plan (see `parts/upsells.md`, 1. Payment plans) or an outside lender who pays the user up front (see `parts/cash-flow.md`, Prepay and pay in full).
 - When judging a new market, how easily buyers can pay over time is one thing to weigh.
 
 This is the area to be most careful in. Lending is regulated. Show the cash price, the total cost, and any interest or fees before the buyer agrees. Never push someone into debt they cannot carry, and never treat "everyone can find the money" as a reason to press. When someone says they cannot afford it, first check whether the value was made clear. Then take a real "no" as a no. Check local law. Not financial advice.

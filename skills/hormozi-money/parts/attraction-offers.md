@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Money Models course, "Attraction Offers" section, plus the discount material in "CAC" (acquisition.com/training/money/context).
 
-An attraction offer is the way in. Its job is to turn strangers into customers and help pay for the cost of getting them. The profit usually comes from what is sold next (see `parts/upsells-downsells.md`).
+An attraction offer is the way in. Its job is to turn strangers into customers and help pay for the cost of getting them. The profit usually comes from what is sold next (see `parts/upsells.md`).
 
 ## Free, discount, or full price
 
@@ -130,12 +130,12 @@ These sit beside the six plays. Each needs its conditions stated in the ad itsel
 
 - **Free with purchase.** Give a large, well-known item free when they buy something smaller, ideally an ongoing plan. The price of the large item is what makes the deal feel big, so it must be a price people have really paid.
 - **Free while they follow the program.** The service costs nothing as long as they keep to the plan, and the plan includes buying something else from you. Give away what costs you little to deliver. Charge for the thing they value more. Only use this if the second sale is already proven to pay for the free part. State the required purchase next to the word "free."
-- **Free month for a longer commitment.** The first month is free in return for signing a longer term. It is an easy yes and raises the total value of the contract, but it puts more weight on delivery. State the term, the price after the free month, and how to leave. See `parts/continuity.md`, 2. Continuity discount.
-- **Thin free version, then an upgrade.** Covered by 3. Decoy offer. If they decline the upgrade, a trial with a penalty is the fallback (see `parts/upsells-downsells.md`).
+- **Free month for a longer commitment.** The first month is free in return for signing a longer term. It is an easy yes and raises the total value of the contract, but it puts more weight on delivery. State the term, the price after the free month, and how to leave. See `parts/continuity-offers.md`, 2. Continuity discount.
+- **Thin free version, then an upgrade.** Covered by 3. Decoy offer. If they decline the upgrade, a trial with a penalty is the fallback (see `parts/downsells.md`).
 
 ## Gift-card referral play
 
-A way to turn current customers into a source of new ones. `parts/upsells-downsells.md` mentions it under 4. Rollover upsell. These are the steps.
+A way to turn current customers into a source of new ones. `parts/upsells.md` mentions it under 4. Rollover upsell. These are the steps.
 
 1. Make a gift card worth one full unit of the service, stated in money.
 2. Offer it only to current customers.

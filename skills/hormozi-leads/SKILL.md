@@ -37,12 +37,12 @@ A lead magnet is what you offer through any of them.
 | "How do I turn a free client into a paying one?" "My free client doesn't want to continue" "The free trial round is ending, what do I ask?" | `parts/outreach.md` | Moving a free client to paid |
 | "How do I ask for an introduction?" | `parts/outreach.md` | Asking for introductions |
 | "How do I network with successful people?" "How do I follow up after meeting someone?" | `parts/outreach.md` | Building relationships with people ahead of you |
-| "Cold email" "Cold DM" "Cold calling" "Where do I get a list?" | `parts/outreach.md` | Part 2: Cold outreach |
-| "Nobody replies to my messages" "Write me a cold message" | `parts/outreach.md` | 2. Get attention |
-| "How many messages should I send?" "How often do I follow up?" | `parts/outreach.md` | 3. Get volume; Follow-up |
-| "Which lead list tool should I use?" "Where do I get leads to cold-contact?" "Should I buy or scrape a list?" | `parts/outreach.md` | Choosing a list source: a side-by-side test |
-| "What do I say on a cold call?" "Write me a cold call opener" | `parts/outreach.md` | A cold call opener pattern |
-| "How do I sell to big corporations?" "Enterprise deals take forever" "They keep saying they'll get back to me" | `parts/outreach.md` | Selling to large companies |
+| "Cold email" "Cold DM" "Cold calling" "Where do I get a list?" | `parts/cold-outreach.md` | Part 2: Cold outreach |
+| "Nobody replies to my messages" "Write me a cold message" | `parts/cold-outreach.md` | 2. Get attention |
+| "How many messages should I send?" "How often do I follow up?" | `parts/cold-outreach.md` | 3. Get volume; Follow-up |
+| "Which lead list tool should I use?" "Where do I get leads to cold-contact?" "Should I buy or scrape a list?" | `parts/cold-outreach.md` | Choosing a list source: a side-by-side test |
+| "What do I say on a cold call?" "Write me a cold call opener" | `parts/cold-outreach.md` | A cold call opener pattern |
+| "How do I sell to big corporations?" "Enterprise deals take forever" "They keep saying they'll get back to me" | `parts/cold-outreach.md` | Selling to large companies |
 | "How do I promote to my email list?" "How often should I run a promotion?" "I have a list and never use it" | `parts/outreach.md` | A list promotion once a quarter |
 | "How do I wake up old leads?" "What do I send past customers who went quiet?" | `parts/outreach.md` | The one-line check-in |
 | "What should I post?" "I've run out of ideas" | `parts/content.md` | Five places topics come from |
@@ -140,8 +140,8 @@ A lead magnet is what you offer through any of them.
 | "Competitors are bidding on my business name" "Should I advertise on my own name?" | `parts/paid-ads.md` | Branded search |
 | "Write me an ad" "What makes a good ad?" | `parts/paid-ads.md` | Step 3: Write the ad |
 | "Landing page for my ad" "How many form fields?" | `parts/paid-ads.md` | Step 4: Landing page |
-| "My ads aren't working" "Ads are losing money" "How much should I spend?" | `parts/paid-ads.md` | Part 2: Make it pay |
-| "Is it my ads or my sales?" | `parts/paid-ads.md` | Three hard lessons |
+| "My ads aren't working" "Ads are losing money" "How much should I spend?" | `parts/ad-profit.md` | Part 2: Make it pay |
+| "Is it my ads or my sales?" | `parts/ad-profit.md` | Three hard lessons |
 | "How far out should I advertise?" "Should I widen my target area?" | `parts/paid-ads.md` | How far out to advertise |
 | "Write me an ad headline" "What should the text on my ad image say?" "My ad gets no clicks" | `parts/ad-copy.md` | Headline formula: duration + result + power word |
 | "What should the first line of my ad be?" "How do I get better quality clicks?" "Write the body copy" | `parts/ad-copy.md` | The written copy, in order |
@@ -168,7 +168,7 @@ A lead magnet is what you offer through any of them.
 | "That doesn't scale" "I don't want to get on calls for a cheap product" | `parts/first-customer-plays.md` | Start with the most personal version |
 | "I went back to a 9-to-5, how do I restart my business?" "I have a job and a family, when do I build this?" | `parts/first-customer-plays.md` | Restarting around a day job |
 | "My friend said he'd introduce me but never did" "People say they'll pass my name on" | `parts/outreach.md` | Get it on the spot |
-| "How do I land bigger clients?" "All my business is referrals" "How do I pitch a director or VP?" | `parts/outreach.md` | Going after bigger clients; Selling to large companies |
+| "How do I land bigger clients?" "All my business is referrals" "How do I pitch a director or VP?" | `parts/cold-outreach.md` | Going after bigger clients; Selling to large companies |
 | "They never answer my DMs" "How do I pitch someone much bigger than me?" "How do I get an influencer's attention?" | `parts/bigger-audience-outreach.md` | Reaching someone with a much bigger audience |
 | "How do I get a mentor's attention?" "I offered to work for free and got ignored" | `parts/bigger-audience-outreach.md` | Give work away with no trade attached |
 | "How do I get influencers to promote me when I can't pay them?" "Where do I find a list of partners?" | `parts/bigger-audience-outreach.md` | Build a creator list from partner pages |
@@ -207,8 +207,8 @@ A lead magnet is what you offer through any of them.
 | "Is local SEO worth it for my second location?" | `parts/paid-ads.md` | Local search per location |
 | "People opt in but don't book" "How do I start ads for my local business?" | `parts/paid-ads.md` | Phone every opt-in; The local first-visit funnel |
 | "What's the easiest ad win?" "I have an audience but no ads" "Should I retarget?" | `parts/paid-ads.md` | Retarget behind everything |
-| "My ads stop working when I raise the budget" "Cold traffic doesn't convert" "Should I lead with the offer or a hook?" "My ad works on followers but not strangers" | `parts/paid-ads.md` | Awareness levels and the spending ceiling |
-| "My ads keep getting rejected" "My ad account got shut down" "Can I say this in an ad?" | `parts/paid-ads.md` | Ads rejected in sensitive markets |
+| "My ads stop working when I raise the budget" "Cold traffic doesn't convert" "Should I lead with the offer or a hook?" "My ad works on followers but not strangers" | `parts/ad-profit.md` | Awareness levels and the spending ceiling |
+| "My ads keep getting rejected" "My ad account got shut down" "Can I say this in an ad?" | `parts/ad-profit.md` | Ads rejected in sensitive markets |
 | "My funnel leaks and I can't see where" "Leads seem confused when they get on the call" | `parts/landing-pages.md` | One promise, carried through every step |
 | "I get clicks but no leads" "What should be on my booking page?" "Should I put my price on the landing page?" | `parts/landing-pages.md` | A reason to opt in |
 | "How should I lay out my booking funnel?" "People book calls and arrive cold" | `parts/landing-pages.md` | Three pages, two videos: a booking funnel |
@@ -228,10 +228,10 @@ A lead magnet is what you offer through any of them.
 | "How do I win big local contracts?" "There are only a few hundred buyers in my market" | `parts/outreach-plays.md` | A small named market gets visits, not cold email |
 | "What do I say when I call a new lead?" "My setters sound flat" | `parts/outreach-plays.md` | Calling a fresh opt-in to book a visit |
 | "How do I text a big cold list without getting marked as spam?" "Nobody answers my cold emails, should I text?" | `parts/outreach-plays.md` | Working a large cold list by text and DM |
-| "My leads got worse when I raised search spend" "How do I reach people who aren't searching for my product yet?" | `parts/paid-ads.md` | Going colder with a bridge page |
-| "My ad numbers say I'm losing money but I'm profitable" "Almost all my sales come from one ad platform" | `parts/paid-ads.md` | When the ad numbers cannot both be true |
-| "I barely advertise and it seems to work" "People love the product but we're not growing" "What share of revenue should go to ads?" | `parts/paid-ads.md` | Ad spend as a share of revenue |
-| "How much should I spend on ads for my launch?" "My launch is dead in the middle, should I stop the ads?" | `parts/paid-ads.md` | Spend shape for a dated launch |
+| "My leads got worse when I raised search spend" "How do I reach people who aren't searching for my product yet?" | `parts/ad-profit.md` | Going colder with a bridge page |
+| "My ad numbers say I'm losing money but I'm profitable" "Almost all my sales come from one ad platform" | `parts/ad-profit.md` | When the ad numbers cannot both be true |
+| "I barely advertise and it seems to work" "People love the product but we're not growing" "What share of revenue should go to ads?" | `parts/ad-profit.md` | Ad spend as a share of revenue |
+| "How much should I spend on ads for my launch?" "My launch is dead in the middle, should I stop the ads?" | `parts/ad-profit.md` | Spend shape for a dated launch |
 | "How should my landing page be laid out?" "Should my ads go to my home page?" | `parts/landing-pages.md` | One page for ad traffic, laid out for a phone |
 | "My call to action is weak" "What should I tell people happens after they click?" | `parts/landing-pages.md` | Say what happens next, then make it come true |
 | "My referral leads close but my ad leads don't" "What's a normal conversion rate?" | `parts/lead-quality.md` | Keep interruption and intent traffic apart |
@@ -254,11 +254,11 @@ A lead magnet is what you offer through any of them.
 | "My free client gave me harsh feedback" | `parts/outreach.md` | Taking criticism |
 | "Can I only guarantee it for people who pay up front?" "How do I get new clients to pay it all now?" | `parts/outreach.md` | Two ways to pay, one with a guarantee |
 | "How many replies should I expect from friends?" "I messaged 20 people and got nothing" | `parts/outreach.md` | What to expect |
-| "Is cold outreach worth it?" "I don't want to be the face of my business" "My ads keep getting banned" | `parts/outreach.md` | Is cold outreach right for this business? |
-| "Can I find leads in Facebook groups?" "How do I use a list broker?" | `parts/outreach.md` | 1. Get a list |
-| "What do I say on a voicemail?" "Nobody calls me back" | `parts/outreach.md` | Leaving a voicemail |
-| "Should I automate my outreach?" "Personal messages or a mass send?" | `parts/outreach.md` | Making and sending are separate choices |
-| "How many leads should I give each rep?" "What does a cold lead cost me?" | `parts/outreach.md` | Benchmarks to work toward |
+| "Is cold outreach worth it?" "I don't want to be the face of my business" "My ads keep getting banned" | `parts/cold-outreach.md` | Is cold outreach right for this business? |
+| "Can I find leads in Facebook groups?" "How do I use a list broker?" | `parts/cold-outreach.md` | 1. Get a list |
+| "What do I say on a voicemail?" "Nobody calls me back" | `parts/cold-outreach.md` | Leaving a voicemail |
+| "Should I automate my outreach?" "Personal messages or a mass send?" | `parts/cold-outreach.md` | Making and sending are separate choices |
+| "How many leads should I give each rep?" "What does a cold lead cost me?" | `parts/cold-outreach.md` | Benchmarks to work toward |
 | "Nothing interesting ever happens to me" "Where do I get ideas from my own week?" | `parts/content.md` | The calendar look-back |
 | "Why did this post flop?" "People watched but nobody shared it" | `parts/content.md` | When a piece falls flat, check three things in order |
 | "Would anyone share this?" "Is this post good enough to put up?" | `parts/content.md` | The pass-it-on test |
@@ -269,12 +269,12 @@ A lead magnet is what you offer through any of them.
 | "How do I learn what makes a good ad?" "How do I study competitors' ads before I write mine?" | `parts/paid-ads.md` | Study before you write |
 | "How do I grab the right person in an ad?" "Give me opening lines for my ad" | `parts/paid-ads.md` | Call-outs (ways to stop the right person) |
 | "How do I come up with different angles for one offer?" | `parts/paid-ads.md` | Build angles with the three lists |
-| "I tested some ads and lost money, should I stop?" "Only one of my ads worked" | `parts/paid-ads.md` | The test lost money overall. Now what? |
-| "My competitors can afford to spend more on ads than me" "Are my ads bad or is it my business model?" | `parts/paid-ads.md` | Is it the ads or the business model? |
-| "Ads bring people in but the money comes back too slowly" | `parts/paid-ads.md` | The cash gap |
-| "I get clicks but no bookings" "People book from my ads but don't buy" | `parts/paid-ads.md` | Find the broken link |
-| "Which of my posts should I turn into an ad?" "Should I boost my best post?" | `parts/paid-ads.md` | Turn strong free posts into ads |
-| "What should my ad budget be if I can only take a few clients?" "How much can I afford to lose testing ads?" | `parts/paid-ads.md` | Budgeting |
+| "I tested some ads and lost money, should I stop?" "Only one of my ads worked" | `parts/ad-profit.md` | The test lost money overall. Now what? |
+| "My competitors can afford to spend more on ads than me" "Are my ads bad or is it my business model?" | `parts/ad-profit.md` | Is it the ads or the business model? |
+| "Ads bring people in but the money comes back too slowly" | `parts/ad-profit.md` | The cash gap |
+| "I get clicks but no bookings" "People book from my ads but don't buy" | `parts/ad-profit.md` | Find the broken link |
+| "Which of my posts should I turn into an ad?" "Should I boost my best post?" | `parts/ad-profit.md` | Turn strong free posts into ads |
+| "What should my ad budget be if I can only take a few clients?" "How much can I afford to lose testing ads?" | `parts/ad-profit.md` | Budgeting |
 
 ## If it isn't clear which part
 
@@ -294,11 +294,11 @@ Ask two questions:
 | Has an audience and wants sales without constant pitching | `parts/content-selling.md` |
 | People watch but do not act, or the user doubts their right to teach | `parts/influence.md` |
 | No time for content, or all proof depends on the founder | `parts/content-from-customers.md` |
-| No contacts, has time | `parts/outreach.md`, cold outreach |
+| No contacts, has time | `parts/cold-outreach.md` |
 | "I can't afford to work with five people for free" | `parts/outreach.md` | When five free would hurt |
-| "Is it legal to cold call or cold email?" "What should I check before messaging strangers?" | `parts/outreach.md` | Before the first cold message |
+| "Is it legal to cold call or cold email?" "What should I check before messaging strangers?" | `parts/cold-outreach.md` | Before the first cold message |
 | Has money, and the offer already sells | `parts/paid-ads.md` |
-| "How long should I let an ad run before turning it off?" | `parts/paid-ads.md` | First check each ad had a fair run |
+| "How long should I let an ad run before turning it off?" | `parts/ad-profit.md` | First check each ad had a fair run |
 | Ads run but the words or the page are weak | `parts/ad-copy.md` or `parts/landing-pages.md` |
 | Leads come in but they are poor fits | `parts/lead-quality.md` |
 | Nothing to offer people yet | `parts/lead-magnets.md` |

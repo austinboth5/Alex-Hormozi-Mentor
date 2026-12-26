@@ -92,7 +92,7 @@ He calls these the "8 Cs." Score each one on "how much do we do this?", not yes 
 
 Those versions break trust and can break the law. Recommend only the honest forms: clear prices, easy export of the customer's own data, a cancel route that is easy to find, and a lawyer's check on terms and auto-renewals. Lean on consumption, choice, cause, and community first. They keep people because they want to stay.
 
-On contracts: a set term with payments tends to hold people longer than "cancel any time," and it makes the sale harder. It works best with well-matched buyers. See `parts/continuity.md`, 3. Waived fee and Decide the cancel policy.
+On contracts: a set term with payments tends to hold people longer than "cancel any time," and it makes the sale harder. It works best with well-matched buyers. See `parts/continuity-offers.md`, 3. Waived fee and Decide the cancel policy.
 
 **Contracts with consumers.** His later teaching adds a limit. A contract is worth only as much as the signer's willingness and ability to keep it. With larger companies, terms tend to hold. With individuals they often do not, and card companies frequently side with the buyer in a dispute. Buyers weigh the term when deciding to sign and ignore it when deciding to quit. So a 12-month term on a monthly bill adds friction to the sale and gives little protection after. Customers on a term do stay somewhat longer, so both teachings stand: use a term for business buyers and well-matched buyers who get something real for committing. For consumers, the same effort usually pays better in a better product, tighter targeting, or something stickier to sell. Ask: "Is your buyer a business or a person? Of those who broke the term, how many did you actually collect from?" Whether a term can be enforced differs by place and contract. Not legal advice.
 
@@ -181,7 +181,7 @@ Find who stays and who leaves, then take in more of the first kind.
 
 **What to expect.** Sales may drop when requirements go in. Look at the whole picture before panicking: support load, complaints, and what each new customer is worth. In his own company, sales volume fell by about half and escalations from new customers fell to none. That is his history, not a forecast.
 
-**People who do not qualify.** Offer a lighter, cheaper, self-paced option instead of the intensive one, or refer them on (see `parts/upsells-downsells.md`, 5. Refer them out).
+**People who do not qualify.** Offer a lighter, cheaper, self-paced option instead of the intensive one, or refer them on (see `parts/downsells.md`, 5. Refer them out).
 
 Requirements must be about fit for the service. Never screen people out by protected traits such as race, religion, sex, age, or disability. Check local law if unsure.
 

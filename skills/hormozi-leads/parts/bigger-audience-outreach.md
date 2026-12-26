@@ -62,7 +62,7 @@ A list source most people miss: a bigger firm in the same space often lists its 
 
 1. Find the partner or affiliate page of a larger firm that sells to the same buyers.
 2. Pay a freelancer a small amount per record to collect each one's site and public business contact details.
-3. Have the records checked before use, as in "Choosing a list source" in `parts/outreach.md`.
+3. Have the records checked before use, as in "Choosing a list source" in `parts/cold-outreach.md`.
 
 **Open with a gift, not "promote us"**
 

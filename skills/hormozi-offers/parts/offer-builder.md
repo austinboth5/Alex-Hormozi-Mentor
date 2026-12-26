@@ -247,7 +247,7 @@ If the stack misses the target, fix it in this order: swap a costly item for a c
 4. Delivery cost, price, and margin.
 5. The one thing to test first.
 
-Then send them to `parts/offer-enhancers.md` for bonuses, a guarantee, real urgency, and a name.
+Then send them to `parts/offer-enhancers.md` and `parts/guarantees.md` for bonuses, a guarantee, real urgency, and a name.
 
 ## Mistakes to call out
 

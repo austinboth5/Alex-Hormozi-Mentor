@@ -22,7 +22,7 @@ A cancel usually means "done for now." A refund request means "unhappy." Treat t
 
 If many customers ask for refunds, the sale is promising too much or the delivery is weak. Fix that, or stop selling the offer.
 
-**How this fits the earlier teaching.** Other parts teach a set term (`parts/retention.md`, Stickiness checklist) and an exit fee that a conversation can waive (`parts/continuity.md`, Fee or feedback). Keep both and choose by case:
+**How this fits the earlier teaching.** Other parts teach a set term (`parts/retention.md`, Stickiness checklist) and an exit fee that a conversation can waive (`parts/continuity-offers.md`, Fee or feedback). Keep both and choose by case:
 
 - A term or fee the buyer clearly agreed to, in return for a real discount or waived setup cost, is fair to keep. It suits well-matched buyers and slow-result services.
 - For a month-to-month plan, or when the customer is unhappy with what they got, use the friendly goodbye and the easy refund.
@@ -63,7 +63,7 @@ Find customers who pay for much more than they use, and tell them first: "You're
 4. Contact each one personally and offer it.
 5. Note the reason, so they can move back up when their needs grow.
 
-Ask: "Which customers would be annoyed if they saw how little of your service they use?" For designing the smaller plan, see `parts/upsells-downsells.md`, 3. Feature downsells.
+Ask: "Which customers would be annoyed if they saw how little of your service they use?" For designing the smaller plan, see `parts/downsells.md`, 3. Feature downsells.
 
 ## Read complaints through the Value Equation
 

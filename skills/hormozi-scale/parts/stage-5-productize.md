@@ -43,7 +43,7 @@ Ways 7 and 8 mostly turn lost leads into small sales. Ways 1 and 3 help profit b
 
 1. Fill in all eight for the user's business.
 2. Ask service and sales what customers request, and mark the matches.
-3. Pick one and price it as a real step up. His starting point is about five times the core price, bought by about one in five. The sum and its limits are in `hormozi-money`, `parts/upsells-downsells.md`, Size the main upsell.
+3. Pick one and price it as a real step up. His starting point is about five times the core price, bought by about one in five. The sum and its limits are in `hormozi-money`, `parts/upsells.md`, Size the main upsell.
 4. Sell a few by hand before building it out. Count true take-up and delivery cost. Doubled revenue is not doubled profit.
 
 ### Plan up to five moments to offer it

@@ -122,7 +122,7 @@ Pattern for the invite, in your own words. Example: "I'm working directly with f
 Before offering it, check:
 
 - Can the owner truly deliver this to every buyer, including the slow ones? "Until it is done" has no end date.
-- What must the customer do to keep the guarantee? Write the conditions down (see "2. Guarantees" in `parts/offer-enhancers.md`).
+- What must the customer do to keep the guarantee? Write the conditions down (see "2. Guarantees" in `parts/guarantees.md`).
 - Is the number of places the real number?
 
 He says buyers at this level tend to be easier to serve and get strong results. Treat that as his observation.

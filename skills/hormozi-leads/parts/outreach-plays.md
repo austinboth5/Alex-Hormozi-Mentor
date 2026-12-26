@@ -24,7 +24,7 @@ Ask: "How many buyers of this kind are in your area, and when does each one next
 
 Example: a landscaper who wants the 80 property managers in town plans 80 visits across the year, each timed a few weeks before that manager's contract comes up.
 
-This sits beside "Going after bigger clients" in `parts/outreach.md`. That section is for choosing how to reach larger buyers. This one is for when the full list is short enough to visit.
+This sits beside "Going after bigger clients" in `parts/cold-outreach.md`. That section is for choosing how to reach larger buyers. This one is for when the full list is short enough to visit.
 
 ## Calling a fresh opt-in to book a visit
 

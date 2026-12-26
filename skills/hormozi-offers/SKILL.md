@@ -77,10 +77,10 @@ This skill has several parts. **Do not load all of them.** Match what the user s
 | "If more people just knew about us" "How do I make my product better?" "Why does nobody talk about us?" | `parts/delivery-and-product.md` | Three product questions; The only-referrals test |
 | "What bonuses should I add?" "How do I make it feel like more?" | `parts/offer-enhancers.md` | 1. Bonuses |
 | "What free bonus costs me nothing?" "Which bonus actually matters?" "Should I discount or add a bonus?" | `parts/offer-enhancers.md` | Leftovers as bonuses; The add-one-at-a-time test; Bonus before discount |
-| "Should I offer a guarantee?" "What kind of guarantee?" "Money-back?" "People think it's risky" | `parts/offer-enhancers.md` | 2. Guarantees |
+| "Should I offer a guarantee?" "What kind of guarantee?" "Money-back?" "People think it's risky" | `parts/guarantees.md` | 2. Guarantees |
 | "How do I add urgency?" "How do I get people to decide now?" "Can I use a countdown timer?" | `parts/offer-enhancers.md` | 3. Scarcity and urgency |
 | "How strong should my guarantee be?" "I'm not sure I can stand behind a guarantee" | `parts/risk-reversal.md` | The extreme-offer exercise |
-| "How do I write the conditions for my guarantee?" "How do I word my guarantee?" "I'm scared of refunds" | `parts/offer-enhancers.md` | Conditions from your best customers; Word it plainly |
+| "How do I write the conditions for my guarantee?" "How do I word my guarantee?" "I'm scared of refunds" | `parts/guarantees.md` | Conditions from your best customers; Word it plainly |
 | "What should I call it?" "Name my offer" "Write a headline for this promotion" | `parts/offer-enhancers.md` | 4. Naming |
 | "What should the text on my ad image say?" "Give my promotion a short title" | `parts/offer-enhancers.md` | Short form for a headline |
 | "How do I write a claim people believe?" "Can I say most clients get results?" | `parts/offer-enhancers.md` | The claim formula |
@@ -119,8 +119,8 @@ This skill has several parts. **Do not load all of them.** Match what the user s
 | "People seem embarrassed to buy this" "Leads say they don't need help" | `parts/offer-enhancers.md` | Name it so the buyer feels big, not small |
 | "Can I use my best customer's result in ads?" "My results sound too good to be believed" | `parts/offer-enhancers.md` | Track results so the claim has four parts |
 | "I have ten bonuses and nobody cares" "How many bonuses is too many?" | `parts/offer-enhancers.md` | Each bonus must pay its own rent |
-| "Does a guarantee have to be a full refund?" "I can't afford a money-back guarantee on something this expensive" | `parts/offer-enhancers.md` | Size the guarantee by net sales |
-| "I don't offer a guarantee, what do I say?" "How much can I safely guarantee?" | `parts/offer-enhancers.md` | When there is no guarantee, say why |
+| "Does a guarantee have to be a full refund?" "I can't afford a money-back guarantee on something this expensive" | `parts/guarantees.md` | Size the guarantee by net sales |
+| "I don't offer a guarantee, what do I say?" "How much can I safely guarantee?" | `parts/guarantees.md` | When there is no guarantee, say why |
 | "A competitor is undercutting me, should I drop my price?" "Should I match their offer?" "Will a small discount hurt?" | `parts/price-changes.md` | The quick sum for a cut; When a rival copies and undercuts |
 | "How do I know if my price is too high?" "How far should I raise my price?" "How do I raise prices for inflation?" "I'm full and still not making money" | `parts/price-changes.md` | Step the price up, then step back once |
 | "How do I test higher prices on my online store?" "I have hundreds of products, where do I start?" | `parts/price-changes.md` | Raising prices across a big catalogue |
@@ -188,12 +188,12 @@ This skill has several parts. **Do not load all of them.** Match what the user s
 | "Can I bundle other companies' products?" "How do I get partners to give my customers a freebie?" | `parts/offer-enhancers.md` | Partner bonuses |
 | "Can I put a deadline on a bonus?" "Can I say this bonus isn't sold anywhere else?" | `parts/offer-enhancers.md` | Limits on a bonus |
 | "What can my sales team throw in to close?" | `parts/offer-enhancers.md` | A bonus menu for the sales team |
-| "Will a guarantee cost me more than it makes?" "How do I work out if refunds are worth it?" | `parts/offer-enhancers.md` | The sum |
-| "What do I promise if it doesn't work?" "What can I offer instead of money back?" | `parts/offer-enhancers.md` | Conditional guarantee formula |
-| "Can I make all sales final?" "How do I explain no refunds?" | `parts/offer-enhancers.md` | All sales final |
-| "How do I bring up my money-back guarantee on a call?" "They want to think about it and I have a refund policy" | `parts/offer-enhancers.md` | Offer the unconditional guarantee like a trial |
-| "Can I have two guarantees?" "30 days money back plus a results guarantee?" | `parts/offer-enhancers.md` | Stack two guarantees |
-| "What should I call my guarantee?" | `parts/offer-enhancers.md` | Tips |
+| "Will a guarantee cost me more than it makes?" "How do I work out if refunds are worth it?" | `parts/guarantees.md` | The sum |
+| "What do I promise if it doesn't work?" "What can I offer instead of money back?" | `parts/guarantees.md` | Conditional guarantee formula |
+| "Can I make all sales final?" "How do I explain no refunds?" | `parts/guarantees.md` | All sales final |
+| "How do I bring up my money-back guarantee on a call?" "They want to think about it and I have a refund policy" | `parts/guarantees.md` | Offer the unconditional guarantee like a trial |
+| "Can I have two guarantees?" "30 days money back plus a results guarantee?" | `parts/guarantees.md` | Stack two guarantees |
+| "What should I call my guarantee?" | `parts/guarantees.md` | Tips |
 | "What is the MAGIC formula?" | `parts/offer-enhancers.md` | The five parts |
 | "What do I name my bonuses?" "Should the name say how long it takes?" | `parts/offer-enhancers.md` | Time words |
 | "How often should I change my ads?" "How long can I run the same ad picture?" | `parts/offer-enhancers.md` | How often |
@@ -211,7 +211,7 @@ Ask one question: "Is the problem who you're selling to, what you're selling, or
 - What, making the product itself better (what to fix, cut, or test): `parts/product-improvement.md`
 - What, for a service, program, or paid community (which level of help, scaling a hands-on step, handovers): `parts/service-models.md`
 - A physical product: `parts/physical-products.md`
-- Packaging: `parts/offer-enhancers.md`, or `parts/capacity-and-demand.md` when the limit is how many they can serve
+- Packaging: `parts/guarantees.md`, or `parts/capacity-and-demand.md` when the limit is how many they can serve
 - Standing out from rivals (faster, safer, easier, or cheapest): `parts/ways-to-win.md`
 - Charging for a guarantee, a price lock, or a success fee: `parts/risk-reversal.md`
 - A quick read on whether the price is wrong (close rate, price bands, custom quotes): `parts/pricing-tools.md`

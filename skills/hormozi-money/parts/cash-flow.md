@@ -131,7 +131,7 @@ What lets someone climb is demand and skill. The more wanted the work, the easie
 
 Why this order: quoting a low price and then adding a charge for a plan makes the user look like a lender adding interest. Quoting the plan price and rewarding early payment makes the saving feel like a favour. Say "prepayment discount" to customers. "Paid in full" describes what the seller gets, and staff end up saying it to buyers.
 
-The plan price must be a real price that people actually pay. A figure inflated only to make the discount look big is a false comparison price. Offering credit can fall under consumer credit rules. Ask the user: "What do you quote first today, and what does a customer gain by paying early?" The step-by-step order after a no is in `parts/upsells-downsells.md`, 1. Payment plans.
+The plan price must be a real price that people actually pay. A figure inflated only to make the discount look big is a false comparison price. Offering credit can fall under consumer credit rules. Ask the user: "What do you quote first today, and what does a customer gain by paying early?" The step-by-step order after a no is in `parts/downsells.md`, 1. Payment plans.
 
 ## Billing cycles
 

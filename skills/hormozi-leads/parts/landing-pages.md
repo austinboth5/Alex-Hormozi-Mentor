@@ -19,7 +19,7 @@ The page must repeat what the ad said: the same duration, the same result, the s
 
 - Put the ad and the page next to each other. Mark every place they differ.
 - One page per audience. If two groups get different ads, give each its own matching page.
-- Cold visitors from broad, problem-level searches may need an article-style page first. See "Going colder with a bridge page" in `parts/paid-ads.md`.
+- Cold visitors from broad, problem-level searches may need an article-style page first. See "Going colder with a bridge page" in `parts/ad-profit.md`.
 
 **One promise, carried through every step**
 

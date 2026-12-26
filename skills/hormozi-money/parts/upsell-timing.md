@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos on upsell timing and add-on sales (logged in `SOURCES.md`).
 
-This part is about the moment. What to offer, and the plays for offering it, are in `parts/upsells-downsells.md`. The five windows are listed in `parts/money-model.md`, When to offer the next thing.
+This part is about the moment. What to offer, and the plays for offering it, are in `parts/upsells.md` (and `parts/downsells.md` for what to offer after a no). The five windows are listed in `parts/money-model.md`, When to offer the next thing.
 
 ## Ask first
 
@@ -27,7 +27,7 @@ What follows from that:
 2. Pick the ones the user can serve well.
 3. Offer into each soon after the first sale.
 
-Two more points from the same teaching. The wish to change is strongest when someone first shows up, so a token first offer wastes that moment. And always show a dearer option, because a minority tend to take it. His "about one in five" is a rule of thumb and he says it is no promise (see `parts/upsells-downsells.md`, Size the main upsell).
+Two more points from the same teaching. The wish to change is strongest when someone first shows up, so a token first offer wastes that moment. And always show a dearer option, because a minority tend to take it. His "about one in five" is a rule of thumb and he says it is no promise (see `parts/upsells.md`, Size the main upsell).
 
 **Feeling pushy.** Putting the offer in front of the customer is part of serving them, because they will buy these things somewhere. A hard close is not needed. Say what it is, what it costs, and let them choose.
 
@@ -64,7 +64,7 @@ An offer is turned down for one of three reasons:
 | Wrong moment | Offer it again at a later window. |
 | Wrong format | Offer the same problem solved another way: done-for-you, done-with-you, or do-it-yourself; group or one-to-one. |
 
-So a no to the main thing can be met with a different format. The downsell plays are in `parts/upsells-downsells.md`, Part 2: Downsells.
+So a no to the main thing can be met with a different format. The downsell plays are in `parts/downsells.md`, Part 2: Downsells.
 
 ## Follow-up consult
 
@@ -82,12 +82,12 @@ Example: a dog trainer books a call two days after sign-up, reviews the first se
 
 ## Rollover from a small first purchase
 
-For when a cheap first purchase or trial is credited toward the full service. The base rules are in `parts/upsells-downsells.md`, 4. Rollover upsell.
+For when a cheap first purchase or trial is credited toward the full service. The base rules are in `parts/upsells.md`, 4. Rollover upsell.
 
 - Say at the first sale that the credit exists, and set a window of a few weeks to use it.
 - **Spread the credit across the term** instead of taking it all off the first payment. A very cheap first period followed by a jump invites people to take the cheap period and leave. A spread discount rewards staying.
 - **Plan three asks:** at the first visible win, about a week later, and a last call before the window closes. The user is now talking to a paying customer who has seen a result, which is far easier than selling to a stranger.
-- **A related either/or close:** "Set-up is normally X. Commit for the year and I waive it, and it is only owed if you leave early. Or pay set-up and go period by period." (See `parts/continuity.md`, 3. Waived fee.)
+- **A related either/or close:** "Set-up is normally X. Commit for the year and I waive it, and it is only owed if you leave early. Or pay set-up and go period by period." (See `parts/continuity-offers.md`, 3. Waived fee.)
 
 **A rollover needs a real first price.** The credit only moves people when it is meaningful. Crediting a token trial fee changes nobody's mind. Crediting a few hundred feels like real money lost by walking away. So if the plan is to roll buyers into an ongoing service, set the first price high enough to be worth carrying forward, and say the credit plainly at the bridge: "What you paid counts toward the year if you stay." A cheap first offer followed by a bare "want the next thing?" has no bridge. Ask: "What did they pay first, and would crediting it change their choice?"
 

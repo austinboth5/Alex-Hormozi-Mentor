@@ -25,7 +25,7 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 10 | I want to put together a package from scratch | `hormozi-offers` | `parts/offer-builder.md` | Build mode |
 | 11 | My package has 20 things in it and it's killing me to deliver | `hormozi-offers` | `parts/offer-builder.md` | Step 5: Trim and stack |
 | 12 | What extras can I throw in to sweeten the deal? | `hormozi-offers` | `parts/offer-enhancers.md` | 1. Bonuses |
-| 13 | Customers are scared they'll waste their money | `hormozi-offers` | `parts/offer-enhancers.md` | 2. Guarantees |
+| 13 | Customers are scared they'll waste their money | `hormozi-offers` | `parts/guarantees.md` | 2. Guarantees |
 | 14 | Can I just say there are only 3 spots left? | `hormozi-offers` | `parts/offer-enhancers.md` | 3. Scarcity and urgency |
 | 15 | I need a catchy title for my 6-week program | `hormozi-offers` | `parts/offer-enhancers.md` | 4. Naming |
 | 16 | I have 2,000 followers, are those leads? | `hormozi-leads` | `parts/lead-magnets.md` | First, what counts as a lead |
@@ -33,14 +33,14 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 18 | I just started and I have zero clients | `hormozi-leads` | `parts/outreach.md` | Part 1: Warm outreach |
 | 19 | I feel weird messaging people I know | `hormozi-leads` | `parts/outreach.md` | Invite without pitching |
 | 20 | Should I do my first few jobs for nothing? | `hormozi-leads` | `parts/outreach.md` | The first five are free |
-| 21 | Write a short email to a stranger who owns a gym | `hormozi-leads` | `parts/outreach.md` | Part 2: Cold outreach |
-| 22 | I sent 20 DMs and got nothing back | `hormozi-leads` | `parts/outreach.md` | 3. Get volume |
+| 21 | Write a short email to a stranger who owns a gym | `hormozi-leads` | `parts/cold-outreach.md` | Part 2: Cold outreach |
+| 22 | I sent 20 DMs and got nothing back | `hormozi-leads` | `parts/cold-outreach.md` | 3. Get volume |
 | 23 | I never know what to make videos about | `hormozi-leads` | `parts/content.md` | Five places topics come from |
 | 24 | People scroll past my posts in two seconds | `hormozi-leads` | `parts/content.md` | Part 1: Grow the audience |
 | 25 | Am I selling too much on Instagram? | `hormozi-leads` | `parts/content.md` | Giving and asking |
 | 26 | Is it time to try Facebook ads? | `hormozi-leads` | `parts/paid-ads.md` | Step 1: Pick one platform |
 | 27 | Write me a Facebook ad for my cleaning business | `hormozi-leads` | `parts/paid-ads.md` | Step 3: Write the ad |
-| 28 | I spent $2,000 on ads and made $800 | `hormozi-leads` | `parts/paid-ads.md` | Part 2: Make it pay |
+| 28 | I spent $2,000 on ads and made $800 | `hormozi-leads` | `parts/ad-profit.md` | Part 2: Make it pay |
 | 29 | Growth has been flat for six months | `hormozi-scale` | `parts/scale-leads.md` | Stage 2: Better |
 | 30 | How many calls a day is enough? | `hormozi-scale` | `parts/scale-leads.md` | The Rule of 100 |
 | 31 | Should I start a TikTok on top of my YouTube? | `hormozi-scale` | `parts/scale-leads.md` | Stage 3: New |
@@ -57,15 +57,15 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 42 | Is 15% off enough to get people in? | `hormozi-money` | `parts/attraction-offers.md` | Free, discount, or full price |
 | 43 | I want to raffle off a free year of service | `hormozi-money` | `parts/attraction-offers.md` | 2. Free giveaway |
 | 44 | Should I run a free webinar before pitching my $5k program? | `hormozi-money` | `parts/attraction-offers.md` | 6. Free with consumption |
-| 45 | What else can I sell someone who just bought? | `hormozi-money` | `parts/upsells-downsells.md` | Part 1: Upsells |
-| 46 | Everyone tries to talk my price down | `hormozi-money` | `parts/upsells-downsells.md` | 3. Anchor upsell |
-| 47 | How do I get past clients to come back? | `hormozi-money` | `parts/upsells-downsells.md` | 4. Rollover upsell |
-| 48 | She said she can't afford it, do I drop the price? | `hormozi-money` | `parts/upsells-downsells.md` | Part 2: Downsells (after a no) |
-| 49 | Can they pay half now and half later? | `hormozi-money` | `parts/upsells-downsells.md` | 1. Payment plans |
+| 45 | What else can I sell someone who just bought? | `hormozi-money` | `parts/upsells.md` | Part 1: Upsells |
+| 46 | Everyone tries to talk my price down | `hormozi-money` | `parts/upsells.md` | 3. Anchor upsell |
+| 47 | How do I get past clients to come back? | `hormozi-money` | `parts/upsells.md` | 4. Rollover upsell |
+| 48 | She said she can't afford it, do I drop the price? | `hormozi-money` | `parts/downsells.md` | Part 2: Downsells (after a no) |
+| 49 | Can they pay half now and half later? | `hormozi-money` | `parts/downsells.md` | 1. Payment plans |
 | 50 | I want income that comes in every month | `hormozi-money` | `parts/continuity.md` | Structures |
 | 51 | A tenth of my members quit every month | `hormozi-money` | `parts/continuity.md` | The math |
-| 52 | How do I get people onto a yearly plan? | `hormozi-money` | `parts/continuity.md` | 2. Continuity discount |
-| 53 | Should there be a sign-up fee? | `hormozi-money` | `parts/continuity.md` | 3. Waived fee |
+| 52 | How do I get people onto a yearly plan? | `hormozi-money` | `parts/continuity-offers.md` | 2. Continuity discount |
+| 53 | Should there be a sign-up fee? | `hormozi-money` | `parts/continuity-offers.md` | 3. Waived fee |
 | 54 | I'm doing about $40k a month and have no idea what to work on next | `hormozi-mentor` | - | - |
 | 55 | We set the same growth target three quarters running and never hit it | `hormozi-mentor` | - | - |
 | 56 | I can't tell if my problem is not enough leads or bad closing | `hormozi-mentor` | - | - |
@@ -121,7 +121,7 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 106 | New clients go quiet right after they pay and drop out in month one | `hormozi-money` | `parts/retention.md` | Onboarding |
 | 107 | Can my customers pay for my ads so I don't need funding? | `hormozi-money` | `parts/money-model.md` | Client-financed acquisition |
 | 108 | My trainer costs me a third of what clients pay, is that ok? | `hormozi-money` | `parts/money-model.md` | Margin for a service business |
-| 109 | They said it's too much, can I knock some off if they leave a review? | `hormozi-money` | `parts/upsells-downsells.md` | 4. Step-down ladder |
+| 109 | They said it's too much, can I knock some off if they leave a review? | `hormozi-money` | `parts/downsells.md` | 4. Step-down ladder |
 | 110 | We tripled what we charge next quarter, how many clients can I afford to lose? | `hormozi-offers` | `parts/price-changes.md` | The break-even check |
 | 111 | I need to email my members that their rate is going up, help me word it | `hormozi-offers` | `parts/price-changes.md` | The price increase letter |
 | 112 | My closers freeze up every time they say the new number | `hormozi-offers` | `parts/price-changes.md` | The anchor and pay-in-full routine |
@@ -279,7 +279,7 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 264 | People sign up for my course and then get stuck on the first module | `hormozi-offers` | `parts/product-improvement.md` | Build for the least skilled user |
 | 265 | My customers are hiring their own team to replace my agency | `hormozi-offers` | `parts/service-models.md` | The in-house handover offer |
 | 266 | A rival copied my program and is charging less, do I match them? | `hormozi-offers` | `parts/price-changes.md` | When a rival copies and undercuts |
-| 267 | A refund on a job this costly would sink me, what can I promise instead? | `hormozi-offers` | `parts/offer-enhancers.md` | Size the guarantee by net sales |
+| 267 | A refund on a job this costly would sink me, what can I promise instead? | `hormozi-offers` | `parts/guarantees.md` | Size the guarantee by net sales |
 | 268 | Every chair is booked solid and I still take home very little | `hormozi-offers` | `parts/value-price-margin.md` | Test the smallest unit at full capacity |
 | 269 | If I doubled my ad budget I think we'd fall apart, is that a marketing problem? | `hormozi-mentor` | `parts/constraint-loop.md` | First triage: customers or capacity |
 | 270 | Our calendar is full every week but there's nothing left to pay another hire | `hormozi-mentor` | `parts/constraint-loop.md` | Fully booked and still thin on profit |
@@ -336,7 +336,7 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 321 | I've got 3,000 subscribers and haven't written to them since 2024 | `hormozi-leads` | `parts/email-list.md` | Starting after a long silence |
 | 322 | Half my webinar registrants never turn up | `hormozi-leads` | `parts/webinar-funnels.md` | Show-up sequence |
 | 323 | One of our ads is crushing it, should I just leave it alone? | `hormozi-leads` | `parts/ad-making.md` | Squeeze a winner before hunting a new one |
-| 324 | We can't spend more than a few hundred a day before returns collapse | `hormozi-leads` | `parts/paid-ads.md` | Awareness levels and the spending ceiling |
+| 324 | We can't spend more than a few hundred a day before returns collapse | `hormozi-leads` | `parts/ad-profit.md` | Awareness levels and the spending ceiling |
 | 325 | I have 200 Google reviews and none are on my site | `hormozi-leads` | `parts/proof.md` | Four traits of strong proof |
 | 326 | The only button on my page is "book a call" and hardly anyone fills it in | `hormozi-leads` | `parts/landing-pages.md` | A reason to opt in |
 | 327 | Thousands follow me but when I ask them to do something, nobody does | `hormozi-leads` | `parts/influence.md` | Four sources of influence |
@@ -393,8 +393,8 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 378 | Should the video on my sign-up page be the long one or the short one? | `hormozi-leads` | `parts/video-funnels.md` | Short before a step, long after it |
 | 379 | There are about 80 property managers in my town and I want all of them | `hormozi-leads` | `parts/outreach-plays.md` | A small named market gets visits, not cold email |
 | 380 | Someone just filled in my form, what's the first thing I say on the phone? | `hormozi-leads` | `parts/outreach-plays.md` | Calling a fresh opt-in to book a visit |
-| 381 | My dashboard says ads lose money but the bank account says otherwise | `hormozi-leads` | `parts/paid-ads.md` | When the ad numbers cannot both be true |
-| 382 | I'm running ads up to an event date, how do I split the budget across the weeks? | `hormozi-leads` | `parts/paid-ads.md` | Spend shape for a dated launch |
+| 381 | My dashboard says ads lose money but the bank account says otherwise | `hormozi-leads` | `parts/ad-profit.md` | When the ad numbers cannot both be true |
+| 382 | I'm running ads up to an event date, how do I split the budget across the weeks? | `hormozi-leads` | `parts/ad-profit.md` | Spend shape for a dated launch |
 | 383 | Look over this email before I send it and tell me what's missing | `hormozi-leads` | `parts/ad-angles.md` | The copy pre-flight checklist |
 | 384 | We're an air-con firm, what do we say to people outside summer? | `hormozi-leads` | `parts/seasonal-promotions.md` | The before, during, after season loop |
 | 385 | There's nothing that makes us different from the shop down the road | `hormozi-offers` | `parts/ways-to-win.md` | Pick one way to win |
@@ -417,11 +417,11 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 402 | How do I check nothing is missing from my package? | `hormozi-offers` | `parts/offer-builder.md` | The coverage check |
 | 403 | I can only do one thing by hand for each client, what should it be? | `hormozi-offers` | `parts/offer-builder.md` | Where to spend the one or two costly items |
 | 404 | A local shop would give my clients a free sample, how do I set that up as an extra? | `hormozi-offers` | `parts/offer-enhancers.md` | Partner bonuses |
-| 405 | If I promise refunds and more people claim, am I still ahead? | `hormozi-offers` | `parts/offer-enhancers.md` | The sum |
-| 406 | I want a no-refund policy without scaring buyers off | `hormozi-offers` | `parts/offer-enhancers.md` | All sales final |
-| 407 | What do I say about our refund promise when someone is on the fence? | `hormozi-offers` | `parts/offer-enhancers.md` | Offer the unconditional guarantee like a trial |
-| 408 | Could I give a two-week refund and also a bigger promise at three months? | `hormozi-offers` | `parts/offer-enhancers.md` | Stack two guarantees |
-| 409 | My guarantee sounds like everybody else's, give me a better title for it | `hormozi-offers` | `parts/offer-enhancers.md` | Tips |
+| 405 | If I promise refunds and more people claim, am I still ahead? | `hormozi-offers` | `parts/guarantees.md` | The sum |
+| 406 | I want a no-refund policy without scaring buyers off | `hormozi-offers` | `parts/guarantees.md` | All sales final |
+| 407 | What do I say about our refund promise when someone is on the fence? | `hormozi-offers` | `parts/guarantees.md` | Offer the unconditional guarantee like a trial |
+| 408 | Could I give a two-week refund and also a bigger promise at three months? | `hormozi-offers` | `parts/guarantees.md` | Stack two guarantees |
+| 409 | My guarantee sounds like everybody else's, give me a better title for it | `hormozi-offers` | `parts/guarantees.md` | Tips |
 | 410 | How many weeks should I run the same ad picture before swapping it? | `hormozi-offers` | `parts/offer-enhancers.md` | How often |
 | 411 | 300 people grabbed my guide and I don't think any of them read it | `hormozi-leads` | `parts/lead-magnets.md` | Find where the magnet breaks |
 | 412 | I run a plumbing firm, I can't see what I'd even give away | `hormozi-leads` | `parts/lead-magnets.md` | Draft one of each before choosing |
@@ -430,10 +430,10 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 415 | My newsletter goes to 4,000 people, is that outreach or content? | `hormozi-leads` | `parts/outreach.md` | Which box is it? |
 | 416 | My trial clients finish next week and one says she's not staying | `hormozi-leads` | `parts/outreach.md` | Moving a free client to paid |
 | 417 | I want to offer a refund promise but only if they pay in one go | `hormozi-leads` | `parts/outreach.md` | Two ways to pay, one with a guarantee |
-| 418 | I hate being on camera, can I just call strangers instead? | `hormozi-leads` | `parts/outreach.md` | Is cold outreach right for this business? |
-| 419 | What message do I leave when a prospect doesn't pick up? | `hormozi-leads` | `parts/outreach.md` | Leaving a voicemail |
-| 420 | Should I write each DM myself or blast a template? | `hormozi-leads` | `parts/outreach.md` | Making and sending are separate choices |
-| 421 | My three callers burn through every list I hand them | `hormozi-leads` | `parts/outreach.md` | Benchmarks to work toward |
+| 418 | I hate being on camera, can I just call strangers instead? | `hormozi-leads` | `parts/cold-outreach.md` | Is cold outreach right for this business? |
+| 419 | What message do I leave when a prospect doesn't pick up? | `hormozi-leads` | `parts/cold-outreach.md` | Leaving a voicemail |
+| 420 | Should I write each DM myself or blast a template? | `hormozi-leads` | `parts/cold-outreach.md` | Making and sending are separate choices |
+| 421 | My three callers burn through every list I hand them | `hormozi-leads` | `parts/cold-outreach.md` | Benchmarks to work toward |
 | 422 | My week was boring, what could I possibly make a video about? | `hormozi-leads` | `parts/content.md` | The calendar look-back |
 | 423 | I put hours into that video and it got nothing, what went wrong? | `hormozi-leads` | `parts/content.md` | When a piece falls flat, check three things in order |
 | 424 | How do I know a post is worth publishing? | `hormozi-leads` | `parts/content.md` | The pass-it-on test |
@@ -444,22 +444,22 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 429 | I want to look at other firms' ads before making my first one, what do I look for? | `hormozi-leads` | `parts/paid-ads.md` | Study before you write |
 | 430 | How do I make homeowners in my town stop scrolling? | `hormozi-leads` | `parts/paid-ads.md` | Call-outs (ways to stop the right person) |
 | 431 | All my ads say the same thing about my service, how do I vary them? | `hormozi-leads` | `parts/paid-ads.md` | Build angles with the three lists |
-| 432 | I ran ten ads, nine flopped and I'm down overall | `hormozi-leads` | `parts/paid-ads.md` | The test lost money overall. Now what? |
-| 433 | Rivals keep outbidding me for the same customers | `hormozi-leads` | `parts/paid-ads.md` | Is it the ads or the business model? |
-| 434 | It takes months to earn back what I spend getting a customer from ads | `hormozi-leads` | `parts/paid-ads.md` | The cash gap |
-| 435 | Loads of calls from my ads and hardly anyone signs up | `hormozi-leads` | `parts/paid-ads.md` | Find the broken link |
-| 436 | One of my videos blew up, can I put money behind it? | `hormozi-leads` | `parts/paid-ads.md` | Turn strong free posts into ads |
-| 437 | I only have room for eight new clients a month, what do I spend? | `hormozi-leads` | `parts/paid-ads.md` | Budgeting |
-| 438 | My helpers never suggest anything extra to shoppers, can you build them a list? | `hormozi-money` | `parts/upsells-downsells.md` | Build the menu |
-| 439 | Customers grab the basic version and skip the package with both items | `hormozi-money` | `parts/upsells-downsells.md` | Get people to buy both |
-| 440 | Since I added instalments hardly anyone pays the whole amount on day one | `hormozi-money` | `parts/upsells-downsells.md` | Check that plans are earning |
-| 441 | A client on instalments is happy, how do I get the balance sooner? | `hormozi-money` | `parts/upsells-downsells.md` | Keep the prepay saving open |
-| 442 | Someone signed up for my free month and never showed up | `hormozi-money` | `parts/upsells-downsells.md` | During and after |
-| 443 | Would a tiny first-month charge be better than free? | `hormozi-money` | `parts/upsells-downsells.md` | Two simpler versions |
-| 444 | My ad says join the club and nobody clicks | `hormozi-money` | `parts/continuity.md` | Lead with the bonus |
-| 445 | Most buyers take my six-week course on its own and few join monthly | `hormozi-money` | `parts/continuity.md` | Pricing the choice |
-| 446 | If I give two months free, when should they get them? | `hormozi-money` | `parts/continuity.md` | How to run each one |
-| 447 | I want the price to drop once someone has been with me half a year | `hormozi-money` | `parts/continuity.md` | The earned lower rate |
+| 432 | I ran ten ads, nine flopped and I'm down overall | `hormozi-leads` | `parts/ad-profit.md` | The test lost money overall. Now what? |
+| 433 | Rivals keep outbidding me for the same customers | `hormozi-leads` | `parts/ad-profit.md` | Is it the ads or the business model? |
+| 434 | It takes months to earn back what I spend getting a customer from ads | `hormozi-leads` | `parts/ad-profit.md` | The cash gap |
+| 435 | Loads of calls from my ads and hardly anyone signs up | `hormozi-leads` | `parts/ad-profit.md` | Find the broken link |
+| 436 | One of my videos blew up, can I put money behind it? | `hormozi-leads` | `parts/ad-profit.md` | Turn strong free posts into ads |
+| 437 | I only have room for eight new clients a month, what do I spend? | `hormozi-leads` | `parts/ad-profit.md` | Budgeting |
+| 438 | My helpers never suggest anything extra to shoppers, can you build them a list? | `hormozi-money` | `parts/upsells.md` | Build the menu |
+| 439 | Customers grab the basic version and skip the package with both items | `hormozi-money` | `parts/upsells.md` | Get people to buy both |
+| 440 | Since I added instalments hardly anyone pays the whole amount on day one | `hormozi-money` | `parts/downsells.md` | Check that plans are earning |
+| 441 | A client on instalments is happy, how do I get the balance sooner? | `hormozi-money` | `parts/downsells.md` | Keep the prepay saving open |
+| 442 | Someone signed up for my free month and never showed up | `hormozi-money` | `parts/downsells.md` | During and after |
+| 443 | Would a tiny first-month charge be better than free? | `hormozi-money` | `parts/downsells.md` | Two simpler versions |
+| 444 | My ad says join the club and nobody clicks | `hormozi-money` | `parts/continuity-offers.md` | Lead with the bonus |
+| 445 | Most buyers take my six-week course on its own and few join monthly | `hormozi-money` | `parts/continuity-offers.md` | Pricing the choice |
+| 446 | If I give two months free, when should they get them? | `hormozi-money` | `parts/continuity-offers.md` | How to run each one |
+| 447 | I want the price to drop once someone has been with me half a year | `hormozi-money` | `parts/continuity-offers.md` | The earned lower rate |
 | 448 | I want to keep calling each day until I book a set number, how do I pick it | `hormozi-scale` | `parts/scale-leads.md` | How to set it up |
 | 449 | have I squeezed everything out of Facebook yet or should I move on | `hormozi-scale` | `parts/scale-leads.md` | When More and Better are used up |
 | 450 | version B is ahead after two days, can I call it | `hormozi-scale` | `parts/scale-leads.md` | Test rules |
@@ -518,10 +518,10 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 503 | Three of us bring in a few million a year, which phase does that make us? | `hormozi-scale` | `parts/stage-roadmap.md` | High sales, tiny team, or a crowd of freelancers |
 | 504 | We went from twelve staff down to six after a bad year | `hormozi-scale` | `parts/stage-roadmap.md` | A team that shrank |
 | 505 | My first hire starts Monday, what paperwork should be sorted? | `hormozi-scale` | `parts/stage-3-stabilize.md` | Before the first employee starts |
-| 506 | A client on instalments skipped this month and went quiet | `hormozi-money` | `parts/upsells-downsells.md` | When a payment is missed |
+| 506 | A client on instalments skipped this month and went quiet | `hormozi-money` | `parts/downsells.md` | When a payment is missed |
 | 507 | I have zero followers and no budget, how do I choose a title for my free guide? | `hormozi-leads` | `parts/lead-magnets.md` | No audience and no ad money? |
-| 508 | Am I allowed to text business owners I have never spoken to? | `hormozi-leads` | `parts/outreach.md` | Before the first cold message |
-| 509 | This ad has only spent a few dollars, do I kill it yet? | `hormozi-leads` | `parts/paid-ads.md` | First check each ad had a fair run |
+| 508 | Am I allowed to text business owners I have never spoken to? | `hormozi-leads` | `parts/cold-outreach.md` | Before the first cold message |
+| 509 | This ad has only spent a few dollars, do I kill it yet? | `hormozi-leads` | `parts/ad-profit.md` | First check each ad had a fair run |
 | 510 | Our 300-person firm is about to pour money into a new division, how do we decide when to pull out? | `hormozi-scale` | `parts/stage-9-capitalize.md` | Set the stop rule before the money moves |
 
 ## Tricky ones (two skills could claim it)

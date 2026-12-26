@@ -61,7 +61,7 @@ Aim for a few extras, each strong enough that someone would join for that one al
 
 **The honest form.** The "costs no more" line must be literally true for that customer. State the billing, the term, and how to cancel before they agree, and never enrol anyone by default. If "today's visit is free" is part of a yearly prepay, say it is the prepay discount. He has also floated a monthly prize draw for members. Prize draws are regulated in many places, so check before running one. The take-up he hopes for is a hope, not a measured result.
 
-For bonuses that push people to join today, see `parts/continuity.md`, 1. Continuity bonus.
+For bonuses that push people to join today, see `parts/continuity-offers.md`, 1. Continuity bonus.
 
 ## Reviews at the moment of payment
 

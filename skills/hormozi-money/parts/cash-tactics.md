@@ -24,7 +24,7 @@ An original example line: "Yes, 50 a month works. That is twelve months, and we 
 
 **A cousin, for a rising cost of winning customers:** offer new buyers a prepaid quarter in place of month-to-month. Changing terms for new buyers leaves current ones untouched.
 
-How this fits the ladder of plans in `parts/upsells-downsells.md`, 1. Payment plans: those plans start the work while payments are still coming, which suits buyers who are likely to finish paying. Use start-when-paid when the buyer's payments are small or uncertain and the work is costly to begin.
+How this fits the ladder of plans in `parts/downsells.md`, 1. Payment plans: those plans start the work while payments are still coming, which suits buyers who are likely to finish paying. Use start-when-paid when the buyer's payments are small or uncertain and the work is costly to begin.
 
 ## Charge for the thing buyers can see
 
@@ -40,7 +40,7 @@ Options when equipment is involved:
 - Spread its cost over a long term, where the agreement runs as long as the payments.
 - If it stays the user's property and the customer leaves early, collect it. Say so in the agreement.
 
-Rules: the charge must be for a real thing at a fair price. Never say a fee covers something it does not. Terms on returns, ownership, and any financing must be written and clear before the buyer pays. Using this charge to cover the cost of a new customer is worked through in `parts/afford-to-grow.md`, First-day cash for a cheap subscription. A set-up fee waived for a commitment is in `parts/continuity.md`, 3. Waived fee.
+Rules: the charge must be for a real thing at a fair price. Never say a fee covers something it does not. Terms on returns, ownership, and any financing must be written and clear before the buyer pays. Using this charge to cover the cost of a new customer is worked through in `parts/afford-to-grow.md`, First-day cash for a cheap subscription. A set-up fee waived for a commitment is in `parts/continuity-offers.md`, 3. Waived fee.
 
 ## Backup payment method
 

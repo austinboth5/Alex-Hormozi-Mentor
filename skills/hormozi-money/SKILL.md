@@ -16,8 +16,8 @@ A money model is the ordered set of offers a customer sees. It has four kinds:
 | Kind | Job | Part |
 |---|---|---|
 | Attraction | Bring people in | `parts/attraction-offers.md` |
-| Upsell | Raise profit after a yes | `parts/upsells-downsells.md` |
-| Downsell | Turn a no into a smaller yes | `parts/upsells-downsells.md` |
+| Upsell | Raise profit after a yes | `parts/upsells.md` |
+| Downsell | Turn a no into a smaller yes | `parts/downsells.md` |
 | Continuity | Steady ongoing income | `parts/continuity.md` |
 
 The math and the assembly live in `parts/money-model.md`. The other parts support the model:
@@ -122,29 +122,29 @@ The math and the assembly live in `parts/money-model.md`. The other parts suppor
 | "Should I sell gift cards?" "How do I get my customers to bring friends?" "I want a holiday offer for existing customers" | `parts/attraction-offers.md` | Gift-card referral play |
 | "Pay now or pay later" | `parts/attraction-offers.md` | 5. Pay less now or pay more later |
 | "Free workshop, webinar, or challenge" "My offer is expensive and people don't trust me yet" | `parts/attraction-offers.md` | 6. Free with consumption |
-| "What should I upsell?" "How do I raise order value?" | `parts/upsells-downsells.md` | Part 1: Upsells |
-| "What add-on goes with this?" | `parts/upsells-downsells.md` | 1. Classic upsell |
-| "What else do my customers buy?" "Upsell or cross-sell?" | `parts/upsells-downsells.md` | Find the add-on |
-| "Nobody takes my add-ons" "How do I offer an extra without being pushy?" | `parts/upsells-downsells.md` | Either/or add-on offer |
-| "How big should my upsell be?" "My add-ons barely move revenue" | `parts/upsells-downsells.md` | Size the main upsell |
-| "Should I keep my cheap product?" "Is my downsell worth the bother?" | `parts/upsells-downsells.md` | Free instead of a cheap downsell |
-| "I have lots of add-ons, how do I sell them?" | `parts/upsells-downsells.md` | 2. Menu upsell |
-| "Should I have a premium tier?" "People haggle on price" | `parts/upsells-downsells.md` | 3. Anchor upsell |
-| "How do I win back old customers?" "A customer is unhappy" | `parts/upsells-downsells.md` | 4. Rollover upsell |
-| "They said no" "They said it's too expensive" "Should I just lower the price?" | `parts/upsells-downsells.md` | Part 2: Downsells; Four rules |
-| "Should I offer a payment plan?" "They can't pay it all today" | `parts/upsells-downsells.md` | 1. Payment plans |
-| "Free trial" "Trial that charges if they don't show up" | `parts/upsells-downsells.md` | 2. Trial with penalty |
-| "Cheaper version" "Smaller package" "DIY option" | `parts/upsells-downsells.md` | 3. Feature downsells |
-| "Should I give a discount to close?" "How do I downsell without looking desperate?" "A client found out someone pays less" | `parts/upsells-downsells.md` | 4. Step-down ladder |
-| "What do I do with leads who can't afford me?" | `parts/upsells-downsells.md` | 5. Refer them out |
+| "What should I upsell?" "How do I raise order value?" | `parts/upsells.md` | Part 1: Upsells |
+| "What add-on goes with this?" | `parts/upsells.md` | 1. Classic upsell |
+| "What else do my customers buy?" "Upsell or cross-sell?" | `parts/upsells.md` | Find the add-on |
+| "Nobody takes my add-ons" "How do I offer an extra without being pushy?" | `parts/upsells.md` | Either/or add-on offer |
+| "How big should my upsell be?" "My add-ons barely move revenue" | `parts/upsells.md` | Size the main upsell |
+| "Should I keep my cheap product?" "Is my downsell worth the bother?" | `parts/downsells.md` | Free instead of a cheap downsell |
+| "I have lots of add-ons, how do I sell them?" | `parts/upsells.md` | 2. Menu upsell |
+| "Should I have a premium tier?" "People haggle on price" | `parts/upsells.md` | 3. Anchor upsell |
+| "How do I win back old customers?" "A customer is unhappy" | `parts/upsells.md` | 4. Rollover upsell |
+| "They said no" "They said it's too expensive" "Should I just lower the price?" | `parts/downsells.md` | Part 2: Downsells; Four rules |
+| "Should I offer a payment plan?" "They can't pay it all today" | `parts/downsells.md` | 1. Payment plans |
+| "Free trial" "Trial that charges if they don't show up" | `parts/downsells.md` | 2. Trial with penalty |
+| "Cheaper version" "Smaller package" "DIY option" | `parts/downsells.md` | 3. Feature downsells |
+| "Should I give a discount to close?" "How do I downsell without looking desperate?" "A client found out someone pays less" | `parts/downsells.md` | 4. Step-down ladder |
+| "What do I do with leads who can't afford me?" | `parts/downsells.md` | 5. Refer them out |
 | "How do I get recurring revenue?" "Should I offer a subscription?" | `parts/continuity.md` | Structures |
 | "My business isn't the recurring type" | `parts/continuity.md` | Ask how recurring, not whether |
 | "Should I sign people for a year up front or a short program first?" | `parts/continuity.md` | Clear finish, then ongoing |
 | "What's a customer worth?" "How much does churn cost me?" | `parts/continuity.md` | The math |
-| "How do I get people to subscribe today?" | `parts/continuity.md` | 1. Continuity bonus |
-| "Annual or monthly?" "How do I get longer commitments?" "Free months" | `parts/continuity.md` | 2. Continuity discount |
-| "What should my cancellation policy be?" "People keep cancelling" | `parts/continuity.md` | Decide the cancel policy; Fee or feedback |
-| "Should I charge a setup fee?" | `parts/continuity.md` | 3. Waived fee |
+| "How do I get people to subscribe today?" | `parts/continuity-offers.md` | 1. Continuity bonus |
+| "Annual or monthly?" "How do I get longer commitments?" "Free months" | `parts/continuity-offers.md` | 2. Continuity discount |
+| "What should my cancellation policy be?" "People keep cancelling" | `parts/continuity-offers.md` | Decide the cancel policy; Fee or feedback |
+| "Should I charge a setup fee?" | `parts/continuity-offers.md` | 3. Waived fee |
 | "How do I work out my churn?" "What's a good churn rate?" | `parts/retention.md` | Churn math |
 | "My business has stopped growing" "We keep selling but revenue is flat" "How big can this get?" "Sales or retention?" | `parts/retention.md` | The growth ceiling |
 | "How do I make customers stick?" "Contracts or month to month?" | `parts/retention.md` | Stickiness checklist |
@@ -193,11 +193,11 @@ The math and the assembly live in `parts/money-model.md`. The other parts suppor
 | "My members want discounts" "What extra value can I add that costs me no time?" | `parts/community-and-events.md` | Group buying power |
 | "Clients get results but still cancel" "Is my price too high for a subscription?" "What should my monthly price be?" | `parts/continuity.md` | Price for their worst month |
 | "Clients quit after one bad month" "My results for clients go up and down" | `parts/continuity.md` | The look-back window |
-| "Nobody picks yearly" "How do I get people to take the annual plan?" | `parts/continuity.md` | Moving people to the annual plan |
+| "Nobody picks yearly" "How do I get people to take the annual plan?" | `parts/continuity-offers.md` | Moving people to the annual plan |
 | "Subscription or fixed programme?" "What happens when the programme ends?" | `parts/continuity.md` | Payment plan, then membership |
 | "Should I sell my big program on monthly payments?" "People cancel after three or four payments" | `parts/continuity.md` | Split it in two columns |
 | "Should I charge an annual fee?" "How do I earn more from members without raising the monthly price?" | `parts/continuity.md` | A yearly renewal fee |
-| "My sign-up bonus has gone stale" "What bonus keeps subscribers from cancelling?" | `parts/continuity.md` | The "for life" bonus |
+| "My sign-up bonus has gone stale" "What bonus keeps subscribers from cancelling?" | `parts/continuity-offers.md` | The "for life" bonus |
 | "Should my platform charge a subscription or take a cut?" "Most of my users are free and inactive" | `parts/continuity.md` | Platform: subscription first |
 | "My product isn't something people buy every month" "I start every month at zero" | `parts/repeat-buying.md` | Two engines that compound |
 | "We install once and never see the customer again" "I can't do subscriptions in my business" | `parts/repeat-buying.md` | Repeat buying without a subscription |
@@ -224,7 +224,7 @@ The math and the assembly live in `parts/money-model.md`. The other parts suppor
 | "Clients finish the starter package and don't continue" "How do I sell the retainer after the project?" | `parts/continuity.md` | Present it as the normal next step |
 | "Only 10% take my upsell after the program" "Should my program auto-renew?" | `parts/continuity.md` | A shorter term that renews |
 | "What should I charge for the membership part?" "How do I get recurring revenue from a course?" | `parts/continuity.md` | Price the ongoing column alone |
-| "Should I sell monthly or annual during my launch?" "My challenge funnel breaks even but won't scale" | `parts/continuity.md` | Annual only during a launch |
+| "Should I sell monthly or annual during my launch?" "My challenge funnel breaks even but won't scale" | `parts/continuity-offers.md` | Annual only during a launch |
 | "What do I sell graduates?" "Is there recurring revenue in education?" | `parts/repeat-buying.md` | Next levels and continuing education |
 | "How do I get clients to sign for more than one project?" "Every client is a one-off" | `parts/repeat-buying.md` | Bid for the year's projects |
 | "How do I turn one-off repair jobs into repeat business?" | `parts/repeat-buying.md` | Prepaid credit plus a yearly check-up |
@@ -233,37 +233,37 @@ The math and the assembly live in `parts/money-model.md`. The other parts suppor
 | "People say they don't have time to use it" "Should I add more content to keep people?" | `parts/community-and-events.md` | Two questions and a pace |
 | "My space sits empty half the day" "How do I add revenue without adding cost?" | `parts/lifetime-value.md` | Recombine what you already pay for |
 | "Nobody upgrades" "How do I pay account managers for upsells?" | `parts/lifetime-value.md` | Two upgrade rates |
-| "How do I design my add-on menu?" "How do I get staff to recommend extras?" | `parts/upsells-downsells.md` | Build the menu |
-| "I'm sold out, should I still take the order?" "I'm fully booked but don't want to lose the sale" | `parts/upsells-downsells.md` | Out of stock or fully booked |
-| "I have two products and want people to buy both" "Everyone picks the cheap one, not the bundle" | `parts/upsells-downsells.md` | Get people to buy both |
-| "Can I let buyers choose their own deposit?" "They want a lower monthly payment" | `parts/upsells-downsells.md` | The slider version |
-| "How do I get people on a payment plan to pay the rest early?" | `parts/upsells-downsells.md` | Keep the prepay saving open |
-| "How do payment plans work for a monthly service?" | `parts/upsells-downsells.md` | For a monthly service |
-| "Are my payment plans losing me money?" "Fewer people pay in full now" | `parts/upsells-downsells.md` | Check that plans are earning |
-| "How do I set up a trial with fees for no-shows?" "What should people have to do in a free trial?" | `parts/upsells-downsells.md` | Set it up |
-| "What do I do when someone doesn't use their trial?" | `parts/upsells-downsells.md` | During and after |
-| "Nobody takes my trial" "Trial people finish and then leave" | `parts/upsells-downsells.md` | Tune it |
-| "Should I do a one dollar trial?" "Should I charge and then rebate it?" | `parts/upsells-downsells.md` | Two simpler versions |
-| "Which feature should I cut first to lower the price?" | `parts/upsells-downsells.md` | Why it works |
-| "They can't afford the service at all, can I sell them a DIY kit?" | `parts/upsells-downsells.md` | The do-it-yourself step |
-| "A customer missed a payment" "Their card failed on the payment plan" | `parts/upsells-downsells.md` | When a payment is missed |
-| "What free bonus can I give new members without extra cost?" | `parts/continuity.md` | Turn onboarding into the bonus |
-| "Nobody cares when I advertise my membership" | `parts/continuity.md` | Lead with the bonus |
-| "How much should the one-time option cost next to the membership?" "I need more cash up front from my membership" | `parts/continuity.md` | Pricing the choice |
-| "Can I ask new members to pay several months ahead?" | `parts/continuity.md` | After they join |
-| "People take the free bonus and leave" | `parts/continuity.md` | When someone takes the bonus and leaves |
-| "Should the free months go at the start or the end?" | `parts/continuity.md` | How to run each one |
-| "Can I give the discount as a gift card?" | `parts/continuity.md` | As a gift card |
-| "Should I give a lower rate to people who stay?" | `parts/continuity.md` | The earned lower rate |
+| "How do I design my add-on menu?" "How do I get staff to recommend extras?" | `parts/upsells.md` | Build the menu |
+| "I'm sold out, should I still take the order?" "I'm fully booked but don't want to lose the sale" | `parts/upsells.md` | Out of stock or fully booked |
+| "I have two products and want people to buy both" "Everyone picks the cheap one, not the bundle" | `parts/upsells.md` | Get people to buy both |
+| "Can I let buyers choose their own deposit?" "They want a lower monthly payment" | `parts/downsells.md` | The slider version |
+| "How do I get people on a payment plan to pay the rest early?" | `parts/downsells.md` | Keep the prepay saving open |
+| "How do payment plans work for a monthly service?" | `parts/downsells.md` | For a monthly service |
+| "Are my payment plans losing me money?" "Fewer people pay in full now" | `parts/downsells.md` | Check that plans are earning |
+| "How do I set up a trial with fees for no-shows?" "What should people have to do in a free trial?" | `parts/downsells.md` | Set it up |
+| "What do I do when someone doesn't use their trial?" | `parts/downsells.md` | During and after |
+| "Nobody takes my trial" "Trial people finish and then leave" | `parts/downsells.md` | Tune it |
+| "Should I do a one dollar trial?" "Should I charge and then rebate it?" | `parts/downsells.md` | Two simpler versions |
+| "Which feature should I cut first to lower the price?" | `parts/downsells.md` | Why it works |
+| "They can't afford the service at all, can I sell them a DIY kit?" | `parts/downsells.md` | The do-it-yourself step |
+| "A customer missed a payment" "Their card failed on the payment plan" | `parts/downsells.md` | When a payment is missed |
+| "What free bonus can I give new members without extra cost?" | `parts/continuity-offers.md` | Turn onboarding into the bonus |
+| "Nobody cares when I advertise my membership" | `parts/continuity-offers.md` | Lead with the bonus |
+| "How much should the one-time option cost next to the membership?" "I need more cash up front from my membership" | `parts/continuity-offers.md` | Pricing the choice |
+| "Can I ask new members to pay several months ahead?" | `parts/continuity-offers.md` | After they join |
+| "People take the free bonus and leave" | `parts/continuity-offers.md` | When someone takes the bonus and leaves |
+| "Should the free months go at the start or the end?" | `parts/continuity-offers.md` | How to run each one |
+| "Can I give the discount as a gift card?" | `parts/continuity-offers.md` | As a gift card |
+| "Should I give a lower rate to people who stay?" | `parts/continuity-offers.md` | The earned lower rate |
 
 ## If it isn't clear which part
 
 Ask: "Is the trouble getting people to buy the first time, getting more from them after, or keeping them paying?"
 
 - Buying the first time: `parts/attraction-offers.md`
-- More after: `parts/upsells-downsells.md`
+- More after: `parts/upsells.md`, then `parts/downsells.md` for buyers who say no
 - More after: also `parts/lifetime-value.md` for a premium tier, downsell rules, or comparing the levers
-- Keeping them paying: `parts/continuity.md` for the subscription offer, `parts/retention.md` for why they leave, `parts/retention-habits.md` for what to do each week about it
+- Keeping them paying: `parts/continuity.md` and `parts/continuity-offers.md` for the subscription offer, `parts/retention.md` for why they leave, `parts/retention-habits.md` for what to do each week about it
 - Someone wants to cancel, wants a refund, or is complaining: `parts/cancellations-and-complaints.md`
 - Customers buy once or only now and then, and a plain subscription does not fit: `parts/repeat-buying.md`
 - What goes in a paid group, or how to run customer events: `parts/community-and-events.md`

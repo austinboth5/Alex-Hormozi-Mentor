@@ -119,7 +119,7 @@ When a membership truly gives the buyer a better deal, present it as the main wa
 
 Ask: "If a new buyer saw both prices together, with the monthly terms in plain words, which would most choose?"
 
-Honest form only: both options equally visible, the recurring charge stated next to the price, no pre-selected enrolment. The brand he studied played the one-off price down and, by his own account, got into trouble for it. See also `parts/continuity.md`, 1. Continuity bonus, Pricing the choice.
+Honest form only: both options equally visible, the recurring charge stated next to the price, no pre-selected enrolment. The brand he studied played the one-off price down and, by his own account, got into trouble for it. See also `parts/continuity-offers.md`, 1. Continuity bonus, Pricing the choice.
 
 ## Email plan for an online store
 

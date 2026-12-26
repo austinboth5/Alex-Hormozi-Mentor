@@ -95,7 +95,7 @@ Example: "I've booked 400 kitchen refits in this town. By the end of this you'll
 
 **Call-outs: as specific as possible.** A call-out names who the ad is for. They run from very broad to very specific. Aim for the most specific one that still catches all the right people; specific call-outs often bring better-fitting leads. Three easy forms: name a problem they have, ask a question they will answer yes to, or name the group and place ("Dog owners in [town]"). Collect call-outs from rival ads that have run a long time, and from complaints in rivals' reviews.
 
-Which kind of opening suits which viewer depends on how much they already know. See "Awareness levels and the spending ceiling" in `parts/paid-ads.md`.
+Which kind of opening suits which viewer depends on how much they already know. See "Awareness levels and the spending ceiling" in `parts/ad-profit.md`.
 
 ## The written copy, in order
 

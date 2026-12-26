@@ -25,7 +25,7 @@ Used in: `hormozi-offers`
 | 4 Offer Creation Pt 1 | Full | offer-builder |
 | 5 Offer Creation Pt 2 | Full | offer-builder |
 | 6 Bonuses | Full | offer-enhancers |
-| 7 Guarantees | Full | offer-enhancers |
+| 7 Guarantees | Full | guarantees |
 | 8 Scarcity & Urgency | Full | offer-enhancers |
 | 9 Naming Products | Full | offer-enhancers |
 | Free Bonus | Empty | - |
@@ -43,9 +43,9 @@ Used in: `hormozi-leads`, `hormozi-scale`
 | 3 First 5 Clients | Full | leads / outreach |
 | 4 Free Content Pt I | Full | leads / content |
 | 5 Free Content Pt II | Full | leads / content |
-| 6 Cold Outreach | Full | leads / outreach |
+| 6 Cold Outreach | Full | leads / cold-outreach |
 | 7 Paid Ads Pt I | Full | leads / paid-ads |
-| 8 Paid Ads Pt II | Full | leads / paid-ads |
+| 8 Paid Ads Pt II | Full | leads / ad-profit |
 | 9 More Better New | Full | scale / scale-leads |
 | 10 Referral Playbook | Full | scale / lead-getters |
 | 11 Employees | Full | scale / lead-getters |
@@ -79,19 +79,19 @@ Used in: `hormozi-money`
 | Buy X Get Y | Full | attraction-offers |
 | Pay Less Now | Full | attraction-offers |
 | Free Consumption | Full | attraction-offers |
-| Upsell Offers | Full | upsells-downsells |
-| Classic Upsell | Full | upsells-downsells |
-| Menu Upsell | Full | upsells-downsells |
-| Anchor Upsell | Full | upsells-downsells |
-| Rollover Upsell | Full | upsells-downsells |
-| Downsells | Full | upsells-downsells |
-| Payment Plans | Full | upsells-downsells |
-| Free Trials | Full | upsells-downsells |
-| Feature Downsells | Full | upsells-downsells |
+| Upsell Offers | Full | upsells |
+| Classic Upsell | Full | upsells |
+| Menu Upsell | Full | upsells |
+| Anchor Upsell | Full | upsells |
+| Rollover Upsell | Full | upsells |
+| Downsells | Full | downsells |
+| Payment Plans | Full | downsells |
+| Free Trials | Full | downsells |
+| Feature Downsells | Full | downsells |
 | Continuity Offers | Full | continuity |
-| Continuity Bonus | Full | continuity |
-| Discounts | Full | continuity |
-| Waived Fee | Full | continuity |
+| Continuity Bonus | Full | continuity-offers |
+| Discounts | Full | continuity-offers |
+| Waived Fee | Full | continuity-offers |
 | Your Money Model | Full | money-model |
 | 10 Years, 10 Min | Full | money-model, mentor |
 | Final Words | Full | mentor |

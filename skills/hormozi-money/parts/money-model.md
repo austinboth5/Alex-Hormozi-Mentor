@@ -143,7 +143,7 @@ There are two ways to grow: more customers, or each customer worth more. For the
 2. **Lower the cost to deliver.** Better process, tools, or outsourcing.
 3. **More purchases.** Get people to buy more often or stay longer (see `parts/retention.md`).
 4. **Upsell.** More of the same, or a better version of it.
-5. **Cross-sell.** A different thing that meets the next need (see `parts/upsells-downsells.md`).
+5. **Cross-sell.** A different thing that meets the next need (see `parts/upsells.md`).
 6. **Downsell.** Earn something from people who said no, with a lighter version or a referral to a partner.
 
 Worked tools for these levers (comparing them, a premium tier, downsell rules, extra products) are in `parts/lifetime-value.md`.
@@ -188,7 +188,7 @@ How to use each window (the burst of buying at the start, what to offer after a 
 | Downsell | Turn a no into a smaller yes | After a no |
 | Continuity | Steady ongoing income | Later |
 
-Each has its own skill: `parts/attraction-offers.md`, `parts/upsells-downsells.md`, `parts/continuity.md`.
+Each has its own skill: `parts/attraction-offers.md`, `parts/upsells.md`, `parts/downsells.md`, `parts/continuity.md`.
 
 ## Part 3: Build the model
 

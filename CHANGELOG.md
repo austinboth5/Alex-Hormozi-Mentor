@@ -14,6 +14,7 @@ What changed and when. Newest first.
 - Reviewers then checked every new section for gaps and edge cases (no money, no customers, local versus online, regulated fields, outside the US) and fixed what they found.
 - Where a lesson's wording could mislead a buyer, the skills teach an honest version and say why. New source disagreements are listed in `SOURCES.md`.
 - `hormozi-scale`: agencies and affiliates moved out of `lead-getters` into their own parts, `agencies` and `affiliates`, to keep each part short.
+- Five more long parts split so each opens faster, with no teaching changed: `cold-outreach` out of `outreach`, `ad-profit` out of `paid-ads`, `guarantees` out of `offer-enhancers`, `continuity-offers` out of `continuity`, and `upsells-downsells` into `upsells` and `downsells`.
 - About 165 new lookup rows and 110 new test phrases.
 
 ## 0.5.0 (2026-12-26)
