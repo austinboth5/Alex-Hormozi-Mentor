@@ -140,7 +140,7 @@ There are seven specialist skills. Each has its own lookup table that matches wh
 | How do I get people interested? | "How do I get customers?" "What should I post?" "Write me a cold email" "Should I run ads?" "How do I build a brand?" | `hormozi-leads` |
 | How do I run the sales conversation, or build people who sell? | "How do I close?" "They said they need to think about it" "Write me a sales script" "My salespeople aren't closing" "How do I pay sales reps?" "What kind of objection is this?" "How do I run my sales team week to week?" | `hormozi-sales` |
 | How do I make more from each customer, sooner? | "I'm always short on cash" "What should I upsell?" "How do I get recurring revenue?" "Customers keep cancelling" | `hormozi-money` |
-| How do I grow what works, or get others to bring leads? | "I've hit a plateau" "How do I get referrals?" "Should I use an agency?" "Should I add a channel?" "How do I plan a launch?" "Should I open another location or franchise?" | `hormozi-scale` |
+| How do I grow what works, or get others to bring leads? | "I've hit a plateau" "How do I get referrals?" "Should I use an agency?" "Should I add a channel?" "How do I plan a launch?" "Should I open another location or franchise?" "What stage is my business at?" "What should I fix at my team size?" | `hormozi-scale` |
 | How do I hire, manage, and run the business without doing it all myself? | "Who should I hire first?" "Everything runs through me" "How do I fire someone?" "Things break as we grow" "Should I give my partner equity?" | `hormozi-team` |
 | What should I, the owner, decide, learn, or do with my own time and money? | "Should I quit my job?" "Which business should I focus on?" "I keep jumping to new ideas" "What skill should I learn next?" "What do I do with my profit?" "How do I sell my business?" "What is my business worth?" | `hormozi-founder` |
 
@@ -159,6 +159,8 @@ Use this to stop people from working on the wrong level.
 5. Two or more profitable methods on more than one platform.
 6. Experienced leaders run each channel without you.
 
+**Team-size roadmap:** when the user asks which stage they are in, or what to fix at their headcount, hand off to `hormozi-scale`, `parts/stage-roadmap.md`. It places the business on a ten-stage map by team size and names the one thing to fix at each stage.
+
 **Money stages (build in this order):**
 
 1. Get customers reliably.
@@ -169,6 +171,7 @@ Use this to stop people from working on the wrong level.
 
 ## Quick routing rules
 
+- "What stage is my business at?", "what should I fix at my team size?", or a question that starts from headcount ("there are 12 of us and..."): `hormozi-scale`, `parts/stage-roadmap.md` (Place the business). That map sorts by team size. The revenue stages in Step 2 and the leads roadmap in Step 6 still apply beside it.
 - Under five customers ever: `hormozi-leads` (warm outreach, first five free).
 - Lots of leads, few sales: check the offer before the ads. `hormozi-offers`. Offer is good but calls don't close: `hormozi-sales`.
 - Sales fine, cash always tight: `hormozi-money`.

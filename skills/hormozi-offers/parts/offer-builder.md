@@ -187,7 +187,11 @@ Vary these:
 5. **Speed:** hours open, response time.
 6. **10x and one-tenth test:** what would you add at ten times the price? What reusable tool would let you deliver it at a tenth of the price?
 
-Done-for-you is easy to sell and hard to deliver. Do-it-yourself is the reverse. Early on, start with the version that gets yeses, even if it is hard to deliver. Make it scalable later.
+Done-for-you is easy to sell and hard to deliver. Do-it-yourself is the reverse. Early on, start with the version that gets yeses, even if it is hard to deliver. Make it scalable later. For the price side of that path (few buyers at a high price first, then simpler versions for more people), see "Start a new service at the top and work down" in `parts/service-models.md`.
+
+**Work one problem at a time.** Take a single problem from Step 2 and write one answer for each attention level before moving on. Example for a dog trainer and "he pulls on the lead": a private walk together, a Saturday group walk, a short recorded demo, a one-page fault finder, pairing new owners with experienced ones. Do not judge the ideas yet. Step 5 does that. If the list of prompts slows the user down, drop it and just list ideas.
+
+**Fast answers or expert answers.** Quick replies from a junior and slower replies from an expert are two different products, and the user may not be able to afford both. Do not assume speed wins. Ask ten customers: "Would you rather have an answer in minutes from our team, or once a day from our most experienced person?" His example: one company promised replies within minutes, then found its clients got more from a senior person with shorter hours. Other markets may choose the opposite. With no customers yet, ask people who fit the target buyer, and treat the answers as a first guess until some have paid.
 
 To repackage a service that already sells, build tiers, or move away from selling hours, open `parts/delivery-and-product.md`.
 
@@ -201,9 +205,23 @@ Rate every item on value to the buyer and cost to you.
 | **Low value** | Cut | Cut first |
 
 - Cut every low-value item, even the cheap ones. Filler hides the good stuff.
-- Check that every objection from Step 2 still has an answer.
 - Swap costly items for cheaper ones that do nearly the same job.
 - Spend the costly effort only on the biggest sticking point. When the offer looks like every rival's, his later teaching keeps a second set of high-value, medium-cost items: see "The worth-the-cost bucket" in `parts/ways-to-win.md`.
+
+**The coverage check.** The final stack should answer every problem with as few items as possible.
+
+1. Write the Step 2 problems down the side and the kept items across the top.
+2. Tick every problem each item solves. One good item often ticks several.
+3. An item that ticks nothing new is a candidate to cut.
+4. A problem with no tick needs an item. Try a small, cheap one first. A common gap is what happens after the program ends, when the customer has to keep going alone.
+5. For each costly item, ask: "What would give nearly the same help without my time?" Test the cheaper version on a few customers before swapping.
+
+**Where to spend the one or two costly items.** Put them where the buyer is most likely to fail or most afraid of a mistake. Two spots come up often:
+
+- **Doing the work.** If customers know what to do and do not do it, spend on regular check-ins by a person.
+- **The big, scary decision.** If one wrong move is expensive, spend on an expert checking it first. Example: a kitchen designer personally reviews the final measurements before the customer orders.
+
+Ask: "Where do your customers usually get stuck or give up?" With no customers yet, ask people who have tried to solve the problem another way where they stopped. Do not promise the check removes all risk.
 
 **Show the work you already do.** A stronger offer does not always need more in it. Often the buyer cannot see how much is already included. Write out every job carried out to produce the one result: setup, pages, copy, follow-up, testing, fresh versions, reporting. Present that list in the offer so the price sits beside visible work. Example: an ads agency turns "we run your ads" into fourteen named jobs done each month. List only work that is really done every time.
 
@@ -217,11 +235,15 @@ minimum price = direct delivery cost / 0.20
 
 Direct cost means the extra work if 100 more customers joined. Rent and general software don't count here. This rule is for services, not physical goods or software.
 
+Why so high: the remaining 80% is not profit. It still has to pay for ads, sales commission, admin, software, and rent. Those costs usually grow as a service business hires, so a thin margin at the start tends to get thinner. If the user does the work alone, count their own hours at the wage they would pay someone to replace them. Otherwise the margin looks better than it is. **Before the first few sales,** work the number out but do not let it block the offer: early hands-on work will often miss the target. Make sure the price covers cash costs, cap how many people get that version, and move toward the target as you trim.
+
+If the stack misses the target, fix it in this order: swap a costly item for a cheaper one, move it from one-to-one to a group, then raise the price. The target is his rule of thumb. For a deeper look at margin, open `parts/value-price-margin.md`. For physical goods, open `parts/physical-products.md`.
+
 ## What to hand back
 
 1. The dream outcome sentence.
 2. The problem list and matching solutions.
-3. The final stack: core offer plus kept items, each tied to the objection it removes.
+3. The final stack: core offer plus kept items, each tied to the objection it removes, with no problem left unanswered.
 4. Delivery cost, price, and margin.
 5. The one thing to test first.
 
@@ -233,6 +255,8 @@ Then send them to `parts/offer-enhancers.md` for bonuses, a guarantee, real urge
 - Starting with a scalable course before there are any customers.
 - Keeping filler because it is cheap.
 - Too many expensive pieces.
+- Spending the costly item on something customers already manage alone.
+- Leaving the owner's own hours out of the delivery cost.
 - Claims that can't be backed up, like "no risk at all."
 - Changing several things at once and not knowing which helped.
 - Designing for scale before one sale.

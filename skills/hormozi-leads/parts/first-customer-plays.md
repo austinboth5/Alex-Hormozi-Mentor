@@ -51,7 +51,7 @@ The free period is a trial. Say how long it lasts and the price that follows bef
 
 Friends follow through on free help out of loyalty. Strangers given the same help often do nothing. The fix is a stake or clear duties.
 
-**The trade is one of two.** Either it is free and they do named things in return (use it, give feedback, review it if earned, introduce someone), or they pay and owe nothing else. Say the reason plainly: this is new, so it is free or cheap in exchange for feedback. Giving the reason buys patience while the user is still rough.
+**The trade is one of two.** Either it is free and they do named things in return (use it, give feedback, leave an honest review whether it went well or badly, introduce someone), or they pay and owe nothing else. Say the reason plainly: this is new, so it is free or cheap in exchange for feedback. Giving the reason buys patience while the user is still rough.
 
 **Hold the right frame.** The free client is doing the user a favour. The user is free because there is no track record yet. If the user acts as though the client owes them, the resentment shows and people feel it.
 

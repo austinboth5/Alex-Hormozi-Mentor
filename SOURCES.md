@@ -9,7 +9,7 @@ What has been read to build these skills, and what has not. Update this every ti
 - **Empty:** the page loaded but had no lesson content.
 - **For videos:** Full means the whole auto-caption transcript was read. Captions are machine-made, so names and some numbers can be wrong; where his spoken sums did not add up, the skills teach the method and leave the number out.
 
-All course lessons below were read on 2026-12-25 from Acquisition.com's free training pages. The YouTube videos were studied on 2026-12-26.
+All course lessons below were read on 2026-12-25 from Acquisition.com's free training pages. On that first pass 23 lessons were only Partial. Those 23 were read again in full on 2026-12-26, from the complete written transcript on each lesson page, and the skills were updated. The Scaling Roadmap course was also read in full on 2026-12-26. The YouTube videos were studied on 2026-12-26.
 
 ## $100M Offers course
 
@@ -23,11 +23,11 @@ Used in: `hormozi-offers`
 | 2 Charge What It's Worth | Full | market-and-pricing |
 | 3 Value Equation | Full | offer-builder |
 | 4 Offer Creation Pt 1 | Full | offer-builder |
-| 5 Offer Creation Pt 2 | Partial | offer-builder |
-| 6 Bonuses | Partial | offer-enhancers |
-| 7 Guarantees | Partial | offer-enhancers |
+| 5 Offer Creation Pt 2 | Full | offer-builder |
+| 6 Bonuses | Full | offer-enhancers |
+| 7 Guarantees | Full | offer-enhancers |
 | 8 Scarcity & Urgency | Full | offer-enhancers |
-| 9 Naming Products | Partial | offer-enhancers |
+| 9 Naming Products | Full | offer-enhancers |
 | Free Bonus | Empty | - |
 
 ## $100M Leads course
@@ -39,19 +39,19 @@ Used in: `hormozi-leads`, `hormozi-scale`
 |---|---|---|
 | Context | Empty | - |
 | 1 Leads Defined | Full | leads / lead-magnets |
-| 2 Lead Magnets | Partial | leads / lead-magnets |
-| 3 First 5 Clients | Partial | leads / outreach |
-| 4 Free Content Pt I | Partial | leads / content |
-| 5 Free Content Pt II | Partial | leads / content |
-| 6 Cold Outreach | Partial | leads / outreach |
-| 7 Paid Ads Pt I | Partial | leads / paid-ads |
-| 8 Paid Ads Pt II | Partial | leads / paid-ads |
-| 9 More Better New | Partial | scale / scale-leads |
-| 10 Referral Playbook | Partial | scale / lead-getters |
-| 11 Employees | Partial | scale / lead-getters |
-| 12 Agencies | Partial | scale / lead-getters |
-| 13 Affiliate Playbook | Partial | scale / lead-getters |
-| 14 Open To Goal | Partial | scale / scale-leads |
+| 2 Lead Magnets | Full | leads / lead-magnets |
+| 3 First 5 Clients | Full | leads / outreach |
+| 4 Free Content Pt I | Full | leads / content |
+| 5 Free Content Pt II | Full | leads / content |
+| 6 Cold Outreach | Full | leads / outreach |
+| 7 Paid Ads Pt I | Full | leads / paid-ads |
+| 8 Paid Ads Pt II | Full | leads / paid-ads |
+| 9 More Better New | Full | scale / scale-leads |
+| 10 Referral Playbook | Full | scale / lead-getters |
+| 11 Employees | Full | scale / lead-getters |
+| 12 Agencies | Full | scale / lead-getters |
+| 13 Affiliate Playbook | Full | scale / lead-getters |
+| 14 Open To Goal | Full | scale / scale-leads |
 | 15 The Roadmap | Full | scale / scale-leads, mentor |
 | 16 Recap | Full | mentor |
 | Free Bonus | Empty | - |
@@ -81,20 +81,41 @@ Used in: `hormozi-money`
 | Free Consumption | Full | attraction-offers |
 | Upsell Offers | Full | upsells-downsells |
 | Classic Upsell | Full | upsells-downsells |
-| Menu Upsell | Partial | upsells-downsells |
+| Menu Upsell | Full | upsells-downsells |
 | Anchor Upsell | Full | upsells-downsells |
 | Rollover Upsell | Full | upsells-downsells |
 | Downsells | Full | upsells-downsells |
-| Payment Plans | Partial | upsells-downsells |
-| Free Trials | Partial | upsells-downsells |
-| Feature Downsells | Partial | upsells-downsells |
+| Payment Plans | Full | upsells-downsells |
+| Free Trials | Full | upsells-downsells |
+| Feature Downsells | Full | upsells-downsells |
 | Continuity Offers | Full | continuity |
-| Continuity Bonus | Partial | continuity |
-| Discounts | Partial | continuity |
+| Continuity Bonus | Full | continuity |
+| Discounts | Full | continuity |
 | Waived Fee | Full | continuity |
 | Your Money Model | Full | money-model |
 | 10 Years, 10 Min | Full | money-model, mentor |
 | Final Words | Full | mentor |
+
+## $100M Scaling Roadmap course
+
+Source: https://www.acquisition.com/training/scalingstart
+Used in: `hormozi-scale` (five stage parts). Read on 2026-12-26 from the full written transcript on each lesson page. The pages themselves leave out a few short promotional passages and mark them as omitted.
+
+| Lesson | Coverage | Part |
+|---|---|---|
+| Start Here | Empty (index only) | - |
+| Context (the ten stages) | Full | stage-roadmap |
+| Stage 0 Improvise | Full | stages-0-2-starting |
+| Stage 1 Monetize | Full | stages-0-2-starting |
+| Stage 2 Advertise | Full | stages-0-2-starting |
+| Stage 3 Stabilize | Full | stages-3-5-first-team |
+| Stage 4 Prioritize | Full | stages-3-5-first-team |
+| Stage 5 Productize | Full | stages-3-5-first-team |
+| Stage 6 Optimize | Full | stages-6-7-systems |
+| Stage 7 Categorize | Full | stages-6-7-systems |
+| Stage 8 Specialize | Full | stages-8-9-leaders-and-exit |
+| Stage 9 Capitalize | Full | stages-8-9-leaders-and-exit |
+| Free Bonus | Empty | - |
 
 ## YouTube: Alex Hormozi channel
 
@@ -650,13 +671,12 @@ Used in: all eight skills. The "Used in" column shows the main skills each video
 |---|---|
 | The printed books ($100M Offers, Leads, Money Models) | Not read. No legal free copies. The free course for each book was read in its place (see the three course sections above). The books can be added from copies the repo owner has bought. |
 | $100M Lost Chapters | Not read |
-| The free audiobooks | Not used (audio; sign-up required) |
-| $100M Sales Teams course | Not read |
-| The Scaling Roadmap course | Not read |
+| The free audiobooks | Not used. They are audio only. The repo owner signed up for them on 2026-12-26. The free course for each book covers the same frameworks and has been read in full. |
+| $100M Sales Teams course | Not read. The four modules are video only, with no written transcript or captions on the page (checked 2026-12-26). His YouTube sales-team training of 2026-11-16 was read in full and covers the same ground. |
 | YouTube videos posted after 2026-12-20 | Not read yet |
 | YouTube Shorts and live streams | Not started |
 | The Game podcast | Not started |
-| Worksheets and PDF downloads linked from lessons | Not opened |
+| Worksheets, SOPs and PDF downloads linked from lessons | Not opened |
 
 ## Known disagreements in the source material
 
@@ -666,6 +686,19 @@ The course pages sometimes disagree with themselves. Where that happened, the sk
 - One cold-outreach example's math does not add up on the page.
 - The waived-fee lesson gives two different minimum commitment lengths (six months and one year).
 - The pay-less-now lesson is unclear on whether pay-now buyers also keep the guarantee.
+
+Found when the course lessons were read in full (2026-12-26):
+
+- Several spoken sums do not add up (hours in a week, a cold-call example, an affiliate return, an employee return, a free-months discount). The skills teach the method and leave those numbers out.
+- Guarantees: the Offers lesson rates "work free until it's done" among the strongest; his later videos call it weak. The part gives both and says when each fits.
+- Rule of 100 for paid ads: the Leads course says $100 a day; the Scaling course counts it mainly as time, with small budgets. Both are stated.
+- Proof before charging: about five free customers in the Leads course, ten or more testimonials in the Scaling course. Both are given as habits, not rules.
+- Agencies: the Leads lesson says bring the work in-house in about six months; a later video says not while returns are strong. Both are kept.
+- Second channel: the Scaling course starts with a new audience on the same placement; `scale-leads` starts with a new placement. Each part gives its own source's order.
+- A second product: Stages 5 and 9 say to add one; older parts say to fix and prove the first product first. The older rule is kept as a gate.
+- Stage headcount ranges differ slightly between the page text and the spoken lesson. The page ranges are used.
+- The scaling map sorts by team size; `hormozi-mentor` sorts by revenue. `stage-roadmap` says when to use each.
+- Where a lesson suggests wording that could mislead (a voicemail that hides who is calling, a made-up fee, a trial described as plainly free, tying a discount to a review), the skills teach an honest version and say why.
 
 Between the videos and the courses:
 

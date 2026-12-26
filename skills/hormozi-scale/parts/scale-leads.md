@@ -10,7 +10,7 @@ When something works, scale it in this order:
 2. **Better:** find the weakest step and improve it.
 3. **New:** only then add a new place, platform, or method.
 
-Smaller businesses should do More first. Larger ones often get more from Better first. Either way, New comes last. The most common mistake is jumping to New because it is exciting.
+Smaller businesses should do More first. At low volume, a better percentage of a small number is still a small number. Larger ones often get more from Better first. His rough line between the two is about $1M in yearly profit. Either way, New comes last. The most common mistake is jumping to New because it is exciting.
 
 For when to switch between the three, the five-stage version, and why reach beats small ratio gains, open `parts/reach-and-channels.md`.
 
@@ -26,6 +26,12 @@ Do 100 of the main action every day, for 100 days in a row.
 | Content | 100 minutes making it, at least one post |
 | Cold outreach | 100 reach-outs |
 | Paid ads | $100 in spend (lower if needed) |
+
+**When the full 100 does not fit**
+
+- **No spare money:** choose one of the unpaid methods. Do not borrow to reach $100 a day in ads.
+- **A job, a family, or a shop to run:** 100 reach-outs can take around four hours. Set the largest number the user can repeat daily in the time they have, and raise it later. A steady smaller number beats a week of 100 and then nothing.
+- **A short list of large buyers:** 100 a day would use up the list in days. Do fewer, researched contacts, and count follow-ups in the daily number.
 
 This measures what you control. Ask the user: "What stops you doing ten times more?" That blocker is the real constraint.
 
@@ -45,16 +51,30 @@ A second option. Instead of stopping at a set amount of work, you stop only when
 
 For employees, all hours worked must be recorded and paid under local law.
 
+**How to set it up**
+
+1. Get used to the Rule of 100 first. It gives the user their own numbers: how many actions one result usually takes.
+2. Pick one result that can be counted the same day, such as calls booked. Not something that lands weeks later.
+3. Set the goal at a level a normal day can reach. Some days will take double the usual actions. That is the point: the method guards against slow days that an average hides.
+4. Count each result as it lands. When the goal is hit, the day's lead work is done, even if it is early.
+5. Set a latest stopping time and keep to legal contact hours. If the goal is missed most days, the goal or the method is wrong, not the person.
+6. For someone with a job or family, set the stopping time first and size the goal to the hours available. When time runs out, stop, write down the count, and start fresh the next day. Do not carry the shortfall over.
+7. Count only good-fit results. A daily target is no reason to push someone who should not buy.
+
 ### Protect the time
 
 - Keep four to six hours a day uninterrupted.
-- Start soon after waking.
+- With less time than that, protect one block at the same hour each day, even 45 minutes. A shop owner can use the quietest trading hour.
+- Start soon after waking, or late at night if that is the user's quiet time. The hours matter less than nobody interrupting.
+- Keep the warm-up short. A long morning routine has to earn back more than the same hours of work would.
 - No meetings in the morning.
 - Schedule meetings from the end of the day backward, so the longest block stays open.
 
 ### Check the sample size before quitting
 
 A tiny test proves nothing. For the fuller check (volume x skill x time), see `parts/growth-walls.md`. Before calling a channel dead, ask how much was actually tried. A few hundred flyers is not a test of flyers.
+
+Before starting a test, ask someone who already wins with the method three things: how many they put out before judging it, what response rate they call poor, fine, and great, and how much they do each day once it works. Write those down as the test size and the pass mark.
 
 Swap the yes-or-no verdict for a "how far" question. Not "does this channel work?" but "how far did it work, and at which step did people drop out?" Now the problem has a place and can be fixed.
 
@@ -93,11 +113,16 @@ Rule: until the user's results match the person who taught the method, change no
 
 List the conversion rate at each step. A fixed gain is worth much more where the rate is low. Going from 5% to 10% doubles output. Going from 50% to 55% adds a tenth. Work on the first kind.
 
+Compare steps by the relative gain (new rate ÷ old rate), not by points added. Then weigh the best one against More: "Which is easier, lifting this step from 5% to 10%, or doing twice the volume?" Both double the output. Do the easier one.
+
 ### Test rules
 
-- One test per week on each separate path.
+- One test per week on each separate path. Two channels with their own pages are separate paths, so each can run its own test. Two changes on the same path are not separate.
 - Reasons: you can tell what caused the change, tests don't collide, you are forced to prioritize, and you gather enough data.
 - Run both versions at the same time when possible.
+- Check the gap is real before naming a winner. Put the visitors and results for both versions into a free statistical significance calculator (a tool that shows how likely the gap is just luck). Decide the sample size before starting. If a week does not bring enough people, run it longer. Do not stop early because one side is ahead. The calculator that sets the sample size needs two inputs: the current rate and the smallest gain worth having.
+- **Too few visitors to ever reach that size?** This is common for small and local firms. Skip small split tests. Go back to More, or make one large change, watch it for a set period, and treat the answer as a best guess.
+- Follow the change through to sales. A new page can bring more leads who are worse buyers.
 - Keep winners.
 
 ### The weekly test meeting
@@ -105,7 +130,7 @@ List the conversion rate at each step. A fixed gain is worth much more where the
 Give testing a fixed slot so it happens. Solo owners put it in their own calendar.
 
 1. Same day each week, ask: what did we test last week, and which version won?
-2. If the new version beat the current best (the "control"), it becomes the control. If not, keep the control.
+2. If the new version beat the current best (the "control"), it becomes the control. If not, keep the control. If the test has not reached its planned size, the answer is "not known yet". Let it run, and start nothing else on that path.
 3. Pick exactly one test for the coming week. One forces the choice of the change most likely to matter.
 4. Repeat. Small wins stack on each other week after week.
 
@@ -137,6 +162,8 @@ Small gains across many steps can produce large growth with no new channel at al
 
 ## Stage 3: New
 
+**When More and Better are used up.** The test is not boredom or one bad month. It is this: the next hour or dollar put into the current channel would return less than the same hour or dollar put into a new place. Until then, stay.
+
 ### Before adding anything new
 
 Use this when the user wants a new channel, product, service, location, or business. Ask these first:
@@ -152,6 +179,8 @@ Customers asking for something else, or easy money sitting to one side, are not 
 
 Being on one placement is not the same as having reached the market. For the full playbook (four levers, then five market directions), open `parts/growth-walls.md`. Competitors on one platform have not used up all the buyers.
 
+Ask: "Are other businesses like yours still winning customers this month?" If yes, there are buyers the user is not reaching. List where those rivals find them. Then estimate the share of the market actually contacted, using a real count of possible buyers.
+
 | Share of your market reached | What to do |
 |---|---|
 | Under about a tenth | Keep doing More and Better |
@@ -159,7 +188,7 @@ Being on one placement is not the same as having reached the market. For the ful
 | About a fifth to a third | Prepare a careful expansion |
 | Over about a third | Clear signal to expand |
 
-These bands are planning guides, not hard rules.
+These bands are planning guides, not hard rules. They fit a countable list of buyers contacted directly. Expand when a high share comes together with falling returns, not on the share alone. A local shop should count only buyers within real travelling distance.
 
 **When the claim is "my niche is too small"**
 
@@ -177,7 +206,7 @@ Lowest risk first:
 3. A new platform with different content.
 4. A whole new method.
 
-After a new step shows signs of working, go back to More and Better on it.
+After a new step shows signs of working, go back to More and Better on it. Get everything out of that half-step before taking the next. Changing the platform and the style of content together is a full step, with more risk.
 
 ### Building a second channel
 
@@ -193,6 +222,8 @@ For slow channels such as search or content that people find on their own: start
 
 Set aside a small slice of ad spend, time, or a fixed amount for bold tests that are allowed to fail. Cap it. Inside the cap, failure is expected.
 
+His guide is about 5 to 10 percent of the monthly spend or output. A fixed sum works too, and is easier to hold to. Pick an amount the business can lose in full every month without trouble. Two reasons to have one: most bold tests do nothing but a rare one beats everything, and it gives a bored owner or team somewhere to be creative without touching what works. Write down what each test taught. If money is tight or no channel pays yet, budget time instead of cash, such as an hour a week.
+
 - Ads: a slice for wild creative tests.
 - Content: a day now and then for one or two bold pieces.
 - Outreach: one rep tries a new script for a day.
@@ -201,9 +232,9 @@ Set aside a small slice of ad spend, time, or a fixed amount for bold tests that
 
 1. Pick who you are trying to get: customers, affiliates, employees, or agencies.
 2. Commit to the Rule of 100 or Open to Goal.
-3. Answer: who, what, where, to whom, when, why, how, how much, how many follow-ups, for how long.
+3. Fill in one line each: who does the work, what offer or free item is promoted, on which platform, to which audience or list, in which hours, for what result, by which method, how much per day, how many follow-ups, and for how long.
 4. Repeat daily until revenue pays for help.
-5. Switch step 1 to hiring and repeat.
+5. Switch step 1 to hiring and repeat. The same daily outreach, posts, or ads now look for a person to take over the lead work. Once they match the user's output, the user can hire the next one or go back to winning customers.
 
 ## What to hand back
 
@@ -219,6 +250,8 @@ Set aside a small slice of ad spend, time, or a fixed amount for bold tests that
 - Adding a channel before maxing the current one.
 - Calling a channel dead after a tiny test.
 - Changing many things at once.
+- Naming a test winner before there is enough data.
+- An open-ended daily goal with no latest stopping time.
 - Assuming a competitor has taken the whole market.
 - Big sudden changes instead of half-steps.
 - Long routines and early meetings that eat the work block.

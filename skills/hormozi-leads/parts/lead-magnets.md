@@ -25,7 +25,7 @@ A complete solution to one narrow problem, given free or very cheap. Solving the
 
 It works because asking for a little time is easier than asking for money. More people say yes, and they hear about the main offer already trusting you.
 
-If lead volume is low, the usual cause is a magnet the right people don't want enough.
+If lead volume is low, the usual cause is a magnet the right people don't want enough. To see which part is failing, use "Find where the magnet breaks" below.
 
 **Lead magnet or core offer?** The core offer is whatever makes the most money. The lead magnet is the thing before it. If the magnet starts earning more, it has become the core offer.
 
@@ -78,7 +78,17 @@ Pick the problem they want solved today, in their words, not the one an expert t
 | Free trial or sample | The real thing, limited by time, uses, or amount | Repeat services, software, things that get used up |
 | One step of many | One piece of a multi-step fix; the rest is paid | Multi-stage work, courses, templates |
 
-Mixing two is common.
+Mixing two is common. The types are there to start ideas, not to sort them neatly.
+
+**Draft one of each before choosing.** Most businesses can use all three. If the user says "that wouldn't work for me", ask "What would it look like if it did?" and write one idea per type. Example for a dog trainer:
+
+- Reveal: a ten-minute walk together that scores the dog on five habits.
+- Sample: one full training session.
+- One step: teach the dog to wait at the door. Recall, lead walking, and visitors are the paid steps.
+
+**Making a reveal work.** Show two things: where they are now and what is possible. The gap is the reason to act. It pulls hardest when the problem costs more the longer it is left. Report only what was really found. A check that always finds a crisis is a scam.
+
+**Making a sample work.** Limit one thing (time, uses, or amount), never the quality. They should feel the real result and then lose it unless they continue. Say at the start when it ends and what it costs after. If a trial turns into a paid plan by itself, get clear agreement first and make cancelling easy; renewal rules differ by place. Do not use a sample that would leave someone worse off when it stops, such as half a course of care. For a one-time job, use a reveal or one step instead.
 
 **A short challenge as the free offer**
 
@@ -105,16 +115,25 @@ Example: a pet food shop asks the pet's name, age, and breed, then shows the dis
 
 Three types times four formats gives twelve options to brainstorm.
 
+Two uses that are easy to miss:
+
+- **A tool that compares.** The person enters their numbers and sees them beside a typical or healthy figure. The difference is what the paid offer closes. The comparison figures must be real and their source stated.
+- **Free work puts the user in the room.** While doing it they hear the buyer's problems and can offer the next step naturally. Set the limit in advance: one job, or a fixed number of days.
+
 **What costs you something is valued more.** A free download is common, so people rate it low. Free real work, or a small piece of something with a known price, draws more takers. Choose the format the buyer will value most and that leads the most people to the next step.
 
 ### 4. Name it
 
-The headline decides whether anyone looks. Spend real time here. Test names before building:
+The headline decides whether anyone looks. Spend real time here. The name mostly decides how many people take it. The contents mostly decide how many go on to buy. Test names before building:
 
 - A small paid ad.
 - Polls on every platform you use, added together.
 - A post asking people to comment 1 or 2.
 - Direct messages asking A or B.
+
+**Run it as a knockout.** Put two names side by side. The winner meets the next challenger. Keep going until nothing beats it. Then do the same for the picture, then for the subtitle. Change one thing per round, even a single word, so the user knows what made the difference. With few votes, treat the result as a hint, not proof.
+
+**No audience and no ad money?** Show two names to ten people who fit the buyer, one at a time, and ask "Which would you open first, and what do you think is inside?" Note their words. If they guess wrong, the name is unclear. Two or three rounds is enough to start.
 
 Don't assume the shorter name wins. A strong sign is people asking when they can get it. Judge names by the quality of the leads as well as the count.
 
@@ -128,11 +147,24 @@ One weak magnet does not mean magnets fail. Change the title and the format befo
 
 ### 5. Make it easy to consume
 
-Offer it in several formats. People split fairly evenly across reading, listening, and watching, so one format loses most of them.
+Someone who signs up and never uses it is a name on a list, not a warmer buyer. Remove every reason to put it off. What "easy" means depends on the format:
+
+| Format | Make it easy by |
+|---|---|
+| Information | Offering it to read, listen to, and watch, in the apps people already use |
+| Software | Working on phone and computer, with no setup |
+| Service | Offering more days, more hours, and more ways to do it. A free check at one awkward time loses to a rival with an open diary |
+| Physical product | Making it simple to open and obvious to use without instructions |
+
+For his own book, use split about evenly between the four versions he offered. That is his audience, not a rule, but it shows what a single format can miss. A one-person business starts with the one format its buyers already use, gets it working, and adds others later.
 
 ### 6. Make it actually good
 
 No filler. Give steps they can use right away. Give away the how; sell the doing. People who never buy still talk about you, so the free thing shapes your reputation. Most people who take it never buy and judge the business by it alone, so it should be good enough to charge for.
+
+**Why this sells.** A buyer cannot know what they will get, so they guess. The best evidence they have is what the user already gave them. A weak freebie can put off someone who would have bought without it, and they repeat that opinion when a friend asks.
+
+**"If I give away my best thing, I have nothing left to sell."** Two answers. Most people still want it done for them, or done with help. If there truly is nothing else, the gap is in what the user can do: build a second valuable skill or service, and let the first one be the free one.
 
 **The giveaway must have a cost buyers can see**
 
@@ -147,7 +179,9 @@ Gut check: if the user feels nervous that it is too good to give away, it is pro
 
 ### 7. End with a clear next step
 
-Plain words, not clever ones. Give a true reason to act now: limited quantity, limited time, or both. Offer more than one way to take the step (a link, a phone number, a code to scan).
+Plain words, not clever ones. Say who should take the step, so poor fits rule themselves out. Offer more than one way to take it (a link, a phone number, a code to scan).
+
+Give a true reason to act now: a limit on how many, a limit on time, or both. An ordinary occasion will do if it is real: a new team member with open slots, a birthday, the end of a season. Do not invent one. For finding honest limits, see `hormozi-offers`, part `offer-enhancers`, "3. Scarcity and urgency".
 
 Change the closing line from "want more?" to an offer of help applying it to their own case. For the email that delivers the magnet, see "The welcome email" in `parts/email-list.md`.
 
@@ -181,7 +215,7 @@ Note for the coach: the conversion figures he quotes here came from attendees or
 
 The magnet must lead straight to the main offer. A giveaway that anyone would want attracts people who will never buy.
 
-**Build it for the buyer you want, not a beginner.** A free item attracts whoever it was written for. One aimed at beginners fills the list with beginners; a guide about leaving a job attracts employees, not business owners. Check: "Describe the exact customer you want. Would that person, at their current level, want this?" If the user is changing who they sell to, the free item, the ad wording, and the price change together, because a harder-to-reach buyer costs more to win and the price must cover it.
+**Build it for the buyer you want, not a beginner.** A free item attracts whoever it was written for. One aimed at beginners fills the list with beginners; a guide about leaving a job attracts employees, not business owners. Check: "Describe the exact customer you want. Would that person, at their current level, want this?" If the user is changing who they sell to, the free item, the ad wording, and the price change together, because a harder-to-reach buyer costs more to win and the price must cover it. An experienced buyer has also seen more freebies, so the magnet has to be better, not only narrower.
 
 ## Check it against four standards
 
@@ -190,22 +224,40 @@ The magnet must lead straight to the main offer. A giveaway that anyone would wa
 3. It is valuable enough that people actually use it.
 4. Using it makes the right people more likely to buy, and puts off poor fits.
 
+A poor fit who dislikes it is not a failure. Judge it by the buyers the user wants.
+
+## Find where the magnet breaks
+
+Get four counts: how many saw it, took it, used it, and bought afterward. Work on the first weak step. With no software, keep the counts on a sheet and message each taker a few days later to ask if they used it. If only a handful of people have seen it, there is nothing to diagnose yet: get it in front of more people first.
+
+| What is happening | Likely cause | Go to |
+|---|---|---|
+| Hardly anyone sees it | Not enough advertising, not a bad magnet | `parts/outreach.md` or `parts/content.md` |
+| Few people take it | The name, the format, or a problem they don't care about | Step 4, then step 1 |
+| They take it and never use it | Too long, too much effort, wrong format | Step 5 |
+| They use it and never ask for more | Filler, no clear next step, or not close to the main offer | Steps 6 and 7, "The closeness rule" |
+| Plenty ask, but they are the wrong people | Written for the wrong buyer | "The closeness rule" |
+| The right people ask and do not buy | The sales talk or the main offer | `hormozi-sales`, `hormozi-offers` |
+
+**Do not write off people who signed up and never used it.** They raised a hand. Contact them personally, on a channel they agreed to, and ask what they were hoping to fix. His own first webinar sold nothing by itself, but he won customers by calling the people who had signed up. See "Phone every opt-in" in `parts/paid-ads.md`.
+
 ## What to hand back
 
 1. The buyer and the narrow problem.
-2. Type and format, with the reason.
+2. One idea for each of the three types, then the chosen type and format, with the reason.
 3. How solving it points at the main offer.
-4. Three name options and how to test them.
-5. Delivery plan in more than one format.
+4. Three name options and the knockout order for testing them.
+5. Delivery plan: how it is made easy for that format.
 6. The call to action with a true reason to act now.
 7. If a challenge: the number of days, the small result promised, and the closing talk about the longer goal.
 8. If a free group: the welcome message, the "start here" course outline, and who messages engaged members.
+9. If a magnet already exists: the counts for seen, taken, used, and bought, and the one step to fix first.
 
 ## Mistakes to call out
 
 - A magnet unrelated to the main offer.
 - Filler.
-- One format only.
+- One format only, or a free service at one inconvenient time.
 - No time spent on the name.
 - No reason to act now.
 - Pitching the main offer cold to people who don't trust you yet.
@@ -221,7 +273,10 @@ The magnet must lead straight to the main offer. A giveaway that anyone would wa
 - A beginner's freebie when the wanted buyer is experienced.
 - Rewriting the contents of a failed magnet before trying a new title or format.
 - Hours of free audits handed to anyone who asks, with no screening.
+- Changing the name, picture, and subtitle all at once in a test.
+- Counting sign-ups and never checking how many people used it.
+- Ignoring people who signed up and went quiet.
 
 ## Guardrails
 
-Scarcity and urgency in the call to action must be true. "Free" must mean free, and a discount must be a real saving on a real price. Challenge prizes and contests have rules that differ by place; check before running one. Promise only what a typical participant gets. Messages to group members must be helpful, sent by a person, and follow the platform's rules; no automated spam. Quiz and form answers are personal data: collect only what will be used and follow privacy rules. Ask screening questions about money only where clearly relevant and lawful. This is not legal advice. For getting the magnet in front of people, use `parts/outreach.md`, `parts/content.md`, or `parts/paid-ads.md`.
+Scarcity and urgency in the call to action must be true. Audits must report real findings, never invented or exaggerated ones. A free health, money, or legal check may need a licensed person. "Free" must mean free, and a discount must be a real saving on a real price. Challenge prizes and contests have rules that differ by place; check before running one. Promise only what a typical participant gets. Messages to group members must be helpful, sent by a person, and follow the platform's rules; no automated spam. Quiz and form answers are personal data: collect only what will be used and follow privacy rules. Ask screening questions about money only where clearly relevant and lawful. This is not legal advice. For getting the magnet in front of people, use `parts/outreach.md`, `parts/content.md`, or `parts/paid-ads.md`.

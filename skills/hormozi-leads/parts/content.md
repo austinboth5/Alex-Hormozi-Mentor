@@ -14,6 +14,8 @@ A unit has three parts:
 2. **Retain:** keeps it, through curiosity.
 3. **Reward:** pays off what the hook promised.
 
+A short piece is one unit. A long piece is many units joined, each opening a new question as the last one is answered. When people leave partway, look at that spot: usually nothing there made them want the next part. Add a fresh hook at that point or cut the stretch.
+
 ### The hook = topic + headline + format
 
 **Five places topics come from**
@@ -26,13 +28,30 @@ A unit has three parts:
 
 Lean on the first four. Do the work, write down what happened, repeat.
 
+**The calendar look-back.** For "I have no ideas", do this with the user:
+
+1. Open last week's calendar and messages. List every conversation, problem, and decision.
+2. Beside each, write the one thing it taught.
+3. Not sure which are interesting? Post them all as short text and let the response pick. See `parts/content-system.md`, "Test ideas before you record".
+4. From now on, keep one running note and add ideas the moment they happen.
+
+No clients yet, so the calendar is empty? List what the user tried, built, or got wrong this week, and what people asked in warm outreach. Leave out names and any detail that would identify someone, above all in health, legal, or money work.
+
+For a trend, ask: "What have you done that lets you explain this better than the news does?" No answer means skip it.
+
 **Seven things that make a headline pull**
 
 Recent, relevant to the viewer, involves someone known, close to home, has conflict, is unusual, or is part of an ongoing story. Combine two or three. Avoid stale templates.
 
+To use them, write the plain topic first, then ask of each trait: "Is there a true version of this here?" Example for a florist: "wedding flower costs" becomes "Two brides, same church, same Saturday: why one paid double for flowers." That uses conflict, closeness to home, and relevance. Every added detail must be true.
+
 **Format**
 
-Match what already works on that platform. Each one has different habits.
+Match what already works on that platform. Each one has different habits. People click on things that look like whatever paid off for them last time, so good material in an unfamiliar shape gets skipped.
+
+1. Find ten pieces doing very well there on nearby topics.
+2. Note what they share: length, first frame, on-screen text, caption style.
+3. Give the user's own idea that shape. Borrow the look, never the content.
 
 **Make the bold claim true**
 
@@ -47,15 +66,25 @@ A bold title is fine and often needed. The job is to back it with content strong
 
 | Structure | What it is | Note |
 |---|---|---|
-| List | Items on a theme, any order | Put the number in the headline |
-| Steps | Actions in order | Finishing has a clear payoff |
-| Story | Events with a point | Strongest pull |
+| List | Items on a theme, any order | Easiest to make. Put the number in the headline. Each item stands alone, so viewers have less reason to finish |
+| Steps | Actions in order | Finishing has a clear payoff. Make step one clear and useful, or nobody waits for step two |
+| Story | Events with a point | Pulls because people want to know what happens next. End on the lesson |
 
-Good pieces mix all three.
+Good pieces mix all three. Example: a story opens, steps carry the middle, and one step holds a short list.
 
 ### The reward
 
 Deliver at least what the hook promised. Judge by value per second. The audience decides whether it was good, not you. If growth stalls, improve the content. Don't blame the algorithm.
+
+**When a piece falls flat, check three things in order**
+
+1. **Right people?** A useful piece shown to the wrong group rewards nobody. Check the topic and headline.
+2. **Did they stay?** Check the list, steps, or story for the point where curiosity died.
+3. **Was the promise paid in full?** Count the items promised against the items given. Then ask whether the audience had heard them all before. Obvious answers feel like no answer.
+
+**The pass-it-on test.** Before posting, ask: "Who would send this to a friend, and what would they say with it?" His reasoning is that platforms favor what gets shared, because sharing brings them new people. If nobody comes to mind, make it more useful first.
+
+A viewer who feels cheated once is slow to click again. A viewer who is rewarded many times stops for the name alone.
 
 ### Getting started
 
@@ -137,6 +166,7 @@ Every free, useful thing is a deposit. Every ask is a withdrawal.
 - Before each post, talk, or email, have the user decide: "Is this a deposit or a withdrawal?" If it is a deposit, do not mention the offer at all.
 - If it is a withdrawal, make the ask properly, with the full reason and a clear next step. A rushed, apologetic mention at the end is the worst of both. For how to build a full pitch, see `hormozi-sales`.
 - Give long enough and people start offering things unprompted: business, introductions, favors. Some audiences never need a public ask.
+- **What is sold can be a deposit too.** If buyers get far more than they paid for, the sale itself builds goodwill. Most products are only fair value, so plan for each ask to cost something until buyers say otherwise.
 
 ### Give away the real stuff
 
@@ -151,13 +181,18 @@ Most followers will never buy. Giving them real help still builds goodwill and w
 - **Built in:** a short ask inside a long piece, or a P.S. at the end.
 - **Now and then:** many pure-value posts, then one ask post.
 
-Built-in asks suit long pieces (videos, podcasts, articles). Keep them to a tiny share of the running time and go straight back to the topic. Separate ask posts suit short-form. For a bank of short spoken asks, see `parts/content-system.md`, "Calls to action that rotate".
+Built-in asks suit long pieces (videos, podcasts, articles). Keep them to a tiny share of the running time and go straight back to the topic. Separate ask posts suit short-form, and still need a hook and a real reward of their own.
+
+**Where a built-in ask goes.** Start with one, right after a moment of real value or at the very end. Watch audience growth for a few weeks. Add a second only if growth holds. In writing, use the P.S., because many people read the top and skip to the bottom.
+
+For a bank of short spoken asks, see `parts/content-system.md`, "Calls to action that rotate".
 
 ### How much asking is too much
 
 - **The ceiling.** Big media settled on roughly three parts content to one part ads. Treat that as the most an audience will bear, never as a target.
-- **More asks do not mean more money.** Each extra ask earns less than the one before, and past a point the audience shrinks. An ask spends goodwill. It does not create it.
-- **If income is needed now,** still ask, but far below the ceiling. He suggests around thirty gives for each ask.
+- **More asks do not mean more money.** Each extra ask earns less than the one before, and past a point the audience shrinks. An ask spends goodwill. It does not create it. (A product that far outdoes its price can win some back. See "Goodwill is a bank balance".)
+- **After an ask that works, go back to giving.** The danger comes right after a big win, when the user wants to repeat it at once. A friend of his did that with a fast-growing podcast: each ask brought in less, he asked more to make up for it, and the show shrank.
+- **If income is needed now,** still ask, but far below the ceiling. He suggests around thirty gives for each ask. At three posts a week that is one ask every ten weeks, so a new owner who needs money this month should not wait on content. Ask in private through `parts/outreach.md` and let posts build in the background.
 - **Count impressions, not posts.** Of all the times someone sees the user, ads included, his guide is that at least about seven in ten should be giving. The damage from too much asking shows late: results hold for a quarter or two, then slide, and repair is slow.
 - **Give until they ask.** When people start asking how to work with the user, note the most common request. Ask "If I built this, would you want it?" or run a poll. Then build that.
 
@@ -172,12 +207,16 @@ For someone new who already has friends and contacts online.
 
 Example: "Some of you know me from school or my old job. I've started helping small shops fix their bookkeeping. I have three free spots this month. Message me if that would help you or someone you know."
 
+A first post can carry a light ask because the user has likely been helping these people for years. Someone starting with no contacts has no such credit, so they give first and ask later.
+
 With no track record yet, first show the work being done, then make the light ask. For the free-spot terms, see `parts/outreach.md`, "The first five are free".
 
 ### What to ask for
 
-- A lead magnet closely tied to the topic, or
-- The main offer directly: a specific number of spots, a timeframe, low effort, and one clear next step.
+- **A lead magnet closely tied to the topic.** Whoever stayed for the piece probably has that problem. Say what more they get and where. Show a paid offer on the thank-you page for people ready now. Example: a clip on sharpening kitchen knives points to a free sharpening-angle chart, and the thank-you page offers a mail-in sharpening service. To build one, open `parts/lead-magnets.md`.
+- **The main offer directly:** who it is for, a specific number of spots, a timeframe, low effort, and one clear next step. This is the shorter road to money and the bigger withdrawal. Any guarantee in it must be one the user will honor.
+
+Have the user make two choices now, then return to giving: built in or now and then, and lead magnet or main offer.
 
 ### Scaling
 
@@ -186,17 +225,37 @@ With no track record yet, first show the work being done, then make the light as
 | Depth then width: one platform, max it out, then add another | Beginners | Depends on one channel |
 | Width then depth: reuse content across platforms early | Experienced teams | Needs more skill and hands |
 
+**Depth then width, in order:** post once, post on a fixed rhythm, raise quality and amount until more stops helping, then add the next platform. It suits small teams because effort on an account that is already growing usually returns more than starting again at zero. The risk is one platform's rules cutting off all the leads, so collect emails or phone numbers, with consent, along the way.
+
+**Width then depth, in order:** get one platform on a rhythm, then add the one closest in format (one short-video app to another), redress each piece for it, and only push volume once all are running.
+
+How much a platform can take differs: short posts can go out many times a day, while long pieces reach their limit at around one a week. Check what is normal now.
+
 ### A batch routine
 
-A couple of times a month: gather topics from the five sources, record a batch of short pieces, and on the same day record a few longer ones.
+A couple of times a month: gather topics from the five sources, record a batch of short pieces, and on the same day record a few longer ones. Build the longer ones from the short ideas that got the best response and have a story or example behind them. He records about thirty short and two to four long per session. Scale that to the user.
+
+**Post by hand if you can.** His team found posts put up by hand did better than ones scheduled far ahead. He cannot prove why. His guess is that knowing the response is seconds away makes you take one more honest look at the headline and caption. Keep the last look either way. If scheduling is what keeps the routine alive, schedule.
+
+### Content lifts every other channel
+
+Content cannot be personal the way a message can, and rivals can copy it. What it does well is make ads, outreach, and calls work better, because people look the user up first. That help is easy to miss in reports, which credit the last ad clicked.
+
+His example: his ads weakened about twelve weeks after he stopped making content for his buyers. A survey then showed most customers had taken in at least two long pieces before buying (his history).
+
+- **Ask new buyers:** "What had you watched or read from us before you bought? How many pieces?"
+- **When ads or replies weaken for no clear reason,** ask: "What did we stop doing about three months ago?"
+- **Before cutting content because it "brings no leads",** run that survey first.
+
+It is a clue, not proof. People who were going to buy anyway may also watch more.
 
 ### Lessons worth repeating to the user
 
 1. Say "how I did it," not "how to." You speak from experience instead of preaching.
 2. Remind more than you teach. Most followers miss most posts.
 3. Own a small niche first, then widen.
-4. Turn your best pieces into sales tools that answer common objections.
-5. Free value keeps paying customers loyal too.
+4. Put your best pieces to work twice. A piece that brings in enquiries can run as an ad (see `parts/paid-ads.md`), and it can answer a buyer's doubt between calls (see `parts/content-system.md`, "A best-content sheet for sales reps"). Then go back to giving instead of posting more of the same pitch.
+5. Free value keeps paying customers loyal too. They remember that they got value from the user, not which part they paid for. So tell customers about new free pieces.
 6. People don't leave because it's long. They leave because it's boring.
 
 **Repeat the message, change the wrapper**
@@ -222,7 +281,11 @@ Follow-for-follow, follower giveaways, trend hopping, and profile tricks all use
 ### Measure once a month
 
 - **Size:** followers and reach.
-- **Growth speed:** new divided by where you started.
+- **Growth speed:** new divided by where you started. Do the sum for followers and again for reach. Example: 400 followers grows to 460. Size went up 60, and speed is 60 / 400 = 15% for the month. Starting from zero there is no percentage to work out, so record only the size until month two.
+
+Early percentages look huge because the starting number is small. Use them for encouragement, never to forecast.
+
+Before the first check, have the user write down two promises: how often they post and how often they ask. Those are the parts they control. An hour a month is enough for the numbers.
 
 Compare only with your own past. Keep the amount you post steady, or the numbers mean nothing.
 
@@ -253,9 +316,13 @@ Size and growth say nothing about whether buyers are watching. For that, and for
 - Tip lists and opinions from someone with no stated reason to be heard.
 - Growth tricks in place of better pieces.
 - Dropping a message because the owner is bored of it.
+- Asking again straight away because the last ask worked.
+- Stopping content because reports give all the credit to ads.
+- A good idea in a shape that looks foreign on that platform.
+- A long piece with one hook at the start and nothing after it.
 
 ## Guardrails
 
-Never promise more than the piece delivers. Speak from real experience, not borrowed claims. Client stories need permission and changed details. Free spots and limits in any ask must be real. Never invent or inflate results to create proof, and credit anyone whose public work is being studied. Record people only with consent.
+Never promise more than the piece delivers. Speak from real experience, not borrowed claims. Client stories need permission and changed details. Free spots and limits in any ask must be real. Never invent or inflate results to create proof, and credit anyone whose public work is being studied. Record people only with consent, and children only with a parent's. In health, money, or legal fields, teaching in public has its own rules: keep it general, say it is not personal advice, and have a qualified person check claims.
 
 For running content as an operation (phases, testing, cost), open `parts/content-system.md`. For content that is watched but does not sell, open `parts/content-buyers.md`. For stories and plain writing, open `parts/writing.md`. For brand, open `parts/brand.md`. For content made from customers and delivery, open `parts/content-from-customers.md`.

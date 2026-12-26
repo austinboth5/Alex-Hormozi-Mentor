@@ -1,6 +1,6 @@
 # Alex Hormozi Mentor
 
-Regularly updated Alex Hormozi skills that mentor you in building a business. Based on the free courses he publishes for each of his books and on his YouTube channel.
+Regularly updated Alex Hormozi skills that mentor you in building a business. Based on the free courses he publishes (one for each of his books, plus his scaling roadmap) and on his YouTube channel.
 
 > **Unofficial.** This project is not affiliated with, endorsed by, or sponsored by Alex Hormozi or Acquisition.com.
 
@@ -21,7 +21,7 @@ There are eight. Start with `hormozi-mentor` if you aren't sure what your proble
 | `hormozi-leads` | "How do I get my first customers?" "What should I post?" "Write me a cold email." "My ads aren't working." | Lead magnets, warm and cold outreach, free content and the content system, writing, brand, paid ads, making ads, ad copy, landing pages, lead quality, proof, the email list, webinar and video funnels, seasonal promotions |
 | `hormozi-sales` | "How do I run a sales call?" "They said it's too expensive." "They need to ask their spouse." "My reps can't close." | Running a sales conversation, objections and closing language, trust and taking payment, the diagnostic sale, webinar selling, follow-up, building, paying and managing a sales team |
 | `hormozi-money` | "I'm always short on cash." "What should I upsell?" "Customers keep cancelling." "How do I get recurring revenue?" | Customer math, cash flow, attraction offers, upsells, downsells, subscriptions, lifetime value, keeping customers, cancellations and complaints, repeat buying, customer communities |
-| `hormozi-scale` | "I've hit a plateau." "How do I get more referrals?" "What should I do each week to hit my goal?" "Should I franchise?" | More Better New, the Rule of 100, goal-to-plan math, growth walls, referrals, employees, agencies, affiliates, partners and launches, events, one priority at a time, ways to scale a service business |
+| `hormozi-scale` | "I've hit a plateau." "How do I get more referrals?" "What should I do each week to hit my goal?" "Should I franchise?" "What stage is my business at?" | More Better New, the Rule of 100, goal-to-plan math, the ten-stage scaling roadmap by team size, growth walls, referrals, employees, agencies, affiliates, partners and launches, events, one priority at a time, ways to scale a service business |
 | `hormozi-team` | "Who should I hire first?" "Should I give this person a raise?" "Nothing gets done unless I do it." "Should I take a partner?" | Hiring and pay, incentives, managing people, culture, operations and capacity, AI and automation, hard conversations, the owner's calendar, the owner stepping out, partners and equity |
 | `hormozi-founder` | "Should I quit my job?" "Which business should I start?" "I can't decide." "I keep chasing new ideas." | Decisions and focus, picking a business, leverage, deals, selling a business, what a business is worth, competitive advantage, skills and mindset, hard seasons, the owner's own money |
 
@@ -79,17 +79,20 @@ Then ask Claude something like "mentor me on my business" or "audit my offer."
 
 Two kinds of official, public material so far:
 
-**The free courses that go with each book**, published by Acquisition.com:
+**The free courses**, published by Acquisition.com (one for each book, plus the scaling roadmap):
 
 - [$100M Offers course](https://www.acquisition.com/training/offers)
 - [$100M Leads course](https://www.acquisition.com/training/leads)
 - [$100M Money Models course](https://www.acquisition.com/training/money/context)
+- [$100M Scaling Roadmap course](https://www.acquisition.com/training/scalingstart)
+
+Every lesson in these four courses has been read in full, from the written transcript on the lesson page.
 
 **His YouTube channel**: every video on the Videos tab up to 2026-12-20 that has captions (526 of 535). See `SOURCES.md` for the video-by-video list.
 
 A note on the books: the three free courses above teach the same frameworks as the books *$100M Offers*, *$100M Leads*, and *$100M Money Models*, lesson by lesson, and those courses were the first thing studied. The printed books themselves have not been read, because there is no legal free copy. They can be added from copies the repo owner has bought.
 
-Not covered yet: the printed books, YouTube Shorts and live streams, podcast episodes, the Sales Teams and Scaling Roadmap courses, and the Lost Chapters book.
+Not covered yet: the printed books and audiobooks, YouTube Shorts and live streams, podcast episodes, the Sales Teams course (video only, with no written transcript), and the Lost Chapters book.
 
 ## Please read
 
