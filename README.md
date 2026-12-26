@@ -91,6 +91,7 @@ The check only reads a version number. It sends nothing about you, changes nothi
 | `SOURCES.md` | Everything that has been read to build the skills, and what is still missing |
 | `CHANGELOG.md` | What changed and when |
 | `CLAUDE.md` | The rules for adding to this repo |
+| `docs/adding-material.md` | How the courses and videos were studied, so anyone can carry on |
 | `tests/routing-phrases.md` | Test phrases and where each should land |
 | `scripts/check_routing.py` | Checks the lookup tables point at real sections |
 | `AGENTS.md` | Short notes for AI tools that open this folder |

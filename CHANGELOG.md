@@ -4,6 +4,7 @@ What changed and when. Newest first.
 
 ## 0.8.0 (2026-12-26)
 
+- New `docs/adding-material.md`: how to get video captions and course transcripts, and the read, sort, write steps for turning them into skills.
 - README: the sources section is now a simple list of what was read (courses, lesson counts, YouTube date range) and what has not been read yet.
 - Works in more AI tools. New `install.sh` links the skills into `~/.agents/skills` (read by Codex, Gemini CLI and GitHub Copilot) and `~/.claude/skills`. New `AGENTS.md` for tools that read it.
 - One-file copies of each skill in `dist/` for chat apps such as Grok, Perplexity, ChatGPT and Gemini. Built by `scripts/build_bundles.py`.
