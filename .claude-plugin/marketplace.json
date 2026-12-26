@@ -1,6 +1,9 @@
 {
   "name": "alex-hormozi-mentor",
-  "owner": { "name": "austinboth5" },
+  "description": "Unofficial business mentor skills based on frameworks Alex Hormozi teaches publicly.",
+  "owner": {
+    "name": "austinboth5"
+  },
   "plugins": [
     {
       "name": "hormozi-mentor",
