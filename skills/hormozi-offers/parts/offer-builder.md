@@ -1,8 +1,3 @@
----
-name: hormozi-offer-builder
-description: Builds or audits an offer using the Value Equation and the Grand Slam Offer method (dream outcome, list every problem, turn each into a solution, trim and stack, check margin). Use when the user says "make my offer better", "why won't people buy", "what should I include", "audit my offer", "grand slam offer", "value equation", or shares an offer or pricing page for feedback.
----
-
 # Offer Builder
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Offers course, "Value Equation", "Offer Creation Pt 1" and "Pt 2" (acquisition.com/training/offers).
@@ -113,7 +108,7 @@ Direct cost means the extra work if 100 more customers joined. Rent and general 
 4. Delivery cost, price, and margin.
 5. The one thing to test first.
 
-Then send them to `hormozi-offer-enhancers` for bonuses, a guarantee, real urgency, and a name.
+Then send them to `parts/offer-enhancers.md` for bonuses, a guarantee, real urgency, and a name.
 
 ## Mistakes to call out
 

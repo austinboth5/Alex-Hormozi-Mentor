@@ -1,8 +1,3 @@
----
-name: hormozi-upsells-downsells
-description: Designs what to offer after a yes (upsells - classic, menu, anchor, rollover) and after a no (downsells - payment plans, trial with penalty, feature downsells). Use when the user asks "what should I upsell", "how do I increase order value", "what do I say when they say it's too expensive", "should I offer a payment plan", "should I just lower the price", "how do I win back old customers", or "they said no, now what".
----
-
 # Upsells and Downsells
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Money Models course, "Upsell Offers" and "Downsell Offers" sections (acquisition.com/training/money/context).

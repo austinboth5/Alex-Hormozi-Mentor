@@ -1,13 +1,8 @@
----
-name: hormozi-attraction-offers
-description: Designs the first offer a stranger sees - a free or discounted way in that turns ads into customers and covers the cost of getting them. Covers six plays - win your money back, giveaways, decoy offers, buy X get Y, pay less now or pay more later, and free with consumption. Use when the user asks "what's my front-end offer", "how do I get people in the door", "should I offer something free", "should I discount", "run a giveaway", "free trial vs paid", or "my ads get clicks but no buyers".
----
-
 # Attraction Offers
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Money Models course, "Attraction Offers" section, plus the discount material in "CAC" (acquisition.com/training/money/context).
 
-An attraction offer is the way in. Its job is to turn strangers into customers and help pay for the cost of getting them. The profit usually comes from what is sold next (see `hormozi-upsells-downsells`).
+An attraction offer is the way in. Its job is to turn strangers into customers and help pay for the cost of getting them. The profit usually comes from what is sold next (see `parts/upsells-downsells.md`).
 
 ## Free, discount, or full price
 

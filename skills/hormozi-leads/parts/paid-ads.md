@@ -1,8 +1,3 @@
----
-name: hormozi-paid-ads
-description: Plans paid ads the Hormozi way - pick one platform, target a small profitable group first, build ads from a call-out plus value plus a clear next step, send clicks to a simple landing page, and judge everything by profit per customer against cost per customer. Use when the user asks "should I run ads", "my ads aren't working", "write me an ad", "what's a good CAC", "how much should I spend on ads", "landing page for ads", or "how do I scale ads".
----
-
 # Paid Ads
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "Paid Ads Pt I" and "Pt II" (acquisition.com/training/leads).
@@ -86,7 +81,7 @@ ratio                   = lifetime gross profit / cost to get a customer
 
 ### The cash gap
 
-A good ratio can still starve you if the money comes back slowly. Fix it by adding something to sell right away, so the first month covers the cost of getting the customer. Three kinds: more of the same, a better version, or something that goes with it. See `hormozi-money-model`.
+A good ratio can still starve you if the money comes back slowly. Fix it by adding something to sell right away, so the first month covers the cost of getting the customer. Three kinds: more of the same, a better version, or something that goes with it. See `hormozi-money` (`parts/money-model.md`).
 
 ### Three hard lessons
 

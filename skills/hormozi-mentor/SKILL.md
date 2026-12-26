@@ -31,22 +31,22 @@ Find the single biggest constraint in the user's business, say it plainly, and h
 
 Importance runs market first, offer second, persuasion third. Rate each as good, okay, or bad. Stop at the first "bad" one. That is the constraint.
 
-1. **Market.** Do the buyers feel real pain, have money, gather somewhere you can reach, and is the market at least holding steady? If not, go to `hormozi-market-and-pricing`.
-2. **Offer.** When people hear it, do they want it? If people see it and pass, go to `hormozi-offer-builder`.
-3. **Persuasion / volume.** Good market, good offer, but too few people hear about it? That is a leads problem.
+1. **Market.** Do the buyers feel real pain, have money, gather somewhere you can reach, and is the market at least holding steady? If not, use `hormozi-offers` (market and pricing part).
+2. **Offer.** When people hear it, do they want it? If people see it and pass, use `hormozi-offers` (offer builder part).
+3. **Persuasion / volume.** Good market, good offer, but too few people hear about it? That is a leads problem. Use `hormozi-leads`.
 
 ## Step 3: Route by the question they are really asking
 
-The three books answer three questions:
+There are four specialist skills. Each one has its own lookup table that matches what the user said to the exact section, so hand off with the user's own words.
 
-| Question | Skill |
-|---|---|
-| Who do I sell to, and for how much? | `hormozi-market-and-pricing` |
-| What do I sell? | `hormozi-offer-builder`, then `hormozi-offer-enhancers` |
-| How do I get people interested? | `hormozi-lead-magnets`, `hormozi-outreach`, `hormozi-content`, `hormozi-paid-ads` |
-| How do I get more from what already works? | `hormozi-scale-leads` |
-| How do I get other people to bring me leads? | `hormozi-lead-getters` |
-| How do I make money from each customer, fast? | `hormozi-money-model`, `hormozi-attraction-offers`, `hormozi-upsells-downsells`, `hormozi-continuity` |
+| The user is really asking... | Sounds like | Skill |
+|---|---|---|
+| Who do I sell to, what do I sell, what do I charge? | "Why won't people buy?" "How much should I charge?" "Should I offer a guarantee?" | `hormozi-offers` |
+| How do I get people interested? | "How do I get customers?" "What should I post?" "Write me a cold email" "Should I run ads?" | `hormozi-leads` |
+| How do I grow what works, or get others to bring leads? | "I've hit a plateau" "How do I get referrals?" "Should I hire?" "Should I use an agency?" | `hormozi-scale` |
+| How do I make more from each customer, sooner? | "I'm always short on cash" "What should I upsell?" "They said it's too expensive" "How do I get recurring revenue?" | `hormozi-money` |
+
+If a message fits two skills, pick the one that comes first in this order: offers, leads, money, scale. A weak offer makes everything after it harder.
 
 ## Step 4: Place them on the roadmap
 
@@ -71,11 +71,11 @@ Use this to stop people from working on the wrong level.
 
 ## Quick routing rules
 
-- Under five customers ever: `hormozi-outreach` (warm outreach, first five free).
-- Lots of leads, few sales: check the offer before the ads. `hormozi-offer-builder`.
-- Sales fine, cash always tight: `hormozi-money-model`.
-- Customers leave fast or never refer: fix the product (`hormozi-lead-getters`, referral section) before buying more ads.
-- "I want to try a new channel": check `hormozi-scale-leads` first. Usually the answer is do more of what works.
+- Under five customers ever: `hormozi-leads` (warm outreach, first five free).
+- Lots of leads, few sales: check the offer before the ads. `hormozi-offers`.
+- Sales fine, cash always tight: `hormozi-money`.
+- Customers leave fast or never refer: fix the product (`hormozi-scale`, referral section) before buying more ads.
+- "I want to try a new channel": check `hormozi-scale` first. Usually the answer is do more of what works.
 
 ## Always finish with
 

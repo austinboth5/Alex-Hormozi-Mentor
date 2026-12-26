@@ -1,8 +1,3 @@
----
-name: hormozi-continuity
-description: Designs recurring-revenue offers - subscriptions and memberships - using continuity bonuses, continuity discounts, and waived-fee offers, plus the churn and lifetime value math behind them. Use when the user asks "how do I get recurring revenue", "should I offer a subscription", "how do I reduce churn", "annual vs monthly", "should I charge a setup fee", "how do I get people to commit longer", or "what's a customer worth".
----
-
 # Continuity (recurring revenue)
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Money Models course, "Continuity" section (acquisition.com/training/money/context).

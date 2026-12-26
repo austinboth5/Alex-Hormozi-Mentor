@@ -1,8 +1,3 @@
----
-name: hormozi-scale-leads
-description: Scales lead generation that already works using More, Better, New - do more first, then improve the weakest step, and only then add something new. Includes the Rule of 100, Open to Goal, learning budgets, and how to tell real saturation from a hunch. Use when the user says "how do I scale", "I've hit a plateau", "should I add a new channel", "my leads have flattened", "how much should I be doing each day", or "my market is saturated".
----
-
 # Scaling Leads: More, Better, New
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "More Better New", "Open To Goal", and "The Roadmap" (acquisition.com/training/leads).

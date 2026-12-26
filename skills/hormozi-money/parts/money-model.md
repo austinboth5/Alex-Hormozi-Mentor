@@ -1,8 +1,3 @@
----
-name: hormozi-money-model
-description: Works out the money math for getting customers (cost per customer, gross profit, payback time, the 3-to-1 rule, customers paying for their own acquisition in 30 days) and assembles a money model - the ordered set of offers a customer sees. Use when the user asks "can I afford to advertise", "what's my CAC", "LTV to CAC", "payback period", "why am I always short on cash", "how do I make more per customer", "build my money model", or "what should I sell after the first sale".
----
-
 # Money Model
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Money Models course, the intro, "Money Models", and "Next Steps" sections (acquisition.com/training/money/context).
@@ -101,7 +96,7 @@ Offer when they feel the need most, not when they are already satisfied.
 | Downsell | Turn a no into a smaller yes | After a no |
 | Continuity | Steady ongoing income | Later |
 
-Each has its own skill: `hormozi-attraction-offers`, `hormozi-upsells-downsells`, `hormozi-continuity`.
+Each has its own skill: `parts/attraction-offers.md`, `parts/upsells-downsells.md`, `parts/continuity.md`.
 
 ## Part 3: Build the model
 

@@ -12,24 +12,30 @@ The skills are written in original words. They apply his frameworks to your situ
 
 ## The skills
 
-Start with `hormozi-mentor`. It finds what is holding your business back and points you to the right skill.
+There are five. Start with `hormozi-mentor` if you aren't sure what your problem is.
 
-| Skill | What it helps with | Based on |
+| Skill | Ask it things like | Covers |
 |---|---|---|
-| `hormozi-mentor` | Finds your biggest constraint and routes you | All three |
-| `hormozi-market-and-pricing` | Who to sell to, and what to charge | $100M Offers |
-| `hormozi-offer-builder` | The Value Equation and building an offer | $100M Offers |
-| `hormozi-offer-enhancers` | Bonuses, guarantees, scarcity, urgency, naming | $100M Offers |
-| `hormozi-lead-magnets` | What to give away to attract buyers | $100M Leads |
-| `hormozi-outreach` | Warm and cold outreach, first five clients | $100M Leads |
-| `hormozi-content` | Free content that grows and sells | $100M Leads |
-| `hormozi-paid-ads` | Ads, landing pages, and the numbers | $100M Leads |
-| `hormozi-scale-leads` | More, Better, New and the Rule of 100 | $100M Leads |
-| `hormozi-lead-getters` | Referrals, employees, agencies, affiliates | $100M Leads |
-| `hormozi-money-model` | Customer math and building a money model | $100M Money Models |
-| `hormozi-attraction-offers` | The first offer a stranger sees | $100M Money Models |
-| `hormozi-upsells-downsells` | What to offer after a yes, and after a no | $100M Money Models |
-| `hormozi-continuity` | Subscriptions, churn, and lifetime value | $100M Money Models |
+| `hormozi-mentor` | "Mentor me." "Why isn't my business growing?" "Where do I start?" | Finds your biggest constraint and sends you to the right skill |
+| `hormozi-offers` | "Why won't people buy?" "How much should I charge?" "Should I offer a guarantee?" "Name my offer." | Market and niche, pricing, the Value Equation, building an offer, bonuses, guarantees, scarcity, urgency, naming |
+| `hormozi-leads` | "How do I get my first customers?" "What should I post?" "Write me a cold email." "My ads aren't working." | Lead magnets, warm and cold outreach, free content, paid ads |
+| `hormozi-scale` | "I've hit a plateau." "How do I get more referrals?" "Should I hire?" "Should I use an agency?" | More Better New, the Rule of 100, referrals, employees, agencies, affiliates |
+| `hormozi-money` | "I'm always short on cash." "What should I upsell?" "They said it's too expensive." "How do I get recurring revenue?" | Customer math, money models, attraction offers, upsells, downsells, subscriptions |
+
+### How a skill finds the right answer
+
+Each skill is a small folder:
+
+```
+hormozi-offers/
+  SKILL.md              <- the lookup table
+  parts/
+    market-and-pricing.md
+    offer-builder.md
+    offer-enhancers.md
+```
+
+`SKILL.md` holds a table that matches what you said to one part and one section. The AI opens only that part, so a question about guarantees doesn't drag in everything about pricing. Think of it like a book's index: you look up the phrase and turn to that page.
 
 ## Install
 

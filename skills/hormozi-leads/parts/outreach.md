@@ -1,8 +1,3 @@
----
-name: hormozi-outreach
-description: Gets customers by reaching out one person at a time - warm outreach to people who already know you (including the first five clients), and cold outreach to strangers. Use when the user says "how do I get my first customers", "I have no audience", "write me an outreach message", "cold email", "cold DM", "cold calling", "nobody replies", or "how many messages should I send".
----
-
 # Outreach: warm and cold
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "First 5 Clients" and "Cold Outreach" (acquisition.com/training/leads).

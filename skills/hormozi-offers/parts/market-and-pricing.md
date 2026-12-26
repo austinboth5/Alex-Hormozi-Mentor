@@ -1,8 +1,3 @@
----
-name: hormozi-market-and-pricing
-description: Picks the right market and niche, then sets a price based on value instead of copying competitors. Use when the user asks "who should I sell to", "is this a good market", "should I niche down", "how much should I charge", "should I raise my price", "should I discount", or when a good offer isn't selling.
----
-
 # Market and Pricing
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Offers course, "Picking Markets" and "Charge What It's Worth" (acquisition.com/training/offers).
@@ -109,4 +104,4 @@ Higher prices matter most when the customer has to do the work themselves, becau
 
 - How far price can rise depends on the market. Test in steps, and tell the user to watch close rate and refunds as they go.
 - Some industries have pricing rules. Suggest checking with a lawyer in regulated fields.
-- Next step: `hormozi-offer-builder`.
+- Next step: `parts/offer-builder.md`.

@@ -1,8 +1,3 @@
----
-name: hormozi-lead-magnets
-description: Designs a lead magnet - a free or cheap thing that fully solves one small problem and makes the right people want the main offer. Use when the user asks "what should I give away for free", "lead magnet ideas", "nobody is opting in", "how do I get more leads", "what's my free offer", or "what is a lead vs an engaged lead".
----
-
 # Lead Magnets
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "Leads Defined" and "Lead Magnets" (acquisition.com/training/leads).
@@ -112,4 +107,4 @@ The magnet must lead straight to the main offer. A giveaway that anyone would wa
 
 ## Guardrails
 
-Scarcity and urgency in the call to action must be true. For getting the magnet in front of people, use `hormozi-outreach`, `hormozi-content`, or `hormozi-paid-ads`.
+Scarcity and urgency in the call to action must be true. For getting the magnet in front of people, use `parts/outreach.md`, `parts/content.md`, or `parts/paid-ads.md`.

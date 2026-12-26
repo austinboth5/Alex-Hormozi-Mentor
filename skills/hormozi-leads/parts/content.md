@@ -1,8 +1,3 @@
----
-name: hormozi-content
-description: Plans free content that builds an audience and then turns it into customers without killing growth. Covers the hook-retain-reward unit, where topics come from, headlines, how often to ask for a sale, and what to measure. Use when the user asks "what should I post", "my content gets no views", "how do I grow an audience", "how often should I sell in my posts", "content plan", or "how do I get customers from content".
----
-
 # Free Content
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "Free Content Pt I" and "Pt II" (acquisition.com/training/leads).

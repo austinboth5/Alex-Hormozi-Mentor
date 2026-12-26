@@ -1,13 +1,8 @@
----
-name: hormozi-offer-enhancers
-description: Adds the four things that make a solid offer hard to refuse - bonuses, a guarantee, honest scarcity and urgency, and a clear name. Use when the user asks "what bonuses should I add", "should I offer a guarantee", "what kind of guarantee", "how do I add urgency", "is fake scarcity ok", "what should I call my offer", or "name my product".
----
-
 # Offer Enhancers: bonuses, guarantees, scarcity, urgency, naming
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Offers course, "Bonuses", "Guarantees", "Scarcity & Urgency", "Naming Products" (acquisition.com/training/offers).
 
-Run `hormozi-offer-builder` first. These go on top of a core offer that already works.
+Run `parts/offer-builder.md` first. These go on top of a core offer that already works.
 
 ## 1. Bonuses
 

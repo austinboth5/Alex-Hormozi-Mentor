@@ -1,8 +1,3 @@
----
-name: hormozi-lead-getters
-description: Gets other people to bring in leads - customers (referrals), employees, agencies, and affiliates. Covers making the product referable, seven ways to ask for referrals, hiring and training a lead team, using an agency to learn a channel, and building an affiliate program. Use when the user asks "how do I get more referrals", "set up a referral program", "should I hire someone to do sales or marketing", "should I hire an agency", "affiliate program", or "how do I get partners to promote me".
----
-
 # Lead Getters: referrals, employees, agencies, affiliates
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "Referral Playbook", "Employees", "Agencies", and "Affiliate Playbook" (acquisition.com/training/leads).
@@ -49,7 +44,7 @@ Goodwill is what the customer feels they got, minus what they paid. Raise what t
 - Ask "who," not "do you know anyone."
 - Always ask after the sale.
 - Match the reward to what you sell.
-- Keep any reward small enough that the numbers still work (see `hormozi-money-model`).
+- Keep any reward small enough that the numbers still work (see `hormozi-money` (`parts/money-model.md`)).
 
 ## Part 2: Employees
 
