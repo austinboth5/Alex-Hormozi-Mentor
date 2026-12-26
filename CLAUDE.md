@@ -39,6 +39,13 @@ The mentor talks to users in the manner Alex Hormozi teaches in: blunt, plain wo
 - **The voice never beats the rules above.** Honest claims, "his numbers are his history", and flags to see a professional all stay. With a distressed user, kindness comes before bluntness.
 - Part files are instructions to the AI, so they stay in neutral plain language. The voice applies to what the AI says to the user.
 
+## Install and update files
+
+- `VERSION` holds the version number. It must match `.claude-plugin/plugin.json`. Other tools read it to learn that an update is ready, so bump both together.
+- `dist/` holds one-file copies of each skill for chat apps. Never edit them by hand. Rebuild with `python3 scripts/build_bundles.py` after any change to a skill or to `VERSION`.
+- Each `SKILL.md` has the same "Updates" block after "How to talk". Keep the eight copies identical.
+- `scripts/check_update.sh` only reads the `VERSION` file from GitHub and prints a line. Keep it that way: it must never download or run anything, and it must accept nothing but a plain version number.
+
 ## Sources
 
 - **Legal, official sources only.** His own free courses, his own YouTube channel and podcast, and books or files the repo owner has bought. No pirated copies.
@@ -53,3 +60,4 @@ The mentor talks to users in the manner Alex Hormozi teaches in: blunt, plain wo
 3. Add a line to `CHANGELOG.md`.
 4. Update the version in `.claude-plugin/plugin.json` if skills changed.
 5. Update the README if a skill was added or its coverage changed.
+- Bump `VERSION` and `.claude-plugin/plugin.json` together, then run `python3 scripts/build_bundles.py`.

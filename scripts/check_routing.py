@@ -9,6 +9,8 @@ Checks:
 3. Every section named in a row exists as a heading or bold label in that part.
 4. Every `hormozi-*` skill mentioned anywhere exists.
 5. Every row in tests/routing-phrases.md points at a real skill, part, and section.
+6. VERSION matches plugin.json, and dist/ is freshly built.
+7. The shared "How to talk" and "Updates" blocks are identical in every skill.
 """
 import glob
 import os
@@ -78,6 +80,26 @@ if os.path.exists(tests):
             problems.append(f"{tests}: missing {path}")
         elif section not in ("", "-") and not section_exists(path, section):
             problems.append(f"{tests}: '{section}' not found in {path}")
+
+# 6. The version number is the same everywhere, and the one-file copies are fresh.
+import json
+import subprocess
+
+version = open("VERSION").read().strip() if os.path.exists("VERSION") else ""
+plugin_version = json.load(open(".claude-plugin/plugin.json")).get("version")
+if version != plugin_version:
+    problems.append(f"VERSION says {version!r} but .claude-plugin/plugin.json says {plugin_version!r}")
+if subprocess.run([sys.executable, "scripts/build_bundles.py", "--check"], capture_output=True).returncode != 0:
+    problems.append("dist/ is out of date. Run: python3 scripts/build_bundles.py")
+
+# 7. The "How to talk" and "Updates" blocks are the same in every skill.
+for title in ("How to talk", "Updates"):
+    seen = set()
+    for s in skills:
+        m = re.search(r"## " + title + r"\n.*?\n(?=## )", open(f"{s}/SKILL.md").read(), re.S)
+        seen.add(m.group(0) if m else None)
+    if len(seen) != 1 or None in seen:
+        problems.append(f"The '{title}' block is missing or differs between skills")
 
 if problems:
     print("\n".join(problems))

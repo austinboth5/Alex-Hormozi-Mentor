@@ -2,6 +2,13 @@
 
 What changed and when. Newest first.
 
+## 0.8.0 (2026-12-26)
+
+- Works in more AI tools. New `install.sh` links the skills into `~/.agents/skills` (read by Codex, Gemini CLI and GitHub Copilot) and `~/.claude/skills`. New `AGENTS.md` for tools that read it.
+- One-file copies of each skill in `dist/` for chat apps such as Grok, Perplexity, ChatGPT and Gemini. Built by `scripts/build_bundles.py`.
+- Update notices. A new `VERSION` file, a Claude Code plugin hook that shows a one-line note at session start when a newer version is out, and an "Updates" section in each skill for other tools. `scripts/update.sh` gets the newest version. The check reads a version number only, never updates without a yes, and can be turned off with `HORMOZI_MENTOR_NO_UPDATE_CHECK=1`.
+- `scripts/check_routing.py` now also checks that the version numbers match, `dist/` is fresh, and the shared blocks are the same in every skill.
+
 ## 0.7.0 (2026-12-26)
 
 - Proofread all 79 part files added in 0.5.0, end to end. Each one had at least one real fix. The main kinds: tactics that could mislead or pressure a buyer now teach an honest version; worked sums that left something out are corrected; legal, health, money and employment topics now say to check locally or see a professional; and sections now say what to do with no money, no customers, or a one-person business.

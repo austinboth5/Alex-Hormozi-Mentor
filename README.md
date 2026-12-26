@@ -42,27 +42,47 @@ hormozi-offers/
 
 ## Install
 
-**As a plugin (easiest).** In Claude Code, run:
+These are plain "Agent Skills" (folders with a `SKILL.md`), so they work in more than one AI tool.
 
-```
-/plugin install hormozi-mentor --marketplace austinboth5/Alex-Hormozi-Mentor
-```
-
-On older versions of Claude Code, do it in two steps:
+### Claude Code (plugin, easiest)
 
 ```
 /plugin marketplace add austinboth5/Alex-Hormozi-Mentor
 /plugin install hormozi-mentor@alex-hormozi-mentor
 ```
 
-**By hand.** Copy the skill folders into your Claude skills folder:
+### Codex, Gemini CLI, GitHub Copilot, and other tools that read Agent Skills
+
+One command (Mac, Linux, or Windows with Git Bash or WSL):
 
 ```bash
-git clone https://github.com/austinboth5/Alex-Hormozi-Mentor.git
-cp -r Alex-Hormozi-Mentor/skills/* ~/.claude/skills/
+curl -fsSL https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/install.sh | sh
 ```
 
-Then ask Claude something like "mentor me on my business" or "audit my offer."
+Or, if you would rather read the script before running it:
+
+```bash
+git clone https://github.com/austinboth5/Alex-Hormozi-Mentor.git ~/.hormozi-mentor
+sh ~/.hormozi-mentor/install.sh
+```
+
+The installer keeps one copy in `~/.hormozi-mentor` and links the eight skills into `~/.agents/skills`, the shared skills folder those tools read. If you have Claude Code it links them into `~/.claude/skills` too (skip this if you already use the plugin, or you will see each skill twice). It never overwrites a folder that is already there. To remove the links: `sh ~/.hormozi-mentor/install.sh --uninstall`.
+
+If your tool uses a different skills folder, copy or link the folders inside `~/.hormozi-mentor/skills/` into it.
+
+### Chat apps: Grok, Perplexity, ChatGPT, Gemini
+
+Chat apps cannot install folders, so `dist/` has each skill as one file. Download `dist/hormozi-mentor.md` plus the specialist files you want, and add them as files to a Grok project, a Perplexity Space, a ChatGPT project, or a Gemini Gem. Then say "use the Hormozi Mentor file to mentor me on my business". The files are long, so add only the ones you need.
+
+Then ask something like "mentor me on my business" or "audit my offer."
+
+## Updates
+
+- **Claude Code plugin.** When a session starts, the plugin reads one small file from this repo (`VERSION`) and shows a one-line note if a newer version is out. To update, run `/plugin marketplace update alex-hormozi-mentor`. To get updates by themselves, open `/plugin`, go to Marketplaces, and turn on auto-update for this one.
+- **Installed with `install.sh`.** The skills ask your AI to run the same check once per conversation and pass on the note. To update, say yes, or run `sh ~/.hormozi-mentor/scripts/update.sh`. One update covers every tool that was linked.
+- **Chat apps.** The file tells the AI to compare its version with this repo if it can browse the web. To update, download the new file from `dist/` and replace the old one.
+
+The check only reads a version number. It sends nothing about you, changes nothing, runs at most once a day, and never updates without your yes. Turn it off with `export HORMOZI_MENTOR_NO_UPDATE_CHECK=1`.
 
 ## Other files in this repo
 
@@ -73,6 +93,11 @@ Then ask Claude something like "mentor me on my business" or "audit my offer."
 | `CLAUDE.md` | The rules for adding to this repo |
 | `tests/routing-phrases.md` | Test phrases and where each should land |
 | `scripts/check_routing.py` | Checks the lookup tables point at real sections |
+| `AGENTS.md` | Short notes for AI tools that open this folder |
+| `install.sh` | Installs the skills for Codex, Gemini CLI, Copilot and Claude Code |
+| `scripts/check_update.sh`, `scripts/update.sh` | Tell you when a newer version is out, and get it |
+| `dist/` | Each skill as one file, for chat apps |
+| `VERSION` | The current version number |
 | `LICENSE` | MIT. Use, change, and share it; keep the notice |
 
 ## Where the material comes from
