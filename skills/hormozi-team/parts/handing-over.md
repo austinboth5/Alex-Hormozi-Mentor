@@ -24,13 +24,15 @@ Use after the one-week time study (`parts/operations.md`, Time study and utiliza
 
 **Step 3. Work green, then yellow, then red.** The greens free the time that pays for the harder ones.
 
+**Working alone?** There is no team to take the greens, so green means a few paid hours of outside help could take it. If there is no cash for that, delete or simplify tasks first and spend the owner's time on getting customers.
+
 The same study can be run on any team member the business leans on too heavily. For which task to hand off first by cost, see `parts/owner-role.md`, Buy back your time.
 
 ## Hand off decisions with rules and a limit
 
 Tasks are easy to hand over. Decisions keep coming back.
 
-**State the condition out loud.** When handing over a site or function, say that the person does not call the owner for decisions. Rehearse cases together: "A pipe bursts. Who do you call?" The plumber, not the owner. Teach them to think one step further and then do that.
+**State the condition out loud.** When handing over a site or function, say that the person does not call the owner for decisions. Rehearse cases together: "A pipe bursts. Who do you call?" The plumber, not the owner. Teach them to think one step further and then do that. Name the few things that always reach the owner: an injury or safety risk, a legal threat, a harassment or discrimination complaint, a data leak, and spending above the limit.
 
 **Responsibility needs authority.** Authority with no responsibility makes a meddler. Responsibility with no authority, which is far more common, handcuffs the person.
 
@@ -38,16 +40,16 @@ Tasks are easy to hand over. Decisions keep coming back.
 
 1. **Write if-this-then-that rules.** List the common situations and the set response to each. A support team that seems hard to train usually handles a short list of requests (change details, pause, cancel, refund). Each can have a how-to.
 2. **Set a spending limit** that covers most problems without asking.
-3. **Set a make-it-right allowance** for an upset customer or one in hardship. One of his examples: up to what that customer paid in the last month.
+3. **Set a make-it-right allowance** for an upset customer or one in hardship. One of his examples: up to what that customer paid in the last month. This is goodwill on top of what the customer is owed. A refund due by law or by contract is paid whatever the allowance says. More in `hormozi-money`, `parts/cancellations-and-complaints.md`, Make-good options for frontline staff.
 4. **Put both limits in writing.** The owner reviews the monthly figures for anything odd.
 
 Ask: "What were the last five things they called you about? What limit or rule would have let them decide?" His amounts are examples. Size the limits to the business.
 
 **The three stages of a handoff:** they watch you, you watch them, then you are available but not involved.
 
-**The 80% test.** Before letting go, ask: can someone about 80% as good as the owner get the full result? Accept that, with a clear path for them to improve. (This is about one person taking a task. For whether the sales model itself holds up with average sellers, see Model check for sales in `parts/owner-role.md`.)
+**The 80% test.** Before letting go, ask: can someone about 80% as good as the owner get the full result? Accept that, with a clear path for them to improve. Do not use it for safety, legal, or licensed steps, which must be done to the full standard. (This is about one person taking a task. For whether the sales model itself holds up with average sellers, see Model check for sales in `parts/owner-role.md`.)
 
-**Best teacher, not best doer.** If the owner closes most leads and staff close a third, that shows weak teaching, not great selling. Two beliefs to swap:
+**Best teacher, not best doer.** If the owner closes most leads and staff close a third, he reads that as weak teaching, not great selling. Check first that staff get leads of the same quality. Two beliefs to swap:
 
 - "Nobody does it like me" becomes "someone with all of their time can beat what I do with a slice of mine".
 - "I can outwork anyone" may be true. Nobody outworks everyone.
@@ -58,7 +60,7 @@ For passing on judgment work, see `parts/owner-role.md`, Turn what is in your he
 
 `parts/owner-role.md` (Replace a rare person with specialists) gives the method: group the week into a few roles and hire one piece at a time. What his later teaching adds:
 
-- **The usual block is pride in a profit number.** The picture: high margin with the owner buried in the work, against lower profit with the owner out, which can then grow past the old profit. Thinner margin is the price.
+- **The usual block is pride in a profit number.** The picture: high margin with the owner buried in the work, against lower profit with the owner out, which can then grow past the old profit. Thinner margin is the price. The later growth is not guaranteed, so check that the business and the owner's household can live on the lower figure.
 - **The owner's work is mostly two kinds:** making decisions and hands-on work. Outline each role as one or the other.
 - **The test:** "If it needs me, it does not work yet." If the business only works with someone as good as the owner in a seat, the model is the problem.
 - Expect some early hires to fail. His own count is his history.
@@ -67,7 +69,7 @@ For passing on judgment work, see `parts/owner-role.md`, Turn what is in your he
 
 For an owner buried in small tasks.
 
-1. **Check it is the real limit.** Is this what holds growth back, or only unpleasant? Act only if it truly eats the owner's selling or hiring time.
+1. **Check it is the real limit.** Is this what holds growth back, or only unpleasant? Act only if it truly eats the owner's selling or hiring time and there is cash to pay for help.
 2. List everything done regularly and hand it over piece by piece to contractors or assistants.
 3. **For work that comes in bursts,** keep a bench: several contractors who can be switched on and off, with one person checking quality.
 4. Keep trading many hours for a few, until one manager runs the bench.
@@ -90,6 +92,7 @@ Long term the expert only diagnoses and plans.
 
 - Present the expert as the architect. Designing the plan is the hard part. Carrying it out is straightforward.
 - Tell buyers at the first sale that a team of specialists does the work.
+- Customers who already bought the expert in person need to be asked first. Check what their contract promises.
 - Have the expert record a short video introducing the colleague warmly and by name.
 
 "Customers only want me" is a belief to test, not a fact. Fix this before opening more sites, because a new site only copies the dependence. See also Delivery without the owner in `parts/owner-role.md`.

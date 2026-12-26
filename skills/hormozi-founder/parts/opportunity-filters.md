@@ -8,9 +8,9 @@ Use this part when a new chance has arrived and the owner wants a fast way to ju
 
 Use when a good-looking opportunity turns up. Two quick filters come before any deeper test.
 
-**Size.** As a business grows, better offers arrive, so the owner needs a bar set in advance. His own bar: a new thing must be able to become about ten times the current business to earn any attention (his rule at his size, not a target). Ask: "How many times bigger than your main business would this need to be for you to split your attention? Write the number down now, before the next offer comes."
+**Size.** As a business grows, better offers arrive, so the owner needs a bar set in advance. His own bar: a new thing must be able to become about ten times the current business to earn any attention (his rule at his size, not a target). Ask: "How many times bigger than your main business would this need to be for you to split your attention? Write the number down now, before the next offer comes." With no working business yet there is nothing to compare with, so skip the bar and use `parts/choosing-a-model.md`.
 
-**Difficulty.** "Too hard" is a complete answer. Between a simple and a tangled route to the same money, take the simple one. Simple things get complicated as they grow, and complicated things stop working. A good deal looks good at a glance. Ask: "Can you tell there is money in this without a spreadsheet?" If not, passing is fine, and it saves the effort of forcing a messy option to fit.
+**Difficulty.** "Too hard" is a complete answer. Between a simple and a tangled route to the same money, take the simple one. Simple things get complicated as they grow, and complicated things stop working. A good deal looks good at a glance. Ask: "Can you tell there is money in this without a spreadsheet?" If not, passing is fine, and it saves the effort of forcing a messy option to fit. A yes only earns a closer look. Still run the numbers and read the contract before committing.
 
 ## Three stakes that make a choice hard to undo
 
@@ -32,7 +32,7 @@ What follows:
 
 Use for "should I do something quick or build something bigger?" and "I keep chasing fast money."
 
-The picture: three machines take the same coin. One pays a little, soon. One pays more, in a year. One pays far more, in five years. Asked, most people pick the third. Watched, most queue at the first. The effort and stress of a small venture and a large one are roughly the same. What differs is how long the owner can go without the reward.
+The picture: three machines take the same coin. One pays a little, soon. One pays more, in a year. One pays far more, in five years. Asked, most people pick the third. Watched, most queue at the first. His view is that a small venture and a large one take similar effort and stress, and that the main difference is how long the owner can go without the reward. The slow machine can also pay nothing.
 
 Some businesses need a slow foundation before they pay: a name built by years of useful work, or a product that takes long to build. A service needs neither, which is one reason it suits a first business.
 
@@ -45,6 +45,8 @@ Needing income this month is a real limit, not a flaw. The slow machine is only 
 Use for "a huge opportunity just came up", "should I take this meeting?", and "how do I say no without feeling bad?"
 
 Focus is saying no to anything that is not the thing the owner said they would do. Easy refusals do not count.
+
+This is for an owner with a working offer. Someone with no customers yet should be taking conversations and trying things, not guarding a calendar.
 
 - Ask: **"What good opportunity did you turn down this month that hurt to turn down?"** No answer suggests focus is leaking.
 - **Yes is spending, no is saving.** A yes feels pleasant now and costs later, when the commitment comes due. Have the user score one point for each attractive thing declined.
@@ -72,7 +74,7 @@ Use for "both options look good" and "should I focus on business customers or co
 
 Stop comparing upsides. For each path, name its one big, lasting hard problem. Then ask: "Which problem would you rather live with? Which are you better equipped to solve today?"
 
-Example of the pattern: a clinic can join insurer networks (patients supplied, no say on price, so the game is running cheaply) or take private payers (own price, but it must learn to advertise and sell). Either can win. Serving both with one team serves neither.
+Example of the pattern: a clinic can join insurer networks (patients supplied, no say on price, so the game is running cheaply) or take private payers (own price, but it must learn to advertise and sell). Either can win. Serving both with one small team often serves neither well. Insurer contracts, billing, and advertising are regulated in health care, so check with a health care lawyer before joining or leaving a network.
 
 If the aim is to sell the company one day, repeat revenue weighs most. If the aim is cash now, the faster path does. Deciding means cutting the other path off.
 
@@ -86,11 +88,11 @@ Use for "I have three businesses, which do I keep?", "my side project loses mone
 
 4. **The unpushed request.** The market usually votes for one offer. "Which one do people ask for without being pushed, and which sells easily at a good margin?" If buyers keep asking for A while the owner steers them to B and C, the business is A. Then find the "vampire" line, the one that eats the owner's hours and cash while another pays the bills, and shut it, even if the owner dreams of selling it one day. "I want to help everyone" is often a reason not to choose. Example: a designer whose clients all ask for logo packages stops pitching her course and her template shop.
 
-**Profit by line.** Before fixing anything, split revenue and profit by line. Often one line carries all the loss. For each line ask "Why can't we shut this down?" and wait for a real reason. A line kept for impact and not profit should be called that, and kept only if it is cheap to maintain. A break-even second site is the same case: closing it turns the rent into profit and brings the best people and the owner's attention back to the main site. A long catalogue is fine if items are made to order. Cut it if it ties up stock.
+**Profit by line.** Before fixing anything, split revenue and profit by line. Share out common costs (rent, software, the owner's time) fairly, or a line can look better or worse than it is. Often one line carries all the loss. For each line ask "Why can't we shut this down?" and wait for a real reason. A line kept for impact and not profit should be called that, and kept only if it is cheap to maintain. A break-even second site is a similar case. Closing it ends its sales as well as its costs, so the closure itself adds little profit. The gain is the owner's attention, and perhaps some good staff and customers, moving to the main site. Set that against the cost of leaving: rent still owed, staff pay, refunds. A long catalogue is fine if items are made to order. Cut it if it ties up stock.
 
 **The true cost of a side line.** "It doesn't lose money" is not the test. Ask: "Could the same effort have grown the main business by a tenth?" If the company may be sold one day, that missed yearly profit also counts several times over in the sale price (see `parts/business-value.md`). A side line also costs more than its size, because one problem in it can take a week of the owner's thinking. Owning shares in several companies is different from running several.
 
-**Exiting cleanly.** Nobody ends a partnership for the owner. They make the calls, all in one go if needed. Do right by staff, customers, landlords, partners, and suppliers, even where that means refunds, a buyout, or paying out a lease. When partners disagree on what to cut, being proved right is not the test. Either choice can work if kept, and neither works if nobody chooses.
+**Exiting cleanly.** Nobody ends a partnership for the owner. Read the agreements first, with a lawyer, for notice periods, buyouts, and debts. Then they make the calls, all in one go if needed. Do right by staff, customers, landlords, partners, and suppliers, even where that means refunds, a buyout, or paying out a lease. When partners disagree on what to cut, being proved right is not the test. Either choice can work if kept, and neither works if nobody chooses.
 
 ## Too many unrelated companies
 
@@ -118,7 +120,7 @@ The side-opportunity test usually says no. This is the case where the answer may
 
 Ask: "Which earns more per hour of your effort? What exactly stops the easier one growing: is it truly impossible, or do you not yet know how?" The answer is often a skill, such as hiring and managing people, and that same gap would cap the main business too. An avoided hard problem follows the owner from business to business.
 
-Then choose one and give it full time. Use this only when the easier income has held over time. One lucky month does not count.
+Then choose one and give it full time. Check first that the household can live on it, and finish work already promised in the other. Use this only when the easier income has held over time. One lucky month does not count.
 
 ## Bill-paying work beside the main business
 
@@ -155,7 +157,7 @@ It applies only when the new one is clearly better in kind: repeat revenue, sell
 - **Moderate.** Spend part of the old one's profit on leaders, so it runs without the owner.
 - **Extreme.** Leave the old one quickly, even at a poor price, to put all attention on the new one. This was his own choice once (his history, and an extreme case).
 
-The sum, with the user's numbers: (a) the best realistic sale value of the old business, and the months needed to prepare it, against (b) the value full attention could build in the new one over those same months. If a few months of focused growth in the new one equals the whole value of the old one, the slow exit costs more than the quick one.
+The sum, with the user's numbers: (a) the best realistic sale value of the old business, and the months needed to prepare it, against (b) the value full attention could build in the new one over those same months. Compare only what waiting changes. If six more months would add 60,000 to the old business's price and 30,000 in profit, waiting is worth about 90,000. The quick exit is ahead only if full attention would add clearly more than that to the new one. (Made-up numbers.) Mark the new one's figure down, because it is hope and a sale is cash. If the household lives on the old one's profit, do not take the extreme path.
 
 Both figures are rough guesses for comparing paths. A sale needs a lawyer and an accountant, and promises to the old business's staff and customers still stand.
 
@@ -166,6 +168,7 @@ Use for "I've been invited to speak, should I go?" and "what should I charge for
 1. "Do you need more demand right now?" If the owner already has more buyers than they can serve, a stage adds demand they cannot handle.
 2. "How many sales do you make on a normal day, and how many days would this take, travel included?"
 3. If they go, the fee should at least cover what those days would have sold, plus travel. Count the lost focus as a cost too.
+4. If they are short of buyers and the room is full of the right ones, a free or cheap talk can be a fair trade. Set the number of conversations it must bring, and check afterwards.
 
 The stages will still be there, and bigger, once the business has grown.
 

@@ -16,7 +16,7 @@ Note for the coach: he has said himself that he only began emailing his own list
 
 ## Why email your list
 
-The people on the list have already been paid for or earned. Writing to them is follow-up at almost no cost: software plus someone to write. One writer reaches everyone. And whether the mail arrives depends on the sender's own track record with each inbox, not on a feed that decides who sees a post.
+The people on the list have already been paid for or earned. Writing to them is follow-up at almost no cost: software plus someone to write. One writer reaches everyone. And whether the mail arrives depends mostly on the sender's own track record, not on a feed that decides who sees a post.
 
 **The job of each email** is the same as the job of content: make a later purchase more likely, or get one now. A weak email costs more than silence, because it teaches people to stop opening. Rule: better a longer gap than a filler email.
 
@@ -29,6 +29,8 @@ The first email after a long gap can be plain and honest. Say:
 1. You have not written before, or not for a long time.
 2. Why you are starting now.
 3. What readers will get, and how often.
+
+First check that these people did agree to emails, and that the agreement still counts. Some places treat old consent as expired. If the user cannot show where a contact came from, leave it out. Send to the most recent contacts first, in small batches, because an old list has many dead addresses.
 
 **Expect a wave of unsubscribes on that first send**, bigger than on any later one. Those are next month's leavers going early. It is fine as long as the list grows faster than it shrinks.
 
@@ -52,7 +54,7 @@ People repeat what was rewarded last time. So each step must pay off the one bef
 2. **A one-glance reward at the top.** For example a short saying that already did well as a post.
 3. **Body: one idea, about a one-minute read.** The problem, the fix, why few people do it, then exact steps. Cut until one thing is left.
 4. **A call to action tied to this email's topic**, with its own bridge sentence. Not a pasted block. One or two links at most.
-5. **A P.S. every time.** It is read almost as much as the subject.
+5. **A P.S. every time.** He says it is read almost as much as the subject.
 
 Two habits that go with it:
 
@@ -65,7 +67,7 @@ Longer story emails also work for some lists. This is a style to start from and 
 
 More emails bring more sales up to the point where readers feel pestered. Better emails push that point further out. The specialists he asked suggested about three a week; that is second-hand advice, not his tested result. For someone at zero, start at one a month.
 
-**Write a year in one sitting.** Block half a day and write the year's worth at once: 12 for monthly, 24 for fortnightly. Anything extra is a bonus. Hold a quality bar ahead of a schedule.
+**Write a year in one sitting.** Block half a day and write the year's worth at once: 12 for monthly, 26 for fortnightly. Anything extra is a bonus. Hold a quality bar ahead of a schedule.
 
 Ask: "Which twelve questions do customers ask most?" Those are the twelve emails.
 
@@ -81,7 +83,7 @@ There is no single trick. Match what the mail provider wants, which is a clean a
 **Small lifts**
 
 - Write the preview line yourself (the grey text after the subject). Use the most curious sentence.
-- Test two subject lines on a small slice and send the winner to the rest.
+- Test two subject lines on a small slice and send the winner to the rest. This needs a list of several thousand. On a smaller one, the difference is mostly luck, so compare styles over many emails.
 - Check every email on a phone.
 - Send day, send time, and which sites the links point to are things to test, not rules.
 
@@ -93,7 +95,7 @@ Attention is highest just before the promised freebie is handed over. So say the
 
 1. Tease something coming that subscribers will hear about before anyone else.
 2. Sell staying subscribed: name what they will keep getting.
-3. Deliver the freebie. An option: ask them to reply with one word to get it, which also helps inbox placement. The reply step adds friction, so use it only when the freebie is strong enough to be worth it.
+3. Deliver the freebie. Put the link in this email. An option is to invite a one-word reply too, which can help inbox placement. He suggests making the reply the way to get the freebie. Do that only if the sign-up page said so; otherwise it is a hidden condition on something promised free.
 4. Re-sell the freebie with specific bullets and page numbers, so they actually open it.
 
 **Two failures to check for.** A good freebie with no reason given to stay (people grab it and leave). And a freebie not worth the steps. Spare material that did not fit the main product can be kept as subscriber-only gifts.
@@ -105,15 +107,15 @@ For what the freebie itself should be, see `parts/lead-magnets.md`.
 Refinements to "A list promotion once a quarter" in `parts/outreach.md`.
 
 1. **Build it for people who did not buy.** Use different openings and a different angle from the pitch they already passed on.
-2. **Send to about a tenth of the list first**, one to three runs, so mistakes do not hit everyone.
-3. **Test parts in each run:** subject line, first line, call to action, landing page, the offer, the promotion's name.
+2. **Send to about a tenth of the list first**, one to three runs, so mistakes do not hit everyone. With a list of a few hundred, send to a handful of friendly customers to catch mistakes, then to everyone.
+3. **Test parts in each run:** change one part at a time, or nobody can tell what worked. Pick from subject line, first line, call to action, landing page, the offer, the promotion's name.
 4. **Change the wrapper each quarter** with a real seasonal reason. The core offer stays the same.
 5. **Switch the medium too.** People judge email, webinar, phone, and live event separately, so a new medium eases tiredness with the offer.
 6. **Between promotions send only useful material.**
 
 After a year there are four tested promotions to reuse on the same calendar. Smaller local lists tire faster and need more variety.
 
-Why it matters: a sale to someone already on the list has no cost of getting the customer, and list income is steadier than ad income. Asking a second time is fine. A fake deadline is not.
+Why it matters: a sale to someone already on the list has almost no extra cost of getting the customer, and in his view list income is steadier than ad income. Asking a second time is fine. A fake deadline is not.
 
 ## Win-back campaigns to past customers
 
@@ -130,7 +132,7 @@ He suggests subject lines like "I owe you" or "we made a mistake on your account
 
 For people who gave an email address and did not buy. Each still has a doubt. Repeating the offer in every email is the usual failing.
 
-Write one email per doubt, most common first:
+Write one email per doubt, most common first. Use the user's real list of doubts. A starting run:
 
 1. Restate the offer.
 2. Show it is easy.
@@ -176,6 +178,7 @@ Write one email per doubt, most common first:
 ## Guardrails
 
 - Email only people who agreed to hear from the business. Consent, sender identity, and a working unsubscribe link are legal requirements in most places and the rules differ by country. He does not cover these; tell the user to check theirs.
+- Signing up for a freebie is not always agreement to marketing. Say on the form what emails will follow, and use a separate tick box where the law asks for one.
 - Honor every unsubscribe at once.
 - Deadlines, seasonal reasons, and "subscribers hear first" must be true. So must subject lines, "at no cost" claims, and any average saving quoted; say how the average was worked out.
 - Stories and proof must be from real customers, with permission, and show typical results honestly.

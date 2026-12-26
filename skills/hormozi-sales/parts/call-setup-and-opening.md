@@ -18,13 +18,15 @@ For calling someone who has just filled in a form for a local business. Call str
 
 1. Their first name, as a question. Wait.
 2. Your first name. Wait.
-3. Where they signed up.
+3. The business name, and where they signed up.
 4. A light remark that you are a real place nearby. Name the cross streets or a landmark.
 5. Ask what time they want to come by. Offer to text the address.
 
-Example: "Sam? ... It's Jo. ... From the studio page you just filled in. We're real, I promise. Corner of Oak and Third, by the bakery. What time suits you today?"
+An online business has no street corner. Swap step 4 for one true detail from their form, and step 5 for a call or demo time.
 
-**"I'll come back later" is not a sale.** People rarely return. Do not accept it as a result. Ask what would need to be true for them to go ahead, and agree a set time if they truly need one. Payment problems are in "Taking payment at the close" in `parts/trust-and-payment.md`.
+Example: "Sam? ... It's Jo. ... From Oak Street Studio. You just filled in our form. We're real, I promise. Corner of Oak and Third, by the bakery. What time suits you today?"
+
+**"I'll come back later" is not a sale.** People rarely return. Do not accept it as a result. Ask what would need to be true for them to go ahead, and agree a set time if they need one. Ask once. If they still want to wait, let them, and do not treat it as a dodge. Payment problems are in "Taking payment at the close" in `parts/trust-and-payment.md`.
 
 ## Free sales call, qualified on ability to pay
 
@@ -33,10 +35,10 @@ His earlier habit, and many advisers' habit, is a paid first consultation at so 
 - **Replace it with a free call that is openly a sales call** for a fixed-fee service. Say so in the booking text.
 - **Qualify before the call on four checks:** budget, who else decides, how much it matters, and how soon.
 - **Question shapes for the form:** "Can you invest [price] to get [result]?" "Is anyone else involved in deciding?" "What happens if this isn't solved?" "When do you want to start?" with a drop-down, and the nearest dates called first. Add one or two must-haves taken from your longest-staying customers, stated as facts ("has at least one employee"). People who fail are declined or sent to a lighter option. Screening costs some leads and makes the firm look selective.
-- **Qualify on ability to pay, not on how impressive the person looks.** It is not the seller's job to guess whose plans will work out.
+- **Qualify on ability to pay, not on how impressive the person looks.** Do not turn someone away because their plans seem unlikely. Do turn them away if the service cannot help them, or if paying would mean money they do not have.
 - **Send a five to seven minute video first:** how you work, who you have helped, typical results, what the call is for. It sells the main service only. Leave the cheaper option out of it.
 
-**When a paid first visit still fits.** Where the first visit delivers real work, a small fee can lift show rates. See "Sell at the moment of greatest need" in `parts/diagnostic-sale.md`.
+**When a paid first visit still fits.** Where the first visit delivers real work, a small fee can lift show rates. Where the advice is the product, as with many lawyers, accountants, and clinicians, a paid consultation is normal, and the rules of the field may limit a free sales call. Check them. See "Sell at the moment of greatest need" in `parts/diagnostic-sale.md`.
 
 Example: an adviser to musicians stops charging for the first hour and takes calls only from people who confirm a budget on the form.
 
@@ -79,6 +81,8 @@ The first fifteen to twenty seconds set the agenda in three beats:
 
 Example: "You booked because you want your weekends back from the books. We've done that for about two hundred trades firms. I'll ask some questions, show you how it would work, and we'll decide together if it fits. If not, you'll still leave with two fixes."
 
+**No customers yet?** Leave out borrowed or inflated proof. Say what is true: that you are new, what relevant work you have done, or what you noticed in preparing. Whatever they are told they will leave with, give it, sale or no sale.
+
 Then go straight to why they took the step they took. See "C: Clarify why they are here" in `parts/sales-call.md`.
 
 **Agenda first or care first?** "Anxious buyers" in `parts/sales-call.md` says to spend the opening just caring. Both stand. Use the agenda opener with busy business buyers, who like skipping small talk and want to see a professional. Use the caring opening with wary or worried consumers. If unsure, give the three beats in one warm sentence and then ask about them.
@@ -110,12 +114,13 @@ Why:
 
 A plain opening for these calls: who you are, why you are calling, that the call is recorded, a short hello, then the agenda. For example: go through the free tool they asked for, learn their numbers, and if it fits, explain how you help.
 
-When the calendar is full, hiring the first rep is in `parts/sales-team-system.md`.
+When the calendar is full, go to "Before the first hire" in `parts/sales-hiring-and-training.md`.
 
 ## Selling at your own event
 
 For an offer made at an event the user hosts. The pitch itself is in "Full pitch or no pitch" in `parts/objections-and-closes.md`.
 
+- **Tell people beforehand** that an offer will be made. An event sold as pure teaching that turns into a pitch burns trust.
 - **Only the host sells.** Guest speakers do not pitch.
 - **Keep it short.** The room already likes the host. His ran about a quarter of an hour.
 - **Place it just before a break,** so staff can sign people up while interest is fresh.
@@ -150,6 +155,8 @@ For an offer made at an event the user hosts. The pitch itself is in "Full pitch
 - **Entry conditions must be real.** Use them only if some people are truly turned away.
 - **Calling and texting leads** is covered by consent, hours, and do-not-call rules that differ by place. Call only people who asked to be contacted, and check local law.
 - **Recording.** Tell people the call is recorded. Many places require consent.
+- **Event sales.** Sales made away from your normal place of business, such as in a hired room, often carry a legal right to cancel, and written notice of it. Check local law. Nobody is kept in the room or rushed at the break.
+- **Customer details in notes.** Keep only what serves the sale or the service, and follow local privacy rules.
 - **Booking fees and cards** taken ahead need the fee stated clearly and a clear OK for the charge.
 - **His numbers are his history.** Examples only.
 - This is not legal, tax, or financial advice.

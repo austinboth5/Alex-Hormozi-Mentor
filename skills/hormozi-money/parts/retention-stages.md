@@ -20,7 +20,7 @@ Use question 4. If the answer is near zero in a business where buying again is p
 
 ## Monthly retention yardsticks
 
-For monthly online or consumer services, his yardstick is: about 80% of customers staying each month is average, 90% or more is the best group, and under 70% is poor. For paid communities he has put it as losing about 18% a month on average, 10% decent, 5% strong. Below 70% kept, fixing retention is the best-paid work in the business and comes before more marketing.
+For monthly online or consumer services, his yardstick is: about 80% of customers staying each month is average, 90% or more is the best group, and under 70% is poor. For paid communities he has put it as losing about 18% a month on average, 10% decent, 5% strong. Below 70% kept, he puts fixing retention ahead of more marketing. That does not hold for an offer only a few months old (see below) or a business with few customers. With 20 customers, one person leaving moves the rate by five points, so go by the reasons people give.
 
 These figures come from one community platform he part-owns. Call them his examples. They do not fit contract products such as insurance or alarms, or services sold to businesses.
 
@@ -30,7 +30,7 @@ These figures come from one community platform he part-owns. Call them his examp
 
 Stop using one blended rate. Leaving is not spread evenly.
 
-1. Sort leavers by how many months they had been a customer. Chart it.
+1. Sort leavers by how many months they had been a customer. For each month, divide the number who left then by the number of customers who reached that month. Chart that share. Raw counts mislead, because every customer passes through month one and few have reached month six. Example: 10 of 100 leaving in month one is 10%, and 6 of 30 leaving in month six is 20%, so month six is the bigger cliff.
 2. Find the cliffs. The shape he reports for monthly consumer and online services: the first month is the worst, there is another drop around month three, a last large one around month six, and after that leaving settles low.
 3. Split leavers into two kinds: outside reasons (moved, closed down, the staff member who used it left) and "decided we were not good enough." Only fight the second kind.
 4. Each month, count joins against cancels and label the month growing, flat, or shrinking.
@@ -41,7 +41,7 @@ Stop using one blended rate. Leaving is not spread evenly.
 |---|---|
 | Month one | Activation and onboarding, honest promises at the sale, the owner visibly present. See `parts/retention.md`, Onboarding |
 | Month three | A real result or a changed habit. See `parts/retention-habits.md`, Time to first value |
-| Month six | Ties to other members. See `parts/customer-community.md`, Ways to tie members to each other |
+| Month six | Ties to other members. See `parts/customer-community.md`, Ways to tie members to each other. If customers never meet, use a second real result and a named person who looks after them |
 
 **A young offer reads worse than it is.** A recurring offer younger than three to six months shows an inflated rate, because nobody has yet reached the stage where people stay. Do not tear it up over an early number unless nearly everyone leaves.
 
@@ -57,7 +57,7 @@ Then count how many new customers it takes to produce one who never leaves, and 
 
 1. Send each leaver one short question about why.
 2. Tag each answer in a sheet: price, overwhelmed, not using it, missing feature, not what I expected.
-3. After about every 20 leavers, fix the top one or two reasons. Never react to a single answer.
+3. After about every 20 leavers, or each quarter if fewer leave, fix the top one or two reasons. Never react to a single answer, unless it points to a safety, billing, or legal problem. Fix those at once.
 4. Ask the longest-staying customers what one thing they get. Whatever repeats is the core. The rest is optional.
 5. Put that core item at the very start of onboarding and remove whatever stands between a new customer and it. Improve by removing friction, not by adding things.
 
@@ -88,7 +88,7 @@ Both stand. Keep the habits, and set honest expectations:
 ## What to hand back
 
 1. The share kept each month, set beside his yardstick, with the warning about where the yardstick comes from.
-2. A chart of leavers by month of leaving, the cliffs, and the split between outside reasons and "not good enough."
+2. A chart of the share leaving at each month, the cliffs, and the split between outside reasons and "not good enough."
 3. The gate to work on first and the one lever for it.
 4. The tagged list of cancel reasons and the top one or two to fix.
 5. The best-customer profile in three buckets and the screening rule it suggests.

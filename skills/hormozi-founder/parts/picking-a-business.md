@@ -185,7 +185,7 @@ His rule: change course when enough new information should change your mind. Pas
 
 1. **Do only this.** Split effort makes every path look like it does not work. Until the user has given it full focus, there is no answer yet.
 2. **After a fair period of real focus, ask the vehicle question.** "Is this the best use of my current skills and contacts? Is there an option with more buyers, more profit per sale, and less competition?" Use the three-factor test.
-3. **If yes, switch on a chosen date.** Do not run the old and new side by side as a "bridge". Then neither gets enough.
+3. **If yes, switch on a chosen date.** Do not run the old and new side by side as a "bridge" for long. Then neither gets enough. One limit: do not give up income that pays the bills until the new thing covers them. See "The three gates before quitting" in `parts/leverage-and-paths.md`.
 
 Counterweights to say out loud: a new field resets the clock, and later years in one field usually pay more than early years in a new one. A capable owner who keeps redesigning the model for years may have the wrong opportunity. One who hops every year never finds out. If the stall is in the "valley" of a new thing, open `parts/focus-tools.md`, section "The valley of despair". Before leaving a whole industry, see `parts/leverage-and-paths.md`, section "Switch the role before the industry".
 

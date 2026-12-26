@@ -17,6 +17,7 @@ For someone who needs sales now and does not want to wear the audience out. Publ
 
 - Anyone who likes, comments, or shares has given a natural reason to message: "I saw you liked my post about X."
 - The offer in private is low-pressure. Example: "You've seen the free material. If you want help beyond that, I'm happy to get on a call and see if I can."
+- **Order of the chat:** thank them for the reaction, ask one real question about the topic, and listen. Make the offer only if they describe a problem the user can help with. No reply, or no interest, ends it. A like is not a request to be sold to.
 - Light public touches are fine: a comment or story saying help is available.
 - Message people who engaged, a few a day by hand. Do not mass-blast. Follow each platform's rules on unsolicited messages.
 
@@ -39,7 +40,8 @@ With no ads: state what the business does in the bio and descriptions instead of
 
 "Want more? Join my group" is a weak ask, because more free content is one scroll away. A stronger ask offers something made for that one person, which they can only get by coming to the user: a plan fitted to their numbers, a review of their page, feedback on their work.
 
-- To give custom help to many people, do it in small groups or group calls.
+- To give custom help to many people, do it in small groups or group calls. Say it is a group before they pay.
+- Free one-person help uses up hours. Set how many the user can do in a week, and say that number if it is true.
 - Invite people to message a word or reply to a story, then make the offer in the private chat (see "Give in public, sell in private").
 - An auto-reply tool can send the promised guide by direct message. A page that collects contact details before any paid sign-up allows follow-up with people who do not buy. Collect and use those details only with clear consent.
 
@@ -57,9 +59,9 @@ In a selling setting, teach the first kind. Everyone in the room gets the value 
 1. Build the talk on the pattern "moving from A to B does X, and here is why."
 2. Then offer help doing it. People pay for the doing: speed, lower risk, and a fit to their own case.
 
-Example: a bookkeeper explains why clean monthly books raise what a buyer will pay for a company, then offers the monthly service.
+Example: a bookkeeper explains why clean monthly books can raise what a buyer will pay for a company, then offers the monthly service.
 
-**How this fits the earlier teaching.** `parts/content.md`, "Give away the real stuff", still holds for everyday free content: share real steps there. This rule is for the pitch setting only. The "about" must be true and useful by itself. It is not a teaser that hides the point.
+**How this fits the earlier teaching.** `parts/content.md`, "Give away the real stuff", still holds for everyday free content: share real steps there. This rule is for the pitch setting only. The "about" must be true and useful by itself. It is not a teaser that hides the point. If people paid for a class or were promised the steps, give them the steps, and say in the invitation that there will be an offer.
 
 "People loved my webinar and nobody bought" often means the session taught steps. Ask what share of it was how-to.
 

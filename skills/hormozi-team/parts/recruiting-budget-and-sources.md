@@ -12,13 +12,15 @@ The funnel steps and pass-through math are in `parts/hiring-and-pay.md`, Recruit
 
 **The recruiting budget sum**
 
-1. Estimate the gross profit one working person in the role adds in a year.
+1. Estimate the gross profit one working person in the role adds in a year, after their own pay.
 2. Multiply by the share of hires who last. If half do, halve it.
 3. Divide by three. That is the most he would spend to land one hire. Three to one is his minimum return, not a target.
 
+Example: a person adds 60,000 a year and half of hires last. That is 30,000, and a third of it is 10,000. With no hiring history, use a cautious guess for the share who last. The result is a ceiling, not money the business has. With little cash, start with the free routes below.
+
 The user need not spend all of it. The sum mostly shows that recruiting is under-funded. A recruiter fee, national job ads, or a moving package that looked large usually looks small beside it. His example: a technician who adds $200,000 a year makes a $20,000 relocation package cheap. Accepting a dip in this year's profit to land a strong person can be the right trade. The cash call belongs with an accountant.
 
-**Cash or fear.** When an owner hesitates over a revenue hire, sort the hesitation first. If it is a cash problem, solve cash. If the sum works and cash is there, what is left is fear. The return on a seller is the gross profit they produce divided by what they cost. In his example from one firm, that came to about five for one.
+**Cash or fear.** When an owner hesitates over a revenue hire, sort the hesitation first. If it is a cash problem, solve cash. If the sum works and cash is there, recheck the two estimates in it. If they hold, what is left is usually fear. The return on a seller is the gross profit they produce divided by what they cost. In his example from one firm, that came to about five for one.
 
 **Two views of a hire.** At small size a hire buys the owner's time back. At larger size it buys years of experience the owner cannot live through personally.
 
@@ -34,11 +36,11 @@ Sources, roughly in his order:
 4. **Outside recruiters paid only on a hire.** Use several at once. Their candidates still go through your full process.
 5. **Job ads.**
 6. **Online groups.**
-7. **Direct outreach** that opens with "do you know anyone just like you?" It is easy to answer, and the person may name themselves.
+7. **Direct outreach** that says who you are, what the job is, and asks "do you know anyone who would suit this?" It is easy to answer, and the person may name themselves. If you want them, say so.
 
 - **A role you hire again and again deserves its own machine.** A one-off role is where a recruiter earns the fee.
 - **For a serious shortage, run several routes at once.**
-- **Keep hiring open all the time,** and keep a warm pool of candidates for key seats. Then no single person leaving can stall the business.
+- **Keep hiring open all the time,** and keep a warm pool of candidates for key seats. If there is no open job today, say so in the post. Advertising a job that does not exist wastes people's time and breaks the rules in some places. Then no single person leaving can stall the business.
 
 **Two-part referral pay.** Pay referral or signing money in two parts. The second part is paid only when the new person is still there and producing, at about day ninety or month six. The referrer then helps them settle and will not put forward someone weak. Size the reward from the budget sum. See also `parts/picking-people.md`, When workers are the bottleneck.
 
@@ -88,12 +90,12 @@ There are levels of talent. He says each higher pay band showed him what had bee
 
 ## Hiring commission-only reps fast
 
-For commission-only field or door sales. Here his teaching is that speed and volume beat careful selection. This runs against "interview many, pick slowly" in the rest of the skill. Use it only where a wrong hire costs little because pay follows sales.
+For commission-only field or door sales. Here his teaching is that speed and volume beat careful selection. This runs against "interview many, pick slowly" in the rest of the skill. Use it only where a wrong hire costs little because pay follows sales. It still costs the customer if a poor rep knocks on their door, so the honesty and legal checks are not relaxed.
 
-1. **Write the job post as an ad to the person you want.** A headline, the pains of their current job, what people really earn at part-time and full-time effort, what the work is, and an honest downside such as weather. Say work ethic counts for more than grades.
+1. **Write the job post as an ad to the person you want.** A headline, the pains of their current job, what people really earn at part-time and full-time effort, what the work is, and an honest downside such as weather, and the fact that many people do not stay. Say work ethic counts for more than grades.
 2. **Keep the bar low on purpose** and give many people a shot.
 3. **Skip one-to-one interviews.** Run a group video call with a couple of minutes each. Invite the sensible ones in person. Offer on the spot.
-4. **Start with a week of shadowing,** then pair new people off.
+4. **Start with a week of shadowing,** then pair new people off. Training time is working time in many places, so check what must be paid. Teach the honest pitch and the customer's right to cancel before anyone sells.
 5. **Expect to keep a minority.** About one in five is his experience.
 6. **Raise commission once the sums allow.** When first-day cash from each sale clearly covers costs, a higher commission draws stronger reps.
 
@@ -111,7 +113,7 @@ Screen for three things:
 
 **Division of work.** The owner decides how their time is spent. The assistant handles the mechanics, tracks every open project, and nudges on loose ends. Decide whether each day is for deep work or meetings and have the calendar blocked by project to match. See `parts/calendar-and-meetings.md`, Maker time and manager time.
 
-**Interview test.** Send a real task. Time the reply and judge the quality. For when an assistant is the right first hire, see `parts/hiring-and-pay.md`, Who to hire first.
+**Interview test.** Send a short, realistic task with no private data in it. Tell the candidate that speed counts and agree the time slot. Time the reply and judge the quality. Pay for anything longer than an hour or so. Once hired, give access to email, calendar, and money step by step. For when an assistant is the right first hire, see `parts/hiring-and-pay.md`, Who to hire first.
 
 ## What to hand back
 
@@ -147,5 +149,7 @@ Screen for three things:
 - Check non-compete, non-solicit, and exclusivity terms with a lawyer before recruiting from a rival or a client.
 - A low bar for entry never means a low bar for honesty with customers. Train new sellers before they sell.
 - Response-time demands on an assistant must fit local working-hours rules and be agreed up front.
-- Hiring steps must be the same for everyone and tied to the work. Never screen by a protected trait.
+- Hiring steps must be the same for everyone and tied to the work. Never screen by a protected trait. Hiring mostly through staff referrals can keep bringing in the same kind of person, so run an open route beside it.
+- Door-to-door selling often needs permits, background checks, and a cancellation period for the customer. Check locally before the first shift.
+- Contacting candidates, emailing customers about jobs, and keeping applicants' details are covered by privacy and anti-spam rules. Offer an easy way out and delete details no longer needed.
 - His sums, ratios, and stories are his examples, not what the user should expect. This is business education, not legal, tax, or financial advice.

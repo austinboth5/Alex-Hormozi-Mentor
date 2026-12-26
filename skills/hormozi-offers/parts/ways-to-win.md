@@ -37,7 +37,7 @@ Speed has two forms: the gap between paying and receiving, and how long each vis
 
 Example: a tyre shop keeps its five most common sizes in stock and adds Saturday hours.
 
-Longer hours add wages. Check the margin before extending them. For the first win a buyer feels, see "Early wins and fewer steps" in `parts/offer-builder.md`.
+Never speed up by skipping a safety check or a step the law requires. Longer hours add wages, and they wear out an owner working alone, who should try templates first. Check the margin before extending them. For the first win a buyer feels, see "Early wins and fewer steps" in `parts/offer-builder.md`.
 
 ## Ease comes from taking things away
 
@@ -59,9 +59,9 @@ If the user quotes in the same unit as every rival, buyers line up that one numb
 
 **Add parts rivals do not name,** built from safety, ease, and speed:
 
-- **Safety.** A countable skill standard, such as "every crew member has finished 50 or more jobs". It scales better than "years of experience". State insurance and licences even when the law requires them, because rivals rarely say it. Give an estimate plus a written figure the bill will not exceed, with a comfortable buffer and an exception for things the customer did not disclose.
+- **Safety.** A countable skill standard, such as "every crew member has finished 50 or more jobs". It scales better than "years of experience". State insurance and licences even when the law requires them, because rivals rarely say it. Say it as a plain fact. Do not suggest it is special or that rivals lack it when everyone must have it. Give an estimate plus a written figure the bill will not exceed, with a comfortable buffer and an exception for things the customer did not disclose.
 - **Ease.** Materials and set-up included. No extras added at the end.
-- **Speed.** A same-day or rush option at a surcharge. Raise the surcharge in steps until people start to refuse.
+- **Speed.** A same-day or rush option at a surcharge. Raise the surcharge in steps until people start to refuse. Do not slow the standard service to sell it, and do not raise it on people in an emergency. Many places limit price rises in a crisis.
 
 Bundle these into a top tier and offer it first. Keep a standard tier as the fallback.
 
@@ -78,7 +78,7 @@ How to find them:
 
 1. Brainstorm before setting the price. Ask: "Would we do this if the price were huge?"
 2. In the brainstorm nobody says no, only "and". The better ideas tend to come on the third or fourth pass.
-3. Then set the price so the costly items are covered, and run "Step 6: Check the margin".
+3. Then set the price so the costly items are covered, and run "Step 6: Check the margin" in `parts/offer-builder.md`.
 
 Example: a tutoring firm adds a weekly call to each parent. It costs staff time, and it is the thing parents talk about.
 
@@ -86,7 +86,8 @@ Example: a tutoring firm adds a weekly call to each parent. It costs staff time,
 
 Being the cheapest is a real way to win, and it is never reached by cutting today's price in reaction to a rival. The whole business, from first click to delivery, has to cost less to run so the saving can be passed on. Three cost tools: AI, plain automation, and lower-cost labour in other countries.
 
-- With a cheapest position, selling is the easy part and staying profitable is the hard part. So say "cheapest" out loud in the marketing.
+- In his view, a cheapest position is easier to sell and harder to keep profitable. So say "cheapest" out loud in the marketing, but only after checking rivals' current prices for the same thing. Keep the records, recheck often, and drop the claim the day it stops being true.
+- A one-person business with no spare cash should usually pick another way to win. Low prices need volume to pay the bills.
 - It fits services for small buyers who cancel often. See "Price to the buyer's worst month" in `parts/customer-fit.md`.
 - The same three tools have a second use: keep an ordinary price and keep the saving as margin.
 
@@ -125,10 +126,10 @@ To lift the ticket, bundle "everything short of the big job" into one package. A
 
 ## Guardrails
 
-- Every speed, safety, and "cheapest" claim must be true and provable. "Cheapest" and "fastest" are comparison claims, and advertising rules apply to them. Check local law.
+- Every speed, safety, and "cheapest" claim must be true and provable. "Cheapest" and "fastest" are comparison claims, and advertising rules apply to them. Check local law. A comparison with a rival must be real, current, and like for like.
 - Only promise a turnaround or a price cap the business can keep every time. Put caps and their exceptions in writing and have the wording checked.
 - State only the licences, insurance, and job counts the user really holds.
-- If a customer asks how the work is done, answer truthfully. Do not hide the use of AI or staff abroad.
+- If a customer asks how the work is done, answer truthfully. Do not hide the use of AI or staff abroad. Some places and professions require telling customers without being asked. Pay and treat staff abroad fairly, and check employment, tax, and data rules before sending work or customer details to another country.
 - Customer records hold personal details. Privacy rules differ by place.
 - His percentages and volume estimates are his own guesses. Use the user's numbers.
 - This is coaching, not legal, tax, or financial advice.

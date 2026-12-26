@@ -13,6 +13,8 @@ This part holds his later detail on how a sales team practises and how its manag
 5. What share of sales comes from the top rep, and is what they do written down?
 6. Do staff outside the sales team (servers, technicians, front desk) offer add-ons?
 
+**No team yet?** A solo owner can still use the weekday rotation, the black-out drill, and the camera test on their own recordings. Skip the rest until there is someone to manage.
+
 ## The manager's day
 
 A sales manager's calendar is mostly fixed blocks.
@@ -64,7 +66,7 @@ A part left out for a few weeks gets sloppy. Good results never excuse missing p
 
 **When to use which.** "4. Daily drills" in `parts/sales-team.md` gives a daily hour of reading the script, drilling concerns, and reviewing a recording, and says to practise one part a day. He says he once drilled a single part for months. His later view is that every part gets its own fixed weekday. Use the fixed rotation as the standing calendar. Stay on one part for a week or two only when one number is clearly the gap, as step 7 of "Stop, show, redo" allows.
 
-**For a business that coaches other companies:** a daily morning group drill for clients' staff can be sold as an add-on, and gives clients a reason to stay. Match the words to the client. If they dislike "sales", call the calls consultations.
+**For a business that coaches other companies:** a daily morning group drill for clients' staff can be sold as an add-on, and gives clients a reason to stay. Use words the client's staff are comfortable with inside the training. With buyers, a sales call is still called a sales call.
 
 ## The black-out drill
 
@@ -78,7 +80,7 @@ A way to learn a script word for word. Use it before role-play, so practice time
 6. Keep going until the page is fully crossed out and the rep is reciting.
 7. Check against the clean copy.
 
-By the end, the rep has said the script about as many times as it has words. Only do this with a script that is proven. "1. The script" in `parts/sales-team.md` says which parts must be word for word.
+One word at a time only suits a short piece, such as an opener. A full script would need hundreds of read-throughs. For anything longer, work one block at a time and cross out a phrase or a line on each pass. Only do this with a script that is proven. "1. The script" in `parts/sales-team.md` says which parts must be word for word.
 
 ## Feedback a camera could record
 
@@ -92,7 +94,7 @@ Turn each vague note into one of five voice controls (volume, speed, clear artic
 |---|---|
 | "Be more confident" | "Speak louder. Shoulders back." |
 | "You sound nervous" | "Slow down and finish each word." |
-| "You sound pushy" | "Slower and quieter when you say the price. Then pause." |
+| "You sound pushy" | "Slower and quieter when you say the price. Then pause." If they talked past a no, say that instead: "They said no at minute 20. Stop there." |
 | "Build more rapport" | "Use their name twice. Repeat their main problem back in their words." |
 
 People watching will then call the result confidence or energy.
@@ -112,7 +114,7 @@ For getting staff to offer add-ons or take a set action. Turn each wanted behavi
 1. When a table sits: ask if it is their first visit, and place a marker.
 2. Before drinks: describe the one special and ask if they would like it.
 3. After each main is ordered: ask one add-on question.
-4. When the bill comes: first-timers get a come-back card. Everyone else is asked for a review.
+4. When the bill comes: ask every table for an honest review, in the same words. First-timers also get a come-back card, whether or not they leave one.
 
 **How to train it:**
 
@@ -121,9 +123,9 @@ For getting staff to offer add-ons or take a set action. Turn each wanted behavi
 - Keep the add-on to one extra phrase per exchange.
 - A written script handed over without drilling does not work.
 
-**Sell it to staff in their own terms.** Each question asked is tip money. A back-room board with a small prize or first pick of shifts keeps it going.
+**Sell it to staff in their own terms.** Where staff are tipped, a bigger bill often means a bigger tip. Do not promise an amount. A back-room board with a small prize or first pick of shifts keeps it going.
 
-**For a technician on site:** "Now this is done, would you like me to take a look at X?" Track the share of visits that add a second job.
+**For a technician on site:** "Now this is done, would you like me to take a look at X?" Offer it only when the technician has seen a real reason to look, and never invent a fault. Track the share of visits that add a second job.
 
 One ask, and a no is accepted. A line such as "most people have it with X" may only be used when it is true. The wording is in "Add-ons, said honestly" in `parts/objections-and-closes.md`.
 
@@ -133,10 +135,11 @@ One rep closing half the sales is a risk. The star often ignores the process, th
 
 **To clone them:**
 
-1. Watch the star's calls.
-2. Write down their exact words and actions, in much finer detail than the current script has.
-3. Make that the script.
-4. Train far more often, with instant feedback.
+1. Check the star's sales hold up: refunds, complaints, and whether every claim they make is true. Do not copy a rep who wins by overselling.
+2. Watch the star's calls.
+3. Write down their exact words and actions, in much finer detail than the current script has.
+4. Make that the script.
+5. Train far more often, with instant feedback.
 
 He would choose a team of solid performers on a strong process over one star with none. A star who will not follow the process is a culture problem to deal with, however good the numbers. "Standards and improvement plans" in `parts/sales-management.md` already says the rules apply to the top seller. Any step that affects someone's job needs the care in the guardrails.
 

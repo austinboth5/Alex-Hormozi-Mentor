@@ -161,7 +161,7 @@ Ask first: what share of revenue goes to sales today, who supplies the leads, an
 
 - **His target.** Total sales cost, management included, under about a tenth of revenue when the company supplies the leads. If reps find their own leads they are doing marketing too, and their share is higher. His target, not a rule.
 - **Pay for how rare the skill is.** An easy sale to warm customers does not need star closers or star pay.
-- **Pay setters and closers both on results.** A lift in show rate is worth the same as an equal lift in closing rate. Closers earn somewhat more because the skill is rarer.
+- **Pay setters and closers both on results.** A lift in show rate is worth the same as an equal percentage lift in closing rate. Closers earn somewhat more because the skill is rarer.
 - **Stepped commission.** Set bands by closing rate. A minimum band keeps the job. The next earns recognition. Higher bands raise the commission rate. He expects the lowest band to turn over. Pair each band with a refund or cancellation check so higher rates are not won by overselling.
 - **Add the non-cash column:** praise, coaching time, status markers.
 

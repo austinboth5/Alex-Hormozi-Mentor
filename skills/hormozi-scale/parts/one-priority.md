@@ -4,6 +4,8 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 Use this part when the user works all day and the business does not grow, when the team is spread across many projects, when a fix was made and nobody knows whether to keep waiting, or when the user has more ideas and changes than the team can absorb. The sums that find the limit are in `parts/goal-to-plan.md`. This part is about putting the effort on it.
 
+An owner working alone uses the daily block, the waiting time, and the idea list, and can skip the kick-off meeting. With no customers yet, the one priority is getting the first few.
+
 ## Start with three questions
 
 1. "What is the one thing holding growth back right now?" If they cannot say, run "When the same goal keeps being missed" in `parts/goal-to-plan.md` first.
@@ -32,7 +34,7 @@ With problems A to E, do not hand one to each person. The leader picks the singl
 
 **Pick it.** Ask "if only one got done, which moves us furthest?" or "which one would make most of the others go away?" Do not rank the rest. Finishing the first often removes or reorders them.
 
-**Size it.** "If this number only reached a normal level for our field, what happens to revenue and profit? Could anything else pay as much in 30 days at no risk?"
+**Size it.** "If this number only reached a normal level for our field, what happens to revenue and profit? Could anything else pay as much, as soon, for as little risk?"
 
 **Run four steps.**
 
@@ -45,7 +47,7 @@ Day-to-day selling and serving carry on. It is the spare effort that moves. Make
 
 ## Kick-off meeting for the one priority
 
-1. **Open with amnesty.** Nobody is blamed for anything before today. Questions about how it happened are to understand, not to punish. That lowers the pressure enough for people to tell the truth.
+1. **Open with amnesty.** Nobody is blamed for anything before today. Questions about how it happened are to understand, not to punish. That lowers the pressure enough for people to tell the truth. Name the limit out loud: the promise covers honest mistakes, not theft, harassment, or safety breaches.
 2. **Break the fix into every line item.**
 3. **One named owner per item,** with a time estimate in minutes and hours, never days.
 4. **Add up the hours and set the next meeting for when the work should be done.** Often that is the same day. Frame it as the moment people show their work and get thanked.
@@ -61,9 +63,9 @@ Today's results mostly come from what was done months ago. His rule of thumb is 
 1. **Before starting, write down how long the fix gets before it is judged,** sized to the problem. Hold to it.
 2. **In good times ask:** "What did we do about six months back that caused this?" Keep doing it.
 3. **In bad times ask:** "What did we stop, or add?"
-4. **To find the cause of a decline, do not look at the week the numbers fell.** Go back to where growth first went flat and list what changed just before. It is often a person, and more often a poor one added than a good one lost. Sometimes it is a change in process.
+4. **To find the cause of a decline, do not look at the week the numbers fell.** Go back to where growth first went flat and list what changed just before. In his experience it is often a person, and more often a poor one added than a good one lost. Treat that as a lead to check, not a verdict. Sometimes it is a change in process.
 
-5. **For a slow fix, write two more things:** what "worse before better" will look like, and the early sign that it is working (for a new channel, the first sale). Repairing a culture, replacing a layer of managers, or building a second channel can take a year or more, with morale or income lower at the midpoint. Hold until the date unless the early sign never comes. Switching fixes halfway leaves several half-built bridges and none that reaches the far side.
+5. **For a slow fix, write two more things:** what "worse before better" will look like, and the early sign that it is working (for a new channel, the first sale). Repairing a culture, replacing a layer of managers, or building a second channel can take a year or more, with morale or income lower at the midpoint. Put a date on the early sign and a limit on the cash the fix may use. Hold until the final date unless the early sign misses its date, the cash limit is reached, or customers are being harmed. Switching fixes halfway leaves several half-built bridges and none that reaches the far side.
 
 Use this with "Check the sample size before quitting" in `parts/scale-leads.md`.
 
@@ -75,10 +77,12 @@ Two kinds of change cost very different amounts. Swapping a headline on a page i
 
 So the loss is certain and the gain is a maybe. Run the sum:
 
-1. **Expected gain = size of the improvement × the chance it works.** A big improvement at even odds may just clear the dip. A likely gain of a few percent does not, and can take months to pay back.
+1. **Expected gain = size of the improvement × the chance it works.** A big improvement at even odds may just clear the dip. A likely gain of a few percent does not, and can take months to pay back. Made-up example: a team sells 100 a month and dips by 20 for two months, so 40 sales are lost. A 30 percent improvement at even odds is worth 15 a month on average, so it needs about three more months to pay back.
 2. **Change only when the expected gain clearly beats the dip.** Left alone, people doing the same job tend to get a little better each month anyway.
 3. **Do not stack.** Starting the next change before the last has paid back keeps the team inside the dip, below where "change nothing" would have left them. This is a common reason sales sit flat for years, or drop sharply after several sensible changes land together.
 4. **Watch weekly numbers.** Monthly or late numbers hide the dip.
+
+Changes needed for safety, the law, or a promise already made to customers go ahead whatever the sum says.
 
 The dip grows with team size and is deepest in service work. Ask: "What do you expect this to add, and how sure are you? How many other changes hit this team this quarter?" Have the user write the odds down and check them afterwards. That is how the guessing improves.
 
@@ -92,13 +96,13 @@ Treat changes as scarce, like a card with a few punches on it. His rules of thum
 
 The limit forces the useful question: "If you could make only one bet this year, which one?" It will not be a small tweak. If one move could double the business, do not run three. Accept that many things that could be slightly better will stay as they are, since fixing one often lets another slip. In his telling, his events team scored best in the runs where the rule was to add nothing and do the basics well.
 
-When nothing works yet, try many things. Once something works, change less. A working business is many parts that happen to line up, so more of the same is the safest bet, a small variation is next, and truly new is last. The risk is rarely a foolish project. It is the second and third most profitable things drawing effort away from the first. Do not rebuild the business for a threat that has not shown up.
+When nothing works yet, try many offers and messages, but give each a fair run and stay on one main channel. Once something works, change less. A working business is many parts that happen to line up, so more of the same is the safest bet, a small variation is next, and truly new is last. The risk is rarely a foolish project. It is the second and third most profitable things drawing effort away from the first. Do not rebuild the business for a threat that has not shown up.
 
 **Score the idea list**
 
 1. Keep one running list of every big idea. Writing an idea down settles the urge without dumping it on a team that cannot absorb it.
-2. Open the list only when the team has spare capacity. Beyond daily work a team usually has a fifth to a third of its time free. That is room for one real bet.
-3. Score each idea one to five on Impact (how big if it works), Confidence (how sure), and Ease (the people, money, and time it needs). The first letters spell ICE.
+2. Open the list only when the team has spare capacity. By his estimate a team has a fifth to a third of its time free beyond daily work. Check the real figure. That is room for one real bet.
+3. Score each idea one to five on Impact (how big if it works), Confidence (how sure), and Ease (the people, money, and time it needs). The first letters spell ICE. Multiply the three and sort from the top.
 4. Prefer a medium idea that is close to certain over a huge long shot. Do the fast, easy, high-impact items first. Keep the hard, high-impact ones (a difficult partner talk, a rebuild) in the plan, just not first.
 
 The scores are judgement calls. Use them to rank, not to forecast. For sorting small page and ad tests, use "Rank tests by cost against possible gain" in `parts/reach-and-channels.md`.

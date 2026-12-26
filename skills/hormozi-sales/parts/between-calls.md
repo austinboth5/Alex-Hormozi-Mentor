@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 This part covers everything around the sales call: when the calendar is open, how fast a new lead is answered, what a rep (salesperson) does when not on a call, how to get booked people to turn up, which rep gets which lead, and asking for referrals. The call itself is in `parts/sales-call.md`. Reading the team's numbers is in `parts/sales-management.md`. Getting more leads in the first place belongs to `hormozi-leads`.
 
-Most teams script the call and leave the rest to chance. His later teaching says the gains here are often bigger than the gains from better closing, and they need no new selling skill. A lift in show rate (the share of booked people who turn up) is worth the same as an equal lift in closing rate, and is usually easier to get.
+Most teams script the call and leave the rest to chance. His later teaching says the gains here are often bigger than the gains from better closing, and they need no new selling skill. A lift in show rate (the share of booked people who turn up) multiplies sales the same way a lift in closing rate does: ten percent more people turning up means about ten percent more sales, as long as the extra people are as likely to buy. He finds it the easier of the two to get.
 
 ## Ask first
 
@@ -14,6 +14,8 @@ Most teams script the call and leave the rest to chance. His later teaching says
 4. What do reps do when they are not on a call? Is it written down?
 5. How are leads handed out today, and does your best closer ever run short of good ones?
 6. What was last month's show rate?
+
+If there are no leads yet, this part can wait. Send them to `hormozi-leads`.
 
 ## Open more slots, sooner
 
@@ -27,11 +29,15 @@ Work through these in order. Each one makes booking easier for the buyer.
 
 His claim that the number of open slots predicts sales better than anything else comes from data at a scheduling software company he owns. Treat it as a direction to test, not a fact.
 
+**When to loosen this.** It is built for consumer sales. Business buyers mostly want working hours, and a sale with several deciders may need a week to get everyone in the room. Then book the date that works for all of them and use the show-up steps below. A one-person business with no money for another seller picks two or three evening or weekend slots it can really keep, and lets the booking window stretch by a day or two when full.
+
 **How this fits the earlier teaching.** "How many calls the team needs" in `parts/sales-team.md` says to sell on five or six days. His later teaching says seven days plus evenings. Use five or six as the floor for a small team, and move to seven once there are enough sellers to cover it without anyone working every day.
 
 ## Answer a new lead in under a minute
 
 Interest is strongest in the first moments after someone asks. So the target for first contact is under a minute, not "the same day".
+
+His reasons, which are his view:
 
 - Many buyers go with whoever answers first, not whoever is best.
 - Buyers judge how well the whole business is run from how fast it answers.
@@ -47,6 +53,9 @@ Interest is strongest in the first moments after someone asks. So the target for
 3. Keep a rota so someone is always on during open hours.
 4. Call twice in a row. The first call is often screened.
 5. Add the "call us now" option from the section above.
+6. Outside allowed calling hours, do not phone. Send an automatic reply that is openly automatic, and call when hours open.
+
+**Working alone?** Nobody can answer in a minute while on a job. Set an automatic text that says when you will call, then call in the first gap. Example: "This is an automatic reply from Reed Plumbing. I'm on a job until 2 and will call you then."
 
 He quotes study figures for how much speed helps. They are not verified here. Teach the direction and measure the user's own before and after.
 
@@ -57,7 +66,7 @@ A written checklist for the time between calls, worked top to bottom, started ag
 1. **Follow up** with open prospects.
 2. **Confirm** upcoming calls.
 3. **Pull appointments forward.** If a slot is truly open today, phone someone booked for a later day and offer it. A same-day call shows up far more often than one three days out. Even if they cannot move, they have now spoken to a person and been qualified, and if they do move, the later slot is free for someone else.
-4. **Release unconfirmed slots.** A few hours before, offer anyone who has not confirmed the same time tomorrow, and refill today's slot.
+4. **Release unconfirmed slots.** A few hours before, offer anyone who has not confirmed the same time tomorrow, and refill today's slot. ("Show-up steps" below gives the other choice, keeping the slot. Which to use when is in "Book, pull forward, confirm or release" in `parts/pipeline-and-follow-up.md`.)
 5. **Phone each new booking the moment it arrives.** Qualify them (check they have the problem and can reasonably pay). If they are free, run the call now.
 6. **Prepare.** About five minutes per appointment: look up the person or business and read the notes. The rule is that a buyer never has to repeat themselves. A seller who repeats the buyer's own words back earns trust.
 
@@ -86,11 +95,11 @@ Steps to choose from:
 
 **A small choice before the call.** Ask a small preference question tied to something real: which welcome gift, which size, which topic to cover first. A person who has made a choice feels expected and is more likely to come. Example: a dance studio texts, "I've set aside a starter pack for you. Do you want the morning or evening class list in it?"
 
-**Three personal touches.** Layer three messages from a real person on top of the automated reminders: about a day before, the morning of, and an hour before. The day-before one should show that someone prepared for them, so skipping feels like letting a person down. Example for a business service: "We went through your site and found three things we can fix quickly. I'll walk you through them tomorrow." Send personal touches from a real phone as a voice note or short video. Let automated messages look automated. Do not dress a robot up as a human. While the team is small, the owner does this by hand.
+**Three personal touches.** Layer three messages from a real person on top of the automated reminders: about a day before, the morning of, and an hour before. The day-before one should show that someone prepared for them, so the buyer knows a person is expecting them. Do the work before saying it is done. Example for a business service: "We went through your site and found three things we can fix quickly. I'll walk you through them tomorrow." Send personal touches from a real phone as a voice note or short video. Let automated messages look automated. Do not dress a robot up as a human. While the team is small, the owner does this by hand.
 
-**Reward show rate.** Each week, name the rep with the best show rate and ask them in front of the team what they did. A small flat prize is optional. Setters (people who book the calls) should be paid on bookings that show, not on bookings made.
+**Reward show rate.** Each week, name the rep with the best show rate and ask them in front of the team what they did. A small flat prize is optional. Setters (people who book the calls) should be paid on bookings that show, not on bookings made. (His later teaching pays them on closed sales. When to use which is in "Pay on closed sales" in `parts/sales-pay.md`.)
 
-**When nobody answers the reminders.** Keep the slot, and book a second person into it. Have a plan for the day both turn up, such as a second rep on standby, so nobody is left waiting.
+**When nobody answers the reminders.** Keep the slot, and book a second person into it. Have a plan for the day both turn up, such as a second rep on standby, so nobody is left waiting. A solo seller should not double-book. Release the slot instead.
 
 **Then ask the bigger question.** Why do so few people trust us enough to turn up? A stronger reputation and better-chosen prospects fix more than any reminder.
 
@@ -104,11 +113,11 @@ Sharing leads out evenly feels fair and wastes the best ones. His rule: the stro
 2. **Route by grade.** Green leads to the top closers, along with the best time slots. Red leads to new reps.
 3. **Publish the rule** and the path to earning better leads, and apply it the same way to everyone. Otherwise it looks like favouritism.
 
-What it does: the leads that cost most meet the person most likely to close them. New reps learn on the leads that cost least to lose. A visible top earner draws ambitious recruits.
+What it does: the leads that cost most meet the person most likely to close them. New reps learn on the leads that cost least to lose. A visible top earner draws ambitious recruits, but tell recruits what a typical rep earns too.
 
-**For the new rep.** Weak leads are free practice. Treat an unlikely buyer exactly like a likely one: either they buy, or you got a full run-through. Going through the motions builds bad habits. His advice to a new seller is to ask for the low-graded leads nobody wants.
+**For the new rep.** Weak leads are good practice. They are still people, so nobody is pushed into a purchase that does not suit them or that they cannot afford. Treat an unlikely buyer exactly like a likely one: either they buy, or you got a full run-through. Going through the motions builds bad habits. His advice to a new seller is to ask for the low-graded leads nobody wants.
 
-**Floor rule.** No complaining about leads or pay in group settings. If lead quality has truly shifted, the rep tells the manager privately, with the numbers, and keeps working leads the same way.
+**Floor rule.** His rule bans complaining about leads or pay in front of the team. Do not copy the pay half: in many places, the US included, most staff have a legal right to discuss pay and working conditions with each other. Set it as a routine instead. If lead quality has truly shifted, the rep tells the manager privately, with the numbers, and keeps working leads the same way.
 
 **Fair comparison.** Once leads are routed by grade, closing rates across reps no longer compare like with like. Judge each rep against others working the same grade. See "Low performers" in `parts/sales-team.md`.
 
@@ -122,6 +131,7 @@ Reps can make their own leads by asking everyone they speak to, buyers and non-b
 - **A sincere compliment helps**, if it is true: "You've clearly thought this through. Who else in your circle is working on it?"
 - **If the answer is "nobody",** ask gently whether something about the offer makes them unsure about passing it on. That often surfaces a doubt worth hearing.
 - **Make it a script step** so it happens every time.
+- **A name is not permission.** The person named has not asked to hear from you. Have the buyer make the introduction, or check contact rules first. In health, legal, or money services, asking for names can also break privacy or referral rules.
 
 Referred people tend to buy more easily, so a name from every few calls adds up. His figures for how often people give a name are his claims. He also uses a teasing line that makes the buyer feel guilty for holding back. Leave that out. The plain question is enough. More ways to ask are in "Seven ways to ask" in `hormozi-scale`.
 
@@ -158,7 +168,7 @@ The fixed material must make the same true claims the rep would make live.
 - Automated messages dressed up as personal ones.
 - Tracking closing rate and ignoring show rate.
 - Splitting leads evenly, or routing them by a rule nobody can see.
-- Reps complaining about leads in front of the team.
+- Lead complaints that go round the team and never reach the manager with numbers.
 - Never asking for a referral, or asking with a yes-or-no question.
 - Rebuilding a working process just to change its shape.
 

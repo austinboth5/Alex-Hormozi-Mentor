@@ -12,11 +12,11 @@ Use this part when the user asks whether to do more or improve, fusses over a sm
 
 ## When to switch from More to Better
 
-Switch when improving the whole system returns more than adding one more unit. Going from one seller to two doubles sales. Going from ten to eleven adds a tenth for the same effort, so a change that lifts all ten now wins. After Better, go back to More at the next size.
+Switch when improving the whole system returns more than adding one more unit. Going from one seller to two can double sales, if there are enough leads for both. Going from ten to eleven adds a tenth for the same effort, so a change that lifts all ten now wins. After Better, go back to More at the next size.
 
 - **The quarterly question.** "What would stop us doing ten times the volume right now?" If nothing, do it. If something, find the first thing that would break, fix only that, raise volume, and ask again.
 - **New comes last because its cost is certain and its payoff is not.** Keep roughly nine tenths of effort on more and better of what works.
-- **When it is easy, do more. When it is hard, do different.** The moment something starts working easily is the time to push hardest, because good numbers get noticed and copied by bigger firms. The lead has to be built now. Ask: "What is working so well that you are tempted to leave it alone and start something else?" "Different" comes in only when more has truly stopped paying. Made-up example: a consultant whose client dinners fill the calendar books twice as many dinners before building a course.
+- **When it is easy, do more. When it is hard, do different.** The moment something starts working easily is the time to push hardest, because good numbers get noticed and copied by bigger firms. The lead has to be built now. Ask: "What is working so well that you are tempted to leave it alone and start something else?" "Different" comes in only when more has truly stopped paying. Made-up example: a consultant whose client dinners fill the calendar books twice as many dinners before building a course. If the team could not serve more buyers, fix that first.
 
 **The five-stage loop.** A finer version of the same order. Its first letters spell SCALE.
 
@@ -38,8 +38,9 @@ A ratio such as close rate or sign-up rate has a ceiling. It can never pass 100 
 
 - Sales that feel up and down are usually just low volume.
 - The market is far bigger than it feels. An owner using one method on one platform reaches a sliver of the buyers, so a rival who starts advertising nearby takes almost nothing.
+- A local business does have a ceiling: the people who live close enough to buy. In a small town, count them first. A rival there can matter.
 
-Ask: "What would doing last year's work every week take?" Volume does not rescue an offer nobody wants. "The first question" in `parts/scale-leads.md` and the offer checks in `hormozi-offers` still come first.
+Ask: "What would doing last year's work every week take?" It is a thinking exercise, not a schedule. Pick the next step up that the user can afford and serve. Volume does not rescue an offer nobody wants. "The first question" in `parts/scale-leads.md` and the offer checks in `hormozi-offers` still come first.
 
 **Work back from the volume.** An optimiser wants the most output per unit of effort. A maximiser wants the most output. Smaller returns on extra effort are still returns. Five steps: set the volume that would make the goal very likely, list what stops that today, price what would remove each blocker, compare the price with the prize, and if it is clearly worth it, go and get the resources. Plan from the result wanted, not from what happens to be on hand.
 
@@ -73,11 +74,11 @@ Split effort on ads, scripts, and product three ways:
 Most owners run this backwards, because they tire of a winner long before buyers do. A winning ad is like a building. A few arrangements of bricks stand and endless ones do not, so changing a winner is more likely to break it than improve it.
 
 1. List the best hooks, ads, and scripts of all time, however old.
-2. Run them again unchanged.
+2. Check that every claim, price, offer, and customer story in them is still true and still agreed to. Then run them again unchanged.
 3. Make small variations of each.
 4. Keep a small slot for new tests. See "Learning budget" in `parts/scale-leads.md`.
 
-Made-up example: a new marketing hire's fresh ads all lose. The three-year-old headline is run again and wins. The ratio is a rule of thumb, not a measured law.
+Made-up example: a new marketing hire's fresh ads all lose. The three-year-old headline is run again and wins. The ratio is a rule of thumb, not a measured law. With no winners yet, skip it and test new ideas until something sells.
 
 ## Rank tests by cost against possible gain
 
@@ -96,9 +97,9 @@ Use this when the owner wants a new type of customer or a new line. Ask four que
 1. **"Why do you want it?"** Usually they hit a snag on the current path and assume the new path will not have it.
 2. **"What stops today's volume from tripling, and then going far past that?"** The honest answer is the thing to work on.
 3. **"Does that same snag exist on the new path?"** If the problem is how well sales converts or what delivery costs, it follows them, and now the path is unproven too.
-4. **"Have you run out of the current type of customer?"** That is the only good reason to chase a new type.
+4. **"Have you run out of the current type of customer?"** If not, stay with them. The main exception is when the customers themselves are the limit: they cannot pay, or keep closing down. Check "Who before what" in `parts/constraint-loop.md` of `hormozi-mentor`.
 
-If the owner simply wants something new, add a second channel to the same customer. A new type of customer is close to a new business. Expect the return on ad spend to fall as spend rises. The fixes, one at a time: a better free offer up front, better ads, better pages, better selling.
+If the owner simply wants something new, add a second channel to the same customer, once the readiness tests below are met. A new type of customer is close to a new business. Expect the return on ad spend to fall as spend rises. The fixes, one at a time: a better free offer up front, better ads, better pages, better selling.
 
 **Three branches when you could serve more**
 
@@ -119,7 +120,7 @@ Once it is clear the business could serve more customers than it has, there are 
 
 The 50 percent test hides two different cases. Ask: "If this source stopped tomorrow, could you restart it yourself, or would you be waiting on someone else's decision?"
 
-- **A channel the business runs itself** (its own outreach, door knocking, its own ads). One of these is acceptable early. He says a single owned channel can carry a business a long way before a second is needed. That is his experience, not a rule.
+- **A channel the business runs itself** (its own outreach, door knocking, its own ads). One of these is acceptable early. He says a single owned channel can carry a business a long way before a second is needed. That is his experience, not a rule. Ads still sit on someone else's platform, so collect customers' contact details, with consent, as a backup.
 - **Another company that can switch the flow off** (a deals site, a marketplace, one referral partner). This is the real danger. Building a channel the business controls comes before anything else.
 
 Local firms can usually add channels more easily: word of mouth, local search, local ads.
@@ -132,7 +133,7 @@ Anyone proposing "new" should show it is easier and earns more than doing more o
 
 For a tiny business: keep one main channel, plus a little content, even one post a week, so people who look the business up can see it is real. This is a small step away from his usual "one channel until about a million a year" in "What the job is at your size" in `parts/goal-to-plan.md`. Both hold: one channel gets the effort, and the light content is only proof of life.
 
-For a larger one, go in this order:
+For a larger one, go in this order. (The team-size map in `parts/stage-roadmap.md` puts a second product before a second channel. The section on revenue stages there says which ruler to use.)
 
 1. **Strengthen long-term nurture.** Regular useful emails and content to past leads and customers, with an occasional offer.
 2. **Build the referral system,** asking several times at different points. See `parts/referral-plays.md`.

@@ -11,13 +11,13 @@ Use for "I don't know what business to start", "what can I start with no money?"
 Where a first business comes from. Ask about each:
 
 1. **A problem the user has themselves.**
-2. **People like them.** They can honestly say they cost less, care more, and know the buyer.
+2. **People like them.** The user knows the buyer first hand. They may also cost less or care more, but should say so only if it is true.
 3. **A strong interest they already have.**
 4. **Asking around.** Telling many people they are looking. One tip in many is the opening.
 
 Points to make:
 
-- **With no money and few skills, a plain in-person service is a sound start.** People value a person who shows up, and it is hard to automate.
+- **With no money and few skills, a plain in-person service is a sound start.** People value a person who shows up, and it is hard to automate. Check first whether the work needs a licence or insurance locally. If in-person work is not possible for the user, look for a plain service done by phone or online.
 - **Check what the buyer is really paying for.** People often pay a trainer to be held to the plan, not for the exercises. Ask: "What would your buyer miss most if you vanished?"
 - **A grand vision with no money needs a first business that pays the bills and teaches the basics.** Well-known giants began with one narrow problem and moved next door after solving it fully.
 - **Narrow the problem** until what the user has today can solve it completely.
@@ -29,8 +29,8 @@ Points to make:
 Use for "I have three ideas, how do I pick?" and "how do I test an idea cheaply?"
 
 1. Write each idea down with the single question that, if it cannot be answered soon, means there is no business. For a food-by-post idea it might be "can this be shipped frozen at a workable cost?" For another it may be a legal question.
-2. Work only on that question until it is answered or the idea is dead.
-3. Find the person who has already solved it. Someone retired from a large firm in that line of work can save years.
+2. Set a date and a small spending limit for answering it. Work only on that question until it is answered or the idea is dead. No answer by the date counts as dead for now.
+3. Find the person who has already solved it. Someone retired from a large firm in that line of work can save years. Ask for general know-how, never a former employer's confidential information.
 
 Early on, owners ask "what" and "how". Faster wins often come from "who". If the kill question is a legal one, it goes to a lawyer. See also `parts/picking-a-business.md`, section "Idea risk or execution risk".
 
@@ -69,7 +69,7 @@ Use for "what kind of business has the best retention?" and "customers keep canc
 
 Ask: "How often do buyers of this kind of thing switch providers, and what does switching cost them?"
 
-**Two checks before choosing a type.** First, how much of last year's revenue naturally stays in this kind of business? His bar for an excellent model is about nine-tenths kept year to year (his definition), through subscriptions or habitual repeat buying. A business that must resell everything each year can make its owner well off, but it is tiring to grow. Second, **revenue per employee**: can revenue grow without adding a person for each added piece? Look the figure up for firms of that type. Types he says score high: media, software, physical products, data sold many times over, storage, and licensing a name. Insurance, lending, and payments score high too, and are regulated. If the user already knows how to win customers, pointing that skill at a sticky type is the upgrade. This is not a cue to abandon a business that works.
+**Two checks before choosing a type.** First, how much of last year's revenue naturally stays in this kind of business? His bar for an excellent model is about nine-tenths kept year to year (his definition), through subscriptions or habitual repeat buying. A business that must resell everything each year can make its owner well off, but it is tiring to grow. Second, **revenue per employee**: can revenue grow without adding a person for each added piece? Look the figure up for firms of that type. Types he says score high: media, software, physical products, data sold many times over, storage, and licensing a name. Insurance, lending, and payments score high too, and are regulated. So are banking, phone service, and often security monitoring, and selling data about people is limited by privacy law. If the user already knows how to win customers, pointing that skill at a sticky type is the upgrade. This is not a cue to abandon a business that works.
 
 Low switching is not a licence for poor service. Do not build lock-in by making cancelling hard. Cancellation terms must be clear, and the rules on them vary by place.
 
@@ -79,7 +79,7 @@ Use before adding a product line or entering a new industry: "should I add this 
 
 Questions for the user:
 
-1. "Who do you know that makes good money doing this?" Find people already in it and ask plainly how they make money. If the only ones to be found are losing money, that is the answer.
+1. "Who do you know that makes good money doing this?" Find people already in it and ask plainly how they make money. Aim for at least three. If all of them are losing money, treat that as a strong warning. If none can be found, the answer is still unknown, not yes.
 2. "What is left per unit after costs?" Work it out before the first sale.
 3. "How much support will it need?"
 4. "What is the hardest part of this business?" Ask insiders this too. It is the problem the owner will be paid to solve, and it is better known before starting.
@@ -107,7 +107,7 @@ What follows:
 - **Easy staffing has a price.** Where many people want to do the work, staff are easy to find, but rivals are many and customers leave. Where few can do it, customers stay and staffing is the fight.
 - **Check a service's ceiling** by asking who the largest firm of that kind serves.
 - **Cash now against a sale later is a fair trade, not a flaw.** A high-cash business that can never be sold is still a real business.
-- **Bolting software onto a course or service to make it sellable rarely works** unless the owner drops the old business and commits fully. Buyers pay for customers who stay and for high margins, not for the label: see `parts/business-value.md`, "The numbers set the multiple, not the label".
+- **Bolting software onto a course or service to make it sellable rarely works** in his view, unless it becomes the main business with full commitment. That is a large bet, so test it before giving up income that pays the bills. Buyers pay for customers who stay and for high margins, not for the label: see `parts/business-value.md`, "The numbers set the multiple, not the label".
 
 ## The five-group map of business types
 
@@ -169,7 +169,7 @@ Big wins rarely come from one cause. They come from several forces pointing the 
 4. Is this particular product already growing without advertising, run by someone fixed on quality?
 5. For the same effort, what would the result be worth if sold?
 
-One or two yeses is a hunch. Ask for evidence on each, not hope.
+One or two yeses is a hunch. Ask for evidence on each, not hope. Count "don't know" as a no until it is checked. Even five yeses do not show the user can afford to be wrong. Ask: "If all of it is lost, what happens to you and the people who depend on you?"
 
 Example: a baker offered a share in a frozen-dough brand gets a yes on market, history, and fit. But the brand only grows when it runs ads. She waits.
 
@@ -188,9 +188,9 @@ Two questions decide:
    - Teaching at scale: passing the skill to staff without them leaving with the customers, building a brand as colder audiences cost more to reach, and keeping the product truly excellent.
    - Traditional: a slower start, more cash put back in, and building the next layer of leaders.
 
-For an established local owner tempted to teach others: they are often standing at that leadership wall, just before the better returns. "I'd love helping owners more" is novelty, and it fades. Ask: "What problem in your current business would you be leaving unsolved?"
+For an established local owner tempted to teach others: in his view they are often standing at that leadership wall, just before the better returns. "I'd love helping owners more" is novelty, and it fades. Ask: "What problem in your current business would you be leaving unsolved?"
 
-Whichever way they go, switch cleanly: sell or close the old one. Any teaching offer must make only claims the owner can back with real results.
+Whichever way they go, his advice is to switch cleanly and not run both for long. Order matters: test the new one small, wait until it covers the bills steadily, then decide whether to sell, hand over, or close the old one. Do not tell a user to shut a business that pays their living. Any teaching offer must make only claims the owner can back with real results.
 
 ## Three kinds of arbitrage
 
@@ -202,7 +202,7 @@ Every profit is a gap. Three personal versions:
 2. **Pay to be physically near people with money or reach.** He calls this one risky and would not do it himself.
 3. **Split costs across more people.**
 
-A related sum when comparing models: the same customer spend builds very different company value depending on how long customers stay, because buyers pay more for revenue that stays. See `parts/business-value.md`, section "What moves the multiple". Moving for tax reasons is a question for an accountant.
+A related sum when comparing models: the same customer spend builds very different company value depending on how long customers stay, because buyers pay more for revenue that stays. See `parts/business-value.md`, section "What moves the multiple". Moving for tax reasons is a question for an accountant. Moving abroad also needs a check on visas and the right to work or trade there.
 
 ## Mistakes to call out
 
@@ -218,7 +218,7 @@ A related sum when comparing models: the same customer spend builds very differe
 - Choosing a field because it sounds impressive or because one famous person won in it.
 - Reworking the pitch when the deal's numbers are what investors are refusing.
 - Launching a teaching business to escape the leadership problem in a working one.
-- Running the old business and the new one side by side.
+- Running the old business and the new one side by side with no test and no date to choose.
 
 ## What to hand back
 
@@ -238,4 +238,4 @@ A related sum when comparing models: the same customer spend builds very differe
 - Claims made to buyers must be true. Cancelling must be clear and fair. Paid referral and affiliate links must be disclosed.
 - Raising money and selling franchises are regulated. Give the questions, never deal terms.
 - Do not tell anyone to leave a job or close a business. Run the questions and let them choose.
-- If the user describes serious distress about work or money, say you are concerned and suggest a doctor, a licensed therapist, or a local support line.
+- If the user describes serious distress about work or money, say you are concerned and suggest a doctor, a licensed therapist, or a local crisis line. If they may be in danger, point to the local emergency number.

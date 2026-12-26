@@ -51,6 +51,8 @@ Volume alone is repetition. Volume with review is practice. The loop:
 4. Choose one thing from the top group and do it every time from now on.
 5. Repeat.
 
+With fewer than about twenty results, a tenth is one or two and tells little. Compare the best three with the worst three, call it a guess, and test it on the next batch.
+
 Over time this builds a personal checklist from the user's own data. Skill grows by attempts multiplied by improvement per attempt, so both numbers matter.
 
 For someone starting with nothing who asks what job teaches business, his suggestion is a high-volume selling job held for years, because it gives the most attempts with feedback. Present it as his suggestion. See also `parts/leverage-and-paths.md`, section "Learning season or earning season".
@@ -75,7 +77,7 @@ How to use it:
 - When someone says a method failed, walk each step and check it was done as designed. A changed step is a different plan. Copy exactly until the result matches, then improve.
 - Results come from stacked skills. Do not credit only the last teacher or blame only the last product. Look for the step where a skill was missing.
 
-The same list helps the user with their own customers, used kindly. It is a check on the buyer's part only. Some products really are poor, and the adviser checks in `parts/people-and-critics.md`, section "Judging advisers", still apply.
+The same list helps the user with their own customers, used kindly. It is a check on the buyer's part only. Never use it to dodge a refund or a promise the user made. Some products really are poor, and the adviser checks in `parts/people-and-critics.md`, section "Judging advisers", still apply.
 
 ## Being the best student
 
@@ -83,7 +85,7 @@ Use for "that course was a waste of money" and "how do I get the most from a men
 
 Four steps:
 
-1. Do everything exactly as told the first time.
+1. Do everything exactly as told the first time, unless a step is dishonest, unlawful, unsafe, or costs more than the user can afford to lose. Skip those and ask the teacher why they are there.
 2. Keep what works.
 3. Where it falls short, use other skills to close the gap.
 4. Find the programme's best success story and learn what they do that the teaching leaves out.
@@ -95,7 +97,7 @@ Two pictures for when something "didn't work":
 
 **Build more checkpoints.** Experts see many small markers of progress on the way to a result. Beginners see only the result, so effort feels like nothing is happening. Have the user list four or five signs that would show up before the result does, and track those.
 
-None of this excuses a seller who promised a complete result and did not deliver.
+None of this excuses a seller who promised a complete result and did not deliver. Check the refund deadline before starting, and set a date to judge by. If the steps were followed, the missing skills were filled, and nothing has moved by then, stop. Do not buy the next level up to rescue the first.
 
 ## Two kinds of knowledge
 
@@ -120,7 +122,7 @@ When a full retainer is out of reach, the user can ask a specialist for an hourl
 
 Prepare hard beforehand and record everything, with the expert's consent. "Buying a skill" means this: paying someone who already gets the result to watch the work and correct it until the user gets the result without them.
 
-**When short of money, pay in skill.** Offer the one thing the user does well to people in a group, do the whole job as if paid, and ask for nothing. Help tends to come back later. See `parts/people-and-critics.md`, section "Favours done properly".
+**When short of money, pay in skill.** Offer the one thing the user does well to people in a group, do the whole job as if paid, and ask for nothing. Keep it to one small job with an agreed end, so unpaid work does not crowd out the paid work they need. Help tends to come back later. See `parts/people-and-critics.md`, section "Favours done properly".
 
 ## How much to prepare
 
@@ -169,7 +171,7 @@ Use for "nobody takes me seriously because I'm young", "I got passed over", "how
 Handle with care. Do not deny that unfair treatment exists. The point is narrower: proving it exists does not change today's result, so the useful question is what to do anyway.
 
 1. **Say the hesitation out loud, then ask for the bar.** Example: "I know I'm new and younger than the rest of the team. What would I need to do for you to put me on this account?"
-2. **Do it,** even if the bar is higher than it is for others. This works for a raise, a promotion, a deal, or a client.
+2. **Do it,** if the bar is worth it to the user. Get the bar and the reward confirmed in writing first, so it cannot move later. This can work for a raise, a promotion, a deal, or a client. If the bar is higher because of age, sex, race, disability, religion, or similar, read the note below before going on.
 3. **Go well past the bar.** A person who breaks an expected pattern is remembered more than one who meets a good expectation. The disadvantage can become the thing that makes them stand out.
 4. **Swap the sentence.** "I'm not winning because of X" becomes "I'm not undeniable yet". That puts the cause where the user can act.
 
@@ -208,7 +210,7 @@ Two checks on any claimed cause of success:
 1. Are there many people who do this and are not successful?
 2. Are there successful people who do not do it?
 
-A yes to either means it is not the cause.
+A yes to the first means it is not enough alone. A yes to the second means it is not required. It may still help, so treat it as one condition among several, not the secret.
 
 The same thinking applies to an early job choice: ask which job teaches more, not only which pays more. Being the only person who knows the craft at a small firm may pay more now and teach little. A lower-paid seat inside a strong team raises the ceiling. For the full exercise, open `parts/leverage-and-paths.md`, section "Learning season or earning season".
 

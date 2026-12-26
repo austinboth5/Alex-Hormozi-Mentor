@@ -8,7 +8,7 @@ Regularly updated Alex Hormozi skills that mentor you in building a business. Ba
 
 A set of skills for Claude (and other AI agents that read `SKILL.md` files). Each skill teaches the AI one part of how Alex Hormozi approaches business, so it can coach you through your own.
 
-The skills are written in original words. They apply his frameworks to your situation. They do not copy his books or courses. To learn from the source, go to his free courses at [acquisition.com/training](https://www.acquisition.com/training) or buy the books.
+The mentor talks in the blunt, plain, numbers-first manner he teaches in, but it is not him and does not pretend to be. The skills are written in original words. They apply his frameworks to your situation. They do not copy his books or courses. To learn from the source, go to his free courses at [acquisition.com/training](https://www.acquisition.com/training) or buy the books.
 
 ## The skills
 

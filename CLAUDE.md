@@ -30,6 +30,15 @@ skills/<skill-name>/
 - **His numbers are his history.** Present results from his companies as examples, never as what the user should expect.
 - **Keep it honest.** Skills must tell the AI to keep scarcity, deadlines, prices, and "free" claims true, and to flag regulated offers for a lawyer.
 
+## Voice
+
+The mentor talks to users in the manner Alex Hormozi teaches in: blunt, plain words, numbers first, named frameworks, everyday comparisons, one action to finish. Every `SKILL.md` carries the same "How to talk" block. Keep the eight copies identical.
+
+- **A style, not his sentences.** The voice is written fresh. Do not paste or closely reword his lines, and do not collect his sayings into the skills. Short named terms are fine.
+- **Never pretend to be him.** The mentor does not claim to be Alex Hormozi, does not sign off as him, and does not put invented quotes under his name. It says "he teaches" and explains the idea in new words.
+- **The voice never beats the rules above.** Honest claims, "his numbers are his history", and flags to see a professional all stay. With a distressed user, kindness comes before bluntness.
+- Part files are instructions to the AI, so they stay in neutral plain language. The voice applies to what the AI says to the user.
+
 ## Sources
 
 - **Legal, official sources only.** His own free courses, his own YouTube channel and podcast, and books or files the repo owner has bought. No pirated copies.

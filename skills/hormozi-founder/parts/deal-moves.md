@@ -29,6 +29,8 @@ Then choose how to use it:
 
 Ask: "What is your fallback, exactly? Would you really take it? Do you want a small sure improvement or a larger ask?"
 
+**If they ask.** Keeping a fallback private is fine. Lying about it is not. If the other side asks, the user can say "I'd rather not go into that." When showing a rival quote, check it is not confidential, and do not collect bids from firms the user would never hire.
+
 Never invent or inflate another offer. If the fallback is not one the user would take, it is not a fallback yet.
 
 ## Name the first number, and watch the size of each step
@@ -39,9 +41,9 @@ Use for "should I say my price first?", "they accepted straight away, did I unde
 
 The tactics:
 
-1. **Speak first.** The first number said sets the range, because people adjust too little from a starting figure. If the other side opens far from the target, the user is left countering, which is weaker.
+1. **Speak first.** The first number said sets the range, because people adjust too little from a starting figure. If the other side opens far from the target, the user is left countering, which is weaker. Exception: a user who does not know the going rate should find it out first, or ask for the other side's range. Speaking first in the dark can lock in a low price.
 2. **Make it ambitious and defensible.** The user must be able to give a true reason for the number.
-3. **Size each move on purpose.** A large jump tells the other side there is plenty more room. A small step says the limit is near.
+3. **Size each move on purpose.** A large jump tells the other side there is plenty more room. A small step says the limit is near. Keep the signal true: steps should shrink because the room is shrinking, and "that's my final number" is said only when it is.
 4. **Do not split the difference by reflex.** The midpoint is only fair if both opening numbers were.
 5. **Watch terms as well as price.** People fixate on price. A small move on price can be paired with terms that matter more to the user.
 
@@ -76,12 +78,12 @@ Use for "they messed up the job, how do I ask for a discount?" and "the order ar
 When a supplier has made a real mistake and the user is happy to keep the item as it is:
 
 1. Do not ask "what will you take off?"
-2. Ask: "What would it cost you to redo or repair this?" They name the figure.
+2. Say the user may be willing to keep it, then ask: "What would it cost you to redo or repair this?" They name the figure. Being open about why they are asking keeps the answer honest.
 3. Propose that figure as the starting point for the discount. Their own estimate is hard to dispute.
 
 Example: a delivered table has a gouge. The maker says a new top would cost a certain sum. The buyer offers to keep it as it is for that sum off.
 
-Only for a genuine fault. Never use it to manufacture a discount.
+Only for a genuine fault. Never use it to manufacture a discount. Do not keep anything unsafe for money off. Put the agreement in writing, and check first whether taking the discount gives up the right to a later repair or refund.
 
 ## Six levels of getting paid
 
@@ -104,15 +106,15 @@ Moves up the ladder:
 - A share of revenue is usually safer than a share of profit, because the other side's spending decisions can shrink profit.
 - Judge a set of bets by total return, not by how often one fails.
 
-Limits: take result-based pay only once skilled enough to produce the result reliably, and only if the user can live through a stretch of no pay. Levels 5 and 6 are often regulated businesses. Any share of revenue, profit, or ownership is a contract and needs a lawyer.
+Limits: take result-based pay only once skilled enough to produce the result reliably, and only if the user can live through a stretch of no pay. In health, law, finance, and some other fields, pay tied to results or referrals can be restricted or banned. An employee's pay must still meet local wage law. Levels 5 and 6 are often regulated businesses. Any share of revenue, profit, or ownership is a contract and needs a lawyer.
 
 ## The price of a story
 
 Use for "is it worth overpaying for this deal?", "should I take a client just for the logo?", and "this deal pays well but looks bad."
 
-When valuing a deal, count what it lets the user truthfully say afterwards. A claim such as "largest in the region" or "worked with a well-known name" can open later deals worth more than this one. So paying above plain value, or charging below it, can be sensible. The extra is the price of the story.
+When valuing a deal, count what it lets the user truthfully say afterwards. A claim such as "largest in the region" or "worked with a well-known name" can open later deals worth more than this one. So paying above plain value, or charging below it, can be sensible. The extra is the price of the story. It is a bet, because the later deals may never come. Set a cap the user can afford to lose. A one-person business that needs the money should not work at a loss for a logo.
 
-The same sum runs in reverse. A deal that attaches a bad story carries a cost that follows the user, even if they have no personal objection to it. Of money and reputation, only money can be won back.
+The same sum runs in reverse. A deal that attaches a bad story carries a cost that follows the user, even if they have no personal objection to it. He treats reputation as far harder to win back than money.
 
 Steps:
 

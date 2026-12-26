@@ -20,8 +20,8 @@ His principle: everything off the call exists to get more conversations and bett
 Compare the size of the gaps. A great closer against a decent one might be eighty percent against fifty. Reaching half of new leads against one in ten is a five-fold gap. So fix speed and follow-up before closing technique.
 
 - **The simplest version:** one person whose only job is to call each new lead the instant it arrives.
-- **Decision rule:** estimate what two to four times more sales from the same leads would be worth in gross profit (sales minus the direct cost of delivering them). If that is more than one wage, hire the person. Nothing in marketing or delivery has to change.
-- **Half-finished bookings:** when someone starts to book and stops, call at once and pick up where they left off. "I saw you started booking the intro visit. What time suits you?"
+- **Decision rule:** test first. For two weeks, have someone (the owner, if there is no one else) call every new lead at once, and count the extra sales. Work out what they are worth in gross profit (sales minus the direct cost of delivering them). If that is more than the full cost of one wage, hire the person. Check that delivery can handle the extra customers. He talks of two to four times more sales. Do not plan on that.
+- **Half-finished bookings:** when someone starts to book and stops, call and pick up where they left off, but only if they gave their number and agreed to be contacted. Someone who typed a number and left the page has not agreed. "I saw you started booking the intro visit. What time suits you?"
 - **Measure the right thing.** When the first purchase is a cheap entry offer, the number that matters is the share who go on to take the main offer, per rep. A big gap between the owner's rate and the staff's often means staff are not asking.
 
 If a buyer asks why a card is needed to book, give the true reason: what it holds, and what it will and will not be charged for. The set-up steps are in "Answer a new lead in under a minute" in `parts/between-calls.md`. His ratios are examples.
@@ -42,7 +42,7 @@ Three fixed blocks: notes, the outbound block (below), and training. Every other
 
 1. Tag the outcome of every call. The tags sort tomorrow's list, so nobody spends the morning deciding who to call.
 2. Update notes.
-3. Remove anyone who asked not to be contacted.
+3. Check that everyone who asked not to be contacted was removed at the time they asked.
 4. Clear every unanswered lead message.
 5. Submit the day's worst call for review.
 
@@ -66,7 +66,7 @@ A no-show is not a no. Most are life getting in the way.
 
 1. **Give an easy way back.** Something like "No problem, things come up."
 2. **Offer two new times.**
-3. **Follow up daily for a week,** then less often in the second week.
+3. **Follow up for two weeks.** His pace is daily for the first week, then less often. That is the ceiling, not the goal. Keep it to one touch a day, mix calls and messages, and stay within local limits.
 4. **Stop at a clear no** or a request not to be contacted.
 
 ## The four-rung follow-up
@@ -79,10 +79,12 @@ For people who showed and did not buy, or who went quiet.
 
 | Rung | What it is | Example |
 |---|---|---|
-| 1. Value | A relevant result, tied to what they said | "You mentioned the slow season. A customer in the same spot just sent me this." |
+| 1. Value | A relevant result, tied to what they said | "You mentioned the slow season. Here is how a customer in the same spot handled it." |
 | 2. Check-in | A question about what you sent | "What questions came up when you looked at it?" |
 | 3. Bump | Their first name and a question mark. Then one plain question. | "Should I take it this isn't a priority right now?" |
 | 4. Re-offer | A real opening this week | "I have Thursday at 2 free if you want to pick this up." |
+
+**Then stop.** If all four rungs get no reply, send one last note saying you will not keep chasing and how to reach you. After that, only write if they agreed to receive your general emails.
 
 Much of this can be automated, as long as automated messages do not pose as personal ones.
 
@@ -92,10 +94,10 @@ How this fits "Follow up" in `parts/sales-call.md`: that section says to keep fo
 
 ## Ask for a referral right after payment
 
-Once payment is taken, there is nothing to lose by asking.
+A buyer who has just decided is at their most positive, so this is a good time to ask. Confirm what they bought and what happens next first. A rushed ask can still sour a new customer.
 
 1. **A true compliment, then ask for a name.** "You're the kind of customer we do our best work with. Who else do you know in the same position?" Add a true reason if there is one, such as people who start together sticking with it longer.
-2. **Ask for the introduction as a group text,** worded so that no is an easy answer: "Would you be against putting the three of us in a group text?"
+2. **Ask for the introduction as a group text,** after they have checked that their friend is happy to be put in touch. Word it so that no is an easy answer: "Would you be against putting the three of us in a group text?"
 3. **Hand them a ready message** to paste.
 4. **On a yes,** ask straight away: "Anyone else come to mind?"
 
@@ -107,7 +109,7 @@ How this fits "Ask for a referral on every call" in `parts/between-calls.md`: th
 
 ## The outbound block
 
-Outbound means the rep makes the first contact. Block every closer's calendar for about two hours, in the window when buyers answer most, to find their own business.
+Outbound means the rep makes the first contact. Block every closer's calendar for about two hours, in the window when buyers answer most, to find their own business. A solo owner with no spare two hours starts with thirty minutes a day.
 
 **Why:**
 
@@ -115,7 +117,7 @@ Outbound means the rep makes the first contact. Block every closer's calendar fo
 - Closers remember how much work fills their calendar.
 - Setters see the top people still doing it.
 
-**Watch each closer's count of self-booked calls.** When it falls, effort is slipping. His bar is that self-sourced deals cover the closer's base pay. His example.
+**Watch each closer's count of self-booked calls.** When it falls, ask why first. It may be effort, a worn-out list, or a full calendar. His bar is that self-sourced deals cover the closer's base pay. His example.
 
 **Pay.** Deals a closer sources alone can pay a higher commission, since there was no marketing cost. See "Set commission backwards" in `parts/sales-pay.md`.
 

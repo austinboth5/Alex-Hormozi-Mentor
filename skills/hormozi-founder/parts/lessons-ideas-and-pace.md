@@ -43,7 +43,7 @@ Ask both:
 
 The avoided thing is usually the needed thing: a hard talk with a partner, reading customer complaints every day, rebuilding a product that has gone stale. The aim is to shrink the gap between spotting it and facing it, from months to days.
 
-Tell the user: a feeling is not an instruction. A person can feel bad and take no action to end the feeling. Acting only to stop discomfort usually moves away from the goal.
+Tell the user: a feeling is not an instruction. A person can feel bad and take no action to end the feeling. Acting only to stop discomfort usually moves away from the goal. This is about dread of a task. Exhaustion, illness, or feeling unsafe are reasons to stop and get help. And if the user has a sound reason for avoiding the task (it is unlawful, unaffordable, or badly timed), it is not the needed thing.
 
 Example: an agency owner admits the feared task is telling the largest client the price is going up. They book the call for that week. To put a number on what the avoided problem is worth, open `parts/push-or-pivot.md`, section "Put a price and a timeline on the wall".
 
@@ -64,7 +64,7 @@ Problems are a short list. Missed opportunities are endless, and the more skille
 
 Use for "I have too many ideas", "my team says I change direction every week", and "my partner says I'm distracted by the future."
 
-An owner can have a new idea every day. A company can absorb about one a quarter.
+An owner can have a new idea every day. A company can absorb about one a quarter (his rough figure).
 
 1. Write every idea, in full, into one running list. Leave it there.
 2. **The long-sleep rule.** Do not announce an idea the day it arrives. An excited owner oversells the team and themselves. If most ideas die on the list, most same-day announcements were mistakes.
@@ -93,11 +93,12 @@ Every change is a bet that the gain beats the cost of changing. The bigger the c
 
 **Let it breathe.** Put a rough number on the cost. His estimate (a guess, not research) is that changing any routine people carry out, such as onboarding, the sales process, or outreach, drops that function by about a fifth while they relearn. A headline test does not count. This is about human habits.
 
-- Make a change only when the expected gain is clearly bigger than the dip. A change worth a few percent is a sure loss for a small maybe. Usually only one or two changes are worth a large gain. Do those.
+- Do the payback sum. The dip is temporary and a real gain lasts, so ask how long the gain takes to earn back the loss. Example: a fifth lost for four weeks is 0.8 of a week's output. A 5% gain earns that back in 16 weeks. A 1% gain needs 80, and it may never show up. Usually only one or two changes pay back soon. Do those.
 - Let the last change recover before the next begins. Otherwise the function sits below par all the time.
-- Leaving a team alone has a return too. People get a little better through repetition. So some known flaws stay unfixed on purpose.
+- Leaving a team alone has a return too. People get a little better through repetition. So some known flaws stay unfixed on purpose. Never leave a flaw that breaks the law, a safety rule, or a promise to a customer. Fix those now.
+- With no customers or no team yet, there is little routine to disturb. Change freely until something sells.
 
-Ask: "What gain do you expect? Is it clearly more than the dip? Has the last change settled?"
+Ask: "What gain do you expect? How many weeks until it pays back the dip? Has the last change settled?"
 
 Ask: "Which of these changes is required, and which one are you most sure of?" For reading a result cleanly, see `parts/decisions-and-focus.md`, section "The three questions before any bet".
 
@@ -119,7 +120,7 @@ What to tell the user:
 - **Acting funded when you are not** leads to debt, lower standards, and hires made too early. His rule from a patient chain that outlasted a heavily funded rival (his retelling): get better, and customers will ask you to get bigger. Sometimes the way to grow larger is to allow longer.
 - **Franchising for speed** belongs here. He calls it a very expensive way to raise money, mostly chosen by owners in a hurry (his view). Franchising is regulated: see `hormozi-scale`.
 - **This sits beside speed, not against it.** Move fast on the one chosen priority. Drop the invented hurry about everything else.
-- **Risk depends on position.** Far behind, a big swing costs little. Ahead, protect what works.
+- **Risk depends on position.** With little built, trying a very different approach puts less at stake. Ahead, protect what works. This is about approach, not cash. Someone short of money has the least room for a big money bet.
 
 If the honest answer to question 2 is ego or comparison, slow down and improve the unit.
 
@@ -144,7 +145,7 @@ The freeze is usually a wait for a guarantee that never comes. The market answer
 
 Example: an author stuck between a podcast tour and ads sees that at ten times the goal they would do both and also write to every newsletter in the field. They start with ten pitches a day.
 
-The exercise is for getting unstuck. It does not set the real target. For the outreach itself, use `hormozi-leads`.
+The exercise is for getting unstuck. It does not set the real target. Ads only get money the user can afford to lose. Rules on calling, texting, and emailing strangers differ by place, so check them first. For the outreach itself, use `hormozi-leads`.
 
 ## Mistakes to call out
 

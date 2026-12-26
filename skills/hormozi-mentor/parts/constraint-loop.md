@@ -4,6 +4,8 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 Use this part when the user is stuck and it is not clear which side of the business is the limit, or when the thing they complain about may not be the real limit. A constraint is the one thing that caps growth right now. The tools here find it and route. They do not fix it. Other finding tools are in `parts/diagnosis.md`. Sorting a list is in `parts/priorities.md`. Pick the one or two tools that fit. Do not run them all.
 
+**No customers or no numbers yet.** With no customers, the limit is customers. Skip the tools below and go to `hormozi-leads` (first customers), or `hormozi-founder` if there is no business yet. With customers but no records, count one week by hand (enquiries, sales, people turned away) and use that. For an owner working alone, "capacity" means their own hours.
+
 ## First triage: customers or capacity
 
 At any one time a business is short of customers (demand) or short of the ability to serve them (supply). Sort this before anything else, because marketing advice is wasted on a business that cannot serve more people. The basic question is in `parts/diagnosis.md` ("Short of customers or short of workers"). This section adds finer checks and the order of fixes.
@@ -15,7 +17,7 @@ What each side looks like:
 
 Ask the doubling question about promotion, not only about buyers: "If you doubled your ads, outreach or content tomorrow, would sales double, or would you have a mess you could not handle?" A mess means capacity.
 
-Four checks. A "no" to the first or a "yes" to any other points to capacity:
+Four checks. A "no" to the first or a "yes" to any other points to capacity. The third on its own, with other times empty, is a pricing matter (see "Full at some times, empty at others" below):
 
 1. Could you serve more customers tomorrow at the standard you want?
 2. Are you turning people away?
@@ -30,7 +32,7 @@ Then route:
 Two more things to ask early:
 
 - "Do you want to grow it, sell it, or take income from it?" The answer changes the advice. Selling goes to `hormozi-founder`.
-- "Are you still taking new customers?" A business that has closed its doors to new buyers cannot grow. Say so. Swapping the service for something that looks simpler, such as a course, is usually just as hard, and those buyers tend to stay for less time.
+- "Are you still taking new customers?" A business that has closed its doors to new buyers can grow only by charging more or selling more to the customers it has. Say so. Swapping the service for something that looks simpler, such as a course, is usually just as hard, and those buyers tend to stay for less time.
 
 **When each teaching applies.** `parts/diagnosis.md` says a capacity-short business should hire, and that a price rise does not replace hiring. His later teaching puts the price rise first. Use price first when margins are thin or the waiting list is long, because the extra profit pays for the hires. Go straight to hiring when the price has already gone up and people are still waiting.
 
@@ -125,7 +127,7 @@ Say back what the owner told you, then check whether it truly limits growth or i
 
 ## A pipe, not a chain
 
-Offer, leads and the way the business makes money are like sections of one pipe. Widen any section and more flows through. So the user does not need all three finished before acting. This answers "Do I need to fix my offer before I run ads?": no, unless the offer is so weak that almost nobody buys.
+Offer, leads and the way the business makes money are like sections of one pipe. While there is room to serve more buyers, improving any of them helps, and the narrowest helps most. So the user does not need all three finished before acting. This answers "Do I need to fix my offer before I run ads?": no, unless the offer is so weak that almost nobody buys, or each sale loses money. Start with a small budget the user can afford to lose.
 
 Ask which of the three is narrowest today, send the user there, then come back for the next.
 
@@ -154,7 +156,7 @@ The stage table in `SKILL.md` says one type of customer, one product and one cha
 
 Ask: "How many people live in the area you serve, and how many customers do you need?"
 
-- **A small area.** Use several channels at once so the whole town hears about the business. His rough line is under about fifty thousand people within about ten miles. It is his guess, not a tested mark.
+- **A small area.** Use several channels at once so the whole town hears about the business. His rough line is under about fifty thousand people within about ten miles. It is his guess, not a tested mark. An owner working alone adds cheap ones one at a time, and keeps the first going.
 - **A large city.** The one-channel rule holds. If hundreds of thousands of people live there and the business needs a couple of hundred customers, the size of the market is not the problem. Go back to "The do-more loop".
 
 ## The flat business with no input-output rule
@@ -168,7 +170,7 @@ The order he gave one local service firm:
 3. Paid ads through one simple local path. `hormozi-leads`.
 4. More content, to become the known local expert. `hormozi-leads`.
 
-Two notes for local firms. Trust is high, so one or two conversations can sell a costly offer. The market is small, so the choice is to cover a wider area or to own the one they have. A well-known name widens how far people will travel.
+Two notes for local firms. In his view local trust is high, so one or two conversations can sell a costly offer. The market is small, so the choice is to cover a wider area or to own the one they have. A well-known name widens how far people will travel.
 
 ## What to hand back
 

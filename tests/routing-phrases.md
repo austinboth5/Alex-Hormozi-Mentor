@@ -523,6 +523,12 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 508 | Am I allowed to text business owners I have never spoken to? | `hormozi-leads` | `parts/cold-outreach.md` | Before the first cold message |
 | 509 | This ad has only spent a few dollars, do I kill it yet? | `hormozi-leads` | `parts/ad-profit.md` | First check each ad had a fair run |
 | 510 | Our 300-person firm is about to pour money into a new division, how do we decide when to pull out? | `hormozi-scale` | `parts/stage-9-capitalize.md` | Set the stop rule before the money moves |
+| 511 | Two months of cash left and sales are flat, do I grind on? | `hormozi-founder` | `parts/push-or-pivot.md` | When the money is running out |
+| 512 | A mentor programme wants eight thousand today and I would need to borrow it | `hormozi-founder` | `parts/skill-buying.md` | Before paying |
+| 513 | I want to hire a closer but I cannot cover a wage | `hormozi-sales` | `parts/sales-pay.md` | Cannot afford a base yet? |
+| 514 | A client cancelled halfway through the build and wants all their money back | `hormozi-money` | `parts/cancellations-and-complaints.md` | When a full refund does not fit cleanly |
+| 515 | My worst performer just went on medical leave, can I end it now? | `hormozi-team` | `parts/hard-conversations.md` | Stop and get that advice first |
+| 516 | I want software to reject weak CVs automatically | `hormozi-team` | `parts/ai-and-automation.md` | AI and people decisions |
 
 ## Tricky ones (two skills could claim it)
 

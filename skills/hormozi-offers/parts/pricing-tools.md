@@ -13,7 +13,7 @@ Use this part for quick ways to read whether a price is wrong and to set one: th
 
 ## Close rate as a pricing gauge
 
-A very high close rate is a sign the price is too low, not good news. Count only qualified buyers who heard the price.
+A very high close rate is a sign the price is too low, not good news. Count only qualified buyers who heard the price. It fits sales made by a conversation or a quote. It does not fit shop footfall or online store visits, where only a small share buys at any price. It also misleads when most buyers come from warm referrals, or when there have been only a handful of pitches: under about twenty, treat it as a hint.
 
 | Share who say yes | What it suggests |
 |---|---|
@@ -27,8 +27,8 @@ The bands are his rule of thumb from consulting calls, and they differ a little 
 
 How to use it:
 
-1. Run "The break-even check" in `parts/price-changes.md` first, to see how far the close rate could fall before a rise loses money.
-2. Raise in steps. Judge each step by one product: price times close rate. Keep going while it rises, and stop when it falls. Fewer sales alone is not the stop signal. This is the same measure as "Judge by money per conversation" in `parts/price-changes.md`.
+1. Run "The break-even check" in `parts/price-changes.md` first, to see how far the close rate could fall before a rise loses money. Test on new buyers. Current customers need notice and often consent (see "Raise the price on existing customers" in the same file).
+2. Raise in steps. Judge each step by one sum: gross profit per sale (price minus direct cost) times close rate. Made-up example: at 1,000 with 400 of cost and a 60% close rate, that is 600 x 0.6 = 360 per pitch. At 1,400 and 45%, it is 1,000 x 0.45 = 450, so the rise won. Keep going while it rises, and stop when it falls. Fewer sales alone is not the stop signal. This is the same measure as "Judge by money per conversation" in `parts/price-changes.md`.
 3. **The combined move.** Improve the selling until the close rate climbs, then raise the price until the rate settles back near where it began. Same costs, more money in.
 
 Things to say alongside it:
@@ -47,12 +47,13 @@ An owner who says the market cannot pay more has usually met only the few people
 - Stop pricing from the user's own wallet, or their friends' wallets.
 - Expect more refusals. For a premium offer, one yes in five or ten is a fair target. The right buyer may simply say "sounds good".
 - The fix is more of the right people in front of the offer: ads, screening for ability to pay, and saying in public who it is for. It is not a lower price.
+- Sometimes the owner is right. A shop that only serves one low-income area cannot reach richer buyers with an advert. Then the choice is a different buyer, a wider area, or a cheaper way to deliver, not a price locals would have to borrow to pay.
 
-Exercise: quote the next suitable prospect a number the user expects a no to, and see what happens.
+Exercise: pick a higher price the offer is truly worth, one the user expects a no to. Quote it to the next few suitable prospects, the same for each, and see what happens.
 
 ### Why the money is at the top
 
-Money is held very unevenly. A small share of households hold most of it, and most small businesses fight over the rest because those are the people they meet. The 80/20 pattern stacks as well: about a fifth of customers bring most of the profit, and a fifth of those bring most of that. This only pays if there is something to sell them that lets them spend more.
+Money is held very unevenly. A small share of households hold most of it, and most small businesses fight over the rest because those are the people they meet. The 80/20 rule of thumb may stack as well: about a fifth of customers bring most of the profit, and a fifth of those bring most of that. Check it against the user's own sales list. This only pays if there is something to sell them that lets them spend more.
 
 **The underselling error.** Offering a 1,000 thing to someone with 100 loses a 100 sale. Offering a 100 thing to someone who would have paid 1,000 loses 900, most of it profit. The second mistake costs more and nobody sees it.
 
@@ -77,9 +78,9 @@ For owners who make up each quote line by line and learn the profit at year end.
 1. Ask: "What one number makes a job bigger or smaller?" Guests, square metres, users, sites. List the costs that grow with it.
 2. List the fixed costs per job. Count staff as a fraction: if one manager runs four jobs at once, each job carries a quarter of that person.
 3. Put it in a simple spreadsheet. The rep enters the size and options during the call and it returns the total cost. The customer never sees the cost.
-4. Price is cost times a set multiple. Set a floor multiple, because estimates run over, and a higher one for larger or better-funded buyers.
+4. Price is cost times a set multiple. Set a floor multiple, because estimates run over, and a higher one for larger jobs that carry more risk, more people to please, or a higher service level. Do not add to the price only because the buyer looks rich. Give them something more for it (see "Charging different buyers differently" in `parts/menu-and-anchors.md`).
 
-Result: any rep can quote on the spot, and every job is profitable by design.
+Result: any rep can quote on the spot, and no job is priced below the floor by accident. Compare the estimate with the real cost after each job and correct the sheet, because a wrong estimate can still lose money.
 
 This is a margin guard, not a switch to cost-plus pricing. "Price by worth, not by cost" in `parts/value-price-margin.md` still sets the ceiling. His multiple came from one events business. Work out the user's own from "The margin floor".
 
@@ -104,16 +105,16 @@ For the owner who wants to raise prices and feels bad for people who cannot pay.
 
 Ask: "How many people could you help for free each year if the paid side earned what it should? What would that project be called?"
 
-One exception he grants to "sell to buyers with more money first": markets where outside money pays on behalf of poorer buyers, such as insurance, subsidies, or legal mandates. Those are real opportunities. For the guilt itself, see "Price by worth, not by cost" in `parts/value-price-margin.md`.
+One exception he grants to "sell to buyers with more money first": markets where outside money pays on behalf of poorer buyers, such as insurance, subsidies, or legal mandates. Those are real opportunities, with strict rules on billing, set prices, and what the patient or client may be charged. Get specialist advice first. For the guilt itself, see "Price by worth, not by cost" in `parts/value-price-margin.md`.
 
 ## What to hand back
 
 1. The close rate on qualified buyers, the band it sits in, and the first price step to test.
-2. Price times close rate before and after each step.
+2. Gross profit per sale times close rate, before and after each step.
 3. Who the high price has really been shown to, and the plan to reach more of the right buyers.
 4. For custom work: the size driver, the cost sheet, and the floor multiple.
 5. For a high-volume business: the one small move chosen, with the yearly sum.
-6. One number to watch: price times close rate, or profit per item sold.
+6. One number to watch: gross profit per sale times close rate, or profit per item sold.
 
 ## Mistakes to call out
 
@@ -133,6 +134,8 @@ One exception he grants to "sell to buyers with more money first": markets where
 - The bands, ladders, and multiples are his rules of thumb, not data. Test in steps with the user's own buyers.
 - A rise never excuses an inflated claim. What buyers are told must stay true.
 - Every price shown must be the price charged. Price-display and card-surcharge rules differ by place. Check local law.
+- Any comparison shown beside a price (an old price, a rival's price, a "worth" figure) must be real, current, and like for like.
+- Some fields have set or capped prices, such as parts of health, legal, and utility work. The close-rate gauge does not apply there.
 - Charging different buyers different amounts can be restricted. A quote sheet must not vary price by protected traits.
 - Screening for ability to pay is about fit. Never push someone to spend a large share of what they have, or into debt.
 - This is coaching, not legal, tax, or financial advice.

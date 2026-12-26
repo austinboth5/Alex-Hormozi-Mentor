@@ -22,19 +22,20 @@ His rule for a want that cannot be justified as an investment: use only the four
 Steps:
 
 1. Price the want.
-2. Name the extra work that would cover it, and over what period. New money usually comes from something under-used: a spare working day for a set time, one extra client project, an unused room.
+2. Name the extra work that would cover it, and over what period. Count what is left after costs and tax, not the invoice total. New money usually comes from something under-used: a spare working day for a set time, one extra client project, an unused room. Check first that it is allowed: a job contract, a lease, an insurer, or local rules may limit side work or letting a room.
 3. Buy it after that money arrives.
 
-Two variants. When choosing between a sensible option and a nicer one, buy the nicer one only by earning the difference as new money. Or set the purchase up so it pays for itself.
+Two variants. When choosing between a sensible option and a nicer one, buy the nicer one only by earning the difference as new money. Or set the purchase up so it pays for itself, for example a trailer rented out on the days it sits idle. Count only income already agreed, not hoped for, and check insurance, permits, and tax.
 
 Things to tell the user:
 
 - **A named want makes the extra work easier** and takes the regret out of the purchase.
 - **The extra work is time-limited.** It does not need to build the business, and it must not pull attention from the main business for long.
-- **If money is short, skip the luxury and keep the earn-more part.**
+- **If money is short, skip the luxury and keep the earn-more part.** If the user is behind on bills or debt, the extra money already has a job.
+- **Waiting or skipping it is a fine answer.** Do not add work for a want when the user is already worn out.
 - This idea is aimed at people who already have a base of savings.
 
-Example: an owner who wants a new truck takes on one extra install job to pay for it and leaves the reserve alone.
+Example: an owner who wants a nicer used truck takes one extra install job each month. After costs and tax, each leaves 1,500. The truck costs 9,000, so it waits six months and the reserve is not touched. (Made-up numbers.)
 
 On borrowing for a want: he sets strict personal conditions before he would consider it, such as a short payoff and a specific plan. This skill does not say whether to borrow. Run `parts/personal-money-habits.md`, section "Debt as risk", and take the terms to a licensed adviser.
 
@@ -42,7 +43,7 @@ On borrowing for a want: he sets strict personal conditions before he would cons
 
 Use for "is it wasteful to pay a cleaner?", "what should I outsource first in my personal life?", and "should I pay someone to do my chores?" The work version is in `hormozi-team`, part `owner-role`, section "Buy back your time".
 
-The same cost-against-return thinking, used at home. If the user earns more per hour than a chore costs per hour to hand off, and the freed hours will really go to earning or to building a skill, handing it off pays.
+The same cost-against-return thinking, used at home. If the user keeps more per hour, after tax, than a chore costs per hour to hand off, and the freed hours can really be sold, handing it off pays. Someone on a fixed salary, or with no customers yet, cannot sell the extra hour today, so the sum does not work for them yet. For them, paying for help buys rest or learning time, and only from money they can spare.
 
 The method, with local prices:
 
@@ -52,7 +53,7 @@ The method, with local prices:
 4. Start with the lowest rate.
 5. Decide in advance what the freed hours are for.
 
-The order he suggests, cheapest return first: meals (prepared delivery replaces shopping, cooking, and washing up), laundry, house cleaning, garden and outside work, then driving (only if the ride time is used for work), then faster travel for people who fly for work. Rebuild the order from the user's own sums. His dollar figures are examples from where he lives.
+The order he suggests, lowest cost per freed hour first: meals (prepared delivery replaces shopping, cooking, and washing up), laundry, house cleaning, garden and outside work, then driving (only if the ride time is used for work), then faster travel for people who fly for work. Rebuild the order from the user's own sums. His dollar figures are examples from where he lives.
 
 Three limits:
 
@@ -60,7 +61,7 @@ Three limits:
 - **It is a one-time gain.** Each chore's hours can only be bought back once.
 - **It only pays if the freed hours are used.** Leisure is allowed too. Know its price and choose it on purpose.
 
-Many owners skip this from guilt learned in childhood. A fair question: "Whose rule is that, and can you explain it?"
+Some owners skip this out of guilt, not because of the sums. A fair question: "Whose rule is that, and can you explain it?"
 
 Paying people for household work has tax and employment rules in many places. Suggest the user check them.
 
@@ -72,19 +73,21 @@ The idea: prices rise over time, so a savings target set in today's money will b
 
 For a young person the same idea cuts both ways:
 
-- A small side income kept and put to work is worth more later than it looks now.
-- A small splurge or a monthly car payment costs more later than it looks now.
+- A small side income that is kept may be worth more later than it looks now.
+- A small splurge or a monthly car payment may cost more later than it looks now.
 - Starting years earlier can matter more than earning more later.
 
-Three saving habits to choose from:
+None of this is certain. Money placed anywhere can also shrink.
+
+Three saving habits he describes, to discuss with an adviser:
 
 1. Keep a fixed balance, and move everything above it out.
 2. Commit a fixed sum at the start of every month, and live on the rest.
 3. The same, with the sum raised on a schedule.
 
-He says the people he knows who did best set the commitment first and then went and earned the money to meet it (his observation).
+With uneven income, a fixed sum can leave the user short. Never commit money needed for bills, debt payments, or tax. He says the people he knows who did best set the commitment first and then earned the money to meet it. That is his observation, and it leaves out the people who tried it and fell short.
 
-His order for spare money when young starts with skills that raise income. Where the saved money goes after that is for a licensed adviser. See `parts/personal-money-habits.md`, section "An ordered ladder for personal money".
+His order for spare money when young starts with skills that raise income. Where the saved money goes after that is for a licensed adviser. See `parts/personal-money-habits.md`, section "An ordered ladder for personal money", which puts a small buffer first.
 
 ## Knowing when to collect
 
@@ -97,6 +100,7 @@ Ask: **"When did you last take a reward from this business, and what are you wai
 Rules to offer:
 
 - Weigh a sure payment now against a larger, uncertain one years away. Money in hand can be put to use.
+- Take a reward only from what is left after bills, wages, supplier payments, and tax owed.
 - Do not turn down real cash only because it "does not add to the company's sale value". Many businesses never sell: see `parts/owner-money.md`, section "Don't bank on an exit".
 - Work that does not scale is fine when it funds the main thing. See `parts/opportunity-filters.md`, section "Bill-paying work beside the main business".
 - A creator who has never asked the audience for anything should start asking. Not every day, but start. Any offer made to them must be honest about what it is and what it costs.
@@ -105,7 +109,7 @@ For a regular payout routine, see `parts/owner-money.md`, section "Take money ou
 
 ## Money rules decided in advance
 
-Use for "the business is finally making money, what do I do with it?" and "I have a pile of cash sitting in the bank." This applies only once the business makes more cash than it can use well. With little spare cash, the business usually comes first.
+Use for "the business is finally making money, what do I do with it?" and "I have a pile of cash sitting in the bank." This applies only once the business makes more cash than it can use well. With little spare cash, cover household bills, tax owed, and runway before anything here.
 
 An owner running a company cannot give fresh attention to every money choice. So the rules are decided once, with a qualified adviser, and then followed. Questions to settle:
 
@@ -113,14 +117,14 @@ An owner running a company cannot give fresh attention to every money choice. So
 2. "What kinds of deal will I even look at?" Everything else gets a quick no.
 3. "How quickly might I need this money back?"
 
-Keep the two ends apart. The business is where the owner takes risk and works actively. Savings are meant to be lower risk and hands-off for the owner. "Hands-off" only holds when looking after it is someone else's full-time job. It stops holding once the owner tinkers or checks it daily: see `parts/owner-money.md`, "The attention test".
+Keep the two ends apart. The business is where the owner takes risk and works actively. In his approach, savings are meant to be lower risk and hands-off for the owner. What that means for the user is a question for the adviser. "Hands-off" only holds when looking after it is someone else's full-time job. It stops holding once the owner tinkers or checks it daily: see `parts/owner-money.md`, "The attention test".
 
 The rules prevent two failures:
 
-- **Freezing.** Cash sits unused for years out of fear.
+- **Freezing.** Cash sits unused for years out of fear. Money held on purpose for tax, wages, or runway is not frozen.
 - **Spraying.** A cheque to whoever asks.
 
-**The sales-needed check.** Before any cheque, turn it into the sales needed to earn that amount after costs and tax. "This is the profit from forty jobs. Would I hand over forty jobs for it?"
+**The sales-needed check.** Before any cheque, turn it into the sales needed to earn that amount after costs and tax. Divide the cheque by what one job leaves. If a job leaves 500, a 20,000 cheque is 40 jobs. Ask: "Would I hand over forty jobs for it?"
 
 ## Four questions for any investment pitch
 
@@ -133,15 +137,15 @@ Ask the person pitching:
 3. "Does it pay me while I hold it?"
 4. "What are the growth assumptions, and where do they come from?"
 
-A pitch that can only answer one of the four deserves caution.
+Any question left unanswered is a reason to wait. Good answers are not proof either, because a fraud can answer all four. Get the answers in writing, check the person and the firm with the financial regulator where the user lives, and send nothing under time pressure.
 
 Then three habits:
 
-- **See many, take few.** The way few leads become customers. One bad result often reflects that operator, not the whole category.
+- **See many, take few.** Looking at many pitches shows what a weak one looks like. Taking none is a fine result. One bad result does not show whether the operator or the whole idea was at fault, so find out before trying again.
 - **Ask about size first.** Put this to a licensed adviser before anything else: "How big should this be for me, and why?" There is no universal answer.
-- **A bit of everything is not safety.** Owning many things the user does not understand adds risk.
+- **A bit of everything is not safety.** His view is that owning many things you do not understand adds risk. Many advisers recommend spreading money to lower risk. Do not settle this for the user. Have them ask their adviser how spread out they should be, and why.
 
-**Who plans and who files.** Use for "is my accountant any good?" The person who fills in the tax return is not always the person who plans ahead. Ask any adviser: "Who does each of those for me?" Plan at the start of the year. A scramble at year end can drain cash the business needs. The owner should know enough to tell advisers the outcome they want and to judge whether it is delivered. For anyone selling a tax scheme, use `parts/personal-money-habits.md`, section "Questions for anyone selling a tax structure".
+**Who plans and who files.** Use for "is my accountant any good?" The person who fills in the tax return is not always the person who plans ahead. Ask any adviser: "Who does each of those for me?" Ask early in the tax year what to set aside and when it is due, so the bill does not surprise the business. The owner should know enough to tell advisers the outcome they want and to judge whether it is delivered. For anyone selling a tax scheme, use `parts/personal-money-habits.md`, section "Questions for anyone selling a tax structure".
 
 ## Mistakes to call out
 
@@ -155,7 +159,7 @@ Then three habits:
 - Deciding each money choice fresh, with no rules set beforehand.
 - Leaving cash frozen for years, or writing cheques to whoever asks.
 - Tinkering daily with money that was meant to be hands-off.
-- Accepting a pitch that answers only one of the four questions.
+- Accepting a pitch that leaves any of the four questions unanswered, or sending money in a hurry.
 - Assuming the person who files the return also plans.
 
 ## What to hand back
@@ -176,4 +180,4 @@ Then three habits:
 - "Knowing when to collect" is only for people who under-spend. Do not use it to justify spending by someone who has no buffer.
 - Do not tell anyone to cut spending on health, safety, or care for dependants. Leave food, sleep, and health choices to the user and qualified professionals.
 - Use the user's real numbers. Never invent one.
-- If the user describes debt they cannot manage or serious money distress, say you are concerned and suggest a nonprofit credit counselor or licensed adviser, and a doctor or therapist if the stress is affecting their health.
+- If the user describes debt they cannot manage or serious money distress, say you are concerned and suggest a nonprofit credit counselor, a free local debt-advice service, or a licensed adviser, and a doctor or therapist if the stress is affecting their health.

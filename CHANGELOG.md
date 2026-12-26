@@ -2,6 +2,14 @@
 
 What changed and when. Newest first.
 
+## 0.7.0 (2026-12-26)
+
+- Proofread all 79 part files added in 0.5.0, end to end. Each one had at least one real fix. The main kinds: tactics that could mislead or pressure a buyer now teach an honest version; worked sums that left something out are corrected; legal, health, money and employment topics now say to check locally or see a professional; and sections now say what to do with no money, no customers, or a one-person business.
+- Review requests now follow review-site rules: every customer is asked, no rewards for good ratings, no staff review quotas.
+- The founder and mindset parts now check on the user first and point to a doctor, therapist, crisis line or emergency services when someone sounds unwell or unsafe.
+- New "How to talk" section in every skill: the mentor coaches in the blunt, plain, numbers-first manner he teaches in. It is a style written fresh, never his sentences, and the mentor never claims to be him.
+- New lookup rows and test phrases for the sections the proofread added.
+
 ## 0.6.0 (2026-12-26)
 
 - Read the 23 course lessons that were only half read before. The full written transcript is on each lesson page, so every lesson in the Offers, Leads and Money Models courses is now read in full.

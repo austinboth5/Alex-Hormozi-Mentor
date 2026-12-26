@@ -19,6 +19,8 @@ Use this part when the user runs a service, coaching program, or paid community 
 2. **Done with you, at a clearly lower price.** His guide is roughly a third to a fifth of the top price. The customer uses those procedures with the user alongside.
 3. **Do it yourself, lower again.** The procedures alone.
 
+This order is for services. With no customers yet, do the work for one or two people first, at a price they can say yes to, and write the procedure from that.
+
 Each step down is harder to sell. By then the user sells better, and the top level has set the price reference and the reputation.
 
 Pattern for opening a lower level, in your own words. Example: "I work privately with a handful of clients. A lot of you asked for help and that service wasn't the right fit. So I've opened up the same system. You do the work and I guide you." Any client count said here must be true.
@@ -46,11 +48,12 @@ For pricing a group, see "The small-group version" in `parts/delivery-and-produc
 
 ## A narrow niche lets a service become a product
 
-With one type of customer, the user can hand over the exact ad, the exact page, the exact words to say, the price to charge, and the delivery materials, ready for the customer's logo. Generic advice can only speak in general terms, so results vary.
+With one type of customer, the user can hand over the exact ad, the exact page, the exact words to say, a way to work out their price, and the delivery materials, ready for the customer's logo. Do not tell customers who compete with each other to charge the same price. That can count as price fixing. Generic advice can only speak in general terms, so results vary.
 
 - Build training to produce a result, not to look impressive. Control every variable possible.
-- Strip the theory. His examples: sales training under an hour that is only "say this, get agreement, say this, ask for payment here", and a lesson reduced to one short video with sums too simple to get wrong.
-- Do it personally in several markets first. That removes "it won't work in my area".
+- Strip the theory. His examples: sales training under an hour that is only the script and the order of steps, and a lesson reduced to one short video with sums too simple to get wrong.
+- Do it personally in several markets first. That gives real evidence when a buyer says it won't work in their area. Share the places where it did worse too.
+- Ready-made ads must leave a gap for the customer's own real results. Nobody may use another firm's results or reviews as their own.
 - When a low-priced tool needs too much explaining to sell, try selling the program and giving the tool as a bonus. In one of his workshops that sold and kept people better.
 
 Ask: "What do your customers still have to work out for themselves?" Each answer is something to hand over ready-made. See also "Productize before you multiply" in `hormozi-scale`.
@@ -65,6 +68,8 @@ For routine professional services, such as bookkeeping, IT, or payroll, clients 
 
 Ask: "What would your client decide differently if they read your work properly?" Sell that decision, not the report.
 
+Compare only against published figures, or client figures those clients agreed to share. Never reveal one client's numbers to another.
+
 Example: a bookkeeper adds a one-page monthly note with three flags and one suggested move.
 
 ## Core versus edge
@@ -74,7 +79,7 @@ A rule from a large software platform, adapted here for small firms.
 - **Core:** what most customers need most of the time. Build it yourself and make it excellent.
 - **Edge:** needs special to one type of customer. Let outside specialists supply them, as add-ons or referred partners.
 
-Every customer still gets a full fit, and the partners become a sales force the user does not pay wages to.
+Every customer still gets a full fit, and partners may send customers back. If money changes hands for a referral, tell the customer. Referral fees are restricted in some fields, such as health, legal, and financial work.
 
 **Main quest or side quest.** If a piece of work is a side quest for the user and the main quest for someone else, hand it to them.
 
@@ -101,7 +106,7 @@ Merchandise, discounts, and priority support rank lower. The ranking is his opin
 
 - A regular group call, held when members are least busy.
 - Questions must be typed in a set template: size, main number, main constraint, what was tried.
-- Anything off the template is skipped.
+- Anything off the template is skipped. Say so before people join, and let them leave out figures they do not want the group to see.
 - People whose question is not reached usually hear a similar one answered.
 
 More frequent access and smaller groups sell better. In a big community, frequency is the dial the user controls.
@@ -117,7 +122,7 @@ Members go where the value is. If they only attend the owner's calls, the team's
 3. Coach their answers the way a phone rep is coached: replay a real question and their reply, have them say a better version, repeat, adjust tone, repeat. Then ask what they will say next time.
 4. Expect attendance to fall and then settle. Watch renewals, not only attendance.
 
-Most owners skip this work. It is one reason such businesses are hard to sell: the owner is the product. Tell members who will run each call. Do not advertise the owner's presence where the owner will not be.
+Most owners skip this work. It is one reason such businesses are hard to sell: the owner is the product. Tell members who will run each call. If the owner's calls were part of what people paid for, that is a change to the deal: give notice, check the terms, and let them leave or get a fair refund. Do not advertise the owner's presence where the owner will not be.
 
 ## The in-house handover offer
 
@@ -125,7 +130,9 @@ Service firms lose clients who decide to build their own team. Plan for it and s
 
 > We do it for you now. Whenever you want it in-house, we move to a smaller consulting fee, manage the handover, and stay as adviser until your team beats our results.
 
-This lengthens the relationship and turns the firm from hired hands into teacher.
+Agree at the start who owns the accounts, files, and logins, what the smaller fee covers, and a date to review it, so "until" does not become open-ended.
+
+This can lengthen the relationship and turn the firm from hired hands into teacher.
 
 Ask: "What do departing clients do next, and what would they pay to do it without the dip?"
 

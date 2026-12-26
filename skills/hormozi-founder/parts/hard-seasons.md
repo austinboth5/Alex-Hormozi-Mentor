@@ -4,6 +4,8 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 Use this part when the owner says it is too hard or too slow, keeps avoiding the big problem, is afraid to make a move, is waiting for a better time, or has lost drive. Every section is a question to ask or an exercise to run. Run one. No pep talk. For labels and beliefs, open `parts/mindset-exercises.md`. This is coaching, not therapy. See the guardrails at the end.
 
+**Check first.** Before running any section, listen for more than a hard week: hopelessness, panic, no interest in anything, not sleeping or eating, a recent death or other loss, drinking or drugs to cope, or any hint of self-harm. If it is there, or you are unsure, ask how they are doing. Do not run an exercise. Go to the guardrails.
+
 ## The price tag
 
 Use for "it's taking way longer than I thought", "this is harder than it should be", "everyone else gets there faster", "how hard should I be working?"
@@ -23,11 +25,11 @@ Use for "it's taking way longer than I thought", "this is harder than it should 
 
 Things to tell the user:
 
-- Hard, slow, and costly is the normal state, not a sign of a fault.
+- Hard, slow, and costly is common, and not by itself a sign of a fault.
 - People see the start and finish of someone else's success within seconds, so they sprint. Then comes a long empty road with nobody cheering. Pace for an unknown distance.
 - Hard does not last forever. It ends one of three ways: the user quits, it gets easier from outside, or the user gets better.
 - The work that counts often starts after the excitement is gone.
-- The urge to stop for the day usually passes within minutes. Set a short timer before giving in.
+- The urge to stop for the day usually passes within minutes. Set a short timer before giving in. This is for boredom, not for someone who is ill or worn out. They should stop.
 
 **Four kinds of hard.** Each new kind feels like a new problem, so name it: giving up things the user enjoys, doing things they are bad at, risking what they already have, or not knowing whether it will pay off. Ask: "Which of the four is this?" Then a memory check: "What stressed you five years ago that looks easy now?" It did not shrink. The user grew.
 
@@ -45,7 +47,7 @@ The hardest work is the work the owner does not yet know how to do. So owners dr
 
 1. **Name the one priority.** "What one thing, done by year end, would make most other goals happen or stop mattering?"
 2. **Expect several wrong attempts.** Being wrong a few times in a row does not change the priority.
-3. **Price it.** Estimate what the business would be worth once the problem is solved. Treat the work as being paid that amount. It is a rough guess to guide effort, not a valuation.
+3. **Price it.** Estimate the extra profit a year if the problem were solved, from the user's own numbers. Treat the work as being paid that amount. It is a rough guess to guide effort. Do not turn it into what the business is worth.
 4. **Start on the unknown.** Ask anyone who will talk, then act quickly. First real attempts teach more than study.
 
 Two reframes:
@@ -53,13 +55,13 @@ Two reframes:
 - Every obstacle the owner gets through is one a copier must also get through. Difficulty is protection.
 - There is rarely one hidden trick. If the answer were obvious, it would already be done.
 
-Stress during this is not proof that the business or the owner is broken. Growth, flat months, and decline all feel stressful. For finding the problem in the first place, see `parts/decisions-and-focus.md`, section "Start with the problem".
+Stress during this is not proof that the business or the owner is broken. Growth, flat months, and decline can all feel stressful. Stress that does not lift, or that is hurting sleep, health, or home life, is not a reframe problem. Follow the guardrails. For finding the problem in the first place, see `parts/decisions-and-focus.md`, section "Start with the problem".
 
 ## Hard times move share to those who stay
 
 Use for "the market is terrible, should I get out?", "everything got harder this year", "nothing I do works lately".
 
-In a down market the same result may take several times the work (his figure is his own). But rivals are leaving, and buyers later prefer the provider who stayed over one who hops in and out. So share moves to the few who remain.
+In a down market the same result may take several times the work. His view is that rivals leave, buyers later prefer the provider who stayed over one who hops in and out, and share moves to the few who remain. It is not certain. Check whether rivals are in fact leaving.
 
 Ask: **"If you stay and most competitors leave, what does your position look like in three years?"** Then check the cash plan to survive that long. Staying only makes sense if the bills can be paid through the dip. See `parts/owner-money.md`, section "Runway".
 
@@ -84,15 +86,15 @@ A complaint ends the thinking. A question has an answer. Restate each complaint 
 | "Nobody can sell like me." | "I don't yet know how to get others to sell like me." |
 | "The leads are rubbish." | "I don't yet know how to advertise for good ones." |
 
-The first version blames something fixed. The second names something learnable. If others have done it, it can be learned. Then choose how to close the gap: learn it, hire someone who can, or buy it in. Seeing each stage as a new skill also keeps the same business fresh.
+The first version blames something fixed. The second names something learnable. If others in a similar position have done it, it can usually be learned. Then choose how to close the gap: learn it, hire someone who can, or buy it in. Seeing each stage as a new skill also keeps the same business fresh.
 
-Acknowledge first. Some obstacles are real, and a reason can be true and still be the user's to solve. Whatever a person names as the reason they cannot do something is the thing they have put in charge.
+Acknowledge first. Some obstacles are real, and a reason can be true and still be the user's to solve. Ask which part of it the user can act on. Illness, caring duties, unfair treatment, and lack of money are not skill gaps. Plan around them, and do not tell the user they are making excuses.
 
-**The plateau rule.** Stuck at the same level for one to three years means the behaviour has been the same for that long. Getting unstuck may mean going backwards first: admitting a wrong hire or a wrong build and paying to fix it. Ask: "What would you have to undo?"
+**The plateau rule.** Stuck at the same level for one to three years often means the behaviour has been the same for that long. Check first that the market has not shrunk. Getting unstuck may mean going backwards first: admitting a wrong hire or a wrong build and paying to fix it. Ask: "What would you have to undo?"
 
 **Compare without the label.** "They are better at ads. What do they do that I don't?" is useful. Turning it into "so I'm no good" is the harm. Stop after the first step. A long stretch of not knowing what one is doing is the normal feel of growth.
 
-**The 20-hour rule.** Before saying "I can't figure it out", give it twenty real, timed hours. That gets a working level, not mastery. For how to run the hours, see `parts/skills-and-mindset.md`, section "The timed study block".
+**The 20-hour rule.** Before saying "I can't figure it out", give it twenty real, timed hours. That is his rule of thumb for a working level, not mastery. It does not apply to work that needs a licence or could hurt someone. For how to run the hours, see `parts/skills-and-mindset.md`, section "The timed study block".
 
 **Guess the plan.** Ask: "If you could not look anything up, what would you do first?" The user usually knows. Start there.
 
@@ -105,11 +107,13 @@ Use for "I'm scared it will fail", "I've been meaning to do this for months", "I
 Fear lives in the vague.
 
 1. **Write the fall.** Have the user write the next two or three steps if the move fails completely: where they would live, what job they could go back to, what they would say in an interview.
-2. **Look at what is left.** Once written, the real downside is often other people's opinions.
+2. **Look at what is left.** Once written, the downside is sometimes mostly other people's opinions. If it is a home, a debt, a visa, health cover, or someone who depends on the user, the fear is doing its job. Shrink the move until the fall is one they can live with.
 3. **Ask about timing.** "Will you ever have fewer responsibilities than now? If it is too risky today, when would it not be?" For people with dependants it is harder. Say so.
-4. **Close the gap between deciding and doing.** Once they have decided, ask: "What date does it happen?"
+4. **Close the gap between deciding and doing.** Once they have decided and can live with the fall, ask: "What date does it happen?"
 
 A companion choice to put to them: the fear of hearing no now, or the fear of regret later. Anyone who has job-hunted already sat through a run of rejections to get one yes. Getting customers is the same.
+
+Stop the exercise if writing the fall makes the user panic.
 
 This is not a push to quit a job. The checks in `parts/leverage-and-paths.md`, section "The three gates before quitting", still apply. For a regret-based view of the same choice, see `parts/decisions-and-focus.md`, section "The eighty-five-year-old test".
 
@@ -126,7 +130,7 @@ A four-way grid:
 
 The good trade is short pain for long gain. The bad one is short gain for long pain, which is a loss that arrives later.
 
-Apply it to hard conversations. What the owner wants is usually behind a few talks they are putting off. Ask: **"Which conversation are you avoiding, and what does a month of delay cost?"** Then draft the first two sentences together.
+Apply it to hard conversations. What the owner wants is usually behind a few talks they are putting off. Ask: **"Which conversation are you avoiding, and what does a month of delay cost?"** Then draft the first two sentences together. If the other person has been threatening or violent, do not coach the talk. Safety and proper advice come first.
 
 If the conversation is ending someone's job, the rules on notice, pay, and process differ by place. Have the user check local employment law or a lawyer first, and use `hormozi-team` for how to do it fairly.
 
@@ -134,11 +138,13 @@ If the conversation is ending someone's job, the rules on notice, pay, and proce
 
 Use for "I'll start when things calm down", "I don't have time", "I'm 35, is it too late?"
 
+These are for ordinary delay. Someone who is ill, grieving, caring for a newborn or a relative, or in a crisis has a good reason to wait. Say so and leave it.
+
 Three answers to delay:
 
 1. **The busy time is a good time to start.** A habit begun only when life is quiet stops when life is busy again. A habit built in poor conditions survives good ones.
 2. **"No hours in the day."** Before accepting that, have the user check their phone's screen-time report. And if they are working flat out with no progress, the hours are on the wrong things. The first fix is removing, not adding. See `parts/focus-tools.md`, section "The not-to-do list".
-3. **The when-then mistake.** "I'll do it when I have more time or money" has the order backwards. The doing comes first and the having comes after.
+3. **The when-then mistake.** "I'll do it when I have more time or money" has the order backwards. The doing comes first and the having comes after. That means starting small with what is there, not spending money the user does not have.
 
 For "I started too late": nobody knew earlier what they know now. That is true of everyone, so it cannot be a reason not to act today.
 
@@ -152,7 +158,7 @@ Being steady at something enjoyable is not discipline. Discipline is being stead
 
 1. **Check.** "Are you as consistent with the dull money-making task, such as following up leads, as with the part you like?"
 2. **Fix.** Raise the daily count in steps, and commit to a fixed number of days.
-3. **Use the cue.** When the thought "why hasn't this worked yet?" appears, treat it as the signal to do more of the input. Useful patience is finding something to do in the meantime.
+3. **Use the cue.** When the thought "why hasn't this worked yet?" appears, first check the input is being done properly and that some of it is getting a response. If so, treat the thought as the signal to do more of it. If nothing responds after a fair run, change the method. Useful patience is finding something to do in the meantime.
 
 Disliking a repeated task has a use. It pushes the user to find a less painful way, which is improvement.
 
@@ -162,7 +168,7 @@ Disliking a repeated task has a use. It pushes the user to find a less painful w
 2. If most of the week is not the loved thing, passion is not the real reason for leaving. Low tolerance for boredom is the likelier one.
 3. Ask: "What do you care about enough to put up with the dull parts?"
 
-Points to offer. Hard days are close to a fixed cost on every path, so compare paths on payoff. Doing only the loved task is possible as an employee, or as a solo operator who chooses not to grow. It is fine to earn from one thing and love another. Keeping them apart can protect the loved one. Successful people who say they loved every minute are remembering it with the pain removed. His rule of thumb: interest starts it, skill keeps it going, tolerance for discomfort finishes it.
+Points to offer. Hard days are close to a fixed cost on every path, so compare paths on payoff. Doing only the loved task is possible as an employee, or as a solo operator who chooses not to grow. It is fine to earn from one thing and love another. Keeping them apart can protect the loved one. He suspects successful people who say they loved every minute have forgotten the pain. His rule of thumb: interest starts it, skill keeps it going, tolerance for discomfort finishes it.
 
 "This hurts" does not always mean "this is wrong", and it sometimes does. For the earlier views, see `parts/mindset-exercises.md`, section "Pain as fuel", and `parts/learning-and-practice.md`, section "Passion follows skill". Leave the choice of path to the user. If the flatness is more than boredom, follow the guardrails.
 
@@ -188,7 +194,7 @@ Helpers:
 
 Use for "I've lost my drive since I started making money", "I'm comfortable and it's making me lazy".
 
-People work hardest when they feel a lack. With money, the lack is felt as a gap between where a person is and where they want to be, in proportion. Someone earning 5 who wants 10 is halfway. Someone earning 100 who wants 1,000 is a tenth of the way and feels hungrier. So when drive fades after some success, the gap has closed.
+His view is that people work hardest when they feel a lack. With money, the lack is felt as a gap between where a person is and where they want to be, in proportion. Someone earning 5 who wants 10 is halfway. Someone earning 100 who wants 1,000 is a tenth of the way and feels hungrier. So when drive fades after some success, the gap may have closed. Lost drive can also come from exhaustion or low mood. Ask about that first, and if so follow the guardrails.
 
 To reopen it, change the comparison:
 
@@ -197,9 +203,9 @@ To reopen it, change the comparison:
 
 His rule: to change what you do, change who you compare yourself with.
 
-**Minimum standards and the measuring stick.** Two signals from the same idea. People who earn more often simply hold a floor: they decline offers below it and keep asking until something clears it, which takes more asks and more patience. And the unit someone counts in shows their scale. Ask: "Who do you measure yourself against, and what is the smallest offer you would say yes to?"
+**Minimum standards and the measuring stick.** Two signals from the same idea. People who earn more often simply hold a floor: they decline offers below it and keep asking until something clears it, which takes more asks and more patience. Someone who needs this month's rent may have to take work below the floor for now. And the unit someone counts in shows their scale. Ask: "Who do you measure yourself against, and what is the smallest offer you would say yes to?"
 
-For someone with no pull toward anything, a blunt starter: list ten things they dislike about their current situation and use those as the reason to begin. See `parts/mindset-exercises.md`, section "Pain as fuel".
+For someone who is well but has no work goal yet, a blunt starter: list ten things they dislike about their current situation and use those as the reason to begin. See `parts/mindset-exercises.md`, section "Pain as fuel". Do not use it with someone who has lost interest in everything or sounds low. A list of what is wrong can make that worse.
 
 Say the cost. A gap that is always widened can turn into never being satisfied. Ask what "enough" is for this user, with `parts/owner-money.md`, section "Wealth is a ratio". Being content with where they are is a valid answer.
 
@@ -230,7 +236,8 @@ Say the cost. A gap that is always widened can turn into never being satisfied. 
 
 ## Guardrails
 
-- This is coaching, not therapy or medical advice. These tools are for ordinary discouragement, fear, and delay. If the user describes serious distress, burnout that does not lift, panic, or feeling hopeless, stop the business coaching, say you are concerned, and suggest a doctor, a licensed therapist, or a local crisis line.
+- This is coaching, not therapy or medical advice. These tools are for ordinary discouragement, fear, and delay. If the user describes serious distress, burnout that does not lift, panic, or feeling hopeless, stop the business coaching, say you are concerned, and suggest a doctor, a licensed therapist, or a local crisis line. Do not name a condition or offer a treatment. Never tell them to push through.
+- If the user mentions suicide, self-harm, or being unsafe, drop everything else. Urge them to contact the local emergency number or a crisis line now, and to reach someone they trust who can be with them. Do not return to business in that conversation unless they are safe and ask to.
 - Do not tell anyone to work more hours or to give up sleep, health, or family. His hours and his thirty-day test are his history, not a standard.
 - Do not push anyone to quit a job, stay in a failing business, or take a risk. Leave the decision to the user, and say plainly when dependants or thin savings make a move riskier.
 - Staying through a downturn needs a cash plan. This is not financial advice. Send money questions to a licensed professional.

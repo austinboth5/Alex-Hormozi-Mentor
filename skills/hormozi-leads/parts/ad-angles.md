@@ -36,12 +36,12 @@ Feature lists sound like work. For each feature ask: at what moment does the buy
 - Not "working processes" but "no more walking in to a wrecked bar before service".
 - Make the felt benefit the big text and the number the small text under it.
 - Vague words like "proven results" mean nothing. Name the result.
-- Describing the buyer's pain more exactly than they could themselves builds more belief than a big promise, and is safer under ad rules.
+- Describing the buyer's pain more exactly than they could themselves builds more belief than a big promise. Describe the situation, not the reader's health, debts, or other private traits, which ad platforms often reject. See "Describe the group, not the reader" in `parts/ad-copy.md`.
 - Write several versions aimed at different drivers (profit, praise, being the popular place). Different buyers are moved by different rewards.
 - Every bit of mental effort asked for loses some readers.
 - **For pain, pick a moment from the last week.** Fresh pain moves people. Not "is your stockroom disorganised?" but "do you open the stockroom door and close it again?"
 - **For the result, describe arrival, including the nice problems that follow,** such as running out of order forms. Naming those shows the seller has been there.
-- **Where to find moments:** positive reviews of similar products, even in other fields. Borrow the buyers' own words.
+- **Where to find moments:** positive reviews of similar products, even in other fields. Learn the words buyers use. Never present someone's review of another product as praise for this one.
 
 ## Say what only you can say
 
@@ -62,13 +62,13 @@ For making the offer itself one of a kind, see `hormozi-offers`.
 Two wording tools for stating a price.
 
 1. **Compare it to something this audience already buys without thinking.** The coffee comparison is worn out. Pick an item this group really spends that amount on, and rotate it.
-2. **Restate the same offer more than one way and test both.** A per-month price for a set number of months, or one total that "covers you until the end of winter". Different people respond to different framings. The user can also work back from the total that converts and try different ways of making it up.
+2. **Restate the same offer more than one way and test both.** A per-month price for a set number of months, or one total that "covers you until the end of winter". Different people respond to different framings. The user can also start from a total that buyers already accept and test how it is split, such as a deposit plus monthly payments. State the full total each time.
 
 Example: "less than one takeaway a month" against "one payment sorts the whole school year".
 
 ## Give a reason why
 
-People go along with a request more readily when it comes with "because", even when the reason is modest. So every promotion states its reason.
+People go along with a small request more readily when it comes with "because", even when the reason is modest. A large purchase needs a good reason. So every promotion states its reason.
 
 - **Any honest occasion will do:** the business's anniversary, a birthday month, a new hire with open slots. Think like a party planner, who needs very little excuse.
 - **The reason is stronger when tied to a real limit** on time or number.
@@ -78,13 +78,13 @@ Ask: "Why this offer, why now, and why should they take the very next step?" Use
 
 ## The P.S. and where authority goes
 
-**The P.S.** After the headline, it is the most-read line. Three uses:
+**The P.S.** He says it is the most-read line after the headline. It suits emails, letters, and long written ads. Skip it in video and very short ads. Three uses:
 
 1. In emails, usually something fun, so readers learn to look. Now and then, the call to action.
 2. In an ad, a "this is not for you if..." line.
 3. A one-sentence recap of proof, promise, and what to do, for people who skip to the end.
 
-**Authority goes late.** The reader must want the thing before they ask "why believe you?" Signals that work: customers served, years in business, a known client, press mentions, and small local awards or "best of" lists. A small award also gives a sales team an opener. Many reviews at a slightly lower score beat a handful of perfect ones.
+**Authority goes late.** The reader must want the thing before they ask "why believe you?" Signals that work: customers served, years in business, a known client, press mentions, and small local awards or "best of" lists. A small award also gives a sales team an opener. Many reviews at a slightly lower score beat a handful of perfect ones. With no customers yet, use true training, related work, or a demonstration, or leave the line out.
 
 This agrees with the order in `parts/ad-copy.md`, "The written copy, in order", where quiet authority comes fourth. The opening beat "proof" in "Open with proof, promise, plan" is different: one short line that earns the next few seconds. The fuller list of credentials waits.
 
@@ -103,7 +103,7 @@ Run this over any ad, email, or page copy before it goes out. When a user shares
 | 7 | The benefit tied to how others will see the buyer | "The four-box grid" |
 | 8 | Urgency or scarcity, only if real | Guardrails |
 | 9 | Signs of authority, placed late | "The P.S. and where authority goes" |
-| 10 | A P.S. | Same |
+| 10 | A P.S., where the format has room for one | Same |
 | 11 | A clear next step, plus what happens after it | `parts/landing-pages.md`, "Say what happens next, then make it come true" |
 | 12 | Simple enough for a young child to read. When short and simple conflict, choose simple | `parts/writing.md`, "The reading-level test" |
 
@@ -134,11 +134,11 @@ His estimate of how much a better headline lifts results is his own. Measure the
 - A price framing that hides part of the cost.
 - A promotion with no stated reason, or an invented one.
 - Credentials piled in before the reader wants the thing.
-- No P.S.
+- No P.S. on an email or long written ad.
 
 ## Guardrails
 
-- The cost of not acting must be real and likely. No invented fears, and no pressure on people in distress.
+- The cost of not acting must be real and likely. No invented fears, and no pressure on people in distress. "What will others think?" angles must not shame anyone about their body, family, or money.
 - "Only", "number one", and "fastest" claims need evidence that can be checked. Describing a hidden step must not imply rivals skip it when they do not.
 - Every price framing must add up to the true price, with any up-front payment and the full term stated. Payment plans and financing have disclosure rules that differ by place.
 - The reason for a promotion must be true. An invented occasion or a fake limit is a false claim.

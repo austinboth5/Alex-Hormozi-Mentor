@@ -22,6 +22,8 @@ A cancel usually means "done for now." A refund request means "unhappy." Treat t
 
 If many customers ask for refunds, the sale is promising too much or the delivery is weak. Fix that, or stop selling the offer.
 
+**When a full refund does not fit cleanly.** On a large project or a business contract that is part done, follow the written agreement: return what was paid for work not delivered, and offer a fair split on the rest. If the user cannot afford the refund at once, agree dates in writing instead of going silent. A refund the law or the contract requires is not optional.
+
 **How this fits the earlier teaching.** Other parts teach a set term (`parts/retention.md`, Stickiness checklist) and an exit fee that a conversation can waive (`parts/continuity-offers.md`, Fee or feedback). Keep both and choose by case:
 
 - A term or fee the buyer clearly agreed to, in return for a real discount or waived setup cost, is fair to keep. It suits well-matched buyers and slow-result services.
@@ -30,7 +32,7 @@ If many customers ask for refunds, the sale is promising too much or the deliver
 
 ## The exit call
 
-Say at sign-up that anyone who leaves is asked for a short call so the business can improve. Then, when it happens:
+Say at sign-up that anyone who leaves will be invited to a short call so the business can improve, and that the call is optional. If a refund is owed or asked for, a credit is an extra choice beside it, never a replacement. Then, when it happens:
 
 1. **Let them say all of it.** Agree the problem should not have happened.
 2. **Offer the make-it-right credit,** if the cause is something the business can fix. Some or all of what they have paid is credited toward a further period while the fix is made. If they are still unhappy after that, they leave freely.
@@ -48,6 +50,8 @@ In a company he worked with, three things were broken. Unhappy customers went ba
 1. **A named team takes every cancel and refund request.** Sellers now have somewhere to send people.
 2. **The team earns a share of each customer kept.** In his example it was about a tenth of the sale. Keeping most of a sale beats losing all of it.
 3. **The conversation is scripted and drilled.** A few issues make up most cases. Practise them the way sellers practise objections. Any customer conversation that repeats has a best version.
+
+If customers can cancel online, keep that open. The team helps those who get in touch. A one-person business needs no team: use a short script, a same-day reply rule, and no bonus.
 
 A save call can also end in a sale. In his example about one in four moved to a higher service level, because more help was what they needed.
 
@@ -98,6 +102,8 @@ Rules for doing it well:
 - Never point to the email they should have read or the terms they accepted.
 - Only the customer gets to call it "not a big deal." They tend to do that when the business treats it as a bigger deal than they do.
 - The owner owns it, even when a staff member made the error.
+- If money is tight, give time, priority, or a personal visit to fix it. The refund still comes first.
+- If someone was hurt, property was damaged, or the field is regulated (health, law, finance), look after the person first, then call the insurer or a lawyer before discussing fault or payment.
 - Ask: "Besides the price, what did this mistake cost them?"
 
 Example: a client flew in for a workshop that had been moved. The firm refunded the fee, hosted them for the day, and took them to dinner.
@@ -116,7 +122,7 @@ A frontline person with no power to fix things still takes the blame, and every 
 
 ## Chasing a customer with an open problem
 
-When someone raises a problem and then goes silent, use the rising pattern in `parts/retention-habits.md`, Rising follow-up: once on the first day, more each day after, until they are reached. Unhappy customers usually do answer, because they paid and want what they paid for. The cost of leaving them unserved is larger than a refund, since they talk others out of buying.
+When someone raises a problem and then goes silent, use the rising pattern in `parts/retention-habits.md`, Rising follow-up: once on the first day, more each day after, until they are reached or ask you to stop. Unhappy customers usually do answer, because they paid and want what they paid for. The cost of leaving them unserved is larger than a refund, since they talk others out of buying.
 
 ## What to hand back
 

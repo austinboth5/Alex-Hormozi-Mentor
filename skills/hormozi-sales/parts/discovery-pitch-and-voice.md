@@ -25,7 +25,7 @@ Check in this order:
 3. The pitch. See "Pitch in threes".
 4. Only then, objection answers. See `parts/objection-model.md`.
 
-If nearly every sale said yes at the first ask, more objection scripts will move little. Better discovery will. The share he quotes for sales won after a first no is his teams' history, so have the user count their own.
+If nearly every sale said yes at the first ask, there are two possible readings: the work before the ask decides most calls, or hesitant buyers are being lost with no good answer. Sales alone cannot tell you which. Listen to five lost calls. If the buyer never named a clear problem, fix discovery. If they did, and one concern stopped them, fix that answer. The share he quotes for sales won after a first no is his teams' history, so have the user count their own.
 
 ## The dig-deeper loop
 
@@ -69,9 +69,11 @@ For a seller who freezes, rushes, or discounts before anyone asks.
 - **If the buyer already knows the range** (his preference, from the pre-call material), just ask whether they are ready to start.
 - **If not, warn first.** Say calmly that it is not cheap, pause, give the number, ask "does that work for you?" and stop. A buyer on a tight budget is braced, so there is no shock. A buyer with money pictures something bigger, and the real figure lands under it. The pause lets a nervous seller breathe out.
 - **In person,** write the figure down and turn the paper or calculator toward the buyer.
-- **Then go quiet.** After the ask comes the longest silence of the call. People need time to decide, and a buyer who talks themselves into it believes their own words more than the seller's. Whoever fills the silence is the one being persuaded.
+- **Then go quiet.** After the ask comes the longest silence of the call. People need time to decide, and their own reasons count for more with them than the seller's. A seller who keeps talking interrupts that, and often starts discounting.
 
 Example: "Fair warning before the number: this isn't the cheap option. ... It's four thousand for the season. Does that work for you?"
+
+If the buyer says they cannot afford it, believe them. Go to "When to stop" in `parts/objections-and-closes.md`. Do not wait them out.
 
 Pair the number with the return it buys. See "Frame the price as a return" in `parts/trust-and-payment.md`. Wording choices for the question itself are in "How to word the closing question" in `parts/objections-and-closes.md`.
 
@@ -113,6 +115,8 @@ A picture must fit the truth of the product. Do not use a "follow it and it work
 - **Fix for a fast talker:** ask them to pronounce each word fully. The pace drops without them thinking about pace.
 - **Nerves peak at the price and the concerns after it,** so that is where speed creeps up. Ask the user: "Record one call. Which of the five slips when you reach the price?"
 - **Words first, then tone.** A seller sounds scripted because they are still reading. Once the words are known cold, attention is free to listen, and the rhythm sounds natural. If each seller says different words, nothing can be compared or coached. The team side of this is in "1. The script" in `parts/sales-team.md`.
+
+What a rising or falling voice signals differs by language and accent. Use what sounds natural to the user's buyers.
 
 His pace range in words per minute is his example, not a standard.
 

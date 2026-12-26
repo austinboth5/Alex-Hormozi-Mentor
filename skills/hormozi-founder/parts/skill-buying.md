@@ -15,10 +15,10 @@ Ways to get a skill, cheapest first:
 1. **Someone the user knows teaches them.**
 2. **Free videos and published material.**
 3. **A colleague who has the skill and is paid more for it.** That pay is the proof the skill is worth money. Ask for lunch, offer what the user knows in return, and if one says no, ask twenty.
-4. **The employer pays.** Ask for training and explain how it will earn the company more than it costs. Few people ask.
+4. **The employer pays.** Ask for training and explain how it will earn the company more than it costs. Few people ask. Read the terms first. Some employers want the money back if the person leaves.
 5. **Paid tutor, course, or certificate.** For when personal attention is needed.
 
-Then: pick one skill, stay with it, and start asking people whether they need it done.
+Then: pick one skill, stay with it, and start asking people whether they need it done. Check first whether the work needs a license or insurance where the user lives, and the local rules on contacting strangers.
 
 **Find a skill people pay for.** Two quick sources:
 
@@ -41,9 +41,11 @@ Before buying, ask the seller: **"What do I need to already know for this to wor
 
 **Vetting, three checks:**
 
-1. Many results from people who started where the user is.
+1. Many results from people who started where the user is. Ask how many people bought, and what the typical buyer got, not only the best ones. Talk to two or three past buyers the seller did not pick.
 2. A clean reputation.
 3. Promises that are not too big.
+
+**Before paying.** Get the full price, any renewal or upgrade charges, and the refund terms in writing. Then wait at least a day. A seller who says the price ends tonight, asks how much credit is available, or treats "I need to think" as fear is a reason to walk away. Do not borrow or empty savings for it. If the money is not spare, use the free rungs and come back later. Anyone who teaches that learning is the best use of money may also be selling some, so weigh the advice with that in mind.
 
 **What each price level buys** (his rough bands, not rules):
 
@@ -53,6 +55,8 @@ Before buying, ask the seller: **"What do I need to already know for this to wor
 | Low monthly group | Watching other people get feedback. |
 | Mid-priced program | Some feedback on the user's own work. |
 | Higher-priced program | Depth, and time near people far ahead, which takes the mystery out of what they do. |
+
+A higher price does not prove any of this. Ask what is included, and stop at the lowest level that gives what is missing. With a small sum, start at the first row.
 
 **Say which is being bought.** A room of people shows things the user did not know existed. A course gives steps for a thing they already know exists. See `parts/learning-and-practice.md`, section "Two kinds of knowledge".
 
@@ -86,7 +90,7 @@ This adds an order to the "learn it by doing" list in `parts/skills-and-mindset.
 5. **Copy the list of actions.** Write what the top performer does, as an outsider would see it. If copying it falls short, a small step was missed. Look again.
 6. **Then run the review loop** on the user's own best and worst tenth.
 
-A try with no feedback teaches nothing. "Nothing happened" is feedback.
+A try with no feedback teaches nothing. "Nothing happened" is feedback. Where a bad try could hurt someone or break a rule (care work, electrics, other people's money), practise under a qualified person.
 
 **Shorten the start, stretch the quit.** Two gaps to manage. Shorten the time between "I want to learn this" and the first real attempt. Lengthen the time before allowing the word "hard". When the thought is "I can't work this out", the truth is usually that the trying has barely begun. Watching ten videos gives knowledge about a thing, which is easy to mistake for knowing how to do it. For the twenty-hour clock, see `parts/hard-seasons.md`, "The 20-hour rule".
 
@@ -96,6 +100,7 @@ A try with no feedback teaches nothing. "Nothing happened" is feedback.
 - Paying for a course before trying the free and nearly free routes.
 - Buying a program without asking what it assumes the buyer already knows.
 - Judging a program by its price or its biggest success story.
+- Buying on the sales call, or on credit.
 - Following a teacher whose advice cannot be turned into an action for tomorrow.
 - Copying what a top performer says instead of what they do.
 - Spreading a few tries over weeks.
@@ -104,7 +109,7 @@ A try with no feedback teaches nothing. "Nothing happened" is feedback.
 ## What to hand back
 
 1. The one skill chosen, and which rung of the ladder the user will try first.
-2. For a program: the seller's answer to the prerequisite question, and the three vetting checks.
+2. For a program: the seller's answer to the prerequisite question, and the three vetting checks. Add the full cost, the refund terms, and the date they will decide.
 3. The teacher's last advice restated as an action for tomorrow, or a note that it cannot be.
 4. The skill broken into watchable pieces, with what "good" means for each.
 5. The date of the first real attempt.

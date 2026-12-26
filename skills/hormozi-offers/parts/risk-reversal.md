@@ -17,12 +17,12 @@ Picture a pile of risk shared between buyer and seller. A guarantee moves more o
 
 The usual path:
 
-1. **New:** an unconditional guarantee.
+1. **New:** an unconditional guarantee, if the user could afford to pay every claim.
 2. **Some results:** a conditional one.
 3. **Reliable:** pay tied to results, which works as a built-in guarantee.
 4. **Well known:** none needed, because enough people know it works.
 
-He notes that much of what he sells has no guarantee. That is his position, not a rule. If the user drops theirs, see "When there is no guarantee, say why" in `parts/guarantees.md`.
+He notes that much of what he sells has no guarantee. That is his position, not a rule. The path is a guide too. If delivery is costly and there is no spare cash, one full refund can sink a small business. Start with a part refund, a small paid first step, or a condition instead. In health, legal, and financial work, guarantee service (reply times, dates), never the outcome. If the user drops theirs, see "When there is no guarantee, say why" in `parts/guarantees.md`.
 
 **Same every time.** After the sale, risk is lowered by being the same on every job. A provider who never misses keeps the client even when a rival is cheaper. To get there, list every condition that affects the customer's result, control each one, and add to the list as new causes of a miss turn up.
 
@@ -36,7 +36,7 @@ Use this to find how strong a guarantee the user can stand behind.
 2. Step back one notch at a time until you reach a promise the user can truly honor for every buyer.
 3. Stop there. Aim for an offer most of the right buyers would say yes to.
 
-The other end of the scale is "pay me, and the result is your problem." If the user cannot stand behind any real guarantee, the product needs fixing before the wording does.
+The other end of the scale is "pay me, and the result is your problem." If the user cannot stand behind any real guarantee, find out why. If delivery is weak, fix the product before the wording. If the result rests on the buyer or on chance, or rules forbid promising it, guarantee the user's own part of the work instead.
 
 ## A guarantee sold as a paid extra
 
@@ -47,12 +47,12 @@ For service work, three risks can be carried for a fee: something going wrong, d
 1. Name the worry in the buyer's words.
 2. Check past jobs for how often it really happens and what it costs.
 3. Price the cover above the expected cost of claims.
-4. Write the terms plainly and offer it once, at the sale.
+4. Check local law (see below), then write the terms plainly, with a cap on each payout. Offer it once, at the sale, and say it is optional.
 5. Pay every valid claim without a fight.
 
 Example: a renovator sells a "fixed finish date" option at extra cost, with a daily credit if the job runs late.
 
-In many places a paid guarantee counts as a warranty or an insurance product, and those are regulated. The user must check local law before selling one. Only cover what the business can afford to pay out.
+In many places a paid guarantee counts as a warranty or an insurance product, and those are regulated. The user must check local law before selling one. Never charge for protection the buyer already has by law, such as a remedy for faulty work. Only cover what the business can afford to pay out.
 
 ## The price-lock guarantee
 
@@ -61,7 +61,7 @@ For project work where the scope shifts and buyers fear the bill will grow. Offe
 - **Line by line:** every item priced, every change billed.
 - **One fixed price** that will not move as long as nothing big changes.
 
-Most buyers pick fixed. Then say the limits out loud and write them into the agreement: same date, same place, same list of services, and size within a stated band. A healthy margin pays for the cushion. If the client breaks a limit, have a plain talk about the added cost. They chose the change.
+In his experience most buyers pick fixed. Then say the limits out loud and write them into the agreement: same date, same place, same list of services, and size within a stated band. A healthy margin pays for the cushion. If the client breaks a limit, have a plain talk about the added cost and agree it in writing before doing the extra work. If the overrun is the user's own mistake, the user pays for it.
 
 ## Raise the price and guarantee the difference
 
@@ -69,32 +69,42 @@ For an owner with plenty of demand, too few staff, and a fear of charging more t
 
 1. Make the service faster, more reliable, or easier (see `parts/ways-to-win.md`).
 2. Raise the price.
-3. Promise in writing that if the date, the budget, or the agreed standard is missed, the customer gets the extra margin back.
+3. Promise in writing that if the date, the budget, or the agreed standard is missed, the customer gets the extra margin back. State the amount. Made-up example: the job goes from 1,000 to 1,200, and a miss pays back 200.
 
-A miss drops that job to roughly the old price, so the worst case looks like today. Every job done right keeps the whole rise. The selling point is true and simple: anyone can say "on time and on budget" when nothing happens if they are wrong, and this one is in writing. The extra cash pays for spare capacity, so the owner stops covering shifts.
+A miss drops that job to roughly the old price, so the worst case looks close to today, as long as the new promise did not add much cost. Every job done right keeps the whole rise. The selling point is true and simple: anyone can say "on time and on budget" when nothing happens if they are wrong, and this one is in writing. The extra cash pays for spare capacity, so the owner stops covering shifts.
 
-Before using it, work out how often past jobs missed and what the payouts would have cost. Only promise what delivery hits most of the time. It is a close cousin of the home-services example in "Size the guarantee by net sales".
+Before using it, work out how often past jobs missed and what the payouts would have cost. Only promise what delivery hits nearly every time. The payout covers the rare miss. It does not excuse a promise the user expects to break. For existing customers, tell them about the rise first, using "Raise the price on existing customers" in `parts/price-changes.md`. It is a close cousin of the home-services example in "Size the guarantee by net sales" in `parts/guarantees.md`.
 
-**Watch what buyers do, not what they say.** Customers who have grumbled about price for years and kept buying are showing that the price is acceptable.
+**Watch what buyers do, not what they say.** Customers who have grumbled about price for years and kept buying are often showing that the price is acceptable. Check first that they are free to leave. A long contract, or no other supplier nearby, looks the same from outside.
 
 ## Flat fee plus a small success fee
 
 Buyers read how the seller gets paid as a sign of how sure the seller is. A small share of the upside on top of a flat fee says "we expect this to work."
 
-Pay only on results would be the most attractive offer of all. It carries too much risk when some clients fail for reasons outside the user's control. A flat fee plus a slice is the middle setting: the fee covers the work, and the slice shows belief.
+Charging only on results would be the most attractive offer of all. It carries too much risk when some clients fail for reasons outside the user's control. A flat fee plus a slice is the middle setting: the fee covers the work, and the slice shows belief.
 
 1. Set the flat fee to cover cost and margin.
 2. Define the success event in plain terms that both sides can check.
 3. Set a modest share or bonus.
 4. Write down how and when it is paid.
 
-Example: a grant writer charges a set fee per application and a small percentage of any grant won.
+Example: a consultant who cuts shipping costs charges a set fee plus a small share of the first year's savings, measured against last year's bills.
+
+Some fields ban or frown on a share. Grant writing is one: a cut of the grant breaks common professional codes, and many funders will not pay it. Use a flat fee there.
 
 To present it beside a higher flat fee with no share, see "Sell the finished job, not the hour" and "Squeeze from both sides" in `parts/menu-and-anchors.md`.
 
 ### Performance pricing
 
-Pay per unit, a share of revenue or growth, or a share of profit. Only use it once you deliver reliably, and be strict about who qualifies.
+Pay per unit, a share of revenue or growth, or a share of profit. Only use it once the user delivers reliably, and be strict about who qualifies.
+
+1. **Check it is allowed.** Fees tied to results are restricted or banned in much health, legal, and financial work, and in some other fields. If so, stop here and charge a flat fee.
+2. **Pick the measure.** Per unit (each booked appointment), a share of growth above an agreed starting figure, or a share of profit. Profit is the easiest to argue over, because the client decides what counts as a cost.
+3. **Choose who qualifies.** The client already sells steadily, does their part on time, and lets the user see the numbers. Say no to one with no sales yet.
+4. **Work out the bad case.** "If this client earns nothing for three months, can you still pay your bills?" If not, use the flat fee plus a small share above. Limit how many clients are on this deal at once.
+5. **Write it down.** The starting figure, who measures, when it is paid, any cap, what happens to refunds and cancelled orders, and what is owed if either side ends early. Have a lawyer read it.
+
+Pay for quality, not only count. A fee per lead rewards poor leads unless the agreement says what a good one is.
 
 ## What to hand back
 
@@ -102,7 +112,7 @@ Pay per unit, a share of revenue or growth, or a share of profit. Only use it on
 2. The guarantee written out, after the step-back exercise.
 3. For paid cover: the worry, how often it happens, the price of the cover, and the terms.
 4. For a price lock: the fixed price and the written limits.
-5. For a success fee: the flat fee, the success event, the share, and when it is paid.
+5. For a success fee or performance pricing: the flat fee if any, the success event or measure, the share, when it is paid, and the bad-case sum.
 6. The payout sum with cautious numbers, and a list for a lawyer to read.
 
 ## Mistakes to call out
@@ -120,7 +130,7 @@ Pay per unit, a share of revenue or growth, or a share of profit. Only use it on
 
 - A guarantee must be honoured exactly as worded. Refund rights set by law apply whatever the terms say.
 - Paid guarantees, warranties, and protection plans are regulated in many places, sometimes as insurance. Check local law before selling one.
-- Success and contingency fees are restricted in some professions and places. Check first.
+- Success and contingency fees, and promises of a result, are restricted in health, legal, financial, and some other work. Check with the professional body first.
 - Price-lock limits, caps, and money-back promises belong in the written agreement. Have a lawyer read them.
 - Never slow or weaken the standard service to make paid cover look better.
 - His claim rates, fees, and percentages are his examples. Price from the user's own records.

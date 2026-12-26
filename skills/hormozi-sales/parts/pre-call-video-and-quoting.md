@@ -48,7 +48,7 @@ One short recording per touchpoint: before the first call, before a proposal or 
 
 - Put it on the page straight after booking, and follow up before the call. If a rep books by phone, offer a choice: watch it alone or watch it together.
 - Put one tiny action in the video, such as "text me your date and head count". A reply shows they watched.
-- If they arrive without watching, play it then. Ten minutes now saves half an hour of questions, and every call starts from the same place, so one script works. The booker's line for this is in "Getting the pre-call video watched" in `parts/call-setup-and-opening.md`.
+- If they arrive without watching, play it then. It heads off the repeated questions, and every call starts from the same place, so one script works. The booker's line for this is in "Getting the pre-call video watched" in `parts/call-setup-and-opening.md`.
 - Make a separate short one for a decision-maker who will not be on the call.
 - When the buyer is already on site (a waiting room, a queue, a home visit while the quote is prepared), play it there. Nobody drops out.
 
@@ -83,12 +83,14 @@ Ask only about things you truly do. Say nothing about a rival that you cannot ch
 
 ## Quote live and fast
 
-For custom work, do not send the price in an email or a document and wait.
+For custom work, do not send the price in an email or a document and wait. Say it live, then send the same price and scope in writing straight away, so the buyer can check it and compare.
 
 - **Give it live,** on a call, on video, or in person. Worries get answered on the spot. Scope can be added or cut with the price changing in front of the buyer.
-- **Give it quickly.** A week's wait for a quote tells the buyer what working with you will be like. Aim for the same day. A price calculator helps, and building one belongs to `hormozi-offers`.
+- **Give it quickly.** A week's wait for a quote tells the buyer what working with you will be like. Aim for the same day. A price calculator helps. See "A quoting tool for custom jobs" in `hormozi-offers`.
 - **If a second call is needed, book it before hanging up.** "I'll have it tomorrow. What time suits you?"
 - **For visit-based trades,** play the proof video on a tablet while preparing the quote, then give the price there in person.
+
+**When a written quote comes first.** Tenders, purchasing departments, and some trades require one. Send it, and book a call to walk through it. A buyer who says they only want the price by email gets the price by email.
 
 **Days to the first meeting.** Buyers in pain who are booked weeks out keep shopping. Ask: "How many days from enquiry to first meeting?" His looser target for appointment businesses is under a week. The stricter rule for sales calls, same-day and next-day slots only, is in "Open more slots, sooner" in `parts/between-calls.md`. Use the strict one where the calendar allows. Speed to a new lead is in "Answer a new lead in under a minute" in the same part.
 
@@ -102,7 +104,7 @@ For a shop that also sells a custom or made-to-order option. Build the whole pat
 2. **One step:** a short form plus a calendar booking.
 3. **A video right after booking** (see "The sales video outline"), ending with price ranges and what to bring to the call.
 4. **Friendly texts** that confirm budget, who decides, the need, and timing. Invite the other decision-maker.
-5. **Say in advance what the call is:** not a pushy call, a call to get the order right, and the order is placed on it. If there is a saving for ordering on the call, state it before the call and give the true reason, such as less back-and-forth admin.
+5. **Say in advance what the call is:** a sales call to get the order right, where they can place it if they are happy. If there is a saving for ordering on the call, state it before the call and give the true reason, such as less back-and-forth admin.
 6. **On the call,** show options, give ranges, and ask when they need it.
 7. **Offer two ways to pay** and take payment. See "Taking payment at the close" in `parts/trust-and-payment.md`.
 
@@ -138,6 +140,7 @@ His guess for the close rate in this lesson did not come true. The owner later r
 - **Nothing false about rivals.** Compare only on facts about your own service that the buyer can check. Invented statistics are lies.
 - **What is said about the expert must be true:** their role, their record, and that the buyer will actually work with them.
 - **Regulated professions.** Where advice itself is the regulated product, replacing paid consultations with a sales call may not be allowed. Check the rules of the field.
+- **Written terms and the right to cancel.** Some places require a written estimate, and many give a cancellation right for sales made in the buyer's home or at a distance. Custom-made goods may be treated differently. Check, and tell the buyer before they pay.
 - **Texting and calling leads** needs consent in many places. Check local law.
 - **Payment** follows the rules in `parts/trust-and-payment.md`: price and terms out loud, a clear yes to each charge.
 - **His numbers are his history.** Several in these lessons are guesses, and one did not hold. Examples only.

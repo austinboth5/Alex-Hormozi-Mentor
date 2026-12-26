@@ -19,7 +19,9 @@ Most of this comes from how he runs a large outbound phone team. Hours, monitori
 
 **Never two news.** Do not put a new person on a new process. The owner proves the script first by selling with it. Then if a hire struggles, the cause is the person or the training, not an untested script.
 
-**Hire in a group if cash allows.** Training five people takes about the same hours as training one. It also gives a cleaner reading. If two of five succeed, the process works and the other three were not a fit. If all five fail, the fault is in the process or the training, which means the owner.
+**Hire in a group if cash allows.** Training five people takes about the same hours as training one. It also gives a cleaner reading. If two of five succeed, the process can work, and you look at what the other three lacked. If all five fail, look first at the process, the leads, and the training, not the people. Five is still a small group, so treat it as a strong hint, not proof. Take on only as many as you can pay through training, and never hire people you already plan to drop without telling them how selection works.
+
+**One person and no money?** Do not hire yet. Sell it yourself until the profit covers a wage.
 
 **Which role first.**
 
@@ -42,11 +44,11 @@ With remote reps, stagger shifts so more hours of the day are covered.
 
 Five stages. Each was added to fix a problem he hit.
 
-1. **Application page.** Written like a sales letter, not a job form. It covers where the company is going, who the job suits, what is offered and expected, how pay works, and the hard parts stated truthfully. A short video sits at the top. Applicants send a one-minute video of themselves. That shows how they come across and filters out low effort.
-2. **Group first call,** run by the sales team. State the hours and workload bluntly so people who will not like it leave now. Give an honest time frame to promotion. Show a real top performer's calendar. Then go round: background, and "why here?" Interrupt with a follow-up to see how each person thinks on their feet. One-to-one first calls were his bottleneck.
-3. **Skills call.** Send the script ahead. Treat the call as their first coaching session: stop them often, give a correction, and watch the second attempt. Arriving late or unprepared ends it.
+1. **Application page.** Written like a sales letter, not a job form. It covers where the company is going, who the job suits, what is offered and expected, how pay works, and the hard parts stated truthfully. A short video sits at the top. Applicants send a one-minute video of themselves. That shows how they come across and filters out low effort. Offer another format to anyone who cannot do video, and score the answer, not looks or accent.
+2. **Group first call,** run by the sales team. State the hours and workload bluntly so people who will not like it leave now. Give an honest time frame to promotion. Show a real top performer's calendar, and a typical rep's beside it. If you mention earnings, give what a typical rep makes and how many reach the top figure. Then go round: background, and "why here?" Interrupt with a follow-up to see how each person thinks on their feet. One-to-one first calls were his bottleneck.
+3. **Skills call.** Send the script ahead. Treat the call as their first coaching session: stop them often, give a correction, and watch the second attempt. Arriving late or unprepared ends it for him. Allow for a real emergency or a disability.
 4. **Culture call,** run by a different person. This person gives the full picture of the hard days and offers frank feedback on the spot. Someone who reacts badly to feedback on their best-behaviour day will react worse later.
-5. **Offer plus pre-work.** Send material to study before day one. Day one shows who did it.
+5. **Offer plus pre-work.** Send material to study before day one. Day one shows who did it. Required study is usually work, so expect to pay for it, or keep it short and optional. Check local wage law.
 
 **Traits read at every stage:** how fast they apply feedback, whether they prepare and follow up, and low ego.
 
@@ -58,7 +60,7 @@ His two-week start for a group of new setters. The closer version, built on list
 
 **Keep the new group apart from the sales floor** at first. Otherwise they collect a different tip from every veteran.
 
-**Week one: one script block a day.**
+**Week one: one script block a day.** These are seven training days, not seven days in a row.
 
 | Day | Focus |
 |---|---|
@@ -67,7 +69,7 @@ His two-week start for a group of new setters. The closer version, built on list
 | 3 | Discovery questions. The heaviest day. |
 | 4 | The pitch and the booking |
 | 5 | The whole script against a partner who now pushes back |
-| 6 | First real dials |
+| 6 | First real dials, with the manager listening, a small number of low-graded leads, and the contact rules taught first |
 | 7 | Pass-or-fail script test: sticking to the script, tone, recaps, the five most common concerns |
 
 **Week two:** phone time, shadowing, and recording review, with one fix per session.
@@ -137,7 +139,7 @@ For a sale that takes about two minutes at a door or a counter.
 - **The first to out-sell the owner becomes lead trainer** and earns a little extra per sale for carrying a shadow.
 - **One breath.** If reps cannot say the offer quickly, cut options until they can.
 
-The train-by-showing method is in "Train with document, demonstrate, duplicate" in `hormozi-scale`. Door selling often has local rules such as permits and cooling-off periods. Check them first.
+The train-by-showing method is in "Train with document, demonstrate, duplicate" in `hormozi-scale`. Door selling often has local rules such as permits and cooling-off periods. Check them first. Say who you are and what you sell at the start, respect "no soliciting" signs, and leave when asked.
 
 ## Owner closes, reps book
 
@@ -146,6 +148,8 @@ Use when the owner converts far better than the reps and volume is low, around a
 1. Put the reps' real messages and calls beside the owner's. Have reps copy the owner exactly.
 2. If the gap stays, make the reps setters for now. The owner closes. Reps still earn commission on what closes.
 3. While getting conversations is the limit, check in twice a day. Morning: planned contacts, which leads, what research. End of day: how the talks went and what is open.
+
+Moving someone from closer to setter changes their job and pay. Agree it with them and check their contract first.
 
 What it does: more sales from the same leads, the owner stays close enough to write the process down, and an empty calendar shows at once that outreach slipped.
 
@@ -182,7 +186,7 @@ This is temporary. It ends when reps have been trained to close. "Build it for t
 ## Guardrails
 
 - **Hiring tests** must be about the job and the same for every candidate. That covers video applications, group calls, and culture calls. Never judge on anything the law protects. Check local hiring law.
-- **Be truthful with candidates.** State real hours, real pay, and a real time frame to promotion.
+- **Be truthful with candidates.** State real hours, real pay, and a real time frame to promotion. Never sell the job on the best rep's income. Misleading earnings claims can break the law.
 - **Working hours and training days** fall under working-time and wage rules. Training time is usually paid time. Check locally.
 - **Trials, gates, demotions, and letting people go** are governed by employment law. Publish the rules on day one, apply them evenly, and get advice before acting.
 - **Promotion rules stay fixed.** Once a number is published, a rep who hits it gets what was promised.

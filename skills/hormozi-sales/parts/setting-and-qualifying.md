@@ -13,6 +13,8 @@ This part covers the work before the sales call: the four numbers a setter (the 
 5. In what order are leads called today?
 6. Who signs for the purchase, and who has to change what they do each day?
 
+If one person sets and closes, the same numbers and checks apply. They just do the checks in the first minutes of the call. If there are no leads to call yet, start with `hormozi-leads`.
+
 ## Setter numbers: cause and fix
 
 Four numbers sit before a booking. Find the weakest and use its fix.
@@ -20,11 +22,11 @@ Four numbers sit before a booking. Find the weakest and use its fix.
 | Number | Usual cause when low | Fix |
 |---|---|---|
 | **Dials** | Not enough fixed dialling time | Set dialling blocks. No long break after a booking: the best moment to get the next one is right after the last. |
-| **Connect rate** (dials that reach a person) | Usually systems, not skill | Find the hours buyers answer and concentrate dialling there. Check nobody is skipping dials. Then check for numbers flagged as spam and a list that has been called too often. |
+| **Connect rate** (dials that reach a person) | Usually systems, not skill | Find the hours buyers answer and concentrate dialling there. Check nobody is skipping dials. Then check for numbers flagged as spam and a list that has been called too often. The cure for both is fewer, better calls and a registered number, not swapping numbers to get past the flag. |
 | **Connect to conversation** | A weak opening | Review only the first 30 seconds of many calls. Role-play the opening ask, such as "Can I take 30 seconds to see if this is relevant?", and the early brush-offs. |
 | **Conversation to booking** | Thin discovery, or the pre-call material was not seen | Deeper questions. Book same day or next day by default, and never more than about four days out. Book a time when they can give full attention. |
 
-**Follow-up pattern for a new lead (his data).** A text at once, then about seven attempts, each a double dial, front-loaded over four days. A second set of seven added little in his team. Use the shape: fast, front-loaded, then stop.
+**Follow-up pattern for a new lead (his data).** A text at once, then about seven attempts, each a double dial, front-loaded over four days. A second set of seven added little in his team. Use the shape: fast, front-loaded, then stop. Do not copy the count. Seven double dials is fourteen calls in four days, which feels like harassment to many people and breaks call limits in some places. Start with one or two attempts a day at different hours.
 
 This sits upstream of "If show rate is low, check" in `parts/sales-management.md`. His counts are from his own outbound team.
 
@@ -34,7 +36,7 @@ Two levers run any sales process: education (the buyer has the right information
 
 The setter checks four things:
 
-1. **Budget.** They can invest. If money is tight, ask whether this is their most important problem right now. People who cannot pay are not booked.
+1. **Budget.** They can invest. If they have the money but it is tight, ask whether this is their most important problem right now. If they do not have it, stop there, and point them to something cheaper or free. People who cannot pay are not booked, and nobody is asked to borrow.
 2. **Authority.** They decide alone, or every decider will be on the next call. If that cannot happen, the person present sees the material, and the next call is framed honestly as a fit call.
 3. **Need.** A result they want, in their own words, plus a real obstacle. A want with no obstacle is not enough. An obstacle they are already fixing is not enough.
 4. **Timing.** They want it solved soon.
@@ -43,7 +45,7 @@ The setter checks four things:
 
 Ask: "Which of the four did your no-sale calls most often lack?" Tighten that check first.
 
-**When to use which.** "If show rate is low, check" in `parts/sales-management.md` says a setter checks two things only (has the problem, can reasonably pay) and should not filter hard by quoting the price. That fits a low-priced or simple sale, and a team short of bookings. Use all four checks when closers' time is the scarce thing, the price is high, or closers keep meeting people who cannot buy. None of the four needs the setter to quote the price.
+**When to use which.** "If show rate is low, check" in `parts/sales-management.md` says a setter checks two things only (has the problem, can reasonably pay) and should not filter hard by quoting the price. That fits a low-priced or simple sale, and a team short of bookings. Use all four checks when closers' time is the scarce thing, the price is high, or closers keep meeting people who cannot buy. None of the four needs the setter to pitch the price. A budget question can use a true range, as the form in "Free sales call, qualified on ability to pay" in `parts/call-setup-and-opening.md` does. If the lead asks what it costs, give the true range.
 
 ## Call the best leads first
 

@@ -22,6 +22,8 @@ If the claim is true and customers were harmed, this section does not apply. Fix
 2. **Agree.** Own the criticism outright. That leaves nothing to push against.
 3. **Agree and go one better.** Add a funnier flaw of the user's own. Jokes at one's own expense are the safe kind.
 
+Responses 2 and 3 are for opinions, taste, and true minor flaws. Never agree, even as a joke, with a false claim of fact, or with anything about safety, money owed, or harm to a customer. It can be read as an admission. In a regulated field, or when a legal claim is open or likely, say nothing public until a lawyer has seen it.
+
 **The four boxes.** Sort the attack by two things: is the attacker smaller or bigger than the user, and is it an ordinary insult or a claim that the user lied about something central?
 
 | | Ordinary insult | "You lied" about something central |
@@ -29,7 +31,7 @@ If the claim is true and customers were harmed, this section does not apply. Fix
 | **Smaller attacker** | Any of the three responses | Ignore it. Put out more of the user's own message. |
 | **Bigger attacker** | Make light of it. They are the one who looks petty. | Never attack back. Stay quiet about it and get louder with the user's own work. |
 
-Short form: if it is true, lean in. If it is false, do not debate. In every case, win by volume of useful work. The same playbook fits an angry ex-employee, a rival, or a stranger.
+Short form: if it is true and minor, own it. If the user did mislead people, correct it openly, whatever the box says. If it is false, do not debate. Then put the effort into useful work. The same playbook fits a rival, a stranger, or an angry ex-employee, unless the ex-employee is raising pay, safety, or treatment at work. That needs a proper answer and an employment lawyer.
 
 How this fits the earlier teaching in `parts/people-and-critics.md`: "Agree and shrug" is response two. The earlier advice for a smaller player, to challenge a bigger player's method and never their character, is about competing on ideas when nobody has attacked. Once attacked, use the boxes.
 
@@ -42,7 +44,7 @@ Before any heated response, the user writes two answers:
 1. **"What do I want to happen?"**
 2. **"What makes that more likely?"**
 
-The first urge, hitting back, usually lowers the odds. With a hostile comment, the user wants to be forgotten by that person, and a reply does the opposite. With a weak employee, the user wants good work. Shouting adds worry and makes the work worse. Crediting in public the one thing they do well is more likely to help.
+The first urge, hitting back, usually lowers the odds. With a hostile comment, the user wants to be forgotten by that person, and a reply does the opposite. With a weak employee, the user wants good work. Shouting adds worry and makes the work worse. Crediting in public the one thing they do well, and giving the correction calmly in private, is more likely to help.
 
 Very often the answer is to do nothing and carry on. That is efficient and hard to do. Nothing gets sent until both answers are written.
 
@@ -50,11 +52,11 @@ Very often the answer is to do nothing and carry on. That is efficient and hard 
 
 Use for "should I post a statement clearing my name?", "I'm scared of getting cancelled", "how do I deal with hate comments?"
 
-Reasons to give the user before they post a reply:
+Reasons to give the user before they post a reply (his view, not research):
 
 - **Denial ties the knot.** A brand is what people link with a name. Repeating "I am not X" links the name to X.
 - **It spreads the claim.** Most followers never saw the attack. A reply tells them all about it, using the user's own platform.
-- **The response does the damage.** People brought down by attacks were mostly brought down by what they did next: they left their course, got into a small public fight, and looked bad even when they won.
+- **The response does the damage.** He thinks people brought down by attacks were mostly brought down by what they did next: they left their course, got into a small public fight, and looked bad even when they won.
 - **It shows the button.** A reply shows that a smaller account can steer the user, and teaches everyone what to press. Behaviour that gets no reaction dies out.
 - **Followers stay for value.** They follow for what they get. An accusation rarely changes that.
 - **Proportion.** A pile of hateful comments feels like the world and is a tiny slice of an audience. Over six months of steady output, a few bad days shrink to a sliver of what people see.
@@ -62,6 +64,8 @@ Reasons to give the user before they post a reply:
 There are two ways to lose: going quiet, or changing the message to please critics. So take the anxious energy and make more useful work.
 
 Exercise: have the user write the reply they want to post, not send it, and then draft the next three pieces of normal content.
+
+**When someone asks directly.** Not posting is not the same as dodging. If a customer, a business buyer, a partner, or a regulator asks about the claim, answer them privately in two or three true sentences, with proof if there is any. A small local shop or a firm with a handful of large clients may need to call those clients first, because one rumour can reach most of its buyers.
 
 This is not a reason to dodge a fair complaint from a customer, and silence is not always right when the law is involved. For false statements that are costing real business, or for threats, see a lawyer.
 
@@ -72,12 +76,12 @@ Use for "there's a thread online calling us a scam" and "people who never bought
 For a hostile thread from people who were never customers:
 
 1. Do not reply in the thread.
-2. Do not spend effort trying to get it removed. Another tends to appear.
+2. Do not spend effort trying to get opinions removed. Another tends to appear. Exceptions: a fake review from someone who never bought can be reported through the review site's own process, and threats, private details, or false claims costing real business go to the platform and a lawyer.
 3. Do not mention it to the user's own audience. That lends it reach.
 4. Publish far more useful material, so the criticism becomes a small share of what is said about the business.
 5. **Then check the cause honestly.** Sellers of courses and coaching get called scams mostly because of the promise, not the teaching. A promised income in a set time that most buyers miss creates the anger. Ask: "What do your ads and sales calls promise, and what share of buyers actually get it?" Promise only what is plainly defensible.
 
-Real complaints from real customers are different. Fix them, and reply to honest reviews politely and truthfully, as the earlier section says. "Be louder" is never a way to bury valid complaints.
+Real complaints from real customers are different. Fix them, and reply to honest reviews politely and truthfully. "Be louder" is never a way to bury valid complaints.
 
 ## The people test
 
@@ -122,6 +126,8 @@ Example: "I won't respond to being ordered. If you ask whether I'm free, I'll pr
 
 Keep the tone flat and friendly. The point is to show the working route, not to win.
 
+This is for ordinary friction. If the user is afraid of the person, or is being threatened, controlled, or hurt, do not coach a script. Holding a line can raise the danger. Follow the guardrails.
+
 ## Whose voice at decision time
 
 Use for "my family thinks this is a bad idea", "everyone has an opinion about my business", "I know what to do but I'm not doing it".
@@ -136,8 +142,10 @@ His view: people become like those they compare themselves with and try to impre
 **Then weigh the voices:**
 
 - Listen to people nearest the goal, not people nearest to the user. With nobody like that in reach, pick someone whose results the user admires and ask what that person would decide.
-- People giving life advice tend to want the version of the user that suits them. Family are closer to the user's interests than strangers and still not fully aligned. Parents often play not to lose on a child's behalf, which means keeping them safe. Winning needs different bets.
-- The only fully aligned party is the user's own future self. Ask: "What would you in ten years want decided here?"
+- In his view, people giving life advice tend to want the version of the user that suits them. Family are closer to the user's interests than strangers and still not fully aligned. Parents often play not to lose on a child's behalf, which means keeping them safe. Winning needs different bets.
+- The party he counts as fully aligned is the user's own future self. Ask: "What would you in ten years want decided here?"
+
+**Who gets a real say.** Someone whose money, home, or care depends on the choice, such as a spouse or a co-signer, is not just another opinion. They need the facts and a say before the decision. And a warning about the user's health, the law, or running out of money gets checked on its merits, whoever gives it.
 
 This is about weighing advice on one topic. It says nothing about how much family care, and nothing here says to stop listening to them. For ranking advice by experience, see `parts/people-and-critics.md`, section "The advice ladder".
 
@@ -162,7 +170,7 @@ His definition: to trust someone is to give them the power to hurt you and bet t
 
 Ask again each time the stakes rise. Trust is built in small steps, and one breach can undo it.
 
-**Being trusted** means no punishment at two moments. When someone confides: thank them and say it stays with the user. Later: never use it in an argument and never pass it on.
+**Being trusted** means no punishment at two moments. When someone confides: thank them, and say it stays with the user if that is true. An owner cannot promise a staff member secrecy about harassment, safety, or law-breaking. Say that before they go on, and get advice on what must be done. Later: never use it in an argument and never pass it on.
 
 **For "I don't trust them":** have the user list the specific times they were exposed and the other person used it. That turns a feeling into events that can be discussed or repaired. An empty list is also an answer.
 
@@ -174,7 +182,7 @@ Use for "I feel like a fraud", "who am I to charge for this?", "should I make us
 
 Feeling like a fraud often has a simple cause: presenting things so that people believe something bigger than the truth. The fix is to state plain facts: what was done, for whom, with what result.
 
-Ask: **"What is the plain, checkable version of that claim?"** Example: "I've run ads for three local gyms and two renewed" beats "leading growth agency". If the facts are not impressive yet, the work is to do more until they are.
+Ask: **"What is the plain, checkable version of that claim?"** Example: "I've run ads for three local gyms and two renewed" beats "leading growth agency". If the facts are not impressive yet, the work is to do more until they are. If the claims already check out and the feeling stays, the problem is not honesty. Have the user reread the list of what was done, and do not tell them to change the claims.
 
 Whom the user is trying to impress matters. People behind them are impressed by a long list of activities. People ahead are impressed by being very good at one thing, and care more about where the user will be in twenty years than about what they wear or drive.
 
@@ -199,14 +207,14 @@ Use for "my wife says I work too much", "my partner doesn't get the business", "
 
 Four neutral tools for an owner whose work strains a relationship. Offer them and let the couple decide.
 
-1. **Name the price.** "I want this. It costs this. I'm willing to pay. Are you?" Trouble starts when a goal is agreed and its cost is resented later.
+1. **Name the price.** "I want this. It costs this. I'm willing to pay. Are you?" "No" is a real answer, and it means the plan changes or the talk goes on. Trouble starts when a goal is agreed and its cost is resented later.
 2. **Rank what matters.** Each person lists the gestures and goals that matter most, in order. Then when item one crowds out item three, nobody is surprised.
 3. **Same scorecard.** Check that each person is being graded on the things they are actually working at.
 4. **Downsides first.** Say early what others have found hard about living with the user's work: long hours, rigid routines.
 
 Points to offer:
 
-- Seasons rarely line up. Wanting something and not getting it for a while is not in itself a problem.
+- Seasons rarely line up. Wanting something and not getting it for a while is not in itself a problem. Do not use this to brush aside a partner who says they are unhappy.
 - Each partner should make the other's goals easier. It runs both ways.
 - Ask whether the people at home know the plan and what it costs. Suggest an open talk about the season ahead.
 
@@ -249,4 +257,5 @@ For the earlier roles (cheerleader, fullback) and couples who work together, see
 - Income and result promises must be true, typical, and clear to buyers. Rules on earnings claims and testimonials differ by place. Check local law.
 - For false statements causing real loss, threats, harassment, or stalking, suggest keeping records and contacting the platform, a lawyer, or the police.
 - Do not tell anyone to cut off family or friends, or to leave or stay in a relationship. This is not relationship counselling. Suggest a qualified counsellor when the trouble goes beyond the business. Leave out any general claims about men and women.
-- If the user feels isolated, or describes serious distress, take it seriously, say you are concerned, and suggest a doctor, a licensed therapist, or a local crisis line.
+- If anyone at home or at work makes the user afraid, treat it as a safety matter, not a communication problem. Suggest a local domestic abuse service or the police.
+- If the user feels isolated, or describes serious distress, take it seriously, say you are concerned, and suggest a doctor, a licensed therapist, or a local crisis line. If they may hurt themselves or are in danger now, stop the coaching and point to the local emergency number.

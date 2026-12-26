@@ -21,7 +21,7 @@ Use this for a higher-priced service sold on a call, when leads arrive knowing l
 | 4. A short form | Let only ready buyers book |
 
 - **The point is to move information out of the call,** so the call is only for checking fit and deciding.
-- **Everyone who does not buy goes into long-term follow-up:** an email series, a free community, or both. Later they come back in through the same front door. See `parts/email-list.md` and "A free community as the lead magnet" in `parts/lead-magnets.md`.
+- **Everyone who does not buy goes into long-term follow-up:** an email series, a free community, or both, as long as they agreed to hear from the user. Later they come back in through the same front door. See `parts/email-list.md` and "A free community as the lead magnet" in `parts/lead-magnets.md`.
 - **When a user says "ads don't work", check for too few steps.** Extra steps, questions, and required viewing lose some leads and raise the quality of the rest. See "The friction rule" in `parts/lead-quality.md`.
 - **When to use less.** This much friction suits a high price and limited sales time. A cheap or simple offer needs fewer steps.
 - **The funnel is the fast road and it has a ceiling.** Content and brand deliver the same information slowly to far more people. See `parts/content-buyers.md`.
@@ -30,9 +30,9 @@ Use this for a higher-priced service sold on a call, when leads arrive knowing l
 
 Stop sorting buyers into emotional and logical. Sort them by how much information they need before buying (the fuller picture is "Buyers differ by how much information they need" in `parts/content-buyers.md`). The working rule for a funnel:
 
-- If a sale takes two or three calls, buyers need roughly two or three hours of information. Count it.
+- Add up the length of the calls a sale takes. Two or three one-hour calls mean buyers need roughly two or three hours of information.
 - Put that material into a video. The time usually shrinks, because a recording is tighter than a conversation.
-- A free item, a sales video, and one call can deliver in days what following short clips delivers over many months.
+- In his view, a free item, a sales video, and one call can deliver in days what following short clips delivers over many months.
 
 Example: a kitchen fitter needs three visits to close. The same three things get explained at every visit: how quotes are built, why jobs run late, and what the guarantee covers. Those become a 20-minute video sent before visit one.
 
@@ -44,8 +44,8 @@ The outline itself is in `hormozi-sales` ("The sales video outline"). Four addit
 
 1. **Pick the outline by how well buyers know the service.** If it needs explaining, use the full outline: what they get, where they are now, why believe you, the plan, and a simple drawing of the plan. If buyers already understand it (a repair trade, for instance), swap that for who, what, where, when, and why.
 2. **Answer each wording of a worry.** "I'm really busy" and "I've got a lot going on" are one worry in two wordings, and the best reply differs a little. Collect the wordings from real calls and answer each.
-3. **End with stories, and say so.** After the question section comes the next step. Then tell viewers the main video is over and only customer stories remain, run a long stack of them, and repeat the next step. The bare minimum for any video is about ten minutes of honest before-and-after stories from different kinds of customer, so each viewer finds someone like them.
-4. **Price in the video depends on sales time.** Show it when sales time is scarce, so it filters. It can be left out when the team has spare hours. He leans toward showing more up front.
+3. **End with stories, and say so.** After the question section comes the next step. Then tell viewers the main video is over and only customer stories remain, run a long stack of them, and repeat the next step. He treats about ten minutes of honest before-and-after stories, from different kinds of customer, as the minimum, so each viewer finds someone like them. That suits the long video after booking. A user with two real stories shows two.
+4. **Price in the video depends on sales time.** Show it when sales time is scarce, so it filters. It can be left out when the team has spare hours, but then give a range to anyone who asks and at the start of the call. He leans toward showing more up front.
 
 Optional: promise one free tip at the start and deliver it about a third of the way in.
 
@@ -63,9 +63,11 @@ A friction step is a point where the person must act: leave details, book. Right
 | After booking | Long | The teaching, plus questions about turning up and what the call will be |
 | Just before the close | As needed | What remains before deciding |
 
+The main sales video can sit on either side of the booking form. Before the form, it filters: fewer bookings, better prepared. After the form, it teaches and costs no bookings. Pick before when sales time is scarce, after when booked calls are too few.
+
 - **Too few leads?** Drop the first video and move its content into the second.
 - **Put proof under the booking tool.**
-- **In person:** hand over a tablet in the waiting room, or have the homeowner watch the closing video while the seller fetches things. Then ask for the decision there, in place of emailing a quote. See "Quote live and fast" in `hormozi-sales`.
+- **In person:** hand over a tablet in the waiting room, or have the homeowner watch the closing video while the seller fetches things. Then ask for the decision there, in place of only emailing a quote. Anyone who wants to think gets the price in writing and time. Sales made in a person's home often come with a legal right to cancel; tell them. See "Quote live and fast" in `hormozi-sales`.
 - **Several buyer types:** a path each.
 - **Scale it down.** His number of videos fits his size. A starter needs one to three.
 
@@ -92,6 +94,6 @@ A friction step is a point where the person must act: leave details, book. Right
 
 - Customer stories must be real, used with permission, and shown with what a typical customer gets. Never use invented or AI-made customers or testimonials.
 - The video may only make claims a seller could honestly make live.
-- Whether or not the price is in the video, the buyer must know the full price before paying.
+- Whether or not the price is in the video, the buyer must know the full price before being asked to decide.
 - He suggests telling viewers that only the first minutes are needed. Say that only if it is true.
 - His figures for sales per rep and buyer shares are his history, not forecasts. This is not legal advice.

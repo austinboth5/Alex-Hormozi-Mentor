@@ -30,7 +30,7 @@ The gift must be honoured as written, with any expiry date on the card.
 
 A loyalty scheme earns its keep where repeat visits are the whole business. If the user runs one:
 
-- **Give a head start.** A card that arrives with some stamps already filled tends to get finished more often. He cites studies for this loosely, so test it.
+- **Give a head start.** A card that arrives with some stamps already filled tends to get finished more often. He cites studies for this loosely, so test it. Say plainly how many visits are left, so the head start is a real gift.
 - **Add a birthday gift** and priority when there is a queue.
 - **Ask "how did you hear about us?" at sign-up.** It is free marketing data.
 
@@ -42,7 +42,7 @@ The order of asks at each visit matters, because each one depends on the one bef
 
 1. **Rebook, before or during the service.** Afterwards people want to leave. Treat rebooking as a sale, since it decides how often a customer returns.
 2. **Offer the membership** (next section).
-3. **At checkout, offer to prepay a year.** If they decline, offer six months.
+3. **At checkout, offer to prepay a year.** If they decline, offer six months, then leave it. Say the refund terms aloud. Some places limit long prepayment for gyms, salons, and similar businesses. Do not sell more prepaid time than the business is sure to deliver.
 
 Someone who will not rebook will not join, and someone who has not joined will not prepay. So fix the earliest step that is failing. Track the share who leave with a booking.
 
@@ -65,22 +65,22 @@ For bonuses that push people to join today, see `parts/continuity-offers.md`, 1.
 
 ## Reviews at the moment of payment
 
-For a local business the number of reviews matters as much as the score. Locals choose by rating and count together, so thousands at a slightly lower score beat a few dozen perfect ones. This adds to `parts/retention.md`, Testimonials at the moment of a win.
+In his view the number of reviews matters as much as the score for a local business. Locals look at rating and count together, so a large number at a slightly lower score can beat a few dozen perfect ones. This adds to `parts/retention.md`, Testimonials at the moment of a win.
 
 1. **Ask when the customer is happiest and still present.** That is usually as they pay.
-2. **Give a reason that is true and costs nothing.** If staff really are recognised when customers name them in reviews, say so. People will do it for the person who served them.
+2. **Give a reason that is true and costs nothing.** An original example line: "We're a small shop, and honest reviews help new people find us." Do not ask customers to name a staff member (see below).
 3. **Put the request on something already in front of them,** such as the back of the bill holder.
-4. **Make it a staff trigger.** When the bill arrives, the ask happens. No relying on memory.
-5. **Set a target share of customers who review and count it weekly.**
+4. **Make it a staff trigger.** When the bill arrives, the ask happens. No relying on memory. Ask once, do not stand over them, and let them do it later at home.
+5. **Set a target share of customers who review and count it weekly.** This is the owner's number for the whole business. Give staff a target for asking everyone, never a number of reviews to bring in.
 
-**Where his version needs changing.** He has suggested taking an item off the bill for a review, or paying staff per five-star review. Many review sites and consumer rules ban or limit rewards for reviews and any request for positive-only ones. Teach this form: ask every customer, ask for an honest review, never filter who gets asked by how happy they seem, and read the site's terms before attaching any thank-you. If a thank-you is allowed, give it on the spot. "Next time" offers get ignored.
+**Where his version needs changing.** He has suggested taking an item off the bill for a review, or paying staff per five-star review. He has also suggested asking customers to name the person who served them. Google's review policy (read December 2026) bans discounts or free items for a review, asking only happy customers, pressing people to review on the premises, setting staff a number of reviews to collect, and asking for reviews that name staff. Many other review sites and consumer rules ban or limit rewards for reviews and any request for positive-only ones. Teach this form: ask every customer, ask for an honest review, never filter who gets asked by how happy they seem, and read the site's terms before attaching any thank-you. If a site and local law allow a thank-you, give it on the spot for any honest review, good or bad. On Google, offer none.
 
 ## What to hand back
 
 1. The first-visit routine: the question, the marker, the surprise, and the card.
 2. The order of asks at each visit, with the share who rebook today and a target.
 3. The membership: the extras, the price, the terms in plain words, and the line for regulars.
-4. The review ask: the moment, the words, who asks, and the weekly target.
+4. The review ask: the moment, the words, who asks, and the owner's weekly count.
 5. Any loyalty scheme rules.
 6. One action for this week and the number that will show it worked.
 
@@ -93,8 +93,9 @@ For a local business the number of reviews matters as much as the score. Locals 
 - A membership that is only a discount.
 - Signing regulars up without a clear yes to the billing terms.
 - Asking only the happiest customers for reviews, or paying for five stars.
+- Giving staff a review quota, or asking customers to name staff.
 - Chasing a perfect score with a handful of reviews.
 
 ## Guardrails
 
-Free gifts and member extras must be real and honoured as written. Recurring charges need the price, billing dates, term, and cancel route stated before the customer agrees, and a clear yes. Prepaid visits are owed work, so write down refund terms. Review requests must go to everyone, ask for honest views, and follow each review site's rules. Rewards for reviews are banned or need disclosure in many places. Prize draws, stored credit, and auto-renewal have rules that differ by place, so have a lawyer check. Figures and hopes from Hormozi's own examples are not typical results. This is not legal, tax, or financial advice.
+Free gifts and member extras must be real and honoured as written. Recurring charges need the price, billing dates, term, and cancel route stated before the customer agrees, and a clear yes. Prepaid visits are owed work, so write down refund terms. Review requests must go to everyone, ask for honest views, and follow each review site's rules. Rewards for reviews are banned or need disclosure in many places. Clinics and other health businesses often face extra rules on free gifts, referral rewards, prepayment, and replying to reviews without revealing that someone is a patient. Prize draws, stored credit, and auto-renewal have rules that differ by place, so have a lawyer check. Figures and hopes from Hormozi's own examples are not typical results. This is not legal, tax, or financial advice.

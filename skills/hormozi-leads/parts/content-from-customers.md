@@ -18,7 +18,7 @@ Content that needs its own sit-down recording never reaches high volume. Design 
 - **Good:** record real meetings and calls, then pull out the useful moments.
 - **Better:** set up occasions. A service firm brings each client in and walks through their results on camera. A product firm films the product being fitted or used.
 - **Too few customers:** offer a free audit or free work in public, on the stated condition that it is recorded and published.
-- **Local trade:** the crew lead films before and after on every job and ends with the customer's own words.
+- **Local trade:** the crew lead films before and after on every job, once the customer has agreed, and ends with the customer's own words. Keep house numbers, children, and private belongings out of shot.
 
 When one format works, make many more of the same kind right away. The audience has already voted. "This can't work for my business" usually means nobody has designed the occasion yet.
 
@@ -47,7 +47,7 @@ Remove customer names and private details before posting.
 For a product whose customers already photograph or film the result. Customers make the ads.
 
 1. Ask customers to post a short clip of their result and what it cost them, and show them how.
-2. Reward the post, and the permission to reuse it, with a bonus kept back for this, such as an extra guide.
+2. Reward the post, and the permission to reuse it, with an extra bonus, such as an added guide. It must not be something they already paid for. The bonus is the same for a good or a poor result, and the customer says in the post that they got something for it.
 3. Collect a steady batch each week (his example was twenty to thirty) and post them all as normal content.
 4. When one takes off, add a few seconds of call to action at the end and run it as a paid ad. Then recut it several ways.
 
@@ -63,12 +63,12 @@ This is the customer-made version of `parts/content-system.md`, "The content, ad
 If customers come because the founder is on camera, the founder cannot step back. Build routines that turn out ads and proof from customers. Pick two or three to start:
 
 1. **Weekly sweep.** Collect kind words posted in the customer group and pass them to whoever makes the marketing.
-2. **Reward testimonials** with credit, extras, or a trial of a higher service level.
+2. **Reward testimonials** with credit, extras, or a trial of a higher service level. Reward the time given, not the praise, and disclose it. Keep rewards away from public review sites, since many ban them.
 3. **Before-and-after timeline.** When a customer gives a testimonial, cut their recorded sales call, first session, and check-ins into one story of the change.
 4. **Capture the delivery moment** every time, as a standard step (see "Build proof into delivery").
-5. **A small bonus for support staff** for each happy quote they capture.
-6. **Turn existing public reviews into ads.**
-7. **The "not for you" ad.** A funny harsh review, shown as it was written, tells the wrong buyer to stay away and the right one that this is their place.
+5. **A small bonus for support staff** for each honest customer comment they capture with permission, kind or critical.
+6. **Turn existing public reviews into ads.** Ask the reviewer first and check the review site's terms.
+7. **The "not for you" ad.** A funny harsh review, shown as it was written, tells the wrong buyer to stay away and the right one that this is their place. Hide the reviewer's name and never mock them. If the complaint is fair, fix it instead.
 
 Creators and affiliates making content are a further source. See `hormozi-scale`.
 
@@ -98,6 +98,8 @@ Ask: "If you stopped appearing tomorrow, which of these would still produce an a
 - Get written permission before recording, publishing, or reusing a customer's call, message, clip, face, or name. Let them withdraw it.
 - Rewarded posts, testimonials, and reviews may need a clear disclosure, and some review sites ban rewards. Check the rules of the country and the platform. This is not legal advice.
 - Never edit a review or testimonial so its meaning changes, and never invent one.
+- Never make a reward depend on a positive review or a good result.
+- Health, legal, money, and children's services may have strict limits on filming or using client stories, even with permission. Check first.
 - Results shown must be typical, or clearly labelled as not typical.
 - Free audits or free work offered in exchange for recording must state that condition up front. Prize draws and contests are regulated in many places; check before running one.
 - Staff bonuses for quotes must never reward pressuring customers or faking praise.

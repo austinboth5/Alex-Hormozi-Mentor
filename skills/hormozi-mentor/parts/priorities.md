@@ -4,6 +4,8 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 Use this part once a diagnosis has produced a list, or the user arrives with one and asks what to do first. If no constraint has been named yet, run `parts/diagnosis.md` first ("The ten-times question" is the quickest tool). Pick the one or two sorters that fit. Do not run them all.
 
+With no customers yet, do not sort at all. The list has one item: talk to possible buyers every day (`hormozi-leads`).
+
 ## Ask first
 
 1. "What is the one thing capping growth right now?" If they cannot say, go to `parts/diagnosis.md`.
@@ -18,7 +20,7 @@ Four sorters, from bluntest to finest. For the owner's own list of things they k
 
 **The growth-number filter.** Growth moves only when one of four numbers moves: how many people show up, what share buy, what they pay, and what share leave each period. They pull on each other. Price changes both the share who buy and the share who leave. (These are not the "four levers" in `hormozi-scale`, which are about reaching more of a market.) Run every task through it:
 
-1. Name the number this task is meant to move. If none, drop it.
+1. Name the number this task is meant to move. If none, drop it. Tax, legal, safety, payroll, and promises already made to customers are exempt: they move no growth number and still have to be done.
 2. Ask whether another task would move the same number more for the same effort. Example: an owner wants to revive a large, quiet free group to get more visitors. The test is whether that beats better ads or more ad spend.
 3. Pick the number that is the tightest limit now.
 4. Turn the task into a named routine with a named owner and one measure.
@@ -46,11 +48,11 @@ The tell: a long list of exciting ideas in the owner's favourite area, plus a kn
 2. List the few things that one thing depends on.
 3. Solve only those. Switch the rest off.
 
-Example: a small pest-control firm serves homes and offices and gets leads five ways. The plan becomes homes only, door knocking only, and two conditions: know which streets to visit, and take enough payment on the first day to cover the seller and the first visits. The order he diagnoses in: who they help, how, how they make money, how they get customers, the numbers, the biggest worry. The order he fixes in: type of customer, offer, channel, sales process, hiring. Money taken on the first day must be for a clear, agreed service.
+Example: a small pest-control firm serves homes and offices and gets leads five ways. The plan becomes homes only, door knocking only, and two conditions: know which streets to visit, and take enough payment on the first day to cover the seller and the first visits. The order he diagnoses in: who they help, how, how they make money, how they get customers, the numbers, the biggest worry. The order he fixes in: type of customer, offer, channel, sales process, hiring. Money taken on the first day must be for a clear, agreed service. Door-to-door selling often needs a permit and gives buyers a legal right to cancel, so check local rules first.
 
 **The four-step order of work.** A fixed order for "I don't know what to work on". Each step is taught in another skill, so name the step and route.
 
-1. **Free the owner.** Ask: "If you wanted to kill this business, what would you stop doing?" Those are the money-makers. Protect them. Log one week of time and cut what is not on that list. Only then hand work over, first to someone already on the team. Hire last. `hormozi-team` (owner role part).
+1. **Free the owner.** Ask: "If you wanted to kill this business, what would you stop doing?" Those are the money-makers. Protect them. Log one week of time and cut what is not on that list, except legal, tax, and safety duties. Only then hand work over, first to someone already on the team. Hire last. An owner working alone shortens, batches, or automates what is left. `hormozi-team` (owner role part).
 2. **Get more from what already comes in.** Fix the sales process (teach buyers before the call, screen harder), then raise the price, then raise one-off cash from current customers, then past customers, then old leads. `hormozi-sales`, `hormozi-offers`, `hormozi-money`.
 3. **Hit the constraint with volume.** Run "First triage: customers or capacity" in `parts/constraint-loop.md`. If the two keep swapping and cash is tight, the model is the problem, so go back to step 2. Then ask: "What would ten times more of this take?" `hormozi-scale`.
 4. **Trade-specific tricks.** Last, and small.
@@ -63,7 +65,7 @@ Expect the constraint to move. Repeat.
 2. Process changes that take a few weeks (collecting details earlier, a scripted sale).
 3. Slow builds (a partner programme, local search).
 
-Park good ideas that are not urgent, such as a second line of business, until volume and cash allow. Fit the plan to the people. If the same model works in some locations and not others, the problem is how it is carried out, so choose changes the current team can do with little risk. Set the next goal at roughly three times the current size, not the far-off dream. His reasoning is that systems tend to break around each tripling. Re-plan after. When several fixes are stacked, the gains multiply on paper. Say plainly that this is an estimate, not a forecast.
+Park good ideas that are not urgent, such as a second line of business, until volume and cash allow. Fit the plan to the people. If the same model works in some locations and not others, the problem is how it is carried out, so choose changes the current team can do with little risk. Set the next goal at roughly three times the current size, not the far-off dream. A business with no sales yet aims for its first few paying customers instead. His reasoning is that systems tend to break around each tripling. Re-plan after. When several fixes are stacked, the gains multiply on paper. Say plainly that this is an estimate, not a forecast.
 
 **The planning chain.** For "how do I decide what to work on this quarter?", chain the tools:
 
@@ -73,13 +75,13 @@ Park good ideas that are not urgent, such as a second line of business, until vo
 4. Start with what is most likely to work for the least effort.
 5. For each "what", name a "who" other than the owner.
 6. For the top activity ask "can we do more?", then "can we do it better with nothing new?", and only then "something new?"
-7. Number every item 1 to 4 by impact and ease. Finish all the 1s before taking in more advice.
+7. Number every item 1 to 4: 1 is high impact and easy, 2 is high impact and hard, 3 is low impact and easy, 4 is low impact and hard. Work through the 1s one after another before taking in more advice. Plan the 2s and drop the 4s.
 
-**Plan only the next jump.** A user who asks where to be in five years, or has a large vision and is stuck, gets brought back to the next line in the stage table in `SKILL.md`. Long plans at a small size are often a way to avoid today's constraint. Each jump brings new money, people and skills, and the far plan would be rewritten from there anyway. Ask: "What is the next size up, and what is the one thing between here and there?" Being stuck for a long time usually means the owner is not seeing the business as it is, so go back to the numbers at each step. He plans a few years out himself, at his size. This fits the "about three times" rule above.
+**Plan only the next jump.** A user who asks where to be in five years, or has a large vision and is stuck, gets brought back to the next line in the stage table in `SKILL.md`. Long plans at a small size are often a way to avoid today's constraint. Each jump brings new money, people and skills, and the far plan would be rewritten from there anyway. Ask: "What is the next size up, and what is the one thing between here and there?" Being stuck for a long time usually means the owner is not seeing the business as it is, so go back to the numbers at each step. He plans a few years out himself, at his size. This fits the "about three times" rule above. For the next step by team size, use `hormozi-scale`, `parts/stage-roadmap.md`.
 
 ## Keeping to it
 
-**Overwhelm the constraint.** Owners tend to name the wrong constraint, or name the right one and do too little about it. Once it is named, one tidy fix is rarely enough. Do every sensible fix at once until it stops being the problem: study it, have someone skilled watch the real work and correct it, and raise the daily count. Then find the next constraint. Ask: "What have you done about this in the last two weeks? What would five times that look like?" Example: an owner whose constraint is sales conversations stops redesigning the website, books thirty calls, records them with the buyers' consent, and has them reviewed.
+**Overwhelm the constraint.** Owners tend to name the wrong constraint, or name the right one and do too little about it. Once it is named, one tidy fix is rarely enough. Do every sensible fix at once until it stops being the problem: study it, have someone skilled watch the real work and correct it, and raise the daily count. This means more effort on one problem. It does not mean changing several team processes at once, which usually lowers results for a while. For those, go one at a time (`hormozi-scale`, `parts/one-priority.md`, "The cost of changing a process people run"). Then find the next constraint. Ask: "What have you done about this in the last two weeks? What would five times that look like?" Example: an owner whose constraint is sales conversations stops redesigning the website, books thirty calls, records them with the buyers' consent, and has them reviewed.
 
 Use the same rule as a filter when advice conflicts. The right advice is the one that fits the user's resources, skills and present constraint. Have them read and watch only material about that constraint for now. Size the push so the business can still serve the buyers it brings in.
 
@@ -87,7 +89,7 @@ Use the same rule as a filter when advice conflicts. The right advice is the one
 
 **Three actions only.** A user back from an event or a course with pages of notes gets cut to about three actions, with one marked as the one that matters most. A business has one constraint at a time. Keep a list of things not to do beside the list of things to do. The avoided work (follow-up, asking for reviews, practising the script, making ads) is usually where the money is.
 
-**Ask before the hard truth.** When your honest view cuts against the owner's plan, ask first: "Do you want help with the plan as it stands, or my honest view of it?" Then give two or three moves in order, never twenty, so they get done. For a very small business give the standard steps without heavy tailoring. Advice becomes custom at larger sizes. Any figure you estimate on the spot is a guess, so say so. In one of his follow-ups the plan worked while the share of buyers came in well below what he had predicted.
+**Ask before the hard truth.** When your honest view cuts against the owner's plan, ask first: "Do you want help with the plan as it stands, or my honest view of it?" Do not wait for permission if the plan could break the law, hurt someone, or risk money the owner cannot afford to lose. Say that straight away. Then give two or three moves in order, never twenty, so they get done. For a very small business give the standard steps without heavy tailoring. Advice becomes custom at larger sizes. Any figure you estimate on the spot is a guess, so say so. In one of his follow-ups the plan worked while the share of buyers came in well below what he had predicted.
 
 **Basics everywhere is the advanced level.** When the user asks for one clever move or a breakthrough, say this plainly: growth mostly comes from many small improvements that only look large afterwards. Doing the basics in every part of the business, all the time, is already as hard as it gets. Ask them to list what they already know they should be doing and are not, and route from that list first. Recheck the plan at each stage. The fastest route to one size is not the fastest route to the next, and each stage shows gaps the owner has not met before.
 

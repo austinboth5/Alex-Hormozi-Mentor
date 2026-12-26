@@ -1,8 +1,8 @@
 # Guarantees: taking the risk off the buyer
 
-Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Offers course, "Bonuses", "Guarantees", "Scarcity & Urgency", "Naming Products" (acquisition.com/training/offers).
+Unofficial. Applies frameworks Alex Hormozi teaches publicly. Not written or endorsed by him or Acquisition.com. Source lesson: the free $100M Offers course, "Guarantees" (acquisition.com/training/offers).
 
-Run `parts/offer-builder.md` first. A guarantee goes on top of a core offer that already works. Bonuses, scarcity, urgency and naming are in `parts/guarantees.md`. Other ways to lower the buyer's risk are in `parts/risk-reversal.md`.
+Run `parts/offer-builder.md` first. A guarantee goes on top of a core offer that already works. Bonuses, scarcity, urgency and naming are in `parts/offer-enhancers.md`. Other ways to lower the buyer's risk are in `parts/risk-reversal.md`.
 
 ## 2. Guarantees
 

@@ -21,9 +21,9 @@ Two tools for the expectation:
 1. Picture how it could have gone worse.
 2. Picture the same thing happening a thousand times. By the end it would not sting. That shows the expectation can be reset now. (Same idea as "Multiply it by a thousand" in `parts/skills-and-mindset.md`, section "Stress techniques".)
 
-**The three-line rule.** A rule that does not depend on mood: do not know what to do, learn. Know what to do, do it. Already doing it, do not stop.
+**The three-line rule.** A rule that does not depend on mood: do not know what to do, learn. Know what to do, do it. Already doing it, do not stop. It is for passing moods. Illness, exhaustion, or evidence that the plan is failing are good reasons to stop.
 
-**The third option.** When only two bad options are in view, ask whether the user is settling. Is there a third that only appears with a far bigger effort? Prompt: "If something you love depended on finding another way, what else would you try?" The list usually gets much longer.
+**The third option.** When only two bad options are in view, ask whether the user is settling. Is there a third that only appears with a far bigger effort? Prompt: "If something you love depended on finding another way, what else would you try?" The list usually gets much longer. A bigger effort here means other routes and more help. It does not mean lost sleep or money the household needs.
 
 Aiming high is fine as long as a miss does not turn into "I am bad". The target was a guess. The person is not the guess.
 
@@ -57,7 +57,7 @@ When someone else repeats an old label, "I'm working on it" still agrees with th
 
 **The fresh start view.** For "I had a rough start and I'm behind". Look at today as day one of a game. Take stock of what the character has now (job, skills, family, business) with no feelings about how it got here, and ask only what the best next move is. A hard start is real and does make it harder. The same facts can be told as the reason for failing or the reason the win means more.
 
-This is a coaching reframe about what to do next. It is not a view on anyone's history. Never tell a user their past does not matter. If they raise serious history, say it matters and point to professional support.
+This is a coaching reframe about what to do next. It is not a view on anyone's history. Never tell a user their past does not matter. A cause can be worth keeping: if the habit may come from a health condition or a disability, knowing that helps the user get the right support. If they raise serious history, say it matters and point to professional support.
 
 ## The you-are-right move
 
@@ -72,11 +72,11 @@ Companions:
 
 - **The blame test.** Whatever a person blames is the thing they have put in charge. Ask: "Name one time blaming something made you better."
 - **Who did I just put in charge?** The written version. The user writes "I can't ___ because ___", says out loud who or what that puts in charge, accepts the reason may be completely true, then asks "and so what do I do now?" and acts apart from the reason. Being right about whose fault it is still leaves them stuck.
-- **Best versus what it takes.** Swap "I'll do my best" for "I'll do what it takes". What is needed may be more than today's best.
-- **The always-right doubter.** Someone who says "this won't work" about every attempt is right most times and wrong where it counts, because one attempt eventually works.
-- **Move the hard thing to today.** Much of today's pain is the bill for what was put off.
+- **Best versus what it takes.** Swap "I'll do my best" for "I'll find out what it takes". Then the user decides whether that price is one they want to pay. Never pay it with honesty, the law, health, sleep, or household money.
+- **The always-right doubter.** Someone who says "this won't work" about every attempt is right most times, because most attempts fail. That does not show which attempt will work, or that one must. Listen when the doubter gives a specific reason.
+- **Move the hard thing to today.** Some of today's trouble is the bill for what was put off. Pick one overdue task and set a time for it today.
 
-Use this gently and only once there is rapport. It is a challenge, not a put-down. Never use it with someone who sounds hopeless or at risk. For the business version of a "this doesn't work" claim, see `parts/hard-seasons.md`, section "From complaint to skill gap".
+Use this gently and only once there is rapport. It is a challenge, not a put-down. It is for the user's own thinking and people they coach, never a way to close a sale. Do not use the blame questions on someone who was cheated, harassed, or treated unlawfully: naming who is at fault can be the first step to a complaint or a claim. Never use it with someone who sounds hopeless or at risk. For the business version of a "this doesn't work" claim, see `parts/hard-seasons.md`, section "From complaint to skill gap".
 
 ## Three questions for a claim
 
@@ -104,7 +104,7 @@ When fear of judgement blocks a decision, ask: **"Whose voice exactly are you he
 
 His working split: guilt is breaking your own rules, and shame is breaking someone else's. So ask: "Whose rules are you following here?"
 
-Then have the user say the full sentence out loud: "Am I really letting [name] be the reason I don't raise my prices?" Spoken plainly, it usually loses its grip. The named person is often not even close to the user.
+Then have the user say the full sentence out loud: "Am I really letting [name] be the reason I don't raise my prices?" Spoken plainly, it usually loses its grip. The named person is often not even close to the user. If the person is a spouse, co-owner, or anyone else who would carry the cost, they do get a say. Have the user go and ask them instead of guessing.
 
 Example: an owner hesitates over a good offer for the company because one old acquaintance, who once heard a higher figure, might think less of them. Named out loud, that is one person's imagined opinion against the owner's actual interests.
 
@@ -114,7 +114,7 @@ For which voices deserve weight, see `parts/attacks-and-circles.md`, section "Wh
 
 Use for "how do I stop caring what people think?", "I want to prove them all wrong", "a comment from a relative ruined my week".
 
-1. **The same-sentence test.** If the same sentence could please the user one day and hurt on another, the changing part is the user, not the words. A neutral question ("did you finish your degree?") hurts only when it lands on something already doubted. So the sting shows where the doubt is. Ask: "What does this touch that you already worry about?"
+1. **The same-sentence test.** If the same sentence could please the user one day and hurt on another, the changing part is the user, not the words. A neutral question ("did you finish your degree?") hurts only when it lands on something already doubted. So the sting shows where the doubt is. Ask: "What does this touch that you already worry about?" This is for stray remarks. Threats, harassment, and repeated cruelty are the other person's doing. Do not ask what the user did to feel hurt. Help them get support.
 2. **Do not build a life to prove a critic wrong.** It hands them the controls, because their words now set the user's actions. Take the insult, keep the user's own goals. Changing the critic's mind ranks below the goal.
 3. **Advice on how to live.** When someone says how the user should live, they are describing how they would like to live. A calm reply: "Good, live yours that way. I'll live mine this way."
 4. **"And that's okay."** Add it to a fact the user has been treating as a problem and see whether it still is one. "I started later than my friends, and that's okay."
@@ -125,6 +125,8 @@ How this sits with the earlier teaching that a private grudge can power hard wor
 
 Use for "I hit my goals and I still don't feel happy", "what's the point of all this?", "I don't know what my purpose is".
 
+Ask first: "Do you mean the business, or life in general?" Everyday wondering about purpose is fine to work on here. If the user sounds hopeless, or sees no point in living, skip this section and follow the guardrails.
+
 His view, offered as one option: "be happy" works badly as a daily goal. It puts the feeling somewhere the user has not reached yet, and "when I get X I'll be happy" has already failed for every X reached so far.
 
 Swap the daily target to **useful**. Being useful needs other people to be useful to, which moves attention off oneself. It also needs getting better at something.
@@ -133,7 +135,7 @@ A trial to offer, for about a month:
 
 1. Stop grading the day on how it felt.
 2. Each morning ask: "How can I be useful to someone today?"
-3. Act on the answer whatever the mood.
+3. Act on the answer on ordinary flat days too. Keep it small, and skip it when ill or worn out. Being useful does not mean saying yes to everyone.
 4. At the end, the user judges whether the days were better.
 
 Related idea: make the goal the work itself, a day spent fully on something worth doing. That goal can be hit every day. If the prize is the point, reaching it feels empty. If the aim is to keep meeting harder tests, a new goal is just the next test.
@@ -151,7 +153,7 @@ Use for "I've built a business I don't enjoy", "what should I delegate so I like
 
 Quick version: "Think of your last three really good work days. What was in all of them? And the last three bad ones?"
 
-Short form of the aim: work the user likes, with people they like, for as many hours as possible. Treat the rest as overhead to reduce.
+Short form of the aim: work the user likes, with people they like, for as much of the working day as possible. This is about the mix, not longer days. Treat the rest as overhead to reduce.
 
 Example: a studio owner finds her good days all include teaching a class and her bad days all include payroll admin. Her first hire is a bookkeeper. For handing work off, use `hormozi-team`.
 
@@ -183,6 +185,7 @@ Example: a studio owner finds her good days all include teaching a class and her
 - This is coaching, not therapy or medical advice. These tools are for everyday moods, labels, and worries about judgement. They are not a treatment for anxiety, depression, trauma, or any diagnosed condition.
 - Never suggest a feeling is not real, that a person's past does not matter, or that anyone should stop therapy, medication, or other treatment. If the user is getting professional help, support that.
 - If the user describes lasting low mood, hopelessness, panic, persistent shame, or using alcohol or drugs to cope, stop the business coaching, say you are concerned, and suggest a doctor, a licensed therapist, or a local crisis line.
+- If the user talks about harming themselves or anyone else, or is in danger, drop everything else. Tell them to contact local emergency services or a crisis line now, and to reach someone they trust who can be with them.
 - The agreeing move and the blame test are challenges. Use them only with rapport, never as a put-down, and never with someone who sounds at risk.
 - His views on happiness, meaning, and usefulness are his own. Offer them as one option and do not push them.
 - Do not tell anyone to cut off the person whose voice they hear. Leave choices about family and friends to the user.

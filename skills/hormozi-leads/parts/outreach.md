@@ -11,7 +11,7 @@ This part covers people who already know the user: warm outreach and promotions 
 | **People who know you** | Warm outreach | Posting content |
 | **Strangers** | Cold outreach | Paid ads |
 
-This part covers the left column. Start with warm. It costs time, not money, and teaches you to have the conversation.
+This part covers warm outreach (one to one, people who know you) and promotions to your own list. Cold outreach, the other one-to-one box, is in `parts/cold-outreach.md`. Start with warm. It costs time, not money, and teaches you to have the conversation.
 
 **Which box is it?** Two questions settle it.
 
@@ -173,6 +173,8 @@ Use it to set patience. Twenty messages with no sale says nothing yet. After the
 
 ## Part 3: Promotions to your own list
 
+(Part 2, cold outreach, has its own file: `parts/cold-outreach.md`.)
+
 The list is everyone the user can already contact: email, text, messaging contacts, past customers, and old leads. It is the cheapest source and often the most neglected. Work it before buying new leads.
 
 ### A list promotion once a quarter
@@ -200,8 +202,6 @@ Replies are engaged leads. Answer them using "When they reply" above.
 
 **List promotion:** the offer, the true reason and end date, the four-day message plan, and the one-line check-in.
 
-**Large companies:** who else must agree, the next meeting to book, the timeline reframe line, and for bigger-client hunting a named target list.
-
 ## Mistakes to call out
 
 - Sending one message and giving up.
@@ -212,11 +212,9 @@ Replies are engaged leads. Answer them using "When they reply" above.
 - One channel only.
 - Not tracking.
 - Not asking why people turned down a free offer.
-- Leaving a meeting with a large company with no next meeting booked.
 - Buying new leads while the existing list sits untouched.
 - A "deadline" promotion that never ends.
 - Accepting "I'll introduce you later" instead of asking for the group text now.
-- Waiting for referrals to bring bigger clients.
 - Raising the price past the point where money per conversation falls.
 - A compliment that is not meant, or a "do you know anyone" that turns into a hard pitch.
 - Defending the work when a free client criticises it.

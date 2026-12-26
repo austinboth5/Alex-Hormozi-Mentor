@@ -13,8 +13,8 @@ Use this part when the user wants other businesses to send them customers, asks 
 
 ## Three rules for partners
 
-1. **Give first.** Send the partner a few customers, then call. They will want more of what they just received.
-2. **Pay at least what a customer costs to win elsewhere.** The money goes either to an ad platform or to another small business, and referred customers are usually worth more.
+1. **Give first.** Send the partner a few customers, then call. They will want more of what they just received. With no customers to send yet, give something else first: a free session for the partner, or useful help with no strings.
+2. **Pay at least what a customer costs to win elsewhere.** The money goes either to an ad platform or to another small business, and referred customers are often worth more (check the user's own records). The margin still sets the limit. If that figure is above the ceiling in "Set the commission" in `parts/affiliates.md`, pay the ceiling or offer a slice of the service instead.
 3. **Never count the other person's money.** Judge the deal only from the user's own side of the table. Deals die when one side resents what the other will make. A partner who earns a lot is a motivated partner.
 
 Go further where the numbers allow:
@@ -42,16 +42,16 @@ The standard small referral percentage moves nobody, because every firm offers i
 **Let the partner sell a slice and keep all the money**
 
 1. Carve off a small piece of the service, such as three sessions.
-2. Let partner businesses sell it to their customers and keep every dollar, or bundle it into their own package. Set a floor at the user's normal price, so buyers are not bargain hunters.
+2. Let partner businesses sell it to their customers and keep every dollar, or bundle it into their own package. Ask them to present it at the user's normal price, so buyers are not bargain hunters. Get legal advice before requiring a minimum price, because fixing what a reseller charges is illegal in many places.
 3. The user's only cost is delivering it.
 4. Make the hand-off easy with a booking link.
 5. When delivering, offer the main service.
 
 This beats "I send you people, you send me people". A swap does not scale, because the user never has enough referrals to keep many partners fed, and it leaves both sides feeling they owe. Stay out of the partners' own core services, and send any problem found in their area back to them. That is what lets many partners trust the user at once.
 
-Cost per customer = cost of delivering the slice ÷ the share who go on to buy more. These leads have already paid someone, so they tend to show up. Offer it to many small partners, and watch capacity. Free delivery to many partners' customers can swamp a small team, so cap the number per month.
+Cost per customer = cost of delivering the slice ÷ the share who go on to buy more. Made-up example: a slice that costs $30 to deliver, with one in four buying more, costs $120 per customer. These leads have already paid someone, so they tend to show up. Offer it to many small partners, and watch capacity. Free delivery to many partners' customers can swamp a small team, so cap the number per month.
 
-**Hand over the whole margin.** When there is no small piece to sell, tell the partner the full amount there is to work with: "I have this much. Keep it all, or pass half to your client as a discount. This is my floor." If direct prices are raised to make room, they must be real prices that direct buyers pay.
+**Hand over the whole margin.** When there is no small piece to sell, tell the partner the full amount there is to work with: "I have this much. Keep it all, or pass half to your client as a discount. This is my floor." The floor is what the user must be paid, not a rule on what the partner charges. If direct prices are raised to make room, they must be real prices that direct buyers pay.
 
 **Two sales.** When reaching trade partners for big jobs, such as architects or contractors, there are two sales to plan: one to the partner, one to the end buyer.
 
@@ -75,7 +75,7 @@ A partner who signs up and sends one customer is testing the user. Make it a fix
 
 1. Plan that first customer's experience in detail so it is outstanding.
 2. Call the partner afterwards and close the loop: it went well, and here is what happened. Share only what the customer is happy to have shared.
-3. In the same call, ask for the next ones by name: "Which of this week's clients would be a fit?" Never "do you have anyone?"
+3. In the same call, ask for the next ones by name: "Which of this week's clients would be a fit?" Never "do you have anyone?" The partner checks with each client before passing on a name.
 
 Then treat partners as a second tier of customer.
 
@@ -84,7 +84,7 @@ Then treat partners as a second tier of customer.
 - After a good trial, propose one promotion to the partner's whole list.
 - Long term, aim to become a step in the partner's own process. See "Get placed inside a partner's onboarding" in `parts/partners-and-launches.md`.
 
-Add a new channel only when every partner is followed up and visited regularly, and every possible partner in the area has been approached.
+Add a new channel only when every partner is followed up and visited regularly, and every likely partner in the area has been approached. The exception is dependence: if one partner sends most of the customers, start building a channel the user controls now. See "Your own channel, or someone else's tap" in `parts/reach-and-channels.md`.
 
 ## Multiply a partner method that already works
 
@@ -92,9 +92,9 @@ If a small one-time effort produced partners who keep sending customers, do not 
 
 Signs of a strong fit: a far higher yes rate from partner outreach than cold contact normally gets, and a real share of sales from only a handful of partners.
 
-1. Set a target of ten times the current partner count, and a daily outreach number to reach it.
+1. Set a target of ten times the current partner count, and a daily outreach number to reach it. Grow toward it in steps, and check the team can serve the extra customers at each one.
 2. List partner types by asking: "Who else serves this buyer at the same life moment?" List the triggers that send people to the user (a new job, a move, a wedding, a new baby) and who they hire around each.
-3. Find names by search, then social media, then list brokers. Send again when there is no reply.
+3. Find names by search, then social media, then list brokers where local law allows bought lists. Send again once or twice when there is no reply, and stop when asked.
 4. Make the pitch about the partner's own service working better. Example: a free first session for each of their new clients.
 5. Hand them ready links, images, and wording.
 6. Treat partners like customers. One gathering a quarter is plenty, ideally one room for all partners and their clients.
@@ -103,7 +103,7 @@ Choose partners on purpose. Who promotes the user shapes how the user is seen. S
 
 ## Pay per month the customer stays
 
-For a subscription with no cash for up-front fees, offer a small payment for every month a referred subscriber stays, instead of a flat fee per post. The first order stays profitable, and the partner cares about sending people who stick.
+For a subscription with no cash for up-front fees, offer a small payment for every month a referred subscriber stays, instead of a flat fee per post. The first order stays profitable, and the partner cares about sending people who stick. Pay only after each monthly payment has cleared, and check there is still profit left after it.
 
 What worked for one box company he describes: a stand-alone email from the creator to their own list introducing the product with an offer, followed by a "last chance" email. Single social posts did little. Ask: "Does this partner have an email list, and would they send a stand-alone email?" The "last chance" must match a real end date.
 
@@ -133,7 +133,7 @@ What worked for one box company he describes: a stand-alone email from the creat
 
 ## Guardrails
 
-- Referral fees are restricted or banned in some fields, and often must be disclosed to the customer. Check local and industry rules before paying anyone. Partners should tell their clients when they earn from a recommendation.
+- Referral fees are restricted or banned in some fields, and often must be disclosed to the customer. Check local and industry rules before paying anyone. Partners must tell their clients, and creators their audience, when they earn from a recommendation.
 - Prices, floors, discounts, "free", and deadlines must be true. Do not raise a direct price that nobody pays just to make a partner discount look bigger.
 - Share a customer's details or story with a partner only with that customer's consent.
 - Outreach to partners follows platform rules and local marketing law.

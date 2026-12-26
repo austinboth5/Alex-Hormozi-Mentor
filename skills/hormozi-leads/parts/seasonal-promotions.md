@@ -23,13 +23,13 @@ Use this when the user sells products, mostly through an online or physical stor
 
 **Ask hard on the peak day, give for the rest of the year.** The goodwill built in the quiet months is what makes the hard ask land. See "Giving and asking" in `parts/content.md`.
 
-**A very cheap first order.** If the user knows what a customer is worth over time, a peak day with many new visitors is the moment for a low-priced first order that leads into repeat buying. Do the sum first with gross profit, not revenue. See `hormozi-money`.
+**A very cheap first order.** If the user knows what a customer is worth over time, a peak day with many new visitors is the moment for a low-priced first order that leads into repeat buying. Do the sum first with gross profit, not revenue, and count delivery, returns, and card fees. The profit arrives months later, so skip this if the user cannot cover the loss until then or does not yet know how many buyers come back. See `hormozi-money`.
 
 ## Use a promotion to test products
 
 A promotion can double as market research.
 
-- **The limited box.** A limited box or bundle sold only to the existing list, filled mostly with best sellers plus a few items being considered for launch. Watch which new items fans like and ask them. One move gives sales, real scarcity, a reward for loyal buyers, and data for next year.
+- **The limited box.** A limited box or bundle sold only to the existing list, filled mostly with best sellers plus a few items being considered for launch. Say what is in the box and which items are new. Watch which new items fans like and ask them. One move gives sales, real scarcity, a reward for loyal buyers, and data for next year.
 - **Open early.** Open the seasonal shop earlier than rivals, so by the peak the user already knows what sells.
 
 Ask the user: "What are you thinking of launching, and how could a small number of fans try it inside something they already want?"
@@ -71,9 +71,11 @@ Example: a heating firm uses the first cold snap and the first heat wave.
 
 ## Guardrails
 
-- Deadlines, codes, and "limited" must be real. Close the sale when it says it closes.
+- Deadlines, codes, and "limited" must be real. Close the sale when it says it closes. Do not reopen the same deal under a new name the next day, and do not use a countdown that restarts for each visitor.
 - Seasonal messages must describe a real, likely problem. No scare stories.
 - "Was" prices and percentage-off claims must reflect a real earlier price. Pricing and sale-claim rules differ by place.
 - Any repeat order or subscription that follows a cheap first order needs clear consent, the price and timing stated before purchase, and an easy way to cancel.
+- Promise only the stock and delivery dates the business can meet. State any limits on the code beside the code.
+- Prize draws, contests, and giveaways have their own rules on entry, prizes, and terms, and differ by place. Check before adding one.
 - Email and text the list only with consent.
 - This is not legal or financial advice.

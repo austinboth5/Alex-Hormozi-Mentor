@@ -739,3 +739,7 @@ Between earlier and later videos (late 2023 to 2026). Where he changed his mind,
 - Reviews: several later videos reward customers or staff for five-star reviews. The skills teach asking everyone for an honest review and checking the review site's rules.
 - His on-the-spot estimates in live Q&A videos (close rates, take-up rates) did not always come true when owners reported back. The skills treat them as guesses.
 - Many later videos come from live workshops with guests and audience members. Guest opinions are labelled as such or left out.
+
+## Rules pages checked (not Hormozi material)
+
+- Google Maps user contributed content policy, prohibited and restricted content: https://support.google.com/contributionpolicy/answer/7400114 (read 2026-12-26). Used to check the review-request advice: no rewards for reviews, no asking only happy customers, no staff review quotas.

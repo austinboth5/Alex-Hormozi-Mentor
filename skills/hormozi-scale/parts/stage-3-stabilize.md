@@ -49,7 +49,7 @@ Example hook for a mobile bike repair firm: "Fix bikes all day. No shop counter,
 
 ### Sort applications against a written list
 
-1. Before reading any, write two lists. **Want:** results backed by facts, experience close to this job, skills that carry over. **Do not want:** unrelated background, too little or too much experience, the wrong skills.
+1. Before reading any, write two lists. **Want:** results backed by facts, experience close to this job, skills that carry over. **Do not want:** unrelated background, too little experience for the job, the wrong skills.
 2. Count how many pass to a first call. His target is about one in five. If almost nobody passes, suspect the post first, then the lists. With fewer than about 20 applications the share means little, so just judge each one against the lists.
 3. **Hire for the next 12 to 18 months, no further.** Someone from a far larger company may bring habits that need a big team around them. Ask, "Tell me about work you did yourself, with no team and little budget." This is about fit with the stage, never about age. Do not reject anyone for years of experience alone, since that can work as an age test. Ask the question and judge the answer. Keep the lists and a short reason for each decision.
 4. **Hold friends and family to the same bar.** What the first few people get away with becomes the culture, and it is hard to undo later.

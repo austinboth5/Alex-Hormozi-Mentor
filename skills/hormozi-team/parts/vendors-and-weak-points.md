@@ -19,6 +19,8 @@ A small business is fragile wherever money can stop at one point. Run four check
 
 **The cure for each is a spare path.** Fixing these makes the business better to own, sold or not.
 
+**Just starting?** With no customers or only a few, most of these checks will be open. That is normal. Win customers through one channel first, and fix now only what is free, such as a backup of files and logins in the business's own name.
+
 **Two fixes for a key person**
 
 - **Process and people.** Write down what they do and train others. This is the only option when the key person is the owner. See `parts/owner-role.md`, Stepping out.
@@ -59,6 +61,8 @@ The core of a business is getting customers and delivering what they bought. Han
 
 **The rule.** Have someone inside who knows more than the vendor: a technical co-founder or senior hire, possibly with a stake in the result. That person makes the vendor document the work and keeps getting competing quotes. Where they live does not matter. Answering to the owner does. Outside help is fine once someone inside can hold it to account.
 
+**Own the accounts from day one.** Whoever does the work, the domain, website, ad accounts, customer list, and code should sit in the business's own name, with the owner holding the main login. Put in writing who owns the work and what gets handed back at the end. This matters most to a small business that cannot afford a senior person inside.
+
 **A software business needs a builder inside.** Building software takes more skill and money than outsiders expect, so treat "it is nearly done" with doubt. If a service firm is funding a loss-making software side project, he sees two honest paths: sell the software to a larger firm that wants it, perhaps for about what it cost, or commit to it fully and drop the rest. Running both half-way is the expensive option.
 
 **How this fits the agency advice elsewhere.** `hormozi-scale` treats a marketing agency as a short-term way to learn a skill and bring it in-house. Both views agree: an outside firm can teach or support the core, but should not own it for good.
@@ -69,7 +73,7 @@ When one outside firm holds a vital function (the only lead agency, the only man
 
 1. **Spares.** Keep an approved, ready backup for anything vital in getting customers, selling, the product, and handling money. Example: a second payment processor already set up to take full volume. It looks like waste until the day it is needed, and it improves bargaining power today.
 2. **Matter to them.** Know what share of the vendor's revenue you are. A tiny customer gets tiny attention.
-3. **Contract terms.** A long notice period before they can stop serving you, and penalties tied to agreed service levels.
+3. **Contract terms.** A long notice period before they can stop serving you, and penalties tied to agreed service levels. A small customer may not get these. Then lean on fix 1, keep the commitment short, and keep a copy of your data.
 4. **Bring them inside.** If you are a large share of their work and they are good, ask what it would take to hire the team or buy the firm.
 
 **Warning sign.** A supplier asking for ever larger and earlier prepayment. Ask for what is already owed before sending more.
@@ -87,10 +91,11 @@ Ask: "If this supplier vanished tomorrow, could you ship next week?" If yes, kee
 Before paying to automate a task or build a tool, do one sum.
 
 1. Hours the task takes per year × the hourly cost of the person doing it = yearly saving.
-2. Build cost ÷ yearly saving = payback in years.
-3. Turn down long paybacks. The business will probably change before the tool pays for itself.
+2. Take off what the tool costs to run each year (subscription, upkeep).
+3. Build cost ÷ what is left = payback in years.
+4. Turn down long paybacks. The business will probably change before the tool pays for itself. Set the limit before getting quotes. A year or less is a cautious start (our guide, not his).
 
-Example: a manual report takes 3 hours a week, about 150 a year. The person costs 40 an hour, so it costs 6,000 a year. The quote to automate is 30,000. Payback is five years. No.
+Example: a manual report takes 3 hours a week, about 150 a year. The person costs 40 an hour, so it costs 6,000 a year. The quote to automate is 30,000, with no running cost. Payback is five years. No. The saving is only real if the freed hours go to useful work or are no longer paid for.
 
 Ask: "How many hours a week does it take, who does it, and what is the quote?"
 
@@ -122,6 +127,8 @@ Count fewer errors or faster service to the customer only if they are real and c
 - Exit fees and long terms must be clear to the other side before they sign. Do not bury them.
 - Ownership or multi-year incentives for a key person have legal and tax effects. Send the user to a lawyer and an accountant.
 - Hiring a vendor's team or buying a firm can be limited by contracts and employment law. Check first.
+- A vendor who handles customer or staff data brings privacy duties. Ask how the data is protected and whether a written data agreement is required locally.
+- An outside worker who works like an employee may be one in law, wherever they live. Check status and tax first.
 - Product safety and quality rules stay the user's responsibility even when production is outsourced.
 - His vendor stories, loss figures, and contract numbers are his history, not benchmarks.
 - This is business education, not legal, tax, or financial advice.

@@ -178,12 +178,10 @@ Example: a dance studio that is empty on weekday mornings, with a senior teacher
 When buyers can spread or borrow the cost, more of them buy, and at higher prices. He points to how lending holds up whole markets, such as education. Treat this as part of designing the offer, not only a rescue at the end of a sale.
 
 - Ask: "Is outside financing normal in your field? Could you offer terms yourself?"
-- Options: the user's own payment plan (see `parts/upsells.md`, 1. Payment plans) or an outside lender who pays the user up front (see `parts/cash-flow.md`, Prepay and pay in full).
+- Options: the user's own payment plan (see `parts/downsells.md`, 1. Payment plans) or an outside lender who pays the user up front (see `parts/cash-flow.md`, Prepay and pay in full).
 - When judging a new market, how easily buyers can pay over time is one thing to weigh.
 
 This is the area to be most careful in. Lending is regulated. Show the cash price, the total cost, and any interest or fees before the buyer agrees. Never push someone into debt they cannot carry, and never treat "everyone can find the money" as a reason to press. When someone says they cannot afford it, first check whether the value was made clear. Then take a real "no" as a no. Check local law. Not financial advice.
-
-### Make the add-on easy to use
 
 ### Two upgrade rates
 

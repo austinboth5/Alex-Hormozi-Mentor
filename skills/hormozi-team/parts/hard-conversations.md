@@ -8,6 +8,8 @@ Find the cause before any of these talks. Use `parts/managing-people.md`, Diagno
 
 **Before any talk that could change or end someone's job, tell the user to check the required process with an employment lawyer or HR adviser.**
 
+**Stop and get that advice first** if the person is ill, disabled, pregnant, on or about to take leave, or has recently raised a complaint, a safety worry, or a pay claim. Acting against them then can be unlawful even when the work is weak. A complaint of harassment, discrimination, or danger is looked into through a proper process. It is not settled with the talks below.
+
 ## Say to them what you say about them
 
 The person the owner thought about this morning and wished they had not is taking a large share of the owner's attention. The fix is one honest talk.
@@ -15,7 +17,7 @@ The person the owner thought about this morning and wished they had not is takin
 1. Ask the user: "What do you tell other people about this person?" Write down the facts in it.
 2. Say those same facts to the person, kindly and plainly. Pattern: "I've told other people you've been late and short with clients. I should have told you first. Here is what has to change in the next two weeks."
 3. Keep to what was said and done. Leave out guesses about what they meant.
-4. Set a short, specific improvement period. Put the review date in the calendar and hold it.
+4. Set a short, specific improvement period. Put the review date in the calendar and hold it. Write down what will count as met, what help they get, and what happens if it is not met. On the date, say which it is.
 
 **The evidence test.** Deal only with what happened. Would it be accepted as evidence by a neutral judge? "You said these words in Tuesday's meeting" passes. "I think you meant" and "I felt disrespected" do not. Opening with a theory about intent turns the meeting into an argument about the theory. Open with words or actions both people agree took place, then say what is wanted instead. Avoid "why did you" questions. Anyone can produce a reason that sounds fine, and it cannot be checked. Example: "The report was due Friday and arrived Wednesday. I need it on the day. What would make that happen?"
 
@@ -42,7 +44,7 @@ Teach the whole team the difference.
 
 Example: "The standard is quotes out within a day. Yours took three days this week. To stay in this role it needs to be one. Let's look at how your mornings are set up."
 
-Treat the gap as a missing skill first. Lateness may be a habit of planning on best-case travel time, which can be taught.
+Treat the gap as a missing skill first. Lateness may be a habit of planning on best-case travel time, which can be taught. Ask whether anything is in the way, since a health condition or caring duty may call for an adjustment and advice.
 
 Holding feedback back is being nice, not kind. Saying the label behind someone's back is no better. If there is no change after a fair chance, the kind act is helping them find a place that fits.
 
@@ -71,7 +73,7 @@ A boss who snaps at bad news stops hearing it, and decisions are only as good as
 1. Ask each team member, one to one: "What would you tell me if you knew I wouldn't get upset?"
 2. Keep a calm face and thank them, most of all when the answer stings.
 3. Expect blunt, practical answers: slow replies, late to meetings, hard to approach.
-4. Act on at least one item quickly, so people see it was safe to say.
+4. Act on at least one item quickly, so people see it was safe to say. If someone reports harassment, danger, or something illegal, do not promise to keep it secret. Say it has to be looked into, and get advice.
 5. If the first reaction is anger, wait a night before answering. Then ask "how do we make this less likely next time?" in place of going after the person.
 
 Take feedback the first time it is offered, so it does not have to get louder to be heard.
@@ -80,7 +82,7 @@ Take feedback the first time it is offered, so it does not have to get louder to
 
 For when the diagnosis is done, the person has had a fair written chance, and the owner still cannot act. See Guardrails first.
 
-Owners rarely delay out of fear. They delay because they like the person and worry about them, so they hold one more talk and blame their own communication.
+His view is that owners rarely delay out of fear. They delay because they like the person and worry about them, so they hold one more talk and blame their own communication.
 
 **Name the full cost with the user**
 
@@ -97,9 +99,11 @@ What the owner sees is the person on their best behavior. More tends to surface 
 - "I care about you. I also care about everyone else here and our customers, so this has to end."
 - "I may not be the right manager for you. Either way it isn't working, and it has to stop."
 
-**The 30-day self-test.** If the decision is made and the person is still there in 30 days, the owner is avoiding a hard talk.
+Give the real reason in one or two plain sentences and do not let a softer line hide it. Agree the wording, final pay, and paperwork with the adviser beforehand.
 
-If the owner has to take the work back for a while: expect it to take fewer hours than feared, tidy the process while close to it, and train the next person properly. Time spent lifting a weak performer could often lift a good one to great.
+**The 30-day self-test.** If the decision is made and the person is still there in 30 days, the owner is avoiding a hard talk. Legal steps, notice, or protected leave can rightly take longer. The test is whether the process has started.
+
+If the owner has to take the work back for a while: he expects it to take fewer hours than feared, tidy the process while close to it, and train the next person properly. Time spent lifting a weak performer could often lift a good one to great.
 
 **Timing.** His view is that trimming weak performers in good times reads as discipline, and in a downturn reads as panic.
 
@@ -136,7 +140,7 @@ People get promoted until they reach a job they cannot do, and guilt keeps them 
 
 Example line: "I'm bringing in someone with ten years of this behind them, and I want you to own the part you're best at."
 
-- Say only what is true. If the narrower job means less pay or a lower title, say so plainly.
+- Say only what is true. If the narrower job means less pay or a lower title, say so plainly. Check the contract first. In many places cutting pay or status needs the person's agreement.
 - If they are shocked, they were never told they were falling short. That is the owner's lesson.
 - **Prevent it:** do not hand out big titles early. A title sets pay expectations and blocks later hires.
 
@@ -160,10 +164,10 @@ When a whole team is weak, the root is often pay set too low: the business gets 
 1. Check pay against what the role needs. Write the job ad like an offer: headline, pay, hours, location, benefits, expectations. Keep the requirements in line with the pay.
 2. In place of removing everyone at once, hire experienced people at proper pay to work beside the current team.
 3. Tell the current team the standard and where each person stands against it.
-4. The difference shows quickly. In his telling many weak performers then leave on their own.
-5. Budget for two payrolls for a while.
+4. The difference shows quickly. In his telling many weak performers then leave on their own. Do not make that the plan. Making work unpleasant so that people quit can count as dismissal in law. Give the current team the same training and a fair chance to meet the standard.
+5. Budget for two payrolls for a while. Paying new people more for the same job can breach equal-pay rules and will be noticed. Raise current staff who meet the standard to the same pay.
 
-- Replace a harmful department leader fast.
+- Replace a harmful department leader fast, once the facts are checked and the required process is followed.
 - Stop spending effort persuading one person to accept the rules when another would be glad to.
 - If the team admires nothing about a leader, that leader's only tool is punishment.
 

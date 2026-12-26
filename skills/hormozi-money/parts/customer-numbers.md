@@ -29,18 +29,18 @@ Churn is the share of customers who leave each month. The customer count sum is 
 
 Example: 10 new customers a month, each worth 2,400 in lifetime revenue, settles at 24,000 a month. A business doing 35,000 today on those numbers is heading down.
 
-This assumes the pace of sales, churn, and price all hold. It shows a direction. It is not a promise.
+For one-time sales with no repeat buying there is no churn to use, so the settled figure is simply sales per month times profit per sale. This assumes the pace of sales, churn, and price all hold. It shows a direction. It is not a promise.
 
 ## Quick lifetime figures
 
 Two shortcuts for what a customer is worth. The fuller method is in `parts/lifetime-value.md`, Lifetime gross profit from your records.
 
-- **New business, little history.** Count customers at the start of last month. Count how many of those were still there 30 days later. Nine of ten staying means about 10% leave a month, so the average stay is roughly ten months. Multiply by monthly gross profit per customer. Treat it as a first guess and redo it each month.
+- **New business, little history.** Count customers at the start of last month. Count how many of those were still there 30 days later. Nine of ten staying means about 10% leave a month, so the average stay is roughly ten months. Multiply by monthly gross profit per customer. Treat it as a first guess and redo it each month. If nobody has left yet, the sum breaks (it says they stay forever). Count only the months customers have actually stayed so far.
 - **Established business.** Last year's total gross profit divided by the number of customers served. This comes out low for repeat buyers, which is the safe direction.
 
 **In a service, delivery cost includes the pay of the people doing the work and any money passed through** to others, such as ad spend bought for a client. A service can look like five to one on revenue and make nothing once those are counted.
 
-**"Is that a good cost per lead?" has no answer alone.** Work back: gross profit per customer, times the share of leads who buy, gives what one lead is worth. Compare the cost with that.
+**"Is that a good cost per lead?" has no answer alone.** Work back: gross profit per customer, times the share of leads who buy, gives what one lead is worth. That is the break-even point, not the target. Example: 900 of gross profit and one lead in twenty buying makes a lead worth 45. At three to one, the full cost per lead, with selling time counted, should be 15 or less.
 
 ## Where to start fixing
 
@@ -80,22 +80,22 @@ money per visitor   = subscriber worth x share of visitors who buy
 
 To compare two prices, divide one subscriber worth by the other. The answer is how much better the weaker one has to convert to draw level.
 
-Made-up example, using price for simplicity: 60 a month with a quarter leaving each month is worth 240. 100 a month with half leaving is worth 200. The lower price wins before conversion is even counted.
+Made-up example, using price for simplicity: 60 a month with a quarter leaving each month is worth 240. 100 a month with half leaving is worth 200. The lower price wins before conversion is even counted. 240 divided by 200 is 1.2, so the higher price would need 1.2 times as many buyers per visitor just to draw level.
 
 - **Hidden numbers.** If the billing dashboard does not show this, open the record of each cancelled member, note the total they paid, and average them.
-- **Sensitivity differs by price level.** A low price bought alone on a page moves conversion a lot. A high price sold by a person in conversation moves it little across a wide range.
-- **Nobody outside can say what to charge.** Pick a starting price, measure, move it, measure again. Review the price on a schedule.
+- **Sensitivity differs by price level.** In his experience, changing a low price that people buy alone on a page moves conversion a lot. Changing a high price sold by a person in conversation moves it little across a wide range.
+- **Nobody outside can say what to charge.** Pick a starting price, measure, move it, measure again. Review the price on a schedule. The simplest fair test shows everyone one price for a set time, then the other. Honour any price a buyer was shown, and never set a price by a personal trait. With few visitors, a small difference is probably chance.
 
 Before changing a price, also run `parts/money-model.md`, Check a price change first. Churn benchmarks he quotes come from one platform's paid groups, so do not use them as a target for other fields.
 
 ## When two prices earn the same
 
-His view changed over time. Record both and say when each applies.
+His view changed over time. Tell the user both, and which one fits them.
 
 - **Earlier view:** charge well above the market and raise the price first. This is still what `hormozi-offers` teaches for a core offer with strong value behind it.
-- **Later view, mainly for recurring products:** price so the customer feels they get far more than they pay for, because that is what makes people stay and tell others. When a test shows two prices bringing in about the same total, pick the lower one, as long as the margin stays healthy.
+- **Later view, mainly for recurring products:** price so the customer feels they get far more than they pay for, because that is what makes people stay and tell others. When a test shows two prices bringing in about the same total, pick the lower one, as long as the margin stays healthy. Compare total gross profit, not revenue.
 
-Why the lower one: the same money comes from more customers. More customers means more people to keep, more people to offer the next thing to, and more people talking. His example: he tested an add-on at several prices and the totals came out about the same. In hindsight he says he would have priced a yearly program lower and worked on renewals, instead of a higher price that most buyers paid once.
+Why the lower one: the same money comes from more customers. More customers means more people to keep, more people to offer the next thing to, and more people talking. This suits products and groups that cost little to deliver to one more person. For a one-person service, more customers for the same money is only more work, so take the higher price. His example: he tested an add-on at several prices and the totals came out about the same. In hindsight he says he would have priced a yearly program lower and worked on renewals, instead of a higher price that most buyers paid once.
 
 **The fear of annoying people who joined at the higher price.** The worst case is that they cancel and rejoin at the lower one. The fairer route is to move them to the new price and tell them.
 

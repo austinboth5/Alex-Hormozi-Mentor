@@ -172,6 +172,8 @@ When every client comes by referral and the user wants larger ones, waiting will
 
 **Cold:** the target buyer and list source, a small test plan, one personalization line, the high-value free offer with a short simple opener, manual or automated delivery, the follow-up schedule, daily volume, and the numbers to track weekly. Add a short voicemail if they call, and leads per rep if they have a team.
 
+**Large companies:** who else must agree, the next meeting to book, the timeline reframe line, and for bigger-client hunting a named target list.
+
 ## Mistakes to call out
 
 - Sending one message and giving up.
@@ -185,6 +187,8 @@ When every client comes by referral and the user wants larger ones, waiting will
 - Rewriting the cold script again and again when the free offer is the weak part.
 - A voicemail that hides who is calling or hints at a connection that isn't there.
 - Handing reps more leads than they can follow up.
+- Leaving a meeting with a large company with no next meeting booked.
+- Waiting for referrals to bring bigger clients.
 
 ## Guardrails
 

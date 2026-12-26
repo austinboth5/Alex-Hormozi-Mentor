@@ -10,13 +10,15 @@ Use this part when the user wants a specific referral campaign, better words for
 2. "Where in your process does someone ask, and who asks?"
 3. "What does a referrer get today, and what does their friend get?"
 
+With no customers yet, see "Too early for this part?" in `parts/lead-getters.md`. In health, law, finance, insurance, or property, see "Check the field before offering any reward" there before using any reward below.
+
 ## Three mistakes with referral programmes
 
 1. **Weak product, strong reward.** Nobody sends friends to something mediocre for money off. A reward can turn "I'd tell a few people" into "I'll tell everyone". It cannot create the urge.
 2. **Weak reward.** Most owners think theirs is good, and it is not. It must be big enough to change what people do, and not so big that people game it without using the product.
 3. **No reinvesting once it works.** Keep removing steps and keep training the people who ask.
 
-**How referrals really spread.** It is not one customer bringing one. It is closer to one in ten bringing ten, and nobody can tell in advance who. So serve everyone as if they were that person. When a big referrer appears, study what happened by accident and repeat it on purpose. Customers and partners keep promoting without being managed one by one, which staff and agencies do not, so they matter more as paid ads reach their limit.
+**How referrals really spread.** It is not one customer bringing one. His rough picture is one in ten bringing ten, and nobody can tell in advance who. So serve everyone as if they were that person. When a big referrer appears, study what happened by accident and repeat it on purpose. Customers and partners keep promoting without being managed one by one, which staff and agencies do not, so they matter more as paid ads reach their limit.
 
 ## When referrals can carry growth, and when they cannot
 
@@ -37,22 +39,22 @@ Keeping customers is required in both cases. Judge the product there by whether 
 Details that lift the asks listed in "Seven ways to ask".
 
 - **Ask "who", not "do you".** "Who else do you know who would want this?" makes people think of a name. A yes-or-no question gets a quick no.
-- **Trade a discount for introductions.** When a buyer asks for money off, give it in exchange for introductions made on the spot. Size it with sums: if about one in three introductions buys, three introductions are worth about one normal cost of winning a customer. That is the most to give.
+- **Trade a discount for introductions.** When a buyer asks for money off, give it in exchange for introductions made on the spot. Size it with sums: if about one in three introductions buys, three introductions are worth about one normal cost of winning a customer. That is the most to give, and only if the sale still makes a profit. The buyer asks each friend first, or sends the message personally.
 - **Or give service, not money.** Extra service with a higher stated value costs less than a discount and gets the customer using more. The stated value must be a real price.
-- **After payment.** Ask "Want to know how to get this for free?" and offer a set reward per referred buyer. Print blank lines for names on the paperwork so staff remember to ask.
-- **At a visible win.** Get the testimonial first. Then take a photo together and send a three-way message to one friend.
-- **Raise the partner early** for anything a partner or friend could join.
+- **After payment.** Ask "Want to know how to get this for free?" and in the same breath say how many paying friends it takes and what each one earns. Use "free" only if the reward can really cover the full price. Print blank lines for names on the paperwork so staff remember to ask. Contact nobody on that list until the customer confirms the friend agreed.
+- **At a visible win.** Get the testimonial first. Then, if the customer is happy to, take a photo together and send a three-way message to one friend who would welcome it.
+- **Raise the partner early** (the buyer's spouse or other half) for anything a partner or friend could join.
 - **Put "bring a friend" in every message.**
 
 If quoting a figure about people doing better with a partner, use a real, sourced one.
 
 ## The gift card play
 
-A referral campaign for existing customers. It needs no ad spend, and the thing given away is something the user would offer free to win a customer anyway.
+A referral campaign for existing customers. It needs no ad spend, and the thing given away is something the user would offer free to win a customer anyway. It suits consumer and local services with a small first service. It does not suit high-priced sales to companies.
 
 1. Pick a real occasion, such as a holiday or the business's anniversary.
 2. Set the card's value equal to the entry-level service.
-3. Sell it only to current customers, at a steep discount.
+3. Sell it only to current customers, at a steep discount. Check the business can afford to deliver every card sold.
 4. Rule: it must go to someone else.
 5. Limit: two per customer.
 6. At purchase, take each recipient's name and contact details, with the buyer's word that the friend is happy to hear from the business.
@@ -79,7 +81,7 @@ In one subscription company's test, members were offered either cash for referri
 To try it:
 
 1. Build a "send a friend a free first one" link.
-2. Charge the friend only for delivery, and say so plainly.
+2. Charge the friend only for delivery, and say so plainly. Do not let the free box roll into a paid subscription unless the friend is told the price and renewal date first and actively agrees.
 3. Ask at a happy moment. See "When to ask" in `parts/lead-getters.md`.
 4. Compare how long referred customers stay against the rest.
 
@@ -99,7 +101,7 @@ Track how many guests come and how many join. Quote no join rate to the user. Hi
 
 ## The review loop
 
-A line business ends when the customer gets a result. A loop business adds two steps: results turn into reviews and word of mouth, and those bring the next customers with no new effort. Most firms have no process for either step. Buyers tend to pick the listing with many more reviews over one with a perfect score and few. Each extra review is worth most when there are few, so effort here pays early.
+A line business ends when the customer gets a result. A loop business adds two steps: results turn into reviews and word of mouth, and those bring the next customers with no new effort. Most firms have no process for either step. In his view buyers tend to pick the listing with many more reviews over one with a perfect score and few, and each extra review is worth most when there are few.
 
 A process for an in-person service:
 
@@ -107,7 +109,7 @@ A process for an in-person service:
 2. **A different person makes the ask.** Not the one who served them. A manager works well.
 3. **Make it one step.** Hand over a QR code or link at that moment.
 4. **Point the code at one review site until that is strong,** then the next. Later, point it at a social follow or the text list.
-5. **Count reviews per customers served for each staff member.** Find who earns the most and teach what they do.
+5. **Count reviews per customers served for each staff member.** Find who earns the most and teach what they do. Use the count to learn, never as a target or quota for staff: review sites ban staff review quotas.
 6. **Show reviews wherever buyers look,** including on the wall.
 
 Keep it running after there are many.
@@ -119,13 +121,13 @@ Keep it running after there are many.
 He describes four reward styles: a surprise gift before the ask, merchandise, an instant discount on today's bill, and "unlockables" such as a training, a customers-only event, or a free month of a higher tier. He presents these as normal practice in exchange for public reviews. This skill does not. Coach it this way:
 
 1. **Check the rules first.** Several large review sites forbid any incentive for a review. Where a reward is allowed, it must be for an honest review of any rating, and usually disclosed.
-2. **Where incentives are not allowed, use the rewards for things the user controls:** a testimonial for the user's own site, a referral, or a check-in.
+2. **Where incentives are not allowed, use the rewards for things the user controls:** a referral, a check-in, or a testimonial for the user's own site. A rewarded testimonial must be honest, open to any opinion, and shown with a note that the customer received something.
 
 Three ideas carry over safely:
 
 - **Now beats later.** A small reward today works better than a bigger one next visit. Delay weakens a reward the way risk does.
 - **Pick by business type.** Merchandise suits consumer firms with regulars, and it is word of mouth that walks around. Unlockables suit business and online sellers, and a taste of the higher tier leads some to upgrade.
-- **A new location with no reviews.** Existing regulars can honestly seed it by trying the new site and reviewing it.
+- **A new location with no reviews.** Existing regulars can honestly seed it by really using the new site and reviewing that visit, with no reward.
 
 ## What to hand back
 
@@ -153,8 +155,8 @@ Three ideas carry over safely:
 
 ## Guardrails
 
-- Reviews and testimonials must be real, from real customers, and never paid for by rating. Check each review site's rules and local consumer law before offering anything for a review.
-- Referral rewards may need to be disclosed, and some fields (health, law, finance) limit or ban them.
+- Reviews and testimonials must be real, from real customers, and never paid for by rating. Check each review site's rules and local consumer law before offering anything for a review. Some professions limit asking for or publishing testimonials at all, and public replies must not reveal private client details.
+- The referrer should tell the friend about any reward. Disclosure is often a legal duty, and some fields (health, law, finance) limit or ban them.
 - Prize draws and giveaways are regulated in many places. Check the rules and publish the terms before running one.
 - Gift card expiry dates and fees are regulated in many places. Check before setting a short limit. Print the terms on the card.
 - Contact a gift recipient or a referred friend only with consent, and follow local rules on marketing messages.

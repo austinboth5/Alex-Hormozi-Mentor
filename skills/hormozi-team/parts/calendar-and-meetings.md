@@ -25,7 +25,7 @@ Two ways of using a day. He takes the idea from a well-known startup investor's 
 2. How many unbroken half-days did you, and each maker, get last week?
 3. What broke the others?
 
-**Helpers for a maker block:** decide beforehand the one thing the block is for, turn notifications off, keep the block at the same time each day (which time matters less than having one), and treat almost nothing as an emergency. Big projects can take several blocks in a row.
+**Helpers for a maker block:** decide beforehand the one thing the block is for, turn notifications off, keep the block at the same time each day (which time matters less than having one), and treat almost nothing as an emergency. Agree one route for the real ones, such as safety or a customer who is down. Big projects can take several blocks in a row.
 
 ## Rules for managers, makers and the company
 
@@ -79,7 +79,7 @@ Use when a small owner says there is no time to market or build, and the working
 
 **Conditions**
 
-- The freed hours go to the constraint. Not to rest, and not to busywork. If they will not, skip it.
+- The freed hours go to the constraint. Not to rest, and not to busywork. If they will not, skip it. Buying help in order to rest is a fine personal choice. It just does not count as a business return.
 - It is a one-time gain. Those hours can only be bought once, and it helps most at the small stage.
 - Only if the user can afford it without strain. Very early, with little income and no well-paid skill yet, the reverse holds: spend time to save money.
 
@@ -96,7 +96,7 @@ Decide per role, not for the whole company: does this person need to be here, an
 
 Example: the people who film with the owner sit on site. The bookkeeper works from home.
 
-**To get a strong hire to move:** he suggests a signing bonus sized to the level of the role, and a paid trial month nearby before the family relocates. Put the terms in writing.
+**To get a strong hire to move:** he suggests a signing bonus sized to the level of the role, and a paid trial month nearby before they relocate. Put the terms in writing, and be open that giving up a current job for a trial is a risk to them.
 
 ## Meeting clean-up
 
@@ -113,7 +113,7 @@ He says he replaced most standing meetings with one short daily huddle plus prob
 
 **The meeting cost sum.** Recurring meetings get approved by default because nobody sees the price.
 
-1. A person's hourly pay is roughly yearly salary divided by 2,000.
+1. A person's hourly pay is roughly yearly salary divided by 2,000 (40 hours for 50 weeks). Where hours are shorter, divide by the real yearly hours. Employer taxes and benefits come on top.
 2. Add up the hourly pay of everyone attending and multiply by the length.
 3. Hold the meeting only if it should return several times that.
 

@@ -26,7 +26,9 @@ Keep it light: one group space, behind-the-scenes posts, early looks at new item
 
 Example: a knife maker runs a buyers' group where owners post sharpening results and vote on the next handle wood.
 
-A group needs someone to welcome people and remove spam. Count those hours as a cost before starting.
+A group needs someone to welcome people and remove spam. Count those hours as a cost before starting. With only a handful of customers a group feels empty, so introduce them to each other by hand first.
+
+**When being a customer is private.** For health, legal, debt, or similar services, joining a group reveals that someone is a client. Privacy or professional rules may forbid it. Do not add anyone without a clear yes, allow a nickname, and get advice first. Some of these businesses should skip the group.
 
 ## What to put inside a paid community
 
@@ -57,7 +59,7 @@ Members only get the value they use, and feeling swamped is a main reason people
 - **Fewer details, each done well.** In an example he shares, a paid program cut several weekly calls to one. Attendance rose and members said it felt more valuable. That is one program's story.
 - **A big course library is not what holds people.** One platform's data, as he reports it, showed no link between course size and how long members stay. Test it against the user's own numbers.
 
-**Two questions and a pace.** "No time, can't keep up" is the most common cancel reason after price, and it means too much, not too little. Someone who pays for five things and uses one feels they get a fifth of the value. Ask members two things: "If everything were deleted, what one thing would you fight to keep?" and "If everything stayed but one thing, which would you not miss?" Chart the answers. One or two items usually dominate, so do those and drop most of the rest. Then set a pace people can keep: one main thing a week, such as a live call with a recording, a clear "start here" path for busy people, and optional depth for heavy users. Release big content less often, and switch off default features so a new member sees only the first thing to do. Think value per minute, not volume.
+**Two questions and a pace.** In his telling, "no time, can't keep up" is the most common cancel reason after price, and it usually means too much, not too little. Someone who pays for five things and uses one feels they get a fifth of the value. Ask members two things: "If everything were deleted, what one thing would you fight to keep?" and "If everything stayed but one thing, which would you not miss?" Chart the answers. One or two items usually dominate, so do those and drop most of the rest. Then set a pace people can keep: one main thing a week, such as a live call with a recording, a clear "start here" path for busy people, and optional depth for heavy users. Release big content less often, and switch off default features so a new member sees only the first thing to do. Think value per minute, not volume.
 
 Ask question 3 from the top. If a typical member uses a small share, cut before adding. The survey for choosing what to cut is in `parts/retention-habits.md`, Remove before you add.
 
@@ -81,7 +83,15 @@ People stay in the run-up to something they look forward to. Once it has happene
 5. **Give a milestone award.** Members send proof of reaching a level and receive something physical in front of the others. Their story, used with their permission, shows newer members what is possible.
 6. **Pair each event with a handwritten card** (see `parts/retention-habits.md`, Five habits of low-churn operators). A line at the bottom can invite them to pass a photo of the card to a friend as that friend's invitation.
 
-Because an event has a real price, a seat makes a strong bonus for a low-priced membership.
+If seats are also sold at a real price, a seat makes a strong bonus for a low-priced membership.
+
+**Before you host in person.** Start small: coffee for five customers costs little and tests the interest. An online meet-up works for customers who are spread out. For anything larger, check:
+
+- Insurance that covers the event, the venue's rules and permits, a head count limit, first aid, and an exit plan. Physical activities need more care, and a lawyer should check any waiver.
+- Alcohol: licences and the host's responsibility differ by place. The simplest choice is none. If it is served, use a licensed server, check ages, offer other drinks, and help people get home safely.
+- Children: a parent or guardian present, or trained and checked staff.
+- Access needs and food allergies, asked about at booking.
+- A budget the business can lose, and written terms for refunds if the event is moved or cancelled.
 
 Example: a bookkeeping community holds a spring meet-up for members of six months or more and announces the autumn date from the stage.
 
@@ -99,8 +109,8 @@ He framed this as his bet on where things are heading, not a tested result.
 
 Two habits for any membership. Add one, make it routine, then add the next.
 
-1. **Show up daily.** In his telling, owners who are visibly present every day keep more members. The minimum: a daily alarm to answer messages and read that day's complaints, praise good behaviour in public, and remove bad content and bad members fast.
-2. **Build ties on purpose.** A member with one real friend inside stays far longer. Introduce each new person to regulars the way a good host does, naming what they have in common. Pick the ten best-fit, most active members: learn their goals, praise them publicly, invite them to contribute, and send newcomers their way.
+1. **Show up daily.** In his telling, owners who are visibly present every day keep more members. Present means reading, replying, and welcoming, not posting more (`parts/customer-community.md`, The owner's loop). The minimum: a daily alarm to answer messages and read that day's complaints, praise good behaviour in public, and remove bad content and bad members fast.
+2. **Build ties on purpose.** In his experience a member with one real friend inside stays far longer. Introduce each new person to regulars the way a good host does, naming what they have in common. Pick the ten best-fit, most active members: learn their goals, praise them publicly, invite them to contribute, and send newcomers their way.
 
 Use when new members join and go quiet. More on regulars and on a group that depends too much on the owner is in `parts/customer-community.md`, Hub and spoke versus web. Remove members under written house rules that everyone saw on joining.
 
@@ -115,7 +125,7 @@ A stickiness move for any business with many small customers: a membership, a fr
 
 Example: a coaching group for dog groomers arranges a group rate on shampoo and blades that saves a typical member more than the membership fee.
 
-The idea came from a very large company. A small group will get a smaller discount. Tell members about any margin or referral fee kept.
+The idea came from a very large company. A small group will get a smaller discount. Tell members about any margin or referral fee kept. Arranging insurance, card processing, or finance for others can need a licence, and rivals who buy together can meet competition rules. Ask a lawyer before offering those.
 
 ## What to hand back
 
@@ -142,4 +152,4 @@ The idea came from a very large company. A small group will get a smaller discou
 
 ## Guardrails
 
-Perks, awards, event places, and group savings must be real and delivered as described. Limits on who can attend must be true. Disclose any fee or margin earned on a supplier deal. Use a member's story, name, or photo only with their permission. Invitations sent through members must follow contact and consent rules. Honour what members were promised when content or sessions change, and give notice. Figures from Hormozi's own businesses and partners are his history, not typical results. This is not legal, tax, or financial advice.
+Perks, awards, event places, and group savings must be real and delivered as described. Limits on who can attend must be true. Disclose any fee or margin earned on a supplier deal. Use a member's story, name, or photo only with their permission. An award story about income or health is a marketing claim, so it must be true, provable, and not shown as typical. Never reward risky behaviour to hit a level. Invitations sent through members must follow contact and consent rules. Honour what members were promised when content or sessions change, and give notice. Figures from Hormozi's own businesses and partners are his history, not typical results. This is not legal, tax, or financial advice.

@@ -29,7 +29,7 @@ The detail a person needs runs opposite to their skill.
 
 Prefer short checklists to long documents. Teach basics outright, even how to greet a customer.
 
-**"Poor communication" can be a hiring problem.** When a team complains about it constantly, check whether the people match the level of the work. With the wrong person no number of meetings helps. An owner in five meetings a day has a team of doers and no leaders.
+**"Poor communication" can be a hiring problem.** When a team complains about it constantly, check whether the people match the level of the work. With the wrong person more meetings rarely help. An owner who spends the day in meetings answering the team's questions may have a team of doers and no leaders.
 
 ## The checklist-versus-person test
 
@@ -59,7 +59,7 @@ Ask: "How long would it take to teach this from where the person is now, and wha
 
 ## This is what hard feels like
 
-A reset for a new hire or a team that wants to give up early, often in the second or third week. The owner can use it on themselves too.
+A reset for a new hire or a team that wants to give up early, often in the second or third week. The owner can use it on themselves too. Run the check at the end of this section before the talk.
 
 1. Ask: "When you signed up, did you expect this to be easy or hard?" They say hard.
 2. Reply along these lines: "This feeling, not knowing if the work will pay off and doing it anyway, is the hard you expected. Nothing has gone wrong."
@@ -67,7 +67,7 @@ A reset for a new hire or a team that wants to give up early, often in the secon
 
 Naming the feeling turns it from a sign of failure into a sign of being on track. What makes most work hard is keeping it up, not complexity.
 
-Example: a new appointment setter has no bookings after ten days. Her manager has this talk, then moves her target from bookings to calls made for the next two weeks.
+Example: a new appointment setter has no bookings after ten days. Her manager has this talk, then moves her target from bookings to calls made for the next two weeks. If the calls are made and there are still no bookings, the training, the script, or the leads are at fault, not her attitude.
 
 **Check first.** This is for ordinary early discouragement. If the real issue is pay, safety, workload, or how someone is being treated, fix that. Do not talk past it.
 
@@ -77,8 +77,8 @@ Sales teams get fast feedback, so their habits are well tuned. Copy four of them
 
 1. **Watch it done right.** New people study many examples of good work before doing their own.
 2. **Talk it through.** Have people say how they would handle this ticket, this edit, this customer, before they do.
-3. **Step the workload.** Half load first. Full load once the quality numbers hold. Uncapped after that.
-4. **A daily huddle on two pieces of work,** one good and one that fell short. The person who did it critiques first. The team says what was done well. The leader names the single most important fix.
+3. **Step the workload.** Half load first. Full load once the quality numbers hold. After that they may take more if they choose, within agreed hours.
+4. **A daily huddle on two pieces of work,** one good and one that fell short. Agree with the person beforehand that their piece will be used, and keep the talk on the work. The person who did it critiques first. The team says what was done well. The leader names the single most important fix.
 
 This suits teams where everyone does the same job. Mixed teams, such as the leadership group, meet as a round table: short updates, then shared problems.
 
@@ -92,9 +92,9 @@ People repeat things because of what happens after they do them. To change behav
 
 **Notice the plane that lands on time.** If a task is assigned once and never mentioned again, people do it once and stop, because silence tells them it does not matter. Comment when the routine thing goes right, not only when it goes wrong.
 
-**The small-test rule for staff ideas.** When someone close to the work brings an idea the owner does not love, ask one thing: could it harm customers or the brand? If not, and they are keen, let them try it small. Turn down every idea and people stop bringing them.
+**The small-test rule for staff ideas.** When someone close to the work brings an idea the owner does not love, ask one thing: could it harm customers, staff, or the brand, or break a rule? If not, and they are keen, let them try it small. Turn down every idea and people stop bringing them.
 
-**When an employee makes a mistake with a customer,** teach the same rule the business uses itself: do not play it down, skip the silent guilt, and go straight to the two things that earn credit, which are making it right and making sure it cannot happen again.
+**When an employee makes a mistake with a customer,** teach the same rule the business uses itself: do not play it down, skip the silent guilt, and go straight to the two things that earn credit, which are making it right and making sure it cannot happen again. If someone was hurt, private data got out, or a legal claim is likely, the employee tells the owner at once, and the owner calls the insurer or a lawyer.
 
 **Before reacting to a rude moment,** ask what you want to happen next. Snapping back raises resistance. If a request to you is unclear, ask: "When you say that, what do you want to happen?"
 
@@ -110,7 +110,7 @@ Say first that the aim is to understand, not to threaten. Then ask each person:
 2. **What do we do as a business?**
 3. **How does what you do help that?** A good answer links their actions to getting customers or to raising what each customer is worth.
 
-For each activity, ask: "What did that change about what we do?" Work that changed nothing gets dropped, and the role narrows to the few actions that matter.
+For each activity, ask: "What did that change about what we do?" Work that changed nothing gets dropped, and the role narrows to the few actions that matter. Payroll, tax, safety, and legal work pays by preventing loss, so do not drop it for having no visible effect.
 
 **The agenda audit.** On a regular date, each person shows everything on their list. Strike, postpone, or re-rank on the spot.
 

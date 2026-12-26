@@ -12,6 +12,8 @@ A business with several offers has to decide which one strangers see first. This
 4. How do buyers arrive: cold from an ad, or warm after following the user for a while?
 5. How soon does the ad money need to come back?
 
+If there are no sales yet, these numbers do not exist. Do not guess them. Pick the one offer that is easiest to explain and deliver, sell it by hand to the first few buyers, and run the sum once there are real figures.
+
 ## Which offer to put in front
 
 With two or three offers, do not advertise all of them. This is a sum, not a matter of taste.
@@ -25,7 +27,7 @@ worth of a buyer who enters here = gross profit on this offer
 ```
 
 3. Advertise the offer with the best ratio, as long as enough people want it and some of its buyers go on to buy the others.
-4. Stop advertising the rest. Sell them afterwards to those buyers, which costs nothing extra to win them.
+4. Stop advertising the rest. Sell them afterwards to those buyers, which costs little extra because they are already won. Count the selling time.
 5. Test the other way round on a small spend: advertise the profitable offer directly and compare the same two numbers.
 
 Example: a workshop leaves 300 and is cheap to fill. One buyer in five later takes a programme that leaves 3,000. Each workshop buyer is worth 300 plus 600, so 900, against what it cost to win them.
@@ -57,9 +59,9 @@ Whether the user needs a smaller first offer depends on two things:
 4. Shows a return worth many times its price, fast.
 5. Is a step the main service needs anyway, so no work is wasted.
 
-Treat it as a paid, longer sales process. Then order the asks so each one is paid for by gains from the last. The buyer is only asked for more after the last step has earned or saved them more than it cost.
+Treat it as a paid, longer sales process. Then order the asks so each one is paid for by gains from the last. The buyer is only asked for more after the last step has earned or saved them more than it cost. When the result is not money (a home, a hobby, health), use a clear result they can see instead. Never promise a return the user cannot show.
 
-His rule of thumb is that at least half of first-offer buyers should move up. If far fewer do, the first offer is not proving enough, or it attracts the wrong people.
+His rule of thumb is that at least half of first-offer buyers should move up. If far fewer do, the first offer is not proving enough, or it attracts the wrong people. That bar is for a paid first step sold one to one, like the example below. A class or workshop sold to a crowd will move up far fewer, such as the one in five above, and can still work. There, judge by the worth of a buyer, not by this rule.
 
 Example: a restaurant consultant sells a one-week menu pricing review. It pays for itself in a month, and it is the first step of the full programme.
 
@@ -68,6 +70,8 @@ Example: a restaurant consultant sells a one-week menu pricing review. It pays f
 A business with a long list of services should advertise only the one to three that bring strangers in at a profit. Everything else is sold once people are inside. The assembly steps are in `parts/money-model.md`, Part 3: Build the model.
 
 **Moving from third-party payers to direct-pay.** This is for a local practice paid mostly by insurers or another third party, where the rates keep falling. Treat it as a new business that already has staff, space, and customers.
+
+This is a regulated area. Before step 1, have a lawyer or billing adviser check the payer contracts, what insured customers may be charged directly, whether a discounted or free visit is allowed, and the notice owed when leaving a payer. Nobody part-way through care should be left without it.
 
 1. **Sell paid extras to current customers first.** This gets staff used to asking for money before any ad runs.
 2. **Pick one way of getting customers.** One, not several.
@@ -90,7 +94,7 @@ Why this order: returns fall as spend rises, because each extra unit of spend re
 
 **A related sign.** If the sales team closes a healthy share, and ads stop paying above a certain daily spend, the limit is the number of fresh ads. It is not the selling, and it is not the platform. Making ads is covered in `hormozi-leads`.
 
-One way he lifted the ratio in an example was a fee tied to results. That only suits offers where the result can be measured fairly by both sides.
+One way he lifted the ratio in an example was a fee tied to results. That only suits offers where the result can be measured fairly by both sides, and some professions ban or limit it.
 
 ## What to hand back
 

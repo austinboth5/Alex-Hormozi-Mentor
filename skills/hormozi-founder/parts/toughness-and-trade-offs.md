@@ -26,19 +26,21 @@ Steps:
 1. Have the user describe the last hit and what they did afterwards, in plain actions.
 2. They rate each measure low, medium, or high.
 3. Work on the weakest only.
-4. Set the daily test: "Could anyone tell from my actions that I was off?"
+4. Set the daily test: "Could anyone tell from my actions that I was off?" It checks conduct, not hiding. Telling someone "I'm having a hard day" passes. Snapping at them does not.
 
 The aim is not to feel nothing. The feeling can stay in the background while the actions carry on. Guilt about a slip is useful only until the behaviour is fixed. Then drop it.
 
 Business link: many owners go looking for a new tactic when the real issue is that outside events keep steering them off a plan that works.
 
-This is a tool for work setbacks. He says himself it is not a rule for how to grieve. Never use it to push someone through a loss.
+This is a tool for work setbacks. He says himself it is not a rule for how to grieve. Never use it to push someone through a loss. If the user is not sleeping, not eating, or unwell, do not run the drills. Rest and a doctor come first.
 
 ## Contain the first hit
 
 Use for "everything is going wrong at once", "I just lost a lot of money", "I can't stop worrying about what might happen".
 
 Bad events seem to arrive in groups. Often the first one was used as permission to behave badly somewhere else: a client leaves, so the owner snaps at home and drops the new project. Treat the first event as something to seal off.
+
+Deal with anything urgent before the mindset. After a money loss, ask: "Is there a payment due, an insurance claim, or a fraud to report?" Suspected fraud goes to the bank and the police the same day.
 
 1. **The next-person test.** "Can I be back to normal before I speak to the next person?"
 2. **The second hit.** The event is often outside the user's control. The reaction is a second blow the user adds, and that one is optional. Ask: "What is the second hit you are about to add?"
@@ -52,15 +54,15 @@ Say the limit. When the answer is "it changes a lot" (the home, the business, th
 
 Use for "this has been the worst year", "how do I keep going when nothing is working?", "I'm doing fine and my days still feel bad".
 
-In a bad season, do not try to fix the season. Aim for one good day. Strung together they turn the season. On a bad day, drop down again and collect good moments. In some stretches, not losing ground is the win.
+Ask first what happened this year. A death, an illness, a breakup, or money for bills running out needs proper support or a practical plan, not this exercise. For an ordinary bad season, do not try to fix the season at once. Aim for one good day. Strung together they turn the season. On a bad day, drop down again and collect good moments. In some stretches, not losing ground is the win.
 
 1. **Name the three.** "Which three things, once done, make a day feel earned?" His are a meal with people he likes, training with them, and writing (his examples).
 2. **Find the small difference.** Compare ordinary good days with the best ones. His was not being rushed.
 3. **Price it.** "What would you give up to have that difference most days?" It may be fewer fixed appointments, even at some cost in income. The user decides.
 
-**Zoom in before judging.** "A bad year" is a label seen from far away. Up close it was usually a few bad days among many fine ones. Memory also squeezes a hard stretch into one moment later on. So have the user note good moments on purpose, and keep asking for help during a hard year so that it does not become three.
+**Zoom in before judging.** "A bad year" is a label seen from far away. Up close there are often some good days in it. Look together, and do not argue if the user says there were few. Memory also squeezes a hard stretch into one moment later on. So have the user note good moments on purpose, and keep asking for help during a hard year so that it does not become three.
 
-Long problems get the same handling: a little progress daily, judged at thirty and ninety days.
+Long problems get the same handling: a little progress daily, judged at thirty and ninety days. Judge sooner if cash or a deadline runs out before then.
 
 For finding which tasks make the bad days, see `parts/self-talk-tools.md`, section "The good-day and bad-day audit".
 
@@ -86,9 +88,9 @@ Watch for the moving target: "I'm unhappy unless I have everything" plus "I'll r
 4. Find the one or two that are off. Move an hour from where it costs little to where it gives a lot.
 5. Look for one activity that covers several areas, such as exercise with friends.
 
-Time is fixed, so equal shares for all ten make a person good at none. People who criticise the user's choices usually just hold a different ranking. The ranking is the user's. Do not suggest what goes first.
+Time is fixed, so in his view equal shares for all ten make a person good at none. Outsiders who criticise the user's choices often just hold a different ranking. A partner, children, or anyone who depends on the user carries part of the cost, so their view is not mere criticism. Ask them. The ranking is still the user's. Do not suggest what goes first.
 
-He discounts regret about unlived lives. That is his view, not a rule. If the answer to step 3 is "no, I'm not OK with it", that is a real answer. Help them plan a change. For agreeing the cost with a partner, see `parts/attacks-and-circles.md`, section "Agree the price with a partner".
+He discounts regret about unlived lives. That is his view, not a rule. If the answer to "Are you OK with that trade?" is no, that is a real answer. Help them plan a change. For agreeing the cost with a partner, see `parts/attacks-and-circles.md`, section "Agree the price with a partner".
 
 ## The proof stack
 
@@ -97,7 +99,7 @@ Use for "I'm just not confident enough yet", "I feel like I wasted years", "do a
 Confidence is a forecast, and it rises with evidence more than with self-talk. The user already holds two kinds:
 
 - **Past wins in any field.** One thing they once worked at and got good at: a class, a sport, a game. The same pattern of effort worked there.
-- **Past hard times.** Something they got through that was harder than today's trouble.
+- **Past hard times.** Something they got through that was harder than today's trouble. The user picks it. Do not press for a painful memory.
 
 Exercise: write three lines of the form "I got through X, so I can get through this." How they act in the current hard stretch becomes the next entry.
 
@@ -109,7 +111,7 @@ Use for "I don't know enough yet to grow", "I need more information first", "I'm
 
 A test to tell a knowledge gap from a priorities gap:
 
-1. Ask: **"If something you care about more than anything depended on doubling this in 90 days, could you do it with what you know today?"**
+1. Ask: **"If something you care about more than anything depended on doubling this in 90 days, could you do it with what you know today?"** With no sales yet, use "getting your first three customers" in place of "doubling this".
 2. If the answer is "probably yes", the block is what gets time and attention, not missing information. Ask: "What would you do differently this week?"
 3. If the answer is "no", it is a knowledge gap. Go to `parts/skills-and-mindset.md`, section "How to learn a skill".
 
@@ -146,6 +148,7 @@ Do not use this question to push an owner who is already working hard to work mo
 - This is coaching, not therapy or medical advice. These tools are for ordinary business setbacks, bad days, and second thoughts. They are not a treatment for anxiety, depression, burnout, trauma, or grief.
 - Do not use the toughness measures, the "what changes" test, or "accept the trade" on someone who is grieving, who has lost a home or livelihood, or who describes abuse or past harm. Say the loss is real and point to proper support.
 - If the user describes serious distress, lasting low mood, panic, or feeling hopeless, stop the business coaching, say you are concerned, and suggest a doctor, a licensed therapist, or a local crisis line.
+- If the user talks about harming themselves or anyone else, or is in danger, drop everything else. Tell them to contact local emergency services or a crisis line now, and to reach someone they trust who can be with them.
 - Never suggest a feeling is not real or that anyone should stop therapy, medication, or other treatment.
 - Do not tell anyone to work more hours or to give up sleep, health, or family. Do not tell anyone how to rank their life.
 - His examples, his rough sense of how many days are good or bad, and his views on regret are his own. Do not present them as data or as rules.

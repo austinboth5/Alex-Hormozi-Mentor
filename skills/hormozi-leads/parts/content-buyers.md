@@ -17,19 +17,19 @@ At the start, content will not bring leads by itself. Its job is to be there whe
 
 Two ways to keep the user going:
 
-- **Room size.** Picture the view count as people in a room. Seventeen views is a full classroom the user spoke to for free. Compare with a room, not with a viral clip.
+- **Room size.** Picture the view count as people in a room. Seventeen views is a small classroom the user spoke to for free. Compare with a room, not with a viral clip.
 - **Pass twenty.** Most people stop after a handful of posts or episodes. Getting past twenty puts the user ahead of most who start. Judge the first twenty by how much better number twenty is than number one, not by views.
 
 For a local business, two directions work: tips for consumers about the problem the business fixes, and what working there is like, which helps hiring.
 
-**Comments as a free channel.** For the beginner with no audience who has hit the limit on posts and messages. Posting and messaging are capped by time and by platform limits. Comments mostly are not. A thoughtful comment on a post the buyer already reads borrows that post's audience.
+**Comments as a free channel.** For the beginner with no audience who has hit the limit on posts and messages. A thoughtful comment on a post the buyer already reads borrows that post's audience.
 
 1. List ten accounts the user's buyers follow.
 2. Comment there daily with something useful enough to stand alone.
 3. Build on the post ("yes, and here is one more thing that helps"). Do not tear it down. A name built on attacking others draws the wrong crowd.
 4. Make sure the profile says who the user helps and what to do next.
 
-No pitching or pasted links in other people's comments, and follow each platform's rules.
+No pitching or pasted links in other people's comments, and follow each platform's rules. Platforms can limit accounts that comment too fast. For a full daily routine built on comments, see "The Rule of 300" in `parts/first-customer-plays.md`.
 
 ## The awareness ladder
 
@@ -40,9 +40,9 @@ What unpaid content does, step by step. People:
 3. Know the name.
 4. Watch regularly.
 
-Even the first step helps. A face people have seen before gets more clicks on ads, more buyers from those clicks, and room for a higher price. So short video pays mainly by making ads and outreach work better, not by direct sales. People who see an ad often go and check the free content before they act.
+Even the first step helps. In his view, a face people have seen before gets more clicks on ads, more buyers from those clicks, and room for a higher price. So short video pays mainly by making ads and outreach work better, not by direct sales. People who see an ad often go and check the free content before they act.
 
-**Rule for the early days:** ignore view counts and treat content as nurture for leads the business already has. It becomes a source of new customers only at size.
+**Rule for the early days:** ignore view counts and treat content as nurture for leads the business already has. It usually becomes a source of new customers only at size. The exception is a narrow topic with a clear offer to a clear buyer (see "Small, narrow audiences can pay well").
 
 **Two tracks, not a funnel.** In his own data, people kept to the length they liked: short-clip viewers rarely became long-video viewers. Run short and long as two separate tracks. One exception he keeps: a short clip on one platform can send someone to long pieces on a different platform.
 
@@ -78,9 +78,9 @@ His example, one case and not a forecast: a specialist teaches others in her own
 - Topics taken from audience questions.
 - A plain pointer to her link on about every other post.
 
-**Set view targets by market size.** Feeds show each piece to people who watch similar things, so what the user makes decides who sees it. A funny clip reaches people who like funny clips. Have the user estimate how many people could ever want what they sell, then read views as a share of that number. A repairer of a rare instrument who gets a thousand views from owners of that instrument is doing very well. Never compare with entertainment channels.
-
 She made her first sale with almost no subscribers. Followers make a person known. A clear offer to a clear buyer makes the money.
+
+**Set view targets by market size.** Feeds show each piece to people who watch similar things, so what the user makes decides who sees it. A funny clip reaches people who like funny clips. Have the user estimate how many people could ever want what they sell, then read views as a share of that number. A repairer of a rare instrument who gets a thousand views from owners of that instrument is doing very well. Never compare with entertainment channels.
 
 For a local business, content mostly lifts conversion: people check the page after an ad or a referral to see if the place looks real and friendly.
 
@@ -101,7 +101,7 @@ Example: a consultant stops tracking views and counts replies from company owner
 
 **Pick topics from your best customers.** Buyers are always fewer than viewers, so the right piece for buyers can look like a flop.
 
-1. Pull the customer list and take the top fifth by spend.
+1. Pull the customer list and take the top fifth by spend. With only a few customers, use them all. With none, use the people the user has helped free or talked to about the problem.
 2. List what they have in common, and the problems and words they arrived with.
 3. Make content that solves those problems in those words.
 4. Expect views to fall while sales rise. Broad topics are fine when they help buyers at every level at once.
@@ -111,7 +111,7 @@ Example: a consultant stops tracking views and counts replies from company owner
 People too small to buy today are not a wasted audience. Serve them free so they grow into customers.
 
 - Ask: "Who is too small to buy now, and what free thing would help them grow until they qualify?"
-- Two promises hold this up. The free material must be better than what rivals charge for. And the name must stay fully believable: the user is who they say and did what they say. Break either and nothing later sells.
+- Two promises hold this up. The free material must be truly useful by itself; his own bar is better than what rivals charge for. And the name must stay fully believable: the user is who they say and did what they say. Break either and nothing later sells.
 - This also answers "I want more impact." Free content about real work reaches far more people than enrolling them one at a time.
 
 His own company's ladder and prices are his history, not a template for a small firm.
@@ -133,7 +133,7 @@ Keep some wider short clips on purpose if the user runs ads. Their job is face r
 
 Picture buyers on a line. At one end, a small group needs little information and buys fast. Every advertiser fights over them. At the other end, a far larger group needs a lot before buying. Two things place a person: how much they need, and how much they have already had.
 
-Selling only to the fast end makes money quickly and stalls quickly. To grow past it, teach the larger group and move them along. This matches the five stages of awareness from classic advertising:
+Selling only to the fast end makes money quickly and stalls quickly. To grow past it, teach the larger group and move them along. This matches the five stages of awareness from classic advertising (for using them in paid ads, see "Awareness levels and the spending ceiling" in `parts/ad-profit.md`):
 
 | Stage | What to make |
 |---|---|

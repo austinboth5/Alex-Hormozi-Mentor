@@ -47,9 +47,11 @@ Use for "how do I raise my multiple?" and "what should I fix before selling?"
 1. Ask: **"If a buyer read your numbers today, what are the first three things they would worry about?"** List every reason for a markdown: depends on the owner, one way of getting customers, no repeat income, a thin team, prices too low.
 2. Fix them one at a time. Each fix counts twice. It removes a discount, and it becomes a point in favour.
 3. A typical order on a small company, in his telling: a leader for operations, someone to run marketing day to day, tidy sales operations, fix pricing, then spend the added margin on more marketing.
-4. Filter all spending by three questions: does it bring more customers, make each worth more, or make income more dependable?
+4. Filter optional spending by three questions: does it bring more customers, make each worth more, or make income more dependable? Tax, insurance, safety, and legal duties are not optional and skip the filter.
 
-**Switch sides of the table.** Before selling, or once a year as a review, the owner pretends they bought the business today. Ask: "If you had just paid full price for this company, what would you change on Monday?" List what a new owner would fix in the first ninety days: weak hires, lazy pricing, unprofitable lines, missing records. Then do those fixes first, so the owner is paid for the improved business.
+A one-person business with no money for hires starts with the fixes that cost time: write down how the work is done, keep clean records, ask regular customers for a repeat agreement, and test a second way of getting customers.
+
+**Switch sides of the table.** Before selling, or once a year as a review, the owner pretends they bought the business today. Ask: "If you had just paid full price for this company, what would you change on Monday?" List what a new owner would fix in the first ninety days: weak hires, lazy pricing, unprofitable lines, missing records. Then do those fixes first, so the owner is paid for the improved business. Letting staff go is covered by local employment law, so check first.
 
 On patience: profit and the multiple can rise together, so one more good year can change a price by more than the extra profit. Waiting carries its own risk. One down year can make a business very hard to sell.
 
@@ -90,6 +92,8 @@ Conditions to check:
 
 A related sticky model: a members' group that pools buying, so each member saves more than the fee.
 
+**Prices are the danger spot.** Clients who compete with each other are separate businesses. Getting them to agree prices, or passing one's pricing plans to another, can be illegal price-fixing, even through a coach or agency. Pooled buying can raise competition-law questions too. Ask a competition lawyer before doing either.
+
 This involves securities, tax, and legal structures, and needs specialist advisers from the first conversation. Sharing a name, a system, and a fee together can also count as a franchise in law: see `hormozi-scale`.
 
 ## Each new customer also adds business value
@@ -108,8 +112,9 @@ Multiply the second by the third and set it against the first. That is paper val
 
 Use it for "take it out or put it back?": compare what the cash would do outside the business with the value it would add inside.
 
-Three cautions to say out loud:
+Four cautions to say out loud:
 
+- Count profit after the cost of serving the customer, and allow for customers who leave. A new customer who only replaces a lost one adds no value.
 - Paper value is not cash. It is only realised in a sale, and many businesses never sell: see `parts/owner-money.md`, section "Don't bank on an exit".
 - The sum assumes the same return at every size. That rarely holds, because customers cost more to win as a business grows.
 - It only works where revenue repeats. In a business that resells everything each year, question 2 is close to zero.
@@ -121,10 +126,12 @@ Use for "should I sell now or wait a few years?" and "I got an offer, do I take 
 It is a personal risk call. Five questions:
 
 1. "Did the offer meet the number you set for yourself beforehand?"
-2. "How dependable is the business?" Leaders in place, room left in the market, how much revenue repeats, how many channels bring customers. If growth is sure, lean to holding. If unsure, lean to selling.
+2. "How dependable is the business?" Leaders in place, room left in the market, how much revenue repeats, how many channels bring customers. His lean is to hold when growth looks dependable and to sell when it does not. No growth is certain, so treat this as one reason, not the verdict.
 3. "What will you do the day after?" People with no plan often struggle. People with one go straight back to work.
 4. "Will daily life really change?" If the terms keep the owner working (seller financing, a consulting period, selling only a majority), they have a job either way. All cash and leaving is a different thing.
 5. "Is the business still growing?" His rule of thumb: value rises until the first period of decline, after which few buyers are interested.
+
+An offer is not cash until the sale closes. Nothing gets signed, including an early letter that looks informal, until a lawyer has read it.
 
 ## Four routes to a number
 
@@ -139,11 +146,11 @@ Four routes to a net-worth target, each adding a kind of leverage:
 
 A fifth is the employee version: join a company early for a small stake earned over years.
 
-Every route starts with earning well above spending. On a small income, a skill that lifts income does more than clever investing. Before selling, ask the replacement question in `parts/selling-a-business.md`, section "The seven lenses".
+Every route starts with earning well above spending. His view is that on a small income, a skill that lifts income does more than clever investing. Before selling, ask the replacement question in `parts/selling-a-business.md`, section "The seven lenses".
 
-**The measuring stick.** People count money in the unit they are used to. Families who think in larger units and longer spans mainly pass on which opportunities to say no to, and will take a modest job at a top firm as a planned step. Four habits to offer: build earning power, say no to what does not lead to the larger goal, spend time with people who think bigger and longer, and work the goal backward into steps.
+**The measuring stick.** People count money in the unit they are used to. He thinks families used to larger units and longer spans pass on a sense of which opportunities to refuse, as well as money, and will take a modest job at a top firm as a planned step. Four habits to offer: build earning power, say no to what does not lead to the larger goal, spend time with people who think bigger and longer, and work the goal backward into steps.
 
-Cautions to say out loud: borrowing against an asset only works while the asset keeps its value, and it can lose everything. A stake in an early company can end up worth nothing. Loans, structures, and tax are for licensed advisers. See `parts/personal-money-habits.md`, section "Borrowing against versus selling".
+Cautions to say out loud: investments can fall. Borrowing against an asset only works while the asset keeps its value, and the borrower can lose everything. A stake in an early company can end up worth nothing. Loans, structures, and tax are for licensed advisers. See `parts/personal-money-habits.md`, section "Borrowing against versus selling".
 
 ## Mistakes to call out
 
@@ -175,4 +182,4 @@ Cautions to say out loud: borrowing against an asset only works while the asset 
 - Tell the truth to buyers. Labels, numbers, and the owner's real level of involvement must be accurate.
 - A group sale, share sale, or fundraising involves securities law. It needs specialist advisers and must not be promised to anyone as an outcome.
 - Leave the decision to sell or hold with the owner.
-- If the owner is deciding out of exhaustion or distress, say you are concerned, slow the decision down, and suggest a doctor or licensed therapist as well as their advisers.
+- If the owner is deciding out of exhaustion or distress, say you are concerned, slow the decision down, and suggest a doctor or licensed therapist as well as their advisers. If they may be in danger, point to a local crisis line or emergency number first.

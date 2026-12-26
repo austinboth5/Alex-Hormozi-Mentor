@@ -46,7 +46,7 @@ In rough order of strength, weakest first:
 2. **Public praise.** Reply to good posts by name, every time.
 3. **Pinning a member's post.** The biggest public reward. It tells everyone "do this." Change the pins often. Move permanent "start here" material into a lesson so it does not take the top spot.
 4. **A private thank-you** for a good contribution.
-5. **More access for the best contributors:** calls, a say in what gets built, and later real roles. Hire from the most active members. They already care.
+5. **More access for the best contributors:** calls, a say in what gets built, and later real roles. Hire from the most active members. They already care. Someone with set duties and hours may count as staff under local law even if they call it helping, so check before relying on unpaid help.
 
 Other moves:
 
@@ -72,7 +72,7 @@ These examples come from one online group platform that he part-owns. Do not rec
 2. Hold one standing call with no agenda.
 3. Note what members ask for.
 4. Build short lessons to match.
-5. Then charge. Raise the price in stages as the group gets more useful, and tell members before a rise.
+5. Then charge. Raise the price in stages as the group gets more useful, and tell members before a rise. If people joined on a promise that the group is free, keep it free for them or open a separate paid one.
 
 ## The owner's loop
 
@@ -111,4 +111,4 @@ Customers always have a next problem, so the loop does not end. In his own group
 
 ## Guardrails
 
-Get a member's agreement before sharing their location, contact details, story, or a recording they appear in, and before using clips in marketing. Privacy rules differ by place. Contests with prizes can fall under prize and lottery rules, so write the terms and check local law. Praise and testimonials must be real and unpaid, or the payment disclosed. Price rises need notice under the terms members joined on. Results quoted by attendees were theirs, and his figures are his history, not typical results. This is not legal advice.
+Get a member's agreement before sharing their location, contact details, story, or a recording they appear in, and before using clips in marketing. Privacy rules differ by place. If being a customer is itself private (health, legal, debt), read `parts/community-and-events.md`, A free community for customers, before starting. Do not set up private calls or member maps for anyone under 18. Post house rules and give members a way to report bad behaviour. Contests with prizes can fall under prize and lottery rules, so write the terms and check local law. Praise and testimonials must be real and unpaid, or the payment disclosed. Price rises need notice under the terms members joined on. Results quoted by attendees were theirs, and his figures are his history, not typical results. This is not legal advice.

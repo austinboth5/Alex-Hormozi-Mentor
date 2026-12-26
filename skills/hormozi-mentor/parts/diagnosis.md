@@ -6,6 +6,10 @@ Use this part when the user asks a broad question ("why am I stuck?", "what do I
 
 The three levers in `SKILL.md` Step 3 (market, offer, persuasion) stay the master order. Everything here is a faster or finer version of the same search. Pick the one or two tools that fit what the user said. Do not run them all.
 
+**No customers, no data, or no team.** With no customers yet, only the first question of "The quick fault finder" applies: go to `hormozi-leads`, or `hormozi-founder` if there is no business yet. With no data, ask for best guesses, label them as guesses, and make counting the first action. An owner working alone can use every tool here except "When many problems are one problem".
+
+**Questions about team size.** If the user starts from headcount, use `hormozi-scale`, `parts/stage-roadmap.md`. Its section "How this sits beside the revenue stages" says which map wins when the two disagree.
+
 ## Start with two questions
 
 Most owners are short of priorities, not information. Open with:
@@ -23,20 +27,20 @@ Ask only what is missing, in this order: who they help; how they help them; how 
 
 For each source of customers ask two shares: what percent of customers it brings, and what percent of the owner's time goes to it. A source that brings most of the customers for little of the time gets more effort first. Then ask: "Is that source used up, or can you do more?" Usually there is room.
 
-Two types of customer? Ask the revenue split and which type the owner likes serving. A small group the owner dislikes can be cut. When the data is thin, keep both and collect more.
+Two types of customer? Ask the revenue split and which type the owner likes serving. A small group the owner dislikes can be cut once the business can manage without that money. When the data is thin, keep both and collect more.
 
 ## The quick fault finder
 
 A fast walk for a small business that is stuck. Ask in order and stop at the first "no".
 
-1. **Do enough people know you exist?** If not, the fix is more promotion, and nothing else matters yet. For most small businesses this is the answer. Route: `hormozi-leads`.
+1. **Do enough people know you exist?** Check with a count: how many new people heard the offer last month? If it is only a handful, the fix is more promotion, and nothing else matters yet. For most small businesses this is the answer. Route: `hormozi-leads`.
 2. **Do leads turn into customers?** If not, find which of three steps is below normal for their kind of business: booking, showing up, or buying. Route: `hormozi-sales`, after checking the offer.
-3. **Full of customers, is there profit?** If the place is full and there is still no profit, the price is wrong. Route: `hormozi-offers`.
+3. **Full of customers, is there profit?** If the place is full and there is still no profit, the price is usually wrong. Check pay and other costs too. Route: `hormozi-offers`, or `hormozi-team` for pay.
 4. **Do customers stay?** If the price is sound but people leave, the product or service has to get better. Route: `hormozi-offers` for the product, `hormozi-money` for keeping customers.
 
 Behind the walk sit only two ways to earn more: more customers (people reached times the share who buy), or each customer worth more (price times how long they stay).
 
-**The honesty check.** When the owner says "we're great, people just need to try us", ask: "Do you have customers, and are they bringing you more?" If not, it is not great yet.
+**The honesty check.** When the owner says "we're great, people just need to try us", ask: "Do you have customers, and are they bringing you more?" If not, it is probably not great yet. The exception is customers who have a reason to keep the business to themselves, or who rarely meet other buyers, as in many company-to-company sales. Judge those by whether they stay and buy again. See `hormozi-scale`, `parts/referral-plays.md`.
 
 He ties this walk to smaller businesses. The size he names is his rule of thumb, so use the walk whenever the business is simple enough for it.
 
@@ -64,7 +68,7 @@ Three notes:
 
 Closing question: "Which one thing, done by year end, would make most other goals happen or stop mattering?"
 
-A second channel comes only after the first runs at the same level without the owner. For that decision use `hormozi-scale`.
+A second channel comes only after the first runs at the same level without the owner. For that decision use `hormozi-scale`. A small town can be an exception (see "Small-town exception to one channel" in `parts/constraint-loop.md`).
 
 ## Short of customers or short of workers
 
@@ -128,9 +132,11 @@ Also check that the vehicle fits the goal. A single local shop and a mission to 
 
 ## When many problems are one problem
 
-When an owner lists five or six unrelated problems, the constraint is rarely any one of them. It is usually people: two or three capable leaders are missing, so everything lands on the owner.
+When an owner lists five or six unrelated problems, the constraint is rarely any one of them. For a business with staff it is usually people: two or three capable leaders are missing, so everything lands on the owner.
 
 Test: for each problem ask, "Who other than you is responsible for this?" If the answer is "nobody" each time, do not start on any single item. Route: `hormozi-team` (senior hires).
+
+Skip this test for an owner working alone. The answer is always "nobody", and a senior hire is not affordable. Use "The quick fault finder", or sort the list with `parts/priorities.md`.
 
 **The problem behind the stated problem.** A stated problem can hide a different one. "We have a sales problem" in a two-partner firm can be a partner who has stopped pushing. "I need to hire" from a solo owner earning little can be a price and model problem. Ask: "What would have to be true for this problem to solve itself?"
 
@@ -139,7 +145,7 @@ Test: for each problem ask, "Who other than you is responsible for this?" If the
 | What they say | What it usually means | Route |
 |---|---|---|
 | "I don't know how fast I can safely grow" / "I can't tell how many hires we can afford" | The numbers are the constraint, not marketing | `hormozi-team` (data systems), `hormozi-money` |
-| "Every problem I have is a people problem" | They need an experienced operator who has done it at a larger size, not another system | `hormozi-team` |
+| "Every problem I have is a people problem" | They need an experienced operator who has done it at a larger size, not another system. A small firm that cannot pay for one starts by training the best person it has | `hormozi-team` |
 | A big audience and nothing to sell | Lifting the zero beats polishing the strength. Any decent product comes first | `hormozi-offers` |
 | "What's the newest marketing trick?" while customers do not bring friends | The product is the constraint. Marketing harder builds a tall, thin tower | `hormozi-offers`, `hormozi-money` |
 | A department head says all is fine, and the owner cannot name that department's problems | The owner is too far from it | `hormozi-team` |
@@ -185,7 +191,7 @@ The fix order he used: the page and the free offer, then ads, then the sales pro
 
 A sharper sequence for the first two rows of the stage table in `SKILL.md`. Ask: "Is your flow of customers steady? What share leave each month?"
 
-1. **Flow.** Early on, getting customers is the whole focus. The business needs a flow of buyers to get enough rounds of feedback on the product. Promote even while delivery is rough, because you cannot learn what breaks until new people come through.
+1. **Flow.** Early on, getting customers is the whole focus. The business needs a flow of buyers to get enough rounds of feedback on the product. Promote even while delivery is rough, because you cannot learn what breaks until new people come through. Tell early buyers it is new, put right what goes wrong, and never do this where poor delivery could hurt someone.
 2. **Leaks.** Once flow is steady, hold promotion level and turn to referrals, cancellations and repeat buying. Sales keep rising in this phase because fewer people leave.
 3. **Multiply.** Then go back and grow the front end.
 
@@ -195,7 +201,7 @@ Skipping step 2 leads to a plateau where the owner cannot cut ads (staff to pay)
 
 For a solo operator his later view is gentler: get a steady flow, even a low one, then use it to learn what buyers want and to remove things, taking months if needed, before promoting hard.
 
-The level at which he says to switch (about a hundred thousand a month in sales) is his rule of thumb. The product pause section in `hormozi-scale` gives a different, higher band. Treat both as rough and decide on the user's own referral and cancellation numbers.
+The level at which he says to switch (about a hundred thousand a month in sales) is his rule of thumb. The product pause section in `hormozi-scale` gives a band of about one to five million a year, so this mark sits near its low end. Treat both as rough and decide on the user's own referral and cancellation numbers.
 
 **One of each until the next stage**
 
@@ -206,9 +212,9 @@ A short ladder for "should I add something?" It follows the stage table in `SKIL
 3. Then: a second product for the same buyer on the same channel.
 4. After that: a second channel.
 
-The type of buyer stays single the whole way. Find the user's stage. If what they want to add is not the next item on the ladder, the answer is "not yet". The stage table allows new channels a little earlier, once customers are worth enough to pay for them. Either way, the second product comes before the second channel.
+The type of buyer stays single the whole way up this ladder. (A new market comes only at the far end of the team-size map in `hormozi-scale`.) Find the user's stage. If what they want to add is not the next item on the ladder, the answer is "not yet". The stage table allows new channels a little earlier, once customers are worth enough to pay for them. Either way, the second product comes before the second channel.
 
-Build order to pair with it: fix and test the path a buyer walks from front to back, but build the business from back to front. Make each customer worth more first, so the business can afford to pay more to win them.
+Build order to pair with it: fix and test the path a buyer walks from front to back, but build the business from back to front. Once there is a steady flow of customers, make each one worth more first, so the business can afford to pay more to win them.
 
 ## What to work on first
 

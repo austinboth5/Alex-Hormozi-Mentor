@@ -19,14 +19,16 @@ The mistake is the third option, **coasting**: doing neither. Signs: watching th
 
 Ask: "Are you pushing, pivoting, or coasting? If pivoting, which starting belief was wrong?"
 
-Example: a recruiter two years into a job she has stopped learning from can ask for the hardest accounts, or leave for a field she has tested. Staying half-engaged is the only bad answer.
+Example: a recruiter two years into a job she has stopped learning from can ask for the hardest accounts, or leave for a field she has tested. Staying half-engaged is the only bad answer. Someone who is ill, caring for family, or keeping a steady wage while they plan a move is not coasting. That is a choice, and a fair one.
 
-**Why the default is push.** His later rule is that pushing is right far more often than pivoting. If the problem can be stated, it can be worked on. Pivot only when the market leaves no room, or the owner has no wish to do what the working version of this business requires. Reasons founders jump too easily, to say out loud:
+**Why the default is push.** His later rule is that pushing is right far more often than pivoting. If the problem can be stated, it can be worked on. Pivot when a must-be-true item has proved false (next section), the market leaves no room, or the owner has no wish to do what the working version of this business requires. Reasons founders jump too easily, to say out loud:
 
 - Their first jump, leaving a job, was rewarded.
 - Each new chance looks different, so it never feels like the same mistake.
 - A new thing shows only its upside. Its hard problem has not appeared yet.
 - Starting over means replaying the early levels they already know, then meeting the same wall later. This is the pattern behind owners who stall at the same size again and again.
+
+**When the money is running out.** "Push" assumes the user can afford to keep going. Before recommending it, ask: "How many months of cash are left, at home and in the business?" Use `parts/owner-money.md`, section "Runway". If cash runs out before the next real test can pay, do not say push. Cut costs, bring in income now (a job counts, and so does `parts/opportunity-filters.md`, section "Bill-paying work beside the main business"), or pause the spending. Do not fund the push with rent money, new personal debt, or tax and wages owed. If the business cannot pay what it owes, the user needs an accountant and an insolvency lawyer soon, because waiting can make it worse. Stopping for lack of money is not weakness, and the idea can be picked up later.
 
 **Draw the two lines.** A new venture may start higher in its first year than the old one did. But its year one sits beside year four of the thing that was left, and bigger things grow more easily than small ones. So the new line usually runs under the old line for years. His test: "If I did only this for forty years, would it work?" If yes, stay. Also say: every model has one built-in hard part, and that hard part is why it pays. In cleaning it is finding reliable cleaners. Wanting out because of that problem means leaving the thing that unlocks the business. The sketch is his rough picture, not data.
 
@@ -46,7 +48,7 @@ This turns "am I quitting or being smart?" into a check against a list.
 
 Notes for the coach:
 
-- In ordinary, long-established trades the base assumptions almost never fail. Being stuck there is usually a skill gap, not a market fault.
+- His view is that in ordinary, long-established trades the base assumptions almost never fail, so being stuck is usually a skill gap. Check the local version anyway: enough buyers nearby, a rent the sales can carry, and a price that leaves a profit.
 - New owners quit early because they have few memories of repeated tries paying off. Tell them to expect many versions before one works.
 - If the list was never written, write it now and check each item against evidence, not mood.
 
@@ -69,8 +71,8 @@ Then ask: "Would you do this dull, hard work for that sum?" Naming the prize and
 How to use it:
 
 - **Hold to the timeline.** Agreeing a problem is worth five years and quitting after one is the common failure.
-- **Expect several misses.** Try the best guess, then the next. Once solved, that level stays solved in any later business.
-- **Price learning costs the same way.** Losing a modest sum over some months to gain a second way of winning customers can be cheap against what it adds.
+- **Expect several misses.** Try the best guess, then the next. The skill gained usually carries over to a later business.
+- **Price learning costs the same way.** Losing a modest sum the user can spare over some months to gain a second way of winning customers can be cheap against what it adds.
 - **Score each part of the business out of 100.** Owners polish the part they enjoy and already do well. The weak part is where the money is.
 
 Say clearly that the price tag is an estimate for comparing options, not a forecast or a valuation.
@@ -87,13 +89,13 @@ Ask three things: **"How big, by when, and why?"**
 
 Before entering any other field, ask people in it: "What is the hardest part of this business?" That is the problem the user would inherit.
 
-**Defect or feature.** Use for "I can't find good people, maybe the model is wrong" and "should I switch to something more scalable?" Every business scales. Some scale slower. Each model has difficulties that are managed for ever, like a tax: hard-to-find staff in a service, costly developers in software, supply and shipping in physical products. First decide: is this a defect that can be solved once, or a permanent feature to manage? Then three questions before any switch:
+**Defect or feature.** Use for "I can't find good people, maybe the model is wrong" and "should I switch to something more scalable?" His view is that every business scales, some more slowly. Each model has difficulties that are managed for ever, like a tax: hard-to-find staff in a service, costly developers in software, supply and shipping in physical products. First decide: is this a defect that can be solved once, or a permanent feature to manage? Then three questions before any switch:
 
 1. "If you became very good at solving this problem, would you mind having it?"
 2. "List everything bad about the other path."
 3. "Are you really better equipped for those problems, having never solved them?"
 
-A switch only swaps problems, and time in a field builds a map of what goes wrong in it. Also normal: too few customers and too few staff have the same cure, promotion (one to buyers, one to recruits), and a growing business flips between the two. That mismatch is not proof the model is broken. None of this applies when the market itself is shrinking: see `parts/picking-a-business.md`, section "Market beats operator".
+A switch only swaps problems, and time in a field builds a map of what goes wrong in it. Also normal: too few customers and too few staff often share a cure, promotion (one to buyers, one to recruits). That holds once the offer is good and the pay and conditions are fair. A growing business flips between the two. That mismatch is not proof the model is broken. None of this applies when the market itself is shrinking: see `parts/picking-a-business.md`, section "Market beats operator".
 
 ## The waiting period of a slow fix
 
@@ -106,7 +108,7 @@ The danger is the wait. The fix is under way, the problem is still visible every
 Rules for the wait:
 
 1. **If the fix is in motion, do not touch what works.**
-2. **Tell the team:** "Heard. It is in progress." Then say no to stop-gaps.
+2. **Tell the team:** "Heard. It is in progress." Give a date for the next update. Then say no to stop-gaps that change the model. If staff are overloaded, safety is slipping, or customers are not getting what they paid for, act now: slow new sales, start an honest waiting list, or bring in temporary help.
 3. **One fix per problem.** A second and third fix for the same problem drain the one that would have worked.
 4. **Put the restless energy into speeding up the chosen fix.** Run the interviews personally. Add money to recruiting. The wait can be shortened. It cannot be removed.
 
@@ -116,7 +118,7 @@ Ask: "Is a fix already in motion? What are you tempted to change while you wait,
 
 Use for "I've lost interest in my company", "I'm thinking of starting a different business", and "we've been flat for years."
 
-His claim: most businesses do not run out of money first. The owner runs out of will, and switches.
+His claim: most businesses do not run out of money first. The owner runs out of will, and switches. Check the cash anyway, because some do run out of money first.
 
 The test: **"If this business made ten times the money, would you stay?"** A yes means the answer is to fix this one, not to start another.
 
@@ -132,7 +134,7 @@ Use for "my side business works but it's small, should I start something bigger?
 
 His own early mistake, in his telling: a small side business paid well for a few hours a week, and he left it to start something bigger (his history). Questions for a user about to do the same:
 
-1. "What if you gave this forty hours a week instead of four?"
+1. "What if you gave this forty hours a week instead of four?" If those hours would come from a paid job, run `parts/leverage-and-paths.md`, section "The three gates before quitting", first.
 2. "Does it have a real offer and a sales conversation, or are you just sending a payment link?" Low income from a thin offer becomes the excuse to quit, when the fix may be a better offer and a real sales conversation. For those, use `hormozi-offers` and `hormozi-sales`.
 3. "Is there a next thing to sell when the first ends?" The simplest is more of what they bought.
 4. "Are you judging this by what classmates or family would think of this kind of business?"
@@ -159,7 +161,7 @@ Two reminders: growing a working business by half is easier than taking a new on
 
 1. Which of the three the user is doing: pushing, pivoting, or coasting.
 2. The must-be-true list, each item marked holds, false, or unknown, with the evidence.
-3. The wall in one sentence, its rough price tag, and the timeline they commit to.
+3. The wall in one sentence, its rough price tag, and the timeline they commit to, next to the months of cash they have.
 4. A clear recommendation: push, or pivot, and why.
 5. One action for this week.
 

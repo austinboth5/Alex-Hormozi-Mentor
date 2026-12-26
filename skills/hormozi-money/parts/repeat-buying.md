@@ -14,7 +14,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 ## Two engines that compound
 
-A business builds on itself in only two ways.
+In his teaching, a business builds on itself in only two ways.
 
 - **Buyers who keep buying.** Either on an agreed plan (a subscription or membership) or by habit with no contract (the daily coffee).
 - **Sellers who keep selling.** For things bought rarely by nature, such as roofs or kitchens, build a growing group of people who send buyers every month: referral partners, distributors, affiliates, other locations. The end buyers change. Each seller keeps producing.
@@ -23,7 +23,7 @@ A business builds on itself in only two ways.
 
 Ask: "Is your product bought again and again? If not, who could sell it for you every month?"
 
-Example: a kitchen fitter cannot sell the same family a kitchen each year. Twenty estate agents and builders who each refer one job a month behave like recurring income.
+Example: a kitchen fitter cannot sell the same family a kitchen each year. Six estate agents and builders who each refer two jobs a year bring about one job a month, which behaves like recurring income.
 
 Designing a partner or referral program belongs to `hormozi-scale`. Referral fees should be disclosed to the buyer where the law or plain fairness calls for it.
 
@@ -52,7 +52,7 @@ When customers buy something large once, sell upkeep for it: a yearly plan that 
 
 Example: a kitchen fitter offers a yearly visit to re-seal worktops, adjust doors, and replace worn parts. It is offered on handover day.
 
-**Prepaid credit plus a yearly check-up.** A variant for one-time trades such as repairs and installs. Sell a small yearly plan where each dollar paid becomes more than a dollar of credit toward future work, and include a booked yearly check-up. The fee is not the point. The visit is, because it puts the user in front of the customer when the next job is found. In the case he showed it had not yet sold to homeowners, so treat it as untested. Say plainly whether the credit expires, and recommend only work the customer needs.
+**Prepaid credit plus a yearly check-up.** A variant for one-time trades such as repairs and installs. Sell a small yearly plan where each dollar paid becomes more than a dollar of credit toward future work, and include a booked yearly check-up. The fee is not the point. The visit is, because it puts the user in front of the customer when the next job is found. In the case he showed it had not yet sold to homeowners, so treat it as untested. Check that a job paid for with the credit still leaves a margin, and treat unused credit as money owed. Say plainly whether the credit expires, and recommend only work the customer needs.
 
 If the business has a slow season, avoid calling it the off-season in front of staff, or they will treat it that way. Sell that period on its own advantages. The plan must deliver real upkeep. If it promises to pay for repair or replacement, it may count as a warranty or insurance, so have a lawyer check it.
 
@@ -61,7 +61,7 @@ If the business has a slow season, avoid calling it the off-season in front of s
 Teaching and consulting naturally finish. The student learns it. The system gets installed. Start with question 5: "Do you want to sell this business, or just earn more?" Then pick one of three honest paths.
 
 1. **Only wants more income.** Skip the recurring product. Run the same proven playbook more often or in a new area. Do not add complexity the goal does not need.
-2. **Wants a business worth more to a buyer.** Offer past customers a cheaper yearly membership for continued access to the network, events, and suppliers. It is nearly all margin, and it means the main sale only has to cover the cost of winning the customer.
+2. **Wants a business worth more to a buyer.** Offer past customers a cheaper yearly membership for continued access to the network, events, and suppliers. It costs little to run. He goes further and says the main sale then only has to cover the cost of winning the customer. Do not plan on that until renewals are proven, and never leave out the cost of delivering the main sale.
 3. **A done-for-you install.** Either add something that keeps changing and needs the user (new staff to train, seasonal updates, a monthly numbers review), or accept it is a one-time sale, price it with good margin, and keep finding new buyers.
 
 **Next levels and continuing education.** Two more routes for a teaching business. First, the next level: repeat income in teaching mostly comes from level two and three, as degrees do, not from the same level forever. Expect only a fraction to move up each step and price each step with that in mind. Second, continuing education, the one kind of teaching that truly recurs: fields where people must stay current or renew a credential each year. A membership that keeps professionals for a whole career can be worth a lot. The catch is that buyers must already hold the base qualification, so finding them is the hard part. Ask: "What does a graduate need next? Is there a group that must keep learning this every year to stay qualified?" Example: a first-aid trainer adds the yearly refresher that licensed workers are required to take. Credentials and accreditation are regulated, so check before offering any certificate.
@@ -74,7 +74,7 @@ For project work where every client feels like a one-off. Early in the first cal
 
 1. Do the first. If it goes well, the rest are booked at the same rate.
 2. Offer a modest discount for committing to all of them, and another for paying ahead.
-3. Write in a clause: leaving early means paying back the gap to the single-job rate. Explain it before they sign.
+3. Write in a clause: leaving early means paying back the gap to the single-job rate, on the jobs already done. Explain it before they sign.
 4. Hold a review within days of each job and book the next date there. The honest reason: more lead time gives a better result.
 
 Example: a videographer learns a client runs four product launches a year and quotes all four, with the next shoot date set at each review. His discount sizes are examples. Prepaid money is owed work, so write down refund terms.
@@ -87,7 +87,7 @@ After a one-time first sale (a pre-order, a trial box, a launch), phone every bu
 2. Do you need any help using it?
 3. Would you like this every month?
 
-A company he describes did this with one hired caller and turned a large share of early buyers into subscribers. Their share and pay rates are their own. Two wider points:
+A company he describes did this with one hired caller and turned a large share of early buyers into subscribers. Their share and pay rates are their own. The third question makes this a sales call in many places, so check the rules on calling customers and any do-not-call list first. State the price and how to cancel before anyone says yes. Two wider points:
 
 - Do the manual work early, when each customer matters most.
 - If it is a task the owner will never do, pay someone who will. A simple pay shape is an hourly rate plus a small bonus per sign-up, with a rule that sign-ups only count when the customer clearly agreed to the terms.
@@ -123,11 +123,11 @@ Honest form only: both options equally visible, the recurring charge stated next
 
 ## Email plan for an online store
 
-A list of past buyers that never gets an email is unused income. Send one offer now. After that, mostly give, because a list that only gets offers wears out.
+A list of past buyers that never gets an email is unused income. If those buyers agreed to hear from the business, send one offer now. After that, mostly give, because a list that only gets offers wears out.
 
-- **Two kinds of email.** Triggered: a short series (about five) when someone views an item or leaves a basket. Regular: start weekly, and raise the pace only while opens, clicks, and delivery rates hold.
+- **Two kinds of email.** Triggered: a short series (about five) when someone views an item or leaves a basket. Tracking this often needs the visitor's consent. Regular: start weekly, and raise the pace only while opens, clicks, and delivery rates hold.
 - **What to send.** Customer stories, an item of the week, and the deeper thing the product gives. A trophy seller writes about being recognised, not about trophies. For a fun product, entertain more than teach.
-- **Format.** Plain text, with a link to the picture, so curiosity earns the click.
+- **Format.** Plain text, with a link to the picture, so curiosity earns the click. The showcase emails below put the photo in the email instead. Test which gets more clicks.
 - **First email after sign-up or purchase.** Ask for a reply in return for something fun. Replies help later emails reach the inbox. An automatic answer sends the link.
 - **Personal dates.** A birthday or sign-up anniversary offer gives each person a real deadline of their own.
 
@@ -139,7 +139,7 @@ His claim about the share of a store's revenue that email should bring is his ow
 
 For sellers who ship their own orders from a marketplace. The marketplace holds the customer relationship unless the buyer chooses to come to the seller's own shop. A card in every box invites them.
 
-1. A strong headline offer. A small percent-off code is too weak. His example is buy one, get one or two free, with the paid item priced so the sums still work.
+1. A strong headline offer. A small percent-off code is too weak. His example is buy one, get one or two free, with the margin on the paid item covering all of it. The paid item must stay at the price it normally sells for. Raising it to cover the extras makes "free" false. If the sums do not work at the normal price, use a smaller gift.
 2. A scan code that leads straight to the offer.
 3. Photos of the three best sellers in the same category as what they just bought.
 
@@ -174,4 +174,4 @@ Read the marketplace's rules first. Many limit inserts and forbid steering buyer
 
 ## Guardrails
 
-Recurring charges, stored credit, memberships, and care plans are regulated. Before taking payment, state the price, what renews and when, how to skip, and how to cancel, and get a clear yes. Send a reminder before charges. Cancelling must be as easy as joining. Savings and "free" claims must be true. A plan that pays for repairs may be a warranty or insurance. Follow marketplace rules and email consent rules. Disclose referral fees where required. Have a lawyer check the terms for the user's region. Figures from Hormozi's own businesses and the brands he studied are examples, not typical results. This is not legal, tax, or financial advice.
+Recurring charges, stored credit, memberships, and care plans are regulated. Before taking payment, state the price, what renews and when, how to skip, and how to cancel, and get a clear yes. Send a reminder before charges. Cancelling must be as easy as joining. Savings and "free" claims must be true. A plan that pays for repairs may be a warranty or insurance. Follow marketplace rules and the consent rules for email, calls, and texts. Disclose referral fees where required. Have a lawyer check the terms for the user's region. Figures from Hormozi's own businesses and the brands he studied are examples, not typical results. This is not legal, tax, or financial advice.

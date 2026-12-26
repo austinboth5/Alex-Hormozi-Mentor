@@ -15,7 +15,7 @@ Walk the list with the user and ask of each: "Could a version of this be built h
 | 1 | **Each new customer helps the others** | A buying group, a member directory, a community where more members means more value for each. |
 | 2 | **Sole control of a resource or data** | The only supplier of an input locally, or records nobody else has collected. |
 | 3 | **A licence that is hard to get** | A permit, accreditation, or approved-provider status that takes years. |
-| 4 | **Lowest cost through volume** | Buying or producing at a scale that makes the price hard to match. Second cheapest wins nothing. |
+| 4 | **Lowest cost through volume** | Buying or producing at a scale that makes the price hard to match. Being second cheapest is rarely enough. |
 | 5 | **Owning more steps of the chain** | Bringing a key input in house, especially lead generation. |
 | 6 | **Brand** | Being the name people already trust for one thing. |
 | 7 | **Pricing by buyer type** | Tiers that fit different buyers, each with a real difference in what they get. |
@@ -30,13 +30,13 @@ Walk the list with the user and ask of each: "Could a version of this be built h
 
 Things to tell the user:
 
-- Copied offers, ad styles, and ideas are generally not protected. Expect them to be copied, and build an advantage that does not depend on secrecy.
-- Being cheaper only works for the cheapest. A small firm facing a bigger rival's low price usually does better choosing a different advantage: a niche brand, an exclusive deal, or owning the route to a group of customers.
+- Copied offers, ad styles, and ideas are generally not protected. Expect them to be copied, and build an advantage that does not depend on secrecy. That is not permission to lift a rival's actual words, pictures, or name, which often are protected.
+- In his view, being cheaper only works for the cheapest. A small firm facing a bigger rival's low price usually does better choosing a different advantage: a niche brand, an exclusive deal, or owning the route to a group of customers.
 - The well-known big-company examples of each type are illustration. The question is always the local or niche version.
 
 ## Pick one and build it
 
-1. **Shortlist.** From the walk-through, keep the two or three that fit the business as it is.
+1. **Shortlist.** From the walk-through, keep the two or three that fit the business as it is. With little money, look first at numbers 6, 8, and 13, which can start with time more than cash. With no customers yet, win some first.
 2. **Test each.** "What would this take in money and time? How long before a rival could match it? Does it get stronger with each new customer or each year?"
 3. **Choose one.** Spreading effort across several gives none. This follows the same rule as `parts/decisions-and-focus.md`, section "One business at a time".
 4. **Name the first step and the measure.** Example: a mobile dog groomer picks number 8 and asks the two largest local kennels for a sole-provider arrangement, measured by signed agreements.
@@ -50,12 +50,11 @@ Use for "a competitor is copying my events" and "if I stop doing this, they'll t
 2. Cut the bottom, and move the freed capacity to the format that earns.
 3. Do not keep a loss-making line running only to block a rival. If a rival copies the part that makes no money, let them carry it.
 
-Check first that the weak line does not feed customers into the strong one. If it does, count that before cutting.
+Check first that the weak line does not feed customers into the strong one. If it does, count that before cutting. Honour bookings and contracts already sold.
 
 ## Mistakes to call out
 
 - Keeping a loss-making line alive to stop a rival having it.
-
 - Trying to build several advantages at once.
 - Competing on price without being the lowest-cost producer.
 - Assuming an idea, offer, or ad style is legally protected.
@@ -68,7 +67,7 @@ Check first that the weak line does not feed customers into the strong one. If i
 1. The shortlist of two or three advantages, with the user's answers to the test questions.
 2. The one chosen, and why.
 3. The first step, who does it, and the number that shows progress.
-4. The questions to take to a lawyer, if any of numbers 3, 7, 8, 10, or 11 are involved.
+4. The questions to take to a lawyer, if any of numbers 2, 3, 7, 8, 10, 11, or 12 are involved, or a buying group under number 1.
 
 ## Guardrails
 

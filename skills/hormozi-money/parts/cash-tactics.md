@@ -15,12 +15,13 @@ Four narrow tools that sit beside `parts/cash-flow.md`. Use that part first when
 
 For a buyer who can only afford small payments, on work with a clear start. Instead of refusing, or starting the work and chasing the money, agree to the plan they name and explain that the work begins once it is fully paid.
 
-An original example line: "Yes, 50 a month works. That is twelve months, and we start the month after the last payment."
+An original example line: "Yes, 50 a month works. The total is 600, so that is twelve months, and we start the month after the last payment."
 
 - Many buyers then choose to pay faster, because they want to begin sooner. That choice is theirs. Say the terms once and plainly, and do not use them to push.
 - If the buyer stops part-way, no work has been done and nobody is owed unpaid labour.
 - Outside financing does the same job where it is normal in the field (see `parts/cash-flow.md`, Prepay and pay in full).
-- Money paid before the start is owed work. Keep it apart, and write down what is refunded if the buyer stops or the user cannot deliver.
+- Money paid before the start is owed work. Keep it apart, and write down what is refunded if the buyer stops or the user cannot deliver. If no work has been done, returning the money is the fair default.
+- Do not use it for something the buyer needs now, such as an urgent repair or care. Offer a smaller job or refer them on. Some card processors also limit charging long before delivery, so ask first.
 
 **A cousin, for a rising cost of winning customers:** offer new buyers a prepaid quarter in place of month-to-month. Changing terms for new buyers leaves current ones untouched.
 
@@ -46,13 +47,13 @@ Rules: the charge must be for a real thing at a fair price. Never say a fee cove
 
 Failed payments quietly drain recurring income, and a customer whose card fails often never comes back. One way to cut them: a card processing fee that is waived for any customer who keeps a second payment method on file.
 
-1. **Check first whether such a fee is allowed.** Rules on card surcharges differ by country, by state, and by card network, and in some places they are banned. He says himself to ask a lawyer.
+1. **Check first whether such a fee is allowed.** Rules on card surcharges differ by country, by state, and by card network, and in some places they are banned. Debit cards are often treated more strictly than credit cards. He says himself to ask a lawyer. The fee must also be a true cost, no higher than what the processor charges. He admits the fee in his version was invented. Do not copy that.
 2. State the fee and the waiver at sign-up, in writing.
 3. Give the true reason: a failed card interrupts their service, and a backup prevents that.
 4. Collect the second method there and then, with their agreement to use it only when the first fails.
 5. Track failed payments before and after.
 
-Most people add the backup, so almost nobody pays the fee. That is the aim. If the fee is not allowed where the user trades, ask for the backup method anyway with the same reason, and drop the fee.
+In his telling most people add the backup, so few pay the fee. If the fee is not allowed where the user trades, ask for the backup method anyway with the same reason, and drop the fee.
 
 Store payment details only in the processor's own system. Charging the backup needs the consent given at sign-up, and the customer should be told when it happens.
 
@@ -69,7 +70,7 @@ Examples: a dance school trades classes for weekly cleaning, for help with its c
 
 **Ask for help openly.** Early on, tell experienced owners what is not yet figured out. Pretending to have it all handled stops people offering.
 
-A swap is not a way around tax. In many places goods and services traded count as income, so the user should ask an accountant how to record them. Someone trading work for service may also raise employment or insurance questions. Check before it becomes a regular arrangement.
+A swap is not a way around tax. In many places goods and services traded count as income, so the user should ask an accountant how to record them. Someone trading work for service may also raise employment or insurance questions. Licensed fields such as health and law may limit swaps with clients. Check before it becomes a regular arrangement.
 
 ## What to hand back
 

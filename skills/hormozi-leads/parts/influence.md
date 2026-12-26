@@ -46,7 +46,7 @@ More unbroken time and less staging build more influence, because more rounds of
 |---|---|
 | Short clips | Face recognition, and getting a stranger to risk time on something longer |
 | Long pieces | Many rounds of instruction and payoff. This is where most trust is built |
-| Live or unscripted | The most trust per minute, because nothing can be staged or re-shot |
+| Live or unscripted | The most trust per minute, because it is much harder to stage |
 
 **Rule:** put the four sources into the longest, least staged format the user can keep up, as often as they can keep it up.
 
@@ -62,12 +62,14 @@ His view that audiences keep moving toward the least staged formats is a belief 
 
 ## Which content AI copies first
 
-Sort content by what the viewer risks if they act on it and it is wrong.
+Sort content by what the viewer risks if they act on it and it is wrong. His order, lowest first:
 
 1. Entertainment: only time.
 2. Everyday how-to, such as cooking or styling: very little.
 3. Personal money advice: more.
 4. Business advice: the most.
+
+His list leaves out health and legal advice, where a wrong answer can do the most harm. Those belong to qualified people only.
 
 When little is at stake, people will follow sensible-sounding advice from anyone, including a generated presenter. So machine-made content takes over from the low-risk end upward. The higher the stakes, the more a viewer needs proof before acting. Generic tips with no proof behind them are the easiest content to out-produce.
 
@@ -122,6 +124,7 @@ This extends `parts/content.md`, "Earn the right to speak".
 
 ## Guardrails
 
+- Influence is for asks that are good for the person. Test each one: "Would they still be glad they did it if they knew exactly why I asked?" If not, drop the ask. Never lean on trust to push people into spending they cannot afford.
 - Every claim of status, results, or outside proof must be true, current, and checkable. Never invent or inflate one.
 - Client results, names, calls, and screens need the client's permission. Label results that are not typical.
 - Record people only with consent, live sessions included.

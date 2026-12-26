@@ -10,14 +10,16 @@ Use this part when the user wants a creator, newsletter owner, or community lead
 2. "Who is bigger, you or them?"
 3. "Do any of your happy customers have reach of their own?"
 
+No customers yet? Skip the champion search. Let a few well-chosen people try the product first, fix what they dislike, and bring a partner their honest comments.
+
 ## Whose brand goes on the front
 
-Someone with a large audience that already trusts them can send buyers at almost no cost. That gives a new product a safety net. There are two models: they promote the user's branded product, or the user builds and delivers a product under their name.
+Someone with a large audience that already trusts them can send buyers for little money up front. The cost is a share of the sales or of the business. It lowers the risk of a new product and does not remove it. There are two models: they promote the user's branded product, or the user builds and delivers a product under their name.
 
 Rule: the name with the bigger audience goes on the front.
 
 - If the user is bigger, ask them to promote the user's product, perhaps with a line named after them.
-- If they are bigger, offer to do all the delivery behind their name.
+- If they are bigger, offer to do all the delivery behind their name. Agree in writing who handles refunds and complaints, and do not hide from buyers who delivers.
 
 | | Many small partners | One big partner |
 |---|---|---|
@@ -43,8 +45,8 @@ Paid endorsements from people with no real tie to a product persuade few people 
 
 Working hard before the deal is the best proof of working hard after it. It is also the one thing a newcomer can show. Before the call:
 
-- Talk to several of the partner's own followers about what they would want. Bring what they said.
-- Bring mock-ups with the partner's name on them.
+- Talk to several of the partner's own followers about what they would want. Bring what they said. Say who you are and that the partner has not hired you.
+- Bring mock-ups with the partner's name on them. Keep them private until the partner agrees.
 - Bring a simple projection: audience size, posts a week, expected reach, an assumed share who buy, and where that lands in a year. Label it as a guess and show every assumption.
 
 Open with: "I made a short deck about your business. May I show you?"
@@ -56,7 +58,7 @@ Open with: "I made a short deck about your business. May I show you?"
 3. **Plan:** the next steps, with the user's list of duties clearly the heavier one.
 4. **Offer:** terms generous enough that saying no feels silly.
 
-If they decline, ask why. Each finished deck becomes a sample for the next person. Show it as "work we prepared for someone", so nobody thinks the two worked together.
+If they decline, ask why. Each finished deck becomes a sample for the next person. Show it as "work we prepared for someone", so nobody thinks the two worked together. Take out the first person's name, their numbers, and their followers' comments.
 
 ## Build and run a paid group for a creator
 
@@ -64,9 +66,10 @@ A route for someone with skills and no product or audience.
 
 1. List 10 to 100 mid-sized creators the user already follows and likes, with real engagement. Skip the giants.
 2. Fans follow because they want more access. Offer to put extra access behind a paywall and do all the work: prompts, filming, editing, calls to action, building and running the group.
-3. Pitch as the underdog: "You would be my only partner, with all my time and a direct line to me."
+3. Pitch as the underdog: "You would be my only partner, with all my time and a direct line to me." Say "only partner" only if it is true and will stay true.
 4. Take a small share at first. The user is being paid to learn and to build proof, and can renegotiate after results.
 5. Set a tiny first milestone, such as three paying members.
+6. Before launch, write down who owns the member list, the content, and the payment account, how each side is paid, who handles refunds, and what happens to paying members if the two part ways.
 
 Each no adds a deck to the portfolio, and only one yes is needed. It is not the only route. First members also come from cold outreach, an existing audience, or paid ads.
 
@@ -95,7 +98,7 @@ When a promoter is paid in ownership, split it into three buckets:
 
 His example split is a quarter up front, a quarter on results, and half over four years. That is one example, not a standard. First ask whether a share of the sales they bring would do the job. See "When a lead partner asks for ownership" in `parts/affiliates.md`.
 
-**Define "promote".** Write down who, what, where, when, and how. Example of clear terms: link in the bio one week a month, one long piece and five short ones mentioning it each month, and one recorded ad a month for the business to run. A vague "I'll promote it" goes badly. The creator also needs limits that protect their audience from being sold to too often.
+**Define "promote".** Write down who, what, where, when, and how. Example of clear terms: link in the bio one week a month, one long piece and five short ones mentioning it each month, and one recorded ad a month for the business to run. Include how each post will show that it is paid, and what the creator may and may not claim. A vague "I'll promote it" goes badly. The creator also needs limits that protect their audience from being sold to too often.
 
 ## What to hand back
 

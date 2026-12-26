@@ -14,7 +14,7 @@ A business uses AI the way it uses the internet: as a tool. It does not have to 
 
 - **The coaching question:** "Which of those four does this AI project move, and by how much?"
 - **Marketing talks about the result only.** Nobody advertises their customer database. Example: a cleaning firm uses a tool to answer quote requests within two minutes. The advert says "quote in two minutes", not "AI-powered".
-- **Idea prompts if the user is stuck,** by department: content (ideas, scripts, titles), ads (turn a recent post or customer win into an ad), sales (look up the lead, send a quick personal first reply, book the call), support (routine questions), legal and risk (first drafts and first reviews, checked by a professional).
+- **Idea prompts if the user is stuck,** by department: content (ideas, scripts, titles), ads (turn a recent post, or a true customer win the customer agreed to share, into an ad), sales (look up the lead, send a quick personal first reply, book the call), support (routine questions), legal and risk (first drafts and first reviews, checked by a professional).
 
 ## Think in tasks, not job titles
 
@@ -37,7 +37,7 @@ Doing pointless work faster earns nothing. A business grows in only two ways: mo
 1. Can you say plainly what the task is?
 2. Can you tie it to one of those two numbers, even at one or two steps removed?
 
-If not, drop the task. Automate what survives.
+If not, drop the task. Automate what survives. One exception: tax, payroll, safety, privacy, and other legal duties earn nothing directly and still stay, because they prevent loss.
 
 **The AI spend test.** Ask the user to list their five largest AI or software bills and name the number each one moves. If the bills grow and leads or income do not, the business is automating work that did not matter. Go back to deleting. See `parts/operations.md`, Fix a department by deleting first. For a paid build, also run `parts/vendors-and-weak-points.md`, The payback sum before automating.
 
@@ -51,7 +51,7 @@ A same-day exercise for an owner or an employee.
 4. **Do step one.**
 5. **When stuck, paste a screenshot** and ask what to do next. Repeat screen by screen.
 
-Used this way the tool is a patient tutor that is always available. Coach move: have the user name one big bucket of work, break it down together until each line is one action, then choose the first one to try. "Nothing I do can be automated" usually means the list is still in big buckets.
+Used this way the tool is a patient tutor that is always available. Coach move: have the user name one big bucket of work, break it down together until each line is one action, then choose the first one to try. "Nothing I do can be automated" usually means the list is still in big buckets. Before any screenshot is shared, cover customer names, payment details, and passwords (see Guardrails).
 
 ## The owner learns it first
 
@@ -66,6 +66,8 @@ Do not hand AI to "the tech person" and wait. Seeing which automations are worth
 5. Finish that one workflow completely before starting another.
 
 **Block the time.** He suggests one weekend to build one real thing, then a fixed weekly slot. Getting passable at a new skill takes roughly 20 hours (a rule of thumb, not a measurement), and people delay the first hour for years. A half-finished build still teaches more than weeks of reading. Example: a bookkeeper spends a Saturday getting a tool to sort and label incoming receipts. It half works, and she now knows exactly which step still needs a person.
+
+**No customers yet?** Then building automations is usually a way to avoid finding some. Use the tool only to speed up today's outreach or delivery, and go to `hormozi-leads` first.
 
 **"It's faster if I do it myself."** That is the same short-term thinking that stops owners training staff. The teaching cost is paid once. The work then gets done every time after.
 
@@ -86,7 +88,7 @@ Bland writing usually means the only instruction was "write correctly". A short 
 
 **"It can't match my best person's taste."** Taste is pattern recognition built from many tries that were rewarded or not. Tools are good at patterns, so this is usually a training gap. For turning a vague quality into actions, see `parts/culture-and-rewards.md`, Break "just good" into small actions.
 
-**Turn "gut feel" into written steps.** When an owner says "I just know", treat it as patterns learned from repetition. Ask: "What do you actually look at, and what do you do next, in order?" Write those as plain steps. Steps can be given to a tool or a person. Instinct cannot. Example for content ideas: record and transcribe calls (with consent), then each week ask a tool for the five most interesting situations or decisions in them, and choose from that list. See also `parts/owner-role.md`, Turn what is in your head into a loop.
+**Turn "gut feel" into written steps.** When an owner says "I just know", treat it as patterns learned from repetition. Ask: "What do you actually look at, and what do you do next, in order?" Write those as plain steps. Steps can be given to a tool or a person. Instinct cannot. Example for content ideas: record and transcribe calls (with consent), then each week ask a tool for the five most interesting situations or decisions in them, and choose from that list. Remove anything that identifies the customer before publishing. See also `parts/owner-role.md`, Turn what is in your head into a loop.
 
 ## Judge AI fairly
 
@@ -107,7 +109,7 @@ A tool can only work on information the business has captured. Calling a company
 
 1. Add lower-cost support staff so each in-house person can carry more.
 2. Record how every part of the business runs, and store the data from each step.
-3. Put AI on top of that record.
+3. Put AI on top of that record. Tell staff and customers what is recorded, and keep only what is needed.
 4. Reopen sales.
 
 Ask: "If I wanted to see how job X is done here, where is that written or recorded?" If nowhere, start there. See `parts/operations.md`, Data systems. His timings and profit figures for this were live advice to one firm, not results.
@@ -118,10 +120,11 @@ The answer to risk is limits, set the way a new hire starts with small permissio
 
 - Give a tool the smallest access it needs.
 - Keep a person approving anything that sends money, sends messages, or deletes things.
-- Check output before it reaches a customer.
+- Check output before it reaches a customer. These tools can state wrong facts, prices, and sources with full confidence.
 - Widen access as the tool earns trust.
+- For quick routine replies, such as the two-minute quote, a person approves the wording and price rules first and then samples what goes out. Anything unusual, upset, or high-stakes goes to a person.
 
-Refusing all AI because of rare horror stories is like quitting the internet because someone was hacked. Reassurance that helps a worried user: it is still people with tools competing against other people with tools, and a person can win that.
+Refusing all AI because of rare horror stories is like quitting the internet because someone was hacked. Reassurance that helps a worried user: it is still people with tools competing against other people with tools. That is his view, not a promise about any one job.
 
 ## The margin window
 
@@ -132,6 +135,8 @@ Buyers are slow to change what they expect to pay. A familiar price has the old 
 3. Automate the costly ones.
 4. Keep the quality check human.
 5. Hold the price while the result holds.
+
+This fits a price set for a result. If the customer is billed by the hour, bill only the hours truly worked, or agree a fixed price openly first. Check whether the contract limits who or what does the work.
 
 Expect the window to close as rivals do the same and prices fall. His illustration: a service sold for 2,000 a month whose delivery cost drops from about 500 to about 50. See `hormozi-offers`, part `value-price-margin.md`, Price by worth, not by cost.
 
@@ -149,7 +154,7 @@ Ask: "What number would this person now move, and by how much?"
 
 ## Replace yourself before someone else does
 
-**For an employee.** Automate parts of your own job first, because the open question is who controls the automation. Someone who can produce a whole function's output with trained helpers can sell that as a contractor, as an employee for higher pay, or for a stake in one company. Pitch the output, not the job title. That such people will be in demand is his prediction. Check the employer's rules before putting company data into personal tools.
+**For an employee.** Automate parts of your own job first, because the open question is who controls the automation. Someone who can produce a whole function's output with trained helpers can sell that as a contractor, as an employee for higher pay, or for a stake in one company. Pitch the output, not the job title. That such people will be in demand is his prediction. Check the employer's rules before putting company data into personal tools, and read the contract on side work and on who owns what is built at work.
 
 **For an owner.** Set aside a slice of time (he suggests about a fifth) to try to put the current business out of business, or give a small team that one mission. A new rival has no old habits and no large staff to move. An existing owner has to make the time on purpose. Ask: "If a competitor started today with these tools, what would they not hire for?" This is work on the same business, so it does not break "One business at a time" in `parts/owner-role.md`.
 
@@ -186,7 +191,8 @@ Ask: "What number would this person now move, and by how much?"
 - Cutting, changing, or ending roles because of automation is covered by employment law (notice, redundancy, consultation, discrimination). Rules differ by place. Send the user to a lawyer or HR adviser before acting, and name the human cost honestly.
 - Do not paste customer data, passwords, or private records into a tool without checking the company's rules, the tool's privacy terms, and local privacy law.
 - Recording calls needs the other person's consent in many places.
-- Never tell buyers that people do work a tool does, or imply results or presenters are real when they are generated. Quality must stay equal or better if the price holds.
+- **AI and people decisions.** Do not let a tool alone reject a candidate, score or monitor staff, or decide pay or dismissal. It can repeat bias, and some places have specific rules on it. A person reviews and owns each decision. Get legal advice first.
+- Never tell buyers that people do work a tool does, or imply results or presenters are real when they are generated. Quality must stay equal or better if the price holds. If a customer is chatting or speaking with a tool, say so. Some places require it.
 - Keep a human check on anything that reaches a customer, moves money, or gives legal, medical, or financial content.
 - His predictions about jobs and markets, his 20-hour and one-fifth figures, and his cost examples are opinion and history, not forecasts.
 - This is business education, not legal, tax, or financial advice.

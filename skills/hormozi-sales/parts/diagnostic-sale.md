@@ -14,6 +14,8 @@ This part is for businesses that sell visits, sessions, or jobs one at a time an
 4. At what honest pace do your customers usually make progress?
 5. In what order does a first visit run today: assess, deliver, then offer the plan? Or another order?
 
+**When it does not fit.** Skip this for a true one-off (a single repair, a simple product), where one visit is all the buyer needs. For a large sale with several approvers, the gap sum still helps, but the decision will not happen in one meeting.
+
 ## The diagnostic sale
 
 Keep one standard product so delivery stays simple. Present it as the route from where this buyer is to where they want to be. Seven steps, in order:
@@ -40,10 +42,11 @@ His later teaching replaces 3, 6, and 12 month packages with a weekly price and 
 2. State a comfortable, honest pace of progress.
 3. Work out the weeks. Add any wind-down or upkeep phase the result needs.
 4. Multiply by the weekly rate. Say the total.
-5. Pair it with a conditional guarantee, if you can afford one: if they do the agreed actions for the whole period and are not there, you keep working with them at no charge until they are. Write the terms down.
-6. When the plan ends, offer a membership at a similar payment so they keep the result.
+5. Pair it with a conditional guarantee, if you can afford one: if they do the agreed actions for the whole period and are not there, you keep working with them at no charge until they are. Write the terms down. A small business that could not carry open-ended free work sets a clear limit, such as a number of extra weeks. In health and other regulated fields, guaranteeing a result may be banned.
+6. Say what happens if they stop early: what is refunded, what is owed. Put it in writing.
+7. When the plan ends, offer a membership at a similar payment so they keep the result.
 
-If the business needs longer commitments, lengthen the upkeep phase. Do not invent a longer package.
+His answer for a business that wants longer commitments is a longer upkeep phase. Do that only when the result really needs the upkeep. Stretching it to suit the business is padding.
 
 Example: a language school charges by the week. Reaching conversational level at the usual pace takes 30 weeks, so the plan is 30 weeks plus 8 weeks of practice groups.
 
@@ -71,11 +74,11 @@ A hungry person asked if they want two steaks says yes. Asked after a great meal
 
 Keep the same steps and change the order:
 
-1. **Assess first.** Make the gap between where they are and where they want to be visible. A gym does a weigh-in. A web studio runs a speed test on the buyer's site.
+1. **Assess first.** Make the gap between where they are and where they want to be visible. A gym runs a simple strength test. A web studio runs a speed test on the buyer's site.
 2. **Present the plan and ask for the decision.**
 3. **Then deliver the first session.**
 
-Remove whatever forces a second visit. Collect details on the booking call. Prepare the paperwork and the plan template before they arrive. All that should be left is for them to say yes or no.
+Remove whatever forces a second visit. Collect details on the booking call. Prepare the paperwork and the plan template before they arrive. That way they can decide on the day if they want to. If they want to take the written plan home, give it to them and book a time to talk.
 
 **A small paid first visit** can lift the show rate, because people who have paid a little tend to turn up. His fee was small and is only his example. Say the fee clearly when booking, and take the card with their clear OK. If the fee stops people booking, go back to free and still collect the details ahead. (For a free call that is openly a sales call, see "Free sales call, qualified on ability to pay" in `parts/call-setup-and-opening.md`.)
 
@@ -108,7 +111,8 @@ Remove whatever forces a second visit. Collect details on the booking call. Prep
 - **Card details and charges.** Take a card early only for a real, stated reason. Each charge needs a clear yes to that amount. Take details through your payment system only.
 - **Renewals and memberships.** Any payment that continues after the plan must be disclosed and agreed at the sale, with an easy way to cancel. Auto-renewal rules differ by place. Check local law.
 - **Guarantees** must be written clearly, including what the buyer must do, and honored without argument. Never promise a result that depends on the buyer's effort without stating that condition.
-- **Prepay savings and deadlines** must be real.
+- **Prepay savings and deadlines** must be real. Money taken ahead for work not yet done is regulated in some fields and places, and must be refundable on the terms stated.
+- **Buyers in pain or distress,** or paying for a child, are easy to oversell. State the smallest plan that would do the job, and never push anyone toward debt.
 - **Health, medical, and similar settings.** This part gives no health advice. What care a person needs, and in what order, is for the licensed professional and the law to decide.
 - **His numbers are his history.** Results he quotes come from particular businesses. Examples only. One of his worked sums contains an arithmetic slip, so use the method and the user's own numbers.
 - This is not legal, tax, medical, or financial advice.

@@ -10,7 +10,7 @@ The basics (who to hire first, the recruiting funnel, the 10-point scale, the pi
 
 "I tried hiring for that role and it doesn't work" usually means one wrong person was hired. Run these steps before the next attempt.
 
-1. **Interview to learn first.** Talk to ten or more people who do the job, with no plan to hire any of them. Play the beginner. Ask each to explain the job, and ask who the best people they know in it are. Then go and talk to those people.
+1. **Interview to learn first.** Talk to ten or more people who do the job, before trying to hire any of them. Say openly that it is a learning chat and not a job interview. Never advertise a job that does not exist to get these talks. Keep each one short, or pay for the time. Play the beginner. Ask each to explain the job, and ask who the best people they know in it are. Then go and talk to those people.
 2. **Ask "what do you measure?"** Judge the answer by how many measures they name and how well they reason about them. Skill shows up as detail. Example: a strong customer-care candidate talks about time to the customer's first result, drop-outs in the first days, and the share who leave a review, and treats cancellations as a late signal. "Keeping customers happy" is not an answer. Someone with rich figures for marketing and one vague line about product is a marketer.
 3. **Ask "how does your work make the company money?"** A sales leader should talk about lifting the share of leads that buy across the whole team. A finance head should talk about savings that cover their own pay and numbers that guide decisions. Someone who cannot link their work to revenue or profit is unlikely to deliver it.
 4. **Check who is teaching whom.** In a senior interview the owner should be learning. If the owner is doing the teaching, keep looking.
@@ -26,9 +26,11 @@ Each new hire should lift the average of the team they join. Without that rule q
 1. Interview ten to twenty people for the seat, not three. Look for those who can name the measures of success, the actions that move them, and, for leaders, how the result feeds the wider business.
 2. Name the people this hire would work beside. Is the candidate better than at least some of them? If not, the hire lowers the average, even if they meet every line of the job ad. Compare against the team they join, not against the executives.
 
+The ten-to-twenty count suits key seats. For an entry-level job, or a small town with few applicants, set three or four must-haves, take the first person who clearly meets them, and keep looking for better sources. A first hire has no team to compare with, so compare with the written picture of great in `parts/hiring-and-pay.md`.
+
 **The ten-copies question.** "If you had ten of your best person, would the company make far more?" If yes, finding more people like that is the owner's main job.
 
-**Too many rules is a hiring signal.** If the business needs written rules for the obvious (be on time, pay attention on customer calls), the bar for getting in is too low. Capable people can be handed the problem instead of a hundred-step list. The owner still needs to know enough to check the work.
+**Too many rules is a hiring signal.** If the business needs written rules for the obvious (be on time, pay attention on customer calls), the bar for getting in is too low. Capable people can be handed the problem instead of a hundred-step list. This is not about safety, legal, or conduct rules, which every business needs in writing, or about beginners, who do need the basics taught (see `parts/training-and-instructions.md`, Match the instruction to the skill). The owner still needs to know enough to check the work.
 
 **Good enough now, or wait for a star?** Weigh how much worse the candidate's work would be than the owner's against what the owner's freed hours would earn on their best activity. If the freed time more than covers the drop, hire now.
 
@@ -47,7 +49,7 @@ His picture of the difference in size: small owners get lucky with one excellent
 
 **Sharp beats smooth.** He prefers someone excellent at one thing to someone fairly good at everything.
 
-**Stars have edges.** People who are extreme at one skill are often weak or awkward elsewhere. If the weak areas are not core to the role, take the trade. Such people can be good value because other firms cannot cope with them. Two conditions: dishonesty or any other values problem is never part of the trade, and their manager must be told the quirks are acceptable, so the person is not managed out for style. Ask: "Is the thing that bothers you about this person part of the job, or just friction?"
+**Stars have edges.** People who are extreme at one skill are often weak or awkward elsewhere. If the weak areas are not core to the role, take the trade. Such people can be good value because other firms cannot cope with them. Two conditions: dishonesty, bullying, harassment, or any other values problem is never part of the trade, and their manager must be told the quirks are acceptable, so the person is not managed out for style. Ask: "Is the thing that bothers you about this person part of the job, or just friction?"
 
 ## Hire for the smallest gap
 
@@ -101,9 +103,9 @@ Example: an agency owner wants to add a second service line but would have to ru
 
 For skill roles with many applicants.
 
-1. Give every applicant the same raw material, the same task, and the same deadline. Equal input means only skill differs. Effort filters too: in his example only a small share of applicants sent anything back.
+1. Give every applicant the same raw material, the same task, and the same deadline. Equal input makes the work easy to compare. Effort filters too: in his example only a small share of applicants sent anything back. Some good people drop out because they lack spare hours, so keep the task to an hour or so, or pay for it. Use made-up or old material, and never use an applicant's work in the business without paying and asking.
 2. The team lead picks the top few pieces of work.
-3. Interview those few for fit. Hire the ones who pass both.
+3. Interview those few for fit. Hire the ones who pass both. Check references first, with the candidate's permission (`hormozi-scale`, `parts/stage-4-prioritize.md`, Two-step interviews and real reference checks).
 
 Skill test first because it is the cheap way to shrink a large pool. Fit second.
 
@@ -135,7 +137,7 @@ Expect many conversations and some wrong hires. For keeping the pull going, see 
 
 ## Can the business carry this hire
 
-**The payback sum.** Salary divided by profit margin is the extra revenue the hire must bring just to break even. Worked example: at a 25% margin, a $100,000 person needs $400,000 of new revenue. If the user cannot draw a clear line from the hire to that figure, wait.
+**The payback sum.** Salary divided by profit margin is the extra revenue the hire must bring just to break even. Worked example: at a 25% margin, a $100,000 person needs $400,000 of new revenue. Margin here is what is left of each extra sale after the costs that sale brings. Use the full yearly cost of the person, with employer taxes and benefits, not only the salary. For a hire who saves money instead, compare the cost with the saving. If the user cannot draw a clear line from the hire to that figure, wait.
 
 **The pay-for-itself sentence.** For a specialist, state the small gain that would cover their pay. Example: "if this buyer saves us a little per unit at our volume, they have paid for themselves." If that bar is easy to clear, hire.
 
@@ -144,8 +146,8 @@ Expect many conversations and some wrong hires. For keeping the pull going, see 
 
 **Needed but not affordable.** There is a stage where the business needs a manager and cannot yet pay for one. Two honest ways through:
 
-1. Accept near-zero profit for a while, betting that the hire frees the owner to bring in business.
-2. The owner does both jobs long enough to build a cushion first.
+1. Accept near-zero profit for a while, betting that the hire frees the owner to bring in business. Only with enough cash set aside to pay the person and the owner for at least three months if nothing comes in.
+2. The owner does both jobs long enough to build a cushion first. This is the safer default. See `hormozi-scale`, `parts/growth-walls.md`, The hardest stretch: past the first million.
 
 This sharpens `parts/hiring-and-pay.md`, Do we really need this hire.
 
@@ -154,23 +156,23 @@ This sharpens `parts/hiring-and-pay.md`, Do we really need this hire.
 When an owner lists many separate problems, it is often one problem: not enough capable leaders.
 
 1. If a senior hire looks out of reach, consider a finance lead first.
-2. Say it plainly: "I can't afford you yet. The plan is that cost savings you find in the first 90 days cover your pay." The candidate must hear the risk before they accept.
+2. Say it plainly: "I can't afford you yet. The plan is that cost savings you find in the first 90 days cover your pay." The candidate must hear the risk before they accept. Wages are still owed in full and on time if no savings appear, so hold the cash for them. This only fits a business with enough spending to save on.
 3. Use the savings to fund the next hire, often operations.
 4. Best profile: someone who has taken a similar business from this size to several times larger.
 
 **A first large salary is a threshold, not a new kind of decision.** It feels like the first big day of ad spend. Early delegation is cheap because the work is simple. Later hires cost more, and the owner's freed hours have to earn that back.
 
-**How much cash to hold before hiring.** He gives no formula. His point is that money taken out of the business is money a rival can reinvest. That matters most in markets where one firm takes most of the customers, and little in an ordinary local market. The cash decision itself belongs with an accountant.
+**How much cash to hold before hiring.** He gives no formula. His point is that money taken out of the business is money a rival can reinvest. That matters most in markets where one firm takes most of the customers, and little in an ordinary local market. Payroll, tax money, and a reserve for a bad stretch are not spare cash. The cash decision itself belongs with an accountant.
 
 ## When workers are the bottleneck
 
 In trades and professional services, customers are often easy to find and skilled workers scarce. Then the owner is in the recruiting business, and the hire is the customer.
 
-**Test.** "If ten more competent people joined tomorrow, would revenue roughly double?" If yes:
+**Test.** "If the number of competent workers doubled tomorrow, would revenue roughly double?" If yes:
 
 1. Build the offer for workers first: the pay, the training, and the career path (see `parts/pay-and-incentives.md`, A visible path with published steps).
 2. Use every way of getting leads on candidates: warm outreach, cold outreach, content, ads, recruiters, staff referrals. Staff referrals grow with headcount, so early on outreach carries the load.
-3. Work out the gross profit one more worker adds in a year. Each month the seat sits empty costs a month of that.
+3. Work out the gross profit one more worker adds in a year, after their own pay. Each month the seat sits empty costs a month of that.
 4. **Size the referral reward from that figure.** A token reward against a large yearly figure moves nobody. Raise it until referrals arrive, while the sum still pays back several times.
 5. Pay the reward only after the new hire has stayed and produced for a set period. That protects the business and makes the referrer care about fit.
 6. For senior key people, the owner recruits in person.
@@ -208,9 +210,9 @@ Do not rebuild a business model that works just to avoid the hiring problem.
 
 ## Guardrails
 
-- Hiring and discrimination rules differ by place. Never screen by age, sex, race, religion, disability, family status, or any other protected trait. The "pools you may be ignoring" idea widens a search. It must never be used to rule anyone in or out by age.
+- Hiring and discrimination rules differ by place. Never screen by age, sex, race, religion, disability, family status, or any other protected trait. The "pools you may be ignoring" idea widens a search. It must never be used to rule anyone in or out by age. "Potential over experience" and "old habits" must not become a way to turn away older people either. Judge what the person can do and how fast they learn.
 - "Fit" must mean how the work gets done, tied to things a person did or said. It must not become a cover for bias.
-- Work tests must relate to the job and be the same for everyone. Keep them short or pay for them, and check local rules on unpaid trial work.
+- Work tests must relate to the job and be the same for everyone, apart from adjustments for a disability, which should be offered. Keep them short or pay for them, and check local rules on unpaid trial work.
 - Tell candidates the truth about the role, the pay, the risk, and the hard parts. A hire asked to fund their own pay from savings must be told that before accepting.
 - Referral rewards and delayed payment terms should be written down. Check non-compete and non-solicit terms before approaching people at a rival or a client.
 - Replacing someone who does not match the bar must follow fair process and local employment law. Tell the user to speak to an employment lawyer or HR adviser first.

@@ -64,14 +64,14 @@ Before any new product line, answer "who does new?" The idea is the cheap part. 
 - Adjust a few times before stopping. Stop when it can no longer reach a size worth the resources.
 - Expect most ideas to fail.
 
-Ask: "Who would lead this, and what do they stop doing? What result in the trial would make you stop?" For whether to pursue the idea at all, use `hormozi-founder` (The side-opportunity test, and Survey before building a new line).
+Ask: "Who would lead this, and what do they stop doing? What result in the trial would make you stop?" For whether to pursue the idea at all, use `hormozi-founder`: `parts/decisions-and-focus.md`, The side-opportunity test, and `parts/focus-tools.md`, Survey before building a new line.
 
 ## Four rules to speed up a big project
 
 1. **One big goal, stated publicly.**
-2. **An aggressive deadline.** A short deadline forces ranking. Too much time is the easiest way to ruin a project. He suggests about a quarter even for large efforts.
+2. **An aggressive deadline.** A short deadline forces ranking. Too much time is the easiest way to ruin a project. He suggests about a quarter even for large efforts. Meet it by cutting the size of the first version, not by adding hours or skipping tests. Permits, safety work, and regulated steps take the time they take.
 3. **Check in often.**
-4. **Remove anyone who does not need to be on it.** Each extra person adds approvals and chatter.
+4. **Remove anyone who does not need to be on it.** Each extra person adds approvals and chatter. Keep whoever is responsible for safety, legal, or data checks.
 
 Then the owner gets out of the way. For everyday deadlines, see `parts/culture-and-rewards.md`, Speed standards. For a slow department, see `parts/operations.md`, Fix a department by deleting first.
 
@@ -82,10 +82,12 @@ Then the owner gets out of the way. For everyday deadlines, see `parts/culture-a
 For a business with a front desk or waiting area. Use arrival to capture what the owner needs for decisions, in the same order for every customer:
 
 1. Confirm the booking and who they are.
-2. Confirm how they will pay.
+2. Say the price and confirm how they will pay. If a card is kept on file, say what it is for and charge only what was agreed.
 3. A short sign-in with "where did you hear about us?" as a pick-list and "who sent you?" as a field.
 
-That gives ad tracking, referral tracking, and correct payment details before the service starts. The wait is also the time to book the next visit.
+That gives ad tracking, referral tracking, and correct payment details before the service starts. The wait is also the time to book the next visit. Offer it only to people who want or need one.
+
+**No front desk?** Ask "where did you hear about us?" at checkout, on the enquiry form, or on the first call. In healthcare, never let this delay someone who needs urgent care.
 
 **Why.** As a business grows, the owner is paid for the quality of large decisions that are hard to undo, and those need clean data. Paper notes are fine at the start and not later. Do not raise ad spend until this tracking exists.
 

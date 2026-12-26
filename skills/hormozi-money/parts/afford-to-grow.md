@@ -12,7 +12,9 @@ This part is for "I can't afford more customers", "my ratio looked fine and it s
 4. What is sold after the first sale?
 5. How long after the sale does the cash arrive?
 
-Use gross profit (what is left after the direct cost of delivering), never revenue.
+Use gross profit (what is left after the direct cost of delivering), never revenue. Count a fair wage for the owner's own hours in both costs.
+
+**No customers yet, or only a few?** The ratio cannot be measured, so do not hold the user to the targets below. They are for deciding when to scale. Win the first customers by hand (`hormozi-leads`), write down what each one cost and brought in, then come back.
 
 ## The ratio by how manual the business is
 
@@ -56,7 +58,7 @@ A plain way to say the client-financed test in `parts/money-model.md`: the cash 
 
 Work it with the user: write the cash collected per new customer in the first 30 days. Subtract the cost to get them and the cost to serve them, twice.
 
-Example: a studio collects 900 from a new client in month one. It costs 300 to win a client and 100 to serve them. Two rounds cost 800, so it passes with 100 to spare.
+Example: a studio collects 900 from a new client in month one. It costs 300 to win a client and 100 to serve them. Two rounds cost 800, so it passes with 100 to spare. That 100 still has to help pay rent and other fixed bills, which this test leaves out.
 
 When the test passes, cash stops limiting how many leads can be bought, and other limits take over, such as space and staff. When it fails, growth has to be paid for one of three ways, and each has a price: the owner's savings, a loan, or selling part of the company. Say this plainly before the user borrows to grow. Whether to borrow or sell shares belongs to `hormozi-founder`, and to an accountant.
 
@@ -71,7 +73,7 @@ Why it matters: everyone advertising to the same kind of buyer is bidding for th
 **The budget test.**
 
 - A business that loses money on each new customer for a long stretch has to cap its marketing spend.
-- A business that gets its cost back, with profit, inside about 30 days has no real marketing budget. Its limit is delivery, and whether the numbers hold as spend rises. Thirty days is his rule for a small firm paying its own way.
+- A business that gets its cost back, with profit, inside about 30 days does not need a fixed cap on marketing. Its limit is delivery, and whether the numbers hold as spend rises. Thirty days is his rule for a small firm paying its own way.
 
 **Aim at the ratio, not the cheapest lead.** A customer worth far more can cost more and still be the better deal. "I need cheaper leads" is often "I need customers worth more."
 
@@ -86,7 +88,7 @@ Why it matters: everyone advertising to the same kind of buyer is bidding for th
 | 3. Too little profit per customer | Leads and closing look fine, yet rivals can outbid the user | Usually nothing is sold after the first sale. If the first sale only breaks even, finding the next thing to sell is the job (`parts/upsells.md`). |
 | 4. Cash comes back too slowly | Profitable on paper, paid months late | Change the terms, restructure the offer, or bring cash forward (`parts/cash-flow.md`, Payment terms ladder) |
 
-Use trade averages only to spot a number that is far off. Never use them as the target. The average firm in most trades is not doing well.
+Use trade averages only to spot a number that is far off. Never use them as the target. In his view the average firm in most trades is not doing well.
 
 ## Raise the price when customers are too few
 
@@ -99,7 +101,7 @@ Steps:
 3. Add a premium option and estimate, cautiously, the share who take it (see `parts/lifetime-value.md`, The premium tier rule).
 4. Compare the new average profit per sale with the cost to get a customer.
 
-Example: a course sells for 100 and each sale costs 100 in ads, so nothing is left. At 300, a fifth of buyers drop away. Each sale still costs about 125 in ads, since the same ad spend now wins fewer buyers, and it leaves 175. A 1,000 option taken by one buyer in ten lifts the average further. For a digital product the delivery cost barely moves. Those figures are an illustration. Run the user's own, and test the new price on a small share of traffic first.
+Example: a course sells for 100 and each sale costs 100 in ads, so nothing is left. At 300, a fifth of buyers drop away. Each sale still costs about 125 in ads, since the same ad spend now wins fewer buyers, and it leaves 175. A 1,000 option taken by one buyer in ten lifts the average further. For a digital product the delivery cost barely moves. Those figures are an illustration, and losing only a fifth of buyers after tripling a price is hopeful. Work out the break-even too: here nothing is left once two buyers in three drop away, because each sale then costs 300 in ads. Run the user's own, and test the new price on a small share of traffic first.
 
 The higher price has to be matched by real value. How to set and raise the main price is in `hormozi-offers`.
 
@@ -116,7 +118,9 @@ A shape to copy: choice A, pay the year ahead and the equipment is free. Choice 
 
 Example with made-up numbers: costs before the second payment are 150. Choice A collects 400 and choice B collects 140. If one buyer in five takes A, the average is (0.2 x 400) + (0.8 x 140) = 192. That clears 150. Choice B alone would not.
 
-The share who take each choice is a guess until tested. Once first-day cash clears the costs with room, the extra can pay a higher commission, which draws stronger reps. What to call the charge is in `parts/cash-tactics.md`, Charge for the thing buyers can see.
+**Do not spend the year-ahead money twice.** Choice A buyers are still owed the rest of the year. If each later quarter costs 40 to serve, that is 120 owed per choice A buyer, or 24 averaged across all buyers. The cash that is free to use is 192 less 24, so 168. Check that figure against the 150, and keep the 120 aside for service or refunds.
+
+The share who take each choice is a guess until tested. Once the free first-day cash clears the costs with room, the extra can pay a higher commission, which draws stronger reps. What to call the charge is in `parts/cash-tactics.md`, Charge for the thing buyers can see.
 
 ## What to hand back
 
@@ -143,4 +147,4 @@ The share who take each choice is a guess until tested. Once first-day cash clea
 
 ## Guardrails
 
-The ratio targets, the 30-day rule, and the take rates here are his rules of thumb and his history, not measured thresholds or a forecast. Use the user's own numbers and test on a small spend first. Any price, fee, or prepayment offer must be stated clearly to buyers before they pay, and the terms for refunds written down. Prepaid money is owed work. Loans and selling part of a company are serious decisions for an accountant or a lawyer. This is not accounting, tax, legal, or financial advice.
+The ratio targets, the 30-day rule, and the take rates here are his rules of thumb and his history, not measured thresholds or a forecast. Use the user's own numbers and test on a small spend first. Any price, fee, or prepayment offer must be stated clearly to buyers before they pay, and the terms for refunds written down. Prepaid money is owed work. Billing that renews by itself needs a clear yes, the renewal dates, and an easy way to cancel. Sales made at the buyer's home often carry a legal right to cancel for some days. Rules differ by place, so have a lawyer check. Loans and selling part of a company are serious decisions for an accountant or a lawyer. This is not accounting, tax, legal, or financial advice.
