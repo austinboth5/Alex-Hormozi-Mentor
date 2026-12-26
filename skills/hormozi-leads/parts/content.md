@@ -68,6 +68,22 @@ Every piece either gives value or asks for something. Asking in public slows gro
 
 A good sign you are giving enough: people message you asking what you sell.
 
+### Goodwill is a bank balance
+
+Every free, useful thing is a deposit. Every ask is a withdrawal.
+
+- Withdraw rarely. One clear, serious ask beats many small ones. Small asks drain the balance for little return.
+- Before each post, talk, or email, have the user decide: "Is this a deposit or a withdrawal?" If it is a deposit, do not mention the offer at all.
+- If it is a withdrawal, make the ask properly, with the full reason and a clear next step. A rushed, apologetic mention at the end is the worst of both. For how to build a full pitch, see `hormozi-sales`.
+- Give long enough and people start offering things unprompted: business, introductions, favors. Some audiences never need a public ask.
+
+### Give away the real stuff
+
+Most followers will never buy. Giving them real help still builds goodwill and word of mouth.
+
+- Share the actual method, not a teaser. People pay for help doing it, for speed, and for someone watching their progress.
+- If giving it all away feels scary, the material may not be deep enough yet. That is a push to get better, not a reason to hold back.
+
 ### Two ways to ask
 
 - **Built in:** a short ask inside a long piece, or a P.S. at the end.
@@ -118,6 +134,8 @@ Compare only with your own past. Keep the amount you post steady, or the numbers
 - Curiosity that never gets paid off.
 - Inside references new viewers can't follow.
 - Asking before giving enough.
+- Many small asks instead of one clear one.
+- Shallow teaser content that hides the useful part.
 - Spreading across platforms before one works.
 - Comparing yourself with creators who started years ago.
 

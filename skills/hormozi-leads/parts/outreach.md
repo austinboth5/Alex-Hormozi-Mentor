@@ -44,6 +44,18 @@ Why: you are less nervous, early users forgive rough edges, you get practice, an
 
 Ask a happy customer to start a group message with you and the person, instead of handing you a name. The trust carries over.
 
+### Building relationships with people ahead of you
+
+For meeting people the user wants to know: possible partners, mentors, or well-connected owners. The aim is a real relationship, not a quick favor.
+
+1. **Use their name.** Say it when you meet and a few more times as you talk. It helps you remember and shows respect.
+2. **Swap details and message them on the spot.** Include both names and a light tag for each of you, so the thread makes sense later. Example: "Priya, the bakery one. This is Tom, the tall guy who wouldn't stop talking about ovens. Great meeting you."
+3. **Give first, without being asked.** Use the first talk to find a problem they have. Afterward send something useful for it, such as a short list of suppliers you trust. The more real work in it, the better.
+4. **Say yes to the first invitation.** People usually ask once. When the user is the one inviting, ask several times. A missed reply is rarely personal.
+5. **Do not ask for anything.** If help is needed, just describe the problem being worked on when catching up. If the rapport is real, they will offer.
+
+**Getting near someone good.** Offer free work to an owner a step or two ahead in the same field, not to a famous name. Offer something they need done, such as admin or front desk. "I'll work for free" with nothing specific gets ignored. While there, watch how the business runs.
+
 ### Raise the price in steps
 
 | Customers | Price |
@@ -108,7 +120,7 @@ Contact people several times across channels in the first days, then daily for a
 
 ## What to hand back
 
-**Warm:** contact count and platform, three personalized openers with no pitch, one reply using acknowledge-compliment-ask, the free-spot invitation, the price steps, and a daily time block.
+**Warm:** contact count and platform, three personalized openers with no pitch, one reply using acknowledge-compliment-ask, the free-spot invitation, the price steps, and a daily time block. For relationship building: the on-the-spot message and one useful thing to send afterward.
 
 **Cold:** the target buyer and list source, a small test plan, one personalization line, the high-value free offer with a short simple opener, manual or automated delivery, the follow-up schedule, daily volume, and the numbers to track weekly.
 
@@ -116,6 +128,8 @@ Contact people several times across channels in the first days, then daily for a
 
 - Sending one message and giving up.
 - Pitching instead of asking who they know.
+- Treating a first meeting as a chance to get something.
+- Turning down a first invitation, or giving up after one unanswered invite.
 - Charging before there is proof.
 - Long scripts and a weak free offer.
 - One channel only.

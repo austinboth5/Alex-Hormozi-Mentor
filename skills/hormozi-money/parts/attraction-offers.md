@@ -85,6 +85,34 @@ Give a substantial free experience that builds trust before the paid offer: a wo
 - Say up front that a paid offer follows. A sales pitch dressed as a class loses trust.
 - Offer partway through, not only at the end.
 
+## More ways to use free
+
+These sit beside the six plays. Each needs its conditions stated in the ad itself, not only at sign-up.
+
+- **Free with purchase.** Give a large, well-known item free when they buy something smaller, ideally an ongoing plan. The price of the large item is what makes the deal feel big, so it must be a price people have really paid.
+- **Free while they follow the program.** The service costs nothing as long as they keep to the plan, and the plan includes buying something else from you. Give away what costs you little to deliver. Charge for the thing they value more. Only use this if the second sale is already proven to pay for the free part. State the required purchase next to the word "free."
+- **Free month for a longer commitment.** The first month is free in return for signing a longer term. It is an easy yes and raises the total value of the contract, but it puts more weight on delivery. State the term, the price after the free month, and how to leave. See `parts/continuity.md`, 2. Continuity discount.
+- **Thin free version, then an upgrade.** Covered by 3. Decoy offer. If they decline the upgrade, a trial with a penalty is the fallback (see `parts/upsells-downsells.md`).
+
+## Sell the stay, not just the trial
+
+Agreeing to try is not agreeing to stay. A card on file and a signed form do not change that.
+
+1. Treat the trial as the start of a second sale. Plan a short meeting before it ends.
+2. In that meeting, go over what they have got so far, then offer the ongoing plan and ask for a clear yes.
+3. One structure that helps: a slightly lower rate if they decide during the trial, with nothing charged until the trial is over. An original example line: "It's normally 59 a week. Decide today and it's 49, and nothing comes out until your trial ends. Shall I use the card we have?"
+4. Only bill people who have said yes to staying. Billing people who never agreed leads to disputes and charge reversals.
+
+The lower rate must be a real saving against a price others pay. Do not count a sign-up as a kept customer until that second yes.
+
+## Three checks before launch
+
+1. **Is it believable?** An offer that sounds too good gets ignored. Give the true reason you can do it.
+2. **Does it fit in a sentence or two?** A customer should be able to explain it to a friend. If it takes a paragraph, simplify it.
+3. **Does the business behind it make money?** Know what share convert, what share stay, and the average sale before spending to promote it.
+
+**Lead with what they want.** The front-end offer should match what the buyer wants today, in their words, even when the user knows the real fix is slower and harder. Deliver a real early win, then have the honest talk about what it takes to keep it. The entry offer must be honest and deliver something real. It is the way in, not a bait and switch. Judge the offer by how people respond, not by whether the owner likes it. Writing the ad is covered in `hormozi-leads`.
+
 ## How to choose
 
 | Situation | Try |
@@ -116,6 +144,9 @@ Pick one. Launch it alone. Then add the next piece of the model.
 - Prizes too small to matter.
 - Refusing refunds or credits that were promised.
 - Spending prepaid money before delivering.
+- Selling only the trial, then billing people who never agreed to stay.
+- Leaving conditions out of the ad.
+- An offer that takes a paragraph to explain.
 
 ## Guardrails
 

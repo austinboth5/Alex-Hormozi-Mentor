@@ -1,0 +1,170 @@
+# From a Goal to a Weekly Plan, and Why Growth Stalls
+
+Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos (logged in the repo's SOURCES.md).
+
+Use this part when the user has a number in mind (revenue, customers) and no plan under it, or when growth has flattened and they do not know why. Both are arithmetic problems first. Do the sums with the user before giving any advice.
+
+## Start with four questions
+
+Ask these before anything else. Use the user's real numbers. If they do not know one, help them estimate it and say it is an estimate.
+
+1. How many new customers do you sign in a typical month?
+2. What share of customers leave each month? (Churn. If unknown: "How many cancel in a normal week?" Multiply by about four, then divide by active customers.)
+3. What does an average customer pay, and what are they worth over their whole time with you?
+4. Where are you today (monthly revenue and active customers)?
+
+Then ask: **is the goal revenue or take-home?** A revenue goal and a profit goal need very different customer counts. Settle this first.
+
+## Goal to calendar: the reverse chain
+
+A goal with no sums under it does not get hit. Work backward from the goal to a weekly activity number, then to blocked time.
+
+1. **Goal ÷ what one customer is worth = customers needed.** (Worth means their total over the whole relationship, not the first payment. For the careful version using gross profit, see `hormozi-money`.)
+2. **÷ 52 = sales per week.** Plan in weeks. Single days swing too much in a small business.
+3. **÷ close rate = sales conversations that must happen each week.**
+4. **÷ show rate = conversations that must be booked.**
+5. **Booked conversations × cost per booking = weekly ad budget.** For outreach, use attempts per booking instead: bookings × attempts per booking = weekly reach-outs.
+6. **Ask what work feeds that number** (ads to make, lists to build, content to post) and how many hours it takes.
+7. **Put it on the calendar.** See "Turn the numbers into calendar blocks" below.
+
+Made-up illustration (not his numbers, not a forecast): a $600,000 goal with customers worth $6,000 needs 100 customers, about 2 a week. Closing 1 in 4 means 8 conversations held. If 8 in 10 show up, book 10. At $60 per booking that is $600 a week in ads.
+
+For a store with no sales calls, swap steps 3 and 4 for the share of visitors who buy: sales per week ÷ that share = visits needed.
+
+The same chain works for a salesperson's income goal. Swap "customer worth" for commission per sale, then check the calls fit in the hours available.
+
+### Pad every step
+
+Round against yourself at each step. Assume a slightly worse show rate, a slightly higher cost per booking, one more sale a week than the sum says. Small cushions at every level make the plan survive a normal bad week.
+
+### The reality check
+
+Look at the weekly activity number and ask: "Can you actually do this every week?"
+
+- If yes, commit to it with the Rule of 100 or Open to Goal in `parts/scale-leads.md`.
+- If no, do not just promise more effort. Change what a customer is worth. Halving the number of customers needed halves every number below it. A low price needs many more sales and much stronger operations to serve them. Price and repeat buying are covered in `hormozi-offers` and `hormozi-money`.
+- Check the effort fits the deal size. One-to-one outreach and long sales calls only pay when a customer is worth enough to cover that time.
+- If the work is still more than the user will do, pick a smaller goal honestly. A smaller goal that gets worked beats a big one that gets wished for.
+
+### End on the calendar
+
+The plan is not finished until it is two things: a spend or reach-out number per day, and named blocks of time for the work that feeds it.
+
+## Inflow planning: holding a customer count
+
+For businesses with ongoing customers (memberships, retainers, subscriptions). The cap is usually how many new people come in each week, and most owners never work out what that number has to be.
+
+1. **Target customers × monthly churn = customers to replace each month** just to stay level.
+2. **÷ share of trial or first-offer buyers who become ongoing customers = first sales needed.** A signup is still "trying it". Plan a second conversation that turns them into a long-term customer, and only count them once they stay.
+3. **÷ close rate = sales conversations. ÷ show rate = bookings.**
+4. **Bookings → leads per day → ad budget or daily reach-outs.**
+5. **That only holds the line.** To grow, plan well above it. His rule of thumb is roughly double, because each step gets less efficient as volume rises.
+
+Rules that go with it:
+
+- **Plan on "good enough" rates.** Decide what acceptable churn, close rate, and show rate look like and plan from those. Rates improve in small steps. Waiting for great rates before adding volume means never growing.
+- **Inflow never stops.** Do not run ads for two weeks, switch them off to "catch up", then switch back on. Signing people up and serving them have to happen in the same week, every week.
+- **Sell on enough days.** Squeezing all sales into two days makes the weekly number close to impossible. Spread it across the week.
+- **A "no" is part of the plan.** If the chain says 100 conversations for 50 sales, 50 people saying no is the plan working. (For the call itself, see `hormozi-sales`.)
+- **Service businesses are easy to join and easy to leave.** Some churn is normal. The upside is that customers can be added fast. Use that.
+
+## Turn the numbers into calendar blocks
+
+For each activity in the chain ask four things: how long does one take, how many per week, who does it, and when.
+
+1. List the activities: sales conversations, first sessions with new customers, the "stay on" conversation, check-ins with current customers, making ads or content.
+2. Minutes each × number per week = hours per week.
+3. Give each block an owner and a fixed slot. Offer customer-facing slots at more than one time of day.
+4. Add up each person's hours. If the hours do not fit in the week, that is the breaking point. Either the owner covers it until revenue pays for help, or one whole type of activity moves to another person.
+
+Made-up illustration: 12 new customers a week × a 30-minute first session = 6 hours a week of first sessions. That needs a name and a slot on the calendar, or it will not happen.
+
+When two activities clash, one of them matters more. Decide which and schedule that one first. Designing roles and deciding who to hire belong to `hormozi-team`.
+
+## The growth ceiling
+
+A business with ongoing customers stops growing at a point you can calculate today.
+
+```
+most customers you will ever hold  =  new customers per month  ÷  monthly churn (as a decimal)
+```
+
+Made-up illustration: 8 new customers a month with 4% leaving each month levels off at 200 customers (8 ÷ 0.04). At 200, the 4% who leave equals the 8 who join.
+
+**How to read it**
+
+| Ceiling compared with today | What it means | What to do |
+|---|---|---|
+| Well above today | Growing, and you know how far | Keep the pace. Do not switch plans. |
+| Close to today | About to stall | Growth slowing is the math, not something breaking. Move a lever. |
+| Below today | Shrinking toward the ceiling | Fix it now. |
+
+- Growth is fast early and slows as you near the ceiling. That curve is normal.
+- Real months bounce around, so expect to settle a little under the calculated number.
+- **Only three levers move the ceiling:** more new customers per month, fewer leaving, or each one paying more. Nothing else changes the answer.
+- Compare the effort. Cutting the share who leave often lifts the ceiling more than a big jump in sales would, for less work. For how to cut churn and what a customer is worth, use `hormozi-money` (`parts/continuity.md`).
+- If the share of customers who refer each month beats the share who leave, the ceiling keeps moving up without ads. See "The math" in `parts/lead-getters.md`.
+- The ceiling also teaches patience. A steady pace of signups can look small this month and still be heading somewhere large. Work it out before dropping a plan that works.
+
+## Pick one leading number
+
+Monthly sales jump around for many reasons. Steer by a steadier number that comes before sales.
+
+Ask: **"What one thing, other than revenue, would have to triple for the business to triple?"** His own answer was qualified applications, meaning leads the sales team accepts as a real fit. The user's answer may differ.
+
+- Set a small monthly growth target for that number.
+- Tie it to activity: more people doing outreach, more content, one more ad placement.
+- Treat that number as the trend and daily sales as noise around it.
+- A source that brings a small, dependable number of customers each month is worth starting. Several of these stack.
+
+## When the same goal keeps being missed
+
+If a goal has been set two or three times and never happens, stop pushing the person who owns it. Trace the chain.
+
+1. State the goal as a number.
+2. List each step that feeds it.
+3. Get the pass-through rate at each step, and the rate of loss (people or customers leaving).
+4. Do the sums. Can the current process reach the goal at all?
+5. Fix the step where the sums break. That is the real limit.
+6. Ask of that step: "Why do we do it this way?"
+
+Ask the question with a number in it: "We are at X a month. What exactly stops us being at five times X?" Until that has a clear answer, work on nothing else. Only one thing is the limit at a time. When it is fixed, the next one appears. If the user cannot find it, send them to `hormozi-mentor`.
+
+## What the job is at your size
+
+Plateaus often come from doing a later stage's work too early. Ask for yearly revenue, name the stage, and keep the user on that stage's job. The revenue bands are his rough experience, not rules.
+
+| Rough size (his bands) | The one job | Common stall |
+|---|---|---|
+| Up to about $1M a year | One product, one way of getting customers, made reliable | Customers arrive a bit from here and there, with no repeatable source |
+| About $1M to $10M | More to sell to the same customers, then more channels | Starting new businesses instead |
+| About $10M and up | Structure and strong leaders | Founder still running everything. See `hormozi-team`. |
+
+## What to hand back
+
+1. The goal, stated as revenue or take-home.
+2. The chain: customers needed, sales per week, conversations, bookings, daily spend or reach-outs, each padded.
+3. The calendar: each block, its owner, its slot, and where the hours stop fitting.
+4. For ongoing-customer businesses: the ceiling, where they are against it, and the one lever to move.
+5. The leading number and its monthly target.
+6. One action for today and a review date.
+
+## Mistakes to call out
+
+- A goal with no sums under it.
+- Mixing up revenue and take-home.
+- Planning on best-case rates with no cushion.
+- Start-stop marketing.
+- Waiting for better conversion numbers before adding volume.
+- Judging a recurring business by this month instead of where the pace leads.
+- Expecting growth to stay as fast as the first months.
+- Dropping a working plan before the pace has had time to build.
+- Resetting a missed goal without tracing why it was missed.
+- Working on a later stage's problems.
+
+## Guardrails
+
+- Use the user's real numbers. Label every estimate as an estimate. Never present his figures or the made-up illustrations as what the user will get.
+- These sums are planning tools, not forecasts. Rates change as volume grows.
+- Ad spend should only rise while each added customer still pays back and cash can cover the wait. Check that in `hormozi-money` first.
+- Staff schedules, hours, and pay have legal rules that differ by place. This is not legal, tax, or financial advice.

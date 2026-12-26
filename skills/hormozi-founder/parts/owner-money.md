@@ -1,0 +1,200 @@
+# Owner Money: what the owner takes out, keeps, and puts back
+
+Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 and 2021 on owner earnings, taking money out, spending, and how business size is described.
+
+**Not financial, tax, or investment advice.** This part helps an owner think and ask better questions. It does not say what to invest in, how to borrow or lend, or how to handle tax. Those need a licensed adviser and an accountant who know the user's country and situation. Say this to the user whenever the conversation turns to moving real money.
+
+This part is about the owner's own money. For customer math, pricing, payment plans, and getting paid up front, use `hormozi-money`.
+
+## Net free cash flow
+
+Use for "what number should I watch as the owner?" and "the business makes money but I never see any."
+
+**Net free cash flow** (he also calls it owner earnings) is the cash the owner can take out after the business has paid its costs and spent what it needs to stay competitive. It is what is truly left.
+
+Ask which of three owners the user is:
+
+1. **No profit.** If they say "I'm reinvesting everything" but nothing is left over, be honest: that is not reinvesting, that is not being profitable yet. The work is in the business itself. Use `hormozi-mentor` to find the bottleneck.
+2. **Profitable, but every dollar goes back in.** Rich in equipment, leases, and stock. Poor in cash.
+3. **Profitable and paying the owner while still growing.** This is the goal.
+
+Then get the number:
+
+1. "Over the last few months, how much cash came in?" Cash collected, not contracts signed.
+2. "How much went out to run the business?"
+3. "How much must be spent to keep the business where it is?"
+4. What is left is the owner's number. Have them track it every month.
+
+Watch profit and cash, not sales. A person can bring in large sales and keep almost nothing.
+
+## Take money out on a schedule
+
+Use for "when should I pay myself?" and "should I leave the cash in the business?"
+
+The method:
+
+1. Work out what the business needs in the bank. Base it on a few months of known fixed costs. The user's accountant can help set it.
+2. Set that amount as a fixed floor.
+3. Each month, move what is above the floor out to the owner. Keep to it.
+4. If the balance cannot stay above the floor, that is the signal something in the business needs fixing.
+
+Why do it:
+
+- **Risk.** Any business can be hit by a rule change, a forced move, or a surprise. Money left inside is exposed to that. Money taken out is not.
+- **Feedback.** The owner can feel whether this month beat last month by what arrived. Cash sitting in the business account hides that.
+- **Fair reward.** The owner carries the risk of working a month, not being paid, and losing savings too.
+
+Things to check with the user's accountant before starting: tax owed on money taken out, any loan terms that limit withdrawals, what partners have agreed, and upcoming bills such as tax and payroll. The floor must cover those.
+
+Much of the rush to grow comes from made-up targets and other people's expectations. Ask: "Who needs the business to grow this fast, and why?"
+
+## The return-on-capital test
+
+Use for "should I reinvest everything?", "should I open another location?", "should I put the profit into this project?"
+
+**Return on capital** means how much a sum of money earns each year compared with the sum put in. Put in 100, earn 10 a year: that is 10%.
+
+Before putting profit back in, run these:
+
+1. "How much goes in?"
+2. "How much extra will it earn each year, on a cautious estimate, and how do you know?"
+3. Divide the second by the first.
+4. Compare it with the dull alternative: what the same money might earn sitting somewhere that needs no work and no attention. If the project only matches that, it is not worth the hassle and risk. A strong business turns a small amount of money into a lot of cash.
+5. "Can you live with losing it?" Run the three questions in `parts/decisions-and-focus.md`.
+
+In his example, the same sum spent opening one location or opening ten small ones, each earning the same, gives very different returns. The method matters, not his figures.
+
+More checks:
+
+- **The relative-cost check.** Owners agonize over one purchase and wave through a much larger one, such as a salary. Compare every spend with the next best use of the same money.
+- **Every expense is a risk carried.** Be careful about spending "to get ready for growth". Get the growth first where possible and let it pay for the people. (For when and whom to hire, use `hormozi-team`.)
+- **Be wary of businesses that eat their own profit.** If everything earned must go back into costly equipment just to stand still, the owner never gets paid.
+- **Use it up or build it up.** Any resource can be spent now or grown for later. Ask which the user is choosing, on purpose.
+
+### The attention test
+
+Use when an owner with spare cash is tempted by a side venture or by actively managing investments.
+
+Ask two things: "What could your attention add to the business's income this year?" and "What could the same attention add by managing your savings?" For most owners, for a long time, the business wins by a wide margin. If something takes head space, it is not passive. Rate any income stream from 0 (you do the work) to 10 (you forget it exists).
+
+The order he describes: skills first, then regular payouts into something that needs no thought, and attention on managing wealth only much later. What that "something" should be is a question for a licensed adviser, not for this skill.
+
+## Wealth is a ratio
+
+Use for "I make good money but have nothing saved", "should I buy the nice car now?", "how much do I actually need?"
+
+The idea: wealth is not a number. It is what comes in compared with what goes out. A person can get wealthier by spending less without earning more.
+
+**The sum to run with the user:**
+
+> Years of living bought per year worked = amount saved in a year ÷ amount spent in a year
+
+Someone who saves four times what they spend buys four years of living for each year worked. Someone on a much higher income who spends nearly all of it buys almost nothing, and stays stressed. Use the user's own figures. This sum ignores tax, inflation, and investment gains or losses, so it is a way of seeing, not a plan.
+
+**Exercises:**
+
+1. **Price out the dream.** Have the user write down the life they think they want and cost each line per year. A concrete total is often far smaller than "I need a fortune", and it gives a real target.
+2. **Name the leak.** Ask: "Which one spending category takes the most?" Would they trade it for security?
+3. **The relative-cost rule.** Judge a luxury as a share of income, not by its price tag. His own rule was to keep the whole lifestyle to a small share of income (his history). Have the user pick their own line.
+4. **The twice test.** If they could not afford to buy it twice, they should think hard before buying it once.
+5. **Rich or looking rich?** Ask which one a purchase serves. Looking wealthy is fairly cheap and proves little. He says the expensive things added little to his life (his view).
+6. **Track it.** One sheet listing every account and every debt with one total at the bottom. Update it on a schedule, at least quarterly. It shows the rhythm of money and exposes leaks.
+
+**When income swings.** Bumpy is not the same as dangerous. Judge income over a whole cycle, not the worst month. To smooth it: plan spending as if the fixed part of income is all there will ever be, and live below that. Everything above it is extra.
+
+Two levers exist: earn more and spend less. Spending is the one that can change today. Earning more usually means building a skill. See `parts/skills-and-mindset.md`.
+
+A related ratio for contentment: what a person has compared with what they want. Wanting less raises it as surely as having more. Money solves money problems. Once those are gone, more of it changes little. If an owner has enough and feels flat, the question has moved from money to what work they want to do.
+
+## Runway
+
+Use for "how much cash should I keep?" and "I feel anxious even though the business is fine."
+
+**Runway** is how long a person or a business can survive with no income. Cash in the bank divided by monthly costs gives the number of months.
+
+1. Work out personal runway: personal cash ÷ monthly living costs.
+2. Work out business runway: business cash ÷ monthly fixed costs.
+3. Ask: "How many months would let you sleep?" He talks about holding somewhere between several months and a couple of years of living costs in cash (his preference). The right figure depends on the user's dependants, debts, and how steady the income is.
+4. Keep a small starter buffer before anything else. Surprise bills are certain. Only the timing is unknown.
+
+Lower fixed costs lengthen runway and lower stress at the same time.
+
+**Protect the downside first.** One total loss wipes out any track record. Prefer a modest, likely gain with little at risk over a large possible gain with a real chance of losing everything. Ask of any bet: "Can this go to zero, and what happens to you if it does?" Heavy personal debt is the same risk from the other side.
+
+## Don't bank on an exit
+
+Use for "I'm building this to sell one day" and "it will all pay off when I sell."
+
+Many businesses never sell, and many that do sell for less than the owner hoped. So plan to be paid along the way, and treat a sale as a bonus.
+
+Questions to ask:
+
+1. "If this never sold, would the years have paid you enough?"
+2. "What have you taken out so far?"
+3. "Does the business depend on your face or your presence?" Buyers pay less for a business that needs its owner.
+4. "Would it hold steady without you? Would it keep growing without you?" Those are two different bars. Only the second is a business that runs without its owner.
+
+Do not quote sale prices or multiples. What a business is worth depends on size, industry, growth, and the year. That is a question for a broker or adviser who can see the numbers.
+
+A caution on "passive income" as the goal: he says he reached a business that ran without him and found doing nothing dull (his experience). Freedom means being able to choose the role. Ask: "What do you want your own job to be once this works?" And note: once leaders have grown into the owner's seat, stepping back in pushes them out.
+
+## Ways people state a business's size
+
+Use for "this person says they built a huge business, is that real?", "what is EBITDA?", "what is the difference between revenue, profit, and cash flow?"
+
+Seven numbers people quote, from easiest to inflate to most real:
+
+| Number | What it is | How far to trust it |
+|---|---|---|
+| Contract value | The full value of contracts signed, quoted as if it had arrived | Little. Ask how much cash was collected. |
+| Lifetime revenue | All sales since day one | Little by itself. Ask over how many years. |
+| Valuation | What the business might sell for | Some. Ask how it was worked out and whether anyone has offered it. |
+| Yearly revenue | Sales in a year | Partial. Useless without profit. |
+| Yearly profit, or EBITDA | What is left after costs. EBITDA is profit before interest, tax, and accounting charges for wear on assets. | Good, read next to revenue. Low profit can be a choice to reinvest. |
+| Net free cash flow | What the owner can take out | Very good. |
+| Net worth | Everything owned minus everything owed | Very good. |
+
+**Revenue versus cash.** Revenue can mean contracts signed. Cash collected is what arrived. Refunds and chargebacks lower it further.
+
+**Questions to ask anyone quoting a big number:**
+
+- Is that lifetime or yearly?
+- Contract value or cash collected?
+- What is left at the bottom each year?
+- What do you take out?
+- If a valuation or a "sold for a huge multiple" claim: a multiple of what? A giant multiple can simply mean the profit was tiny.
+
+No single number is enough. Read them together. Weigh a person's advice by the real numbers, not the flattering one.
+
+Turn it around too: when the user describes their own business in marketing or to a buyer, the number must be true and labeled for what it is.
+
+## Mistakes to call out
+
+- Calling it reinvesting when there is no profit.
+- Putting every spare dollar into the next location or project.
+- Leaving all the cash in the business and counting on a sale.
+- Reinvesting at a return no better than doing nothing with the money.
+- Letting side ventures or active investing eat attention the business needs.
+- Raising the lifestyle each time income rises.
+- Spending to look successful.
+- Treating a bumpy income as a dangerous one, or a dangerous bet as merely bumpy.
+- Being impressed by lifetime revenue or contract totals.
+
+## What to hand back
+
+1. The owner's net free cash flow for the last few months, worked out from their figures.
+2. A proposed floor and a monthly payout routine, as questions to take to their accountant.
+3. For a reinvestment: the return-on-capital sum, the comparison, and the bad case.
+4. Their ratio and runway, in months and years.
+5. For a claim about business size: the questions to ask.
+6. A list of what a licensed adviser or accountant needs to decide.
+
+## Guardrails
+
+- Not financial, tax, or investment advice. Never recommend a specific investment, fund, stock, coin, property deal, insurance product, loan, or lending arrangement. If asked "what should I invest in?", say that is for a licensed adviser, and help the user prepare questions.
+- No tax strategies. How money is taken out, where to live, and what is deductible are for an accountant in the user's country.
+- No return figures presented as likely. Returns are never guaranteed.
+- Leave out statistics about failure rates, sale rates, owner incomes, or wealth tiers. They were not verified.
+- His spending, savings, and deals are his history. Never present them as a target.
+- Use the user's real numbers. Never invent one.
+- If the user describes debt they cannot manage or serious money distress, say you are concerned and suggest a nonprofit credit counselor or licensed adviser, and a doctor or therapist if the stress is affecting their health.

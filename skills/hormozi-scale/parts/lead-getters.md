@@ -1,6 +1,6 @@
 # Lead Getters: referrals, employees, agencies, affiliates
 
-Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "Referral Playbook", "Employees", "Agencies", and "Affiliate Playbook" (acquisition.com/training/leads).
+Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "Referral Playbook", "Employees", "Agencies", and "Affiliate Playbook" (acquisition.com/training/leads), plus his public YouTube videos (logged in the repo's SOURCES.md).
 
 Only two groups can advertise for you: you, and other people. Other people come in four kinds. Ask which one the user needs and run that part.
 
@@ -16,13 +16,33 @@ If referrals beat departures, the business grows without ads. If they are equal,
 
 Referrals fail for two reasons: the product isn't as good as the owner thinks, and the owner never asks.
 
+### Why word of mouth is the one channel that compounds
+
+There are six ways to get customers: paid ads, an audience you have earned, your own contact list, reaching out to strangers, partners who promote you, and word of mouth. The first five work roughly in line with what you put in. Double the spend or the people and you get about double the customers, often a little less. Word of mouth feeds on itself, because each happy customer can bring more than one.
+
+What to tell the user:
+
+- **"If more people knew about us, we'd be fine" is usually wrong.** If there are customers, people already know. They have chosen not to tell anyone. Ask why.
+- Word of mouth is always running, for the business or against it.
+- Work on the product is mostly done once and keeps paying. Campaigns and outreach have to be redone forever.
+- If growth needs heavier and heavier marketing spend, read that as a sign the product is not yet good enough to be talked about.
+- The gap between what a customer gets and what they pay is what gets talked about. Widen it by raising what they get. Pricing is in `hormozi-offers`.
+
+**The "only referrals" test.** Ask: "If every other way of getting customers were switched off and new ones could only come from current ones, what would you do differently for the customers you have?" Write the answers down. Start doing them now.
+
+**Three product questions.** Use these to find what to improve:
+
+1. **Ten times the price.** If it cost ten times more, what would the result and the experience have to be for that to be fair?
+2. **A tenth of the price, and better.** What could be built once and then delivered to everyone at almost no extra cost?
+3. **One last customer.** If only one more person could ever be sold, and all growth had to come from them telling others unprompted, what would have to happen for that person?
+
 ### Goodwill
 
 Goodwill is what the customer feels they got, minus what they paid. Raise what they get. Don't cut the price.
 
 ### Six ways to make the product worth referring
 
-1. **Sell to better customers.** Find what your best fifth have in common and screen for it.
+1. **Sell to better customers.** Find what your best fifth have in common and screen for it. One way: take the last 90 days, list who left, complained, or got poor results, and list who stayed, got results, and was easy to serve. Write down the traits of each group, find what separates them, and make those traits requirements in ads, forms, and sales conversations. Sales may fall while profit and reputation rise.
 2. **Set honest expectations.** Share typical results over time, not your best story.
 3. **Get more people results.** Find what your top customers do and require it of everyone.
 4. **Get results faster.** Break big outcomes into small early wins. Always book the next meeting before the current one ends. Plan the first days carefully.
@@ -38,6 +58,15 @@ Goodwill is what the customer feels they got, minus what they paid. Raise what t
 5. **Referral events:** short contests with prizes.
 6. **Ongoing soft asks:** "bring a partner" language everywhere.
 7. **Referral plus testimonial:** a perk for doing both.
+
+### When to ask
+
+How much a person values help is highest right after they get it, and fades from there. Two rules follow:
+
+1. **Ask at the moment of the win.** Ask for the referral, review, or testimonial right when the result lands, not months later. The feeling is fresh and the account is more accurate.
+2. **Keep giving new wins.** Think of goodwill as a line strung between poles. It peaks at each win and sags in between. Plan a fresh win, lesson, or milestone every week or month so it never reaches the ground.
+
+Fading thanks is normal, not an insult. Build delivery around it.
 
 ### Rules
 
@@ -62,6 +91,10 @@ Ask your network, recruit directly, post openings, promote the posts, ask staff 
 
 ### Who to hire
 
+Expect each hire to produce about a half or a third of what the owner does on the same task. That is fine. Several people at half the owner's output beat the owner alone, as long as the numbers still work at that level. If the business only works when hires perform as well as the founder, the model needs fixing, not the hires. Expect a short dip when the work is first handed over.
+
+The owner should be able to do the lead work before hiring it out. Then they know what good looks like, what it should cost, and when a hire or agency is not being straight with them.
+
 Entry-level lead work mostly needs persistence through rejection. Hire for that and teach the rest. If someone properly trained is still below standard after a few weeks, it usually won't change (follow local employment law).
 
 ### Measure payroll like ad spend
@@ -72,6 +105,12 @@ cost per customer     = cost per engaged lead x leads needed per sale
 ```
 
 Free content isn't free. It costs payroll.
+
+Track two numbers for any lead getter, one for amount and one for quality: total leads and qualified leads. Pushing only the first one fills the calendar with people who will never buy. Managing people more widely is in `hormozi-team`.
+
+### When a team member wants to build a channel
+
+A team member who finds a new, repeatable way to bring in customers is worth a lot. If one offers to, a fair pattern is: they prove it works on a small scale, bring the numbers, then train a small team to do it and earn a share of what that team sells. Put the terms in writing. Pay rules differ by place.
 
 ### If cost per customer looks too high
 
@@ -92,7 +131,7 @@ Why long retainers often disappoint: a senior person starts strong, moves to new
 
 ### The six-month transfer
 
-1. Decide whether you have the cash and a specific new channel in mind. With no spare cash, learn it yourself.
+1. Decide whether you have the cash and a specific new channel in mind. With no spare cash, learn it yourself. A small solo business is better off learning to market and sell before paying anyone else to do it.
 2. Talk to five to ten agencies.
 3. Tell them openly: you want to learn how they do it, for about six months, you'll pay extra for explanations, then you'll move to lighter consulting.
 4. Set a firm internal deadline.
@@ -102,6 +141,15 @@ Why long retainers often disappoint: a senior person starts strong, moves to new
 ### Signs of a good agency
 
 A referral from someone you trust, known clients with results, a waiting list, honest expectations, a long-term plan, clear lists of what they need from you, regular updates, simple reporting tied to results, and a strong offer. Good agencies tend to cost more, but costly doesn't prove good.
+
+### Two tests before signing
+
+The same two tests work for any outside expert. Both must pass.
+
+1. **Intent: are they working for your result?** Ask how they get paid, then work out what they earn under each outcome. A fee that looks tied to your results often is not. If their pay barely changes whether you do well or badly, ask to change the terms so more of it depends on the result you care about.
+2. **Skill: can they deliver?** You cannot judge the first one you meet. Speak to several. Read a little on the topic first so you can follow the answers. Take what one says to the next ("someone else told me this, what do you make of it?"). The ones with real depth show quickly.
+
+If forced to choose, solid intent with good skill beats top skill with doubtful intent.
 
 ## Part 4: Affiliates
 
@@ -117,6 +165,10 @@ Affiliates are other businesses with audiences who promote your offer for a shar
 6. **Integrate.** Pick one: they give away your free item and you sell the upgrade; they sell your low-cost item and keep the money; or they sell your main offer for a commission.
 
 Start with a small group, refine with their feedback, then widen.
+
+People act in their own interest. Set the terms so that what is best for the partner is also what is best for the business.
+
+**When a lead partner asks for ownership.** Someone who will bring leads or run marketing may ask for a share of the company. Ask what they really want. Usually it is a share of what they create. That can be paid as a percentage of the sales their work brings in, written into a performance agreement, without handing over ownership. Anything involving ownership needs a lawyer.
 
 ## What to hand back
 
@@ -136,7 +188,13 @@ Whichever part was run:
 - Blaming staff for a business-model problem.
 - Hiring the first agency met, with no end date.
 - Affiliate terms with hidden work.
+- Believing the problem is awareness when customers are not talking.
+- Asking for a testimonial or referral months after the win.
+- Expecting hires to match the founder.
+- Hiring out lead work the owner has never done.
+- Signing with an expert without checking how their pay lines up with the result.
+- Giving ownership for work that could be paid for by results.
 
 ## Guardrails
 
-Referral rewards, affiliate commissions, and reviews have disclosure rules, and some industries limit referral fees. Hiring has its own laws. Tell the user to check these before launching.
+Referral rewards, affiliate commissions, and reviews have disclosure rules, and some industries limit referral fees. Hiring has its own laws. Tell the user to check these before launching. Testimonials and reviews must be real and typical results must be described honestly. Ownership, profit-share, and commission agreements are legal and tax matters; send the user to a lawyer and an accountant. Not legal, tax, or financial advice.

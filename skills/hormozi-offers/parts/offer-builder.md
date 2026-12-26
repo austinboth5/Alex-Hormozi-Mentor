@@ -26,6 +26,27 @@ Key points:
 - If the final result is slow, give visible early wins along the way.
 - Newer businesses usually win by raising the top (bigger promise, more proof). Mature ones win by pushing the bottom toward zero (faster, easier).
 
+### Sharper checks on the four parts
+
+Use these when the four scores alone do not show what is wrong.
+
+- **The buyer's five questions.** Every buyer is quietly asking: How much do I get? How sure is it? How long will it take? What do I have to do? How and when do I pay? Read the user's page or pitch and check each one has a clear answer. A missing answer is a weak part.
+- **Outcome picks the category.** The dream outcome decides what kind of price range the offer sits in. The other three parts decide where it lands inside that range. Two products with the same end result can be priced far apart because one is surer, faster, and easier.
+- **Say the outcome the way the buyer pictures it.** Ask what job the purchase really does for them. It is sometimes not the obvious one. His example: a certification company found many buyers mainly wanted to belong to a group of like-minded people. Have the user ask five recent buyers why they really bought.
+- **Time you spend is not value.** A specialist who has done the job thousands of times is worth more than a beginner, and takes less time. Never price or pitch by hours spent. Proof and track record raise how sure the buyer feels.
+- **Effort and sacrifice are two lists.** Effort is what they must start doing and would rather not. Sacrifice is what they enjoy and must give up. Write both lists for the product, then remove what you can.
+- **Work the bottom half.** Bigger promises and more testimonials are what everyone does. Cutting the wait and the work is harder to copy and more convincing. If a rival is free, win on speed.
+
+### Quick score against a rival
+
+Use this when the user asks why a competing option sells easily at a high price and theirs does not.
+
+1. Pick two offers that promise the same end result.
+2. Give each one point per part it wins on: outcome, likelihood, time, effort.
+3. Compare the totals. The gap shows which part to fix.
+
+His example: a long training program and a quick medical procedure promise a similar result. The procedure wins on sureness, time, and effort, so it sells fast at a high price. He uses it to show the scoring, not to recommend either.
+
 ### Audit mode
 
 When the user shares an existing offer:
@@ -37,6 +58,37 @@ When the user shares an existing offer:
 5. Pick ONE change to test first, so they can tell what worked. Compare the same number before and after over similar time windows.
 
 Tell the user that a sentence describing the trip ("track", "manage", "access") is weaker than one describing the destination.
+
+## Before the first sale
+
+Ask early: "Have you made a sale yet?"
+
+If the answer is no, questions about scale, delivery load, or a ladder of offers are too early. Do not solve problems the user does not have yet.
+
+**The order:** get people saying yes, then get paid, then add limits. In other words: sell first, over-deliver, tighten later.
+
+1. **Include everything you can.** With zero sales, do not trim the offer to protect your time. Add your own time, one-to-one help, going to them. Do things that will not scale, on purpose.
+2. **Add, don't discount.** When someone says no, hold the price and add value until it is a yes. The offer does the work, so the user does not need to be a skilled closer yet.
+3. **Welcome the overload.** Being too busy is the right problem. It comes with cash and real information.
+4. **Trim after delivering.** Keep what buyers valued and was easy to deliver. Cut what cost a lot of time and buyers did not care about. Only real customers can show which is which. Then use Step 5 below.
+
+Do not over-polish the list of inclusions. Buyers rarely remember it. They remember whether the user understood their problem and whether the fix seemed clear and believable.
+
+## Three tests for a finished offer
+
+An offer is everything given in exchange for money: the product or service, the price, the terms, and what the buyer must do. It is the bridge between a stranger and a customer, so it should show them what being a customer will be like.
+
+1. **Believable.** An offer that sounds too good gets ignored. Give the true reason it exists, such as real spare capacity or a real opening. If there is no true reason, shrink the claim.
+2. **Fits in a sentence or two.** A customer should be able to explain it to a friend. If it takes a paragraph, it is not clear yet.
+3. **Makes money.** The business behind it must still profit after a generous front end. Check Step 6.
+
+### Promise what a typical customer gets
+
+Setting the promise too high wins the sale and loses the customer. People who get good results still feel let down.
+
+- Market with typical results, not the best cases. Say plainly that some people do worse.
+- Where possible, promise what nearly everyone reaches, so most customers beat it.
+- Sell the lasting change and the work it takes, not only the quick win.
 
 ## Build mode: the Grand Slam Offer
 
@@ -75,6 +127,8 @@ Vary these:
 6. **10x and one-tenth test:** what would you add at ten times the price? What reusable tool would let you deliver it at a tenth of the price?
 
 Done-for-you is easy to sell and hard to deliver. Do-it-yourself is the reverse. Early on, start with the version that gets yeses, even if it is hard to deliver. Make it scalable later.
+
+To repackage a service that already sells, build tiers, or move away from selling hours, open `parts/delivery-and-product.md`.
 
 ### Step 5: Trim and stack
 
@@ -118,3 +172,15 @@ Then send them to `parts/offer-enhancers.md` for bonuses, a guarantee, real urge
 - Too many expensive pieces.
 - Claims that can't be backed up, like "no risk at all."
 - Changing several things at once and not knowing which helped.
+- Designing for scale before one sale.
+- Cutting price when adding value would get the yes.
+- Pricing or pitching by hours spent.
+- Showing only best-case results, so good outcomes feel like a letdown.
+- An offer too good to believe, with no reason given.
+
+## Guardrails
+
+- Results shown to buyers must be real and typical, with records kept. Results and income claims are regulated in many places. Have them checked.
+- The "reason why" behind a generous offer must be true.
+- His examples are his history, not a forecast for the user.
+- This is coaching, not legal, tax, or financial advice.

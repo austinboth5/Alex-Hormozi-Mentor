@@ -12,6 +12,17 @@ An upsell is whatever you offer next. It solves the new problem the first purcha
 - **Better:** a higher-quality version.
 - **Different:** something that goes with it.
 
+More and better are upsells in the narrow sense: the same kind of thing. Different is often called a cross-sell: another thing that meets the next need. Treat them as two separate questions, because the cross-sell is often where most of the profit sits.
+
+### Find the add-on
+
+Ask the user: "Once someone decides to buy from you, what else do they usually go and buy because of that choice?" List everything, products and services. The natural next item on that list is the add-on to offer yourself, before they buy it somewhere else.
+
+- A physical product is an easy add-on for a service business, and a partner can ship it so the user holds no stock.
+- Small add-ons are often where the profit is, the way a meal's profit can sit in the sides and the drink. Many small service owners offer none.
+- Add-on gross profit counts toward paying back the cost of getting the customer (see `parts/money-model.md`, Client-financed acquisition).
+- Test the selling before buying stock.
+
 ### Three ways it fails
 
 | Failure | Meaning |
@@ -63,6 +74,22 @@ A small bump isn't an anchor. It must be several times the price. If they don't 
 
 The premium option must be real, sold, and something you would happily deliver. Don't apologize for the price, and don't let staff skip it because they wouldn't buy it themselves.
 
+### Either/or add-on offer
+
+A way to design a small add-on so the buyer picks which one, not whether. It suits simple items that go with a purchase they just made. It does not suit the main offer or anything complex.
+
+1. **Build two real versions** of the add-on (two flavors, two sizes, two kits). Both must be things you would happily sell.
+2. **Offer it right after the main purchase,** in the same sitting, for example during the first session.
+3. **Keep it short.** Name it, say what it is for, and say the price. Skip the long technical talk. A long explanation makes a small choice feel big.
+4. **Ask which one.** An original example line: "Most people start with the kit. It's 40. Do you want the mint or the berry?"
+5. **If they ask which you would pick, pick one.**
+6. **Confirm the total and how they are paying.** A stored card needs a clear yes to that charge.
+7. **Stop.** Once they have said yes, do not open more choices.
+
+A recommended set works the same way: put the things most buyers need into one named starter set with one price, and offer that set instead of a long list.
+
+Keep it honest. He has said some versions of this work because the buyer does not notice a sale is happening. Do not teach that version. The buyer must hear the name and the price, and be free to say "neither," before any charge. Never fold a paid extra into the description of something else. His take rates for this style are his own stories, not a forecast. The word-for-word phrasing of closing questions lives in `hormozi-sales`.
+
 ### 4. Rollover upsell
 
 Credit some or all of a past purchase toward something bigger.
@@ -107,6 +134,8 @@ Work down in order, moving on only after a no:
 
 On the one-to-ten check: eight or higher, keep going on terms. Seven or lower, ask what would make it a ten and switch to changing what they get.
 
+Split the payments unevenly, with the biggest one first. More cash up front covers the cost of bringing the customer on, and it makes paying the rest today look like a small step. When offering the saving, call it "prepay." It sounds lighter than "paid in full."
+
 Guardrails: plans only pay when people finish paying. Bill on paydays. Watch that people who would have paid in full aren't switching to plans. Pay salespeople on cash collected. Show the cash price and the total plan price side by side.
 
 ### 2. Trial with penalty
@@ -134,7 +163,50 @@ Four levers: less quantity, lower quality, remove a whole feature, or a do-it-yo
 
 Ways to vary a service: hours of access, speed, one-to-one vs group, senior vs junior staff, live vs recorded, limited vs unlimited, length of guarantee.
 
-**One exception:** you may lower the price on the same thing if they give something back, such as a review, referrals, or work.
+**One exception:** you may lower the price on the same thing if they give something back, such as a review, referrals, or work. The step-down ladder below turns that exception into a planned order.
+
+### 4. Step-down ladder
+
+For a low-priced, ongoing service where price is the real barrier. Each lower price is traded for something the buyer agrees to do, so the first price stays real and nobody is begging.
+
+**Trade cards.** Decide these before any sales conversation. Things the buyer can give back:
+
+- A longer commitment.
+- A testimonial or review when they finish.
+- Bringing a friend within a set time.
+- Paying ahead.
+
+Prefer asking the buyer to do more over stripping parts out, so they still get the full service and the result.
+
+**Build the ladder.** Write the rungs in order, one trade per rung. A pattern to copy:
+
+1. The main offer at the normal price.
+2. A lower rate for a longer commitment.
+3. The same rate with no commitment, as a way to try it.
+4. A lower rate again for a testimonial at the end.
+5. The lowest rate for bringing a friend, with the true reason: the second customer is what makes that price work for you.
+
+His version used weekly gym prices. The user's rungs and numbers must come from their own margins. Check every rung against the gross margin floor before using it.
+
+**Rules**
+
+- Move down one rung only after a clear no.
+- The trade must be real and collected. If the testimonial or the friend never comes, the ladder was just a discount.
+- Any reason given for a price must be true.
+- Two people on the same terms pay the same price. A buyer who pays less did so because they agreed to extra things, and you can say that openly.
+- If they refuse every rung, it was not about money. Stop. Do not chase. The problem sits earlier in the conversation.
+- The low rung is a way in. After a few weeks of good service, offer the full program.
+
+What to say on each rung, and how to say it, lives in `hormozi-sales`.
+
+### 5. Refer them out
+
+Some people will never fit the main offer. The user already paid to get them in front of the business, so do not let that go to waste.
+
+- Find a trusted partner who serves that kind of buyer and agree a referral fee.
+- Or build one lighter version that solves the same need at a lower delivery cost: done-with-you or do-it-yourself in place of done-for-you. It is built once.
+
+Tell the buyer about any referral fee where the law or plain fairness calls for it, and only send people to partners the user would use themselves.
 
 **For current customers:** contact people who use only part of what they pay for and offer a smaller plan before they cancel.
 
@@ -142,7 +214,7 @@ Ways to vary a service: hours of access, speed, one-to-one vs group, senior vs j
 
 **Upsell:** the new problem after the first sale, one option in each direction, the type and script, the moment to offer it, and a target acceptance rate.
 
-**Downsell:** where buyers stall, a terms trade, a contents trade, the order to offer them, and the one-to-ten question.
+**Downsell:** where buyers stall, a terms trade, a contents trade, the order to offer them, and the one-to-ten question. If a step-down ladder fits, the rungs written out with the trade and the margin on each.
 
 ## Mistakes to call out
 
@@ -154,7 +226,12 @@ Ways to vary a service: hours of access, speed, one-to-one vs group, senior vs j
 - Adding interest when a buyer hesitates.
 - Calling something a free trial while hiding fees.
 - Charging a missed-action fee instead of offering a make-up.
+- Asking "do you want this?" about a small add-on, then burying it in detail.
+- Selling on after the yes.
+- A price cut with nothing traded for it, or a trade that is never collected.
+- Different prices for two people on the same terms.
+- No path at all for people who say no.
 
 ## Guardrails
 
-Comparison prices must be real. Stored cards need consent each time. Payment plans, trials, renewals, and gift cards carry disclosure rules that vary by place. Tell the user to have a lawyer check before launch.
+Comparison prices must be real. Stored cards need consent each time. The buyer must know what each add-on is and what it costs before being charged. Reasons given for a lower price must be true. Payment plans, trials, renewals, and gift cards carry disclosure rules that vary by place. Tell the user to have a lawyer check before launch.

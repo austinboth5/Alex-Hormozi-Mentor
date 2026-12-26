@@ -12,6 +12,8 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: th
 
 So when an offer isn't converting, check the market before rewriting the copy.
 
+**Order to work on them.** The order of power is not the order of work. Changing markets usually means changing the whole business, and selling skill takes years of practice. An offer can be repackaged, renamed, and repriced in a day. So: first confirm the market is not shrinking, then fix the offer, then build selling skill. Pick a great market on purpose later, once you have both.
+
 A market does not need to be booming. One that grows about as fast as the population is fine. The goal is to avoid shrinking markets, not to chase hype.
 
 ### Score the market on four things
@@ -27,6 +29,37 @@ Ask for evidence on each. Rate good, okay, or bad.
 
 If any one is bad, fix that before anything else. A great offer in a shrinking market is like swimming against a current.
 
+### Start where you can give the most value
+
+Ask this before the four tests: "Which group's problem have you lived through or already solved?"
+
+If the market is flat or growing, the best pick is usually the one where the user's existing skill and experience give the most value. Someone who has felt the buyer's pain understands it, builds a better product, and is believed faster. Use the four tests to choose only when the user has no such edge, or to check the pick.
+
+### Which check is missing?
+
+All four tests must pass. Three out of four still fails. When a user says "people love it but nobody buys", find the missing one:
+
+| What they describe | Missing test | His example |
+|---|---|---|
+| "They say it's nice, then do nothing" | Urgent pain | Nice-to-haves stop selling first when money is tight |
+| "They want it but can't afford it" | Purchasing power | Résumé help for people out of work: pain, growth, easy to reach, no money |
+| "I can't get in front of the real buyer" | Easy to target | Aiming at surgeons while the ads only reach nurses |
+| "I work harder every year for less" | Growing | A skilled friend selling to newspapers could not grow whatever he did |
+
+### Same skill, better market
+
+The user can often keep the core service and point it at a group that passes all four tests. Ask: "Who else has this problem, with more pain, more money, and an easier place to reach them?" His example: a relationship coach serving students versus older adults looking for a partner later in life. Same skill. The second group has more pain, is easier to find, and can pay.
+
+### Find a niche inside a trend
+
+1. Start from a big category that is clearly growing.
+2. Go one or two steps down to a specific group inside it that the user can win.
+3. Look at the knock-on needs, not only the headline product. When a big shift happens, ask "what do these people now need because of it?" His example: more people working from home creates demand for home offices, storage, and deliveries.
+
+Things that get a result faster with less effort tend to win over time. That is the Value Equation again.
+
+Do not hand the user a list of "hot industries". Any such list dates fast. Teach the method and have them bring evidence.
+
 ### Find the core market
 
 Almost everything people pay for sits under health, wealth, or relationships. Test it by finishing the sentence "...so that they can ___". Then pick a sub-market inside it, and whether you sell to people (B2C) or businesses (B2B).
@@ -41,12 +74,35 @@ Then write the positioning sentence:
 
 > I help [specific kind of person] solve [specific problem] in [a different way] that gets past [their biggest objection].
 
+### Find your best customers
+
+Use this when the user already has customers and asks who to focus on, or says some customers are a nightmare.
+
+1. Take the last 90 days.
+2. List everyone who left, complained, needed extra handling, or got poor results. People who left teach the most.
+3. List the opposite group: best results, paid the most, stayed, easy to work with.
+4. For each person, write down every trait you can: situation, goal, what they bought, how they paid, size, experience.
+5. Find the traits that separate the two lists.
+6. Turn those traits into entry requirements. State them in ads, on forms, and on sales calls, and hold to them.
+7. Put more effort into reaching the best group.
+
+What to tell the user to expect: sales count will probably drop. Judge the change by profit, support load, and results per customer, not by the number of sales alone. His example: after requiring a handful of traits, his monthly sales fell by about half, new-customer escalations fell to none, and the new customers paid more and needed less work. That is his history, not a forecast.
+
+For people who do not qualify, consider a lighter, cheaper, self-paced version instead of a flat no.
+
+### Is the niche too small, or should I switch?
+
+- **Starting out:** a small niche is the right call. It lets the user build skill and a product that works without tailoring. The niche should be a doorway to something bigger, not a ceiling.
+- **Before widening or switching, ask:** "Have you truly hit the ceiling of this market?" The honest answer is often "no, I just don't know how to grow it yet." Switching carries the same skill gap into a new place and splits one owner across two efforts.
+- **Widen only after winning the small one.** His example: he stayed in one niche for years, then applied the same skill to others.
+
 ### Output for Part 1
 
 - The four scores with evidence.
 - Core market, sub-market, B2B or B2C.
 - Three levels of niche.
 - The positioning sentence.
+- If they have customers: the traits of the best group, written as entry requirements.
 - A verdict: stay, narrow, or move.
 
 ## Part 2: Set the price
@@ -91,9 +147,22 @@ Higher prices matter most when the customer has to do the work themselves, becau
 4. Propose a price that is not tied to the market average.
 5. List what the extra margin will pay for in delivery.
 
+### More on price
+
+Part 2 covers the thinking. For the working steps, open one of these:
+
+- `parts/price-changes.md`: the math before any price change, raising price for new buyers, raising price on existing customers, and the price increase letter.
+- `parts/value-price-margin.md`: value versus price versus cost, pricing far above cost, whose prices to study, and the margin floor.
+- `parts/capacity-and-demand.md`: what to do when fully booked, caps, and waiting lists.
+
 ## Mistakes to call out
 
 - Strong offer, wrong market.
+- Picking a market that passes three of the four tests.
+- Ignoring the edge of having lived the buyer's problem.
+- Taking any customer who will pay, then drowning in support.
+- Panicking when entry requirements cut the sales count, without looking at profit and support load.
+- Jumping to a new niche because growth got hard.
 - Buyers with no money, or buyers you can't reach.
 - Blaming ads or price when the market is shrinking.
 - Staying generic.

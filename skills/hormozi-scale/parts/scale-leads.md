@@ -1,6 +1,6 @@
 # Scaling Leads: More, Better, New
 
-Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "More Better New", "Open To Goal", and "The Roadmap" (acquisition.com/training/leads).
+Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "More Better New", "Open To Goal", and "The Roadmap" (acquisition.com/training/leads), plus his public YouTube videos (logged in the repo's SOURCES.md).
 
 ## The order
 
@@ -27,6 +27,10 @@ Do 100 of the main action every day, for 100 days in a row.
 
 This measures what you control. Ask the user: "What stops you doing ten times more?" That blocker is the real constraint.
 
+**The first question.** When someone says "I can't get customers", ask before anything else: "Are you doing 100 reach-outs, or spending your daily ad amount, every single day?" If not, stop there. Pick one and start. Which one matters less than doing it daily.
+
+Volume also builds skill. A beginner should expect to be bad and to roughly break even at first. The results from each hour rise as the reps add up. Waiting to be good before doing volume gets the order backward.
+
 ### Open to Goal
 
 A second option. Instead of stopping at a set amount of work, you stop only when you hit the day's result (appointments, sales, replies).
@@ -50,6 +54,37 @@ For employees, all hours worked must be recorded and paid under local law.
 
 A tiny test proves nothing. Before calling a channel dead, ask how much was actually tried. A few hundred flyers is not a test of flyers.
 
+Swap the yes-or-no verdict for a "how far" question. Not "does this channel work?" but "how far did it work, and at which step did people drop out?" Now the problem has a place and can be fixed.
+
+### Volume turns luck into odds
+
+What looks like luck is often odds seen from too few tries. If roughly so many contacts give one reply, and so many replies give one sale, then the result of a large number of contacts is arithmetic.
+
+Use this when someone says "I've done hundreds and got nothing" or "maybe I'm just unlucky":
+
+1. Ask what the usual number of attempts per sale is in their field. Compare it with what they have done.
+2. **Count only correct reps.** Check they are running the method the right way. Weeks of doing it wrong do not count toward the sample.
+3. **Measure small steps.** "Sold or didn't" hides progress. Are they getting past the opening line? Holding a real conversation? Better than a month ago?
+4. **Warn about the early fluke.** A sale in the first week is the rare case arriving early. It does not set the normal pace. A long dry run after it is expected.
+5. **When quitting is fair:** only if the method has stopped working for everyone. If other people still earn from it, the gap is skill, and skill comes from more correct reps.
+
+### Judge by dollars kept, not by ratios
+
+Every step gets less efficient as you do more. The return on each ad dollar falls. The conversion rate falls. That is a cost of growing, not a signal to stop.
+
+- Rule: while doing more still adds total profit, keep adding, even though the percentages look worse.
+- Do not hold volume down to protect a pretty ratio. A business with worse percentages and five times the volume can keep far more money.
+- The limit: each added customer must still be profitable, and cash must cover the wait to be paid back. Check that in `hormozi-money`.
+
+### Copy it exactly before you change it
+
+Two ways people fail at "More":
+
+1. Something works, and they go and try something different instead of repeating it.
+2. They get a proven method (a course, a template, a mentor's process) and change it before trying it as given.
+
+Rule: until the user's results match the person who taught the method, change nothing. Matching it is what earns the understanding needed to improve it. Plain repeated basics beat clever plans.
+
 ## Stage 2: Better
 
 ### Find the step with the biggest lift
@@ -63,6 +98,35 @@ List the conversion rate at each step. A fixed gain is worth much more where the
 - Run both versions at the same time when possible.
 - Keep winners.
 
+### The weekly test meeting
+
+Give testing a fixed slot so it happens. Solo owners put it in their own calendar.
+
+1. Same day each week, ask: what did we test last week, and which version won?
+2. If the new version beat the current best (the "control"), it becomes the control. If not, keep the control.
+3. Pick exactly one test for the coming week. One forces the choice of the change most likely to matter.
+4. Repeat. Small wins stack on each other week after week.
+
+On a web page, start at the top. The headline and the image a visitor sees before scrolling move results far more than anything lower down. If a new headline needs a new image to make sense, test the pair against the old pair. That still counts as one test. For writing the page itself, use `hormozi-leads`.
+
+A long list of things the business "should" do is not a plan. The useful question is which single change gives the most, given the time, money, and people on hand.
+
+### Is this test worth running?
+
+Every change has a cost, even a small one. Before swapping out something that works, ask three things:
+
+1. What is the upside if it wins?
+2. What is the downside if it loses?
+3. Could we live with that downside if we assume it happens?
+
+If the test replaces a proven version, the possible loss is often bigger than the possible gain. Then skip it, or run it on a small slice inside the learning budget.
+
+Watch for this pattern: a new way of working is announced, the team is half trained, several other things change in the same weeks, and two months later nobody can say whether it worked. The business paid the full cost of change and got no answer. Fewer, cleaner tests let the same process get a little better every week. The full version of the three questions is in `hormozi-founder`.
+
+### Tune, then fill
+
+Send just enough traffic to tune the steps. Once the rates are where they should be, stop tinkering and put the effort into sending more people in at the top. That is "More" again.
+
 ### Go front to back
 
 Test in the order a prospect sees things: ad opener, offer and call to action, landing page headline and image, then application, scheduling, show rate, close. Early steps convert at low rates, so small gains there add up.
@@ -70,6 +134,17 @@ Test in the order a prospect sees things: ad opener, offer and call to action, l
 Small gains across many steps can produce large growth with no new channel at all.
 
 ## Stage 3: New
+
+### Before adding anything new
+
+Use this when the user wants a new channel, product, service, location, or business. Ask these first:
+
+1. **"If what you have now tripled, would you still want the new thing?"** If no, the new thing is an escape from not knowing how to grow the current one. Name that gap as a question ("How do I get a second salesperson working?") and solve it instead.
+2. **"How easy would growth be if you dropped everything else and only grew the main thing?"** List every product and offer with its revenue. A small number usually bring in most of the money. Ask why the rest exist.
+3. **"Will this take more from the main business than it gives?"** Count the ongoing attention it will need, not just the hours on day one.
+4. **Is it only that the work has become boring?** Then point the urge for something new inside the same business: new ad angles, new openers, a new entry offer, a new offer for existing customers. Same machine, fresh inputs.
+
+Customers asking for something else, or easy money sitting to one side, are not reasons on their own. Saying no to some money is part of having a plan. His own rule for adding a second business: only after the first keeps growing for months with almost none of the owner's time. He says he started one too early and it cost him growth. That is his history. For the focus and decision tools behind this, use `hormozi-founder`.
 
 ### Check you are really saturated
 
@@ -84,6 +159,13 @@ Being on one placement is not the same as having reached the market. Competitors
 
 These bands are planning guides, not hard rules.
 
+**When the claim is "my niche is too small"**
+
+- Work out what share of possible buyers the user already has. A large share of a small fixed group is a real cap, and the move is into a neighbouring group of buyers. A tiny share means the market is not the limit.
+- Add up the competitors. If ten rivals each make about the same as the user, buyers are already spending ten times that. "Nobody in my field is bigger than this" does not prove a ceiling.
+- Check customer value. When each customer is worth very little, only a thin slice of the market can be reached at a profit, and that feels like a small niche. The fix is to raise what a customer is worth (`hormozi-money`) or add a second way to reach buyers.
+- A platform can be used up at a profit long before everyone on it has been reached. Rising cost per customer on a channel that used to pay is the signal to add a channel, not proof the market is gone.
+
 ### Expand one half-step at a time
 
 Lowest risk first:
@@ -94,6 +176,14 @@ Lowest risk first:
 4. A whole new method.
 
 After a new step shows signs of working, go back to More and Better on it.
+
+### Building a second channel
+
+A second channel takes months to build from nothing. In his example, adding outbound calling beside ads took about a quarter, grew slower, and ran steadier. Two channels working together are safer than one.
+
+Before starting, list what has to be figured out. For an outbound channel: where the contact data comes from, how the lists get built, what tool is used, the script and opening line, who does it, how they are trained and paid, and how many steps the sale has. Give one person the whole build.
+
+For slow channels such as search or content that people find on their own: start now and agree not to judge the return for a set period, for example a year. Ask "if we did this steadily for years, would it be strange for it not to work?" Small steady sources are worth having because several of them stack.
 
 ## Learning budget
 
@@ -128,6 +218,20 @@ Set aside a small slice of ad spend, time, or a fixed amount for bold tests that
 - Assuming a competitor has taken the whole market.
 - Big sudden changes instead of half-steps.
 - Long routines and early meetings that eat the work block.
+- Protecting a high return ratio by keeping volume small.
+- Changing a proven method before matching its results.
+- Dropping something that worked to try something different.
+- Reading one early win as the normal pace.
+- Adding a product, service, or business because the main one got hard or dull.
+- Blaming a small niche while holding a tiny share of it.
+- Rolling out a change so loosely that nobody can tell whether it worked.
+
+## Guardrails
+
+- Use the user's real numbers. His results are his history, not a forecast.
+- Spend more only while each added customer still pays back and cash can cover the wait. Check with `hormozi-money`.
+- Volume does not excuse spam or pressure. Outreach and ads must follow platform rules and local marketing law, and every claim must be true.
+- Not legal, tax, or financial advice.
 
 ## A note on persistence
 

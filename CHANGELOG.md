@@ -2,6 +2,17 @@
 
 What changed and when. Newest first.
 
+## 0.3.0 (2026-12-26)
+
+- Studied the 144 oldest videos on his YouTube channel (2018 to November 2021) and folded the lessons in.
+- Three new skills: `hormozi-sales` (sales calls, objections, sales teams), `hormozi-team` (hiring, managing, operations, the owner stepping out, partners), `hormozi-founder` (decisions, picking a business, skills and mindset, the owner's own money).
+- `hormozi-offers`: new parts on price changes, value and margin, delivery and product, capacity and demand.
+- `hormozi-leads`: new parts on ad copy, landing pages, and lead quality.
+- `hormozi-scale`: new parts on turning a goal into a weekly plan and on ways to scale a service business.
+- `hormozi-money`: new parts on cash flow and keeping customers.
+- `hormozi-mentor`: now routes to all seven specialist skills and places the user by stage.
+- `SOURCES.md` lists every video read.
+
 ## 0.2.0 (2026-12-26)
 
 - Added a license (MIT).

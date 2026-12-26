@@ -48,6 +48,16 @@ Build the conditions from the early actions your successful customers took and t
 
 Ideas for Z: refund more than they paid, keep working free until they get there, continue support at a lighter level, credit toward another program, extra one-to-one time, release from remaining payments, pause the next payment until an early milestone, or no payment until the first result.
 
+### The extreme-offer exercise
+
+Use this to find how strong a guarantee the user can stand behind.
+
+1. Write the wildest version nobody could refuse, such as "free, and if it doesn't work I pay you."
+2. Step back one notch at a time until you reach a promise the user can truly honor for every buyer.
+3. Stop there. Aim for an offer most of the right buyers would say yes to.
+
+The other end of the scale is "pay me, and the result is your problem." If the user cannot stand behind any real guarantee, the product needs fixing before the wording does.
+
 ### Performance pricing
 
 Pay per unit, a share of revenue or growth, or a share of profit. Only use it once you deliver reliably, and be strict about who qualifies.
@@ -83,6 +93,8 @@ Both make people decide sooner, which brings ad money back faster.
 
 If you have a true capacity limit and never mention it, that is wasted marketing.
 
+If the user is fully booked, wants to cap client numbers, or wants a waiting list or limited tier, open `parts/capacity-and-demand.md`.
+
 ### Honesty check
 
 Ask: what really happens when the deadline passes or the last spot fills? If nothing changes, it isn't real.
@@ -102,6 +114,18 @@ People ignore an offer when they can't tell it is for them, what it solves, or h
 | Container word | What kind of thing it is (challenge, blueprint, system) |
 
 Use three or four. All five often sounds forced.
+
+### Short form for a headline
+
+For the few words on an ad image or banner, three parts are enough: **length + result + container word**.
+
+- **Length:** a number of days or weeks. It shows the commitment and hints at when the result comes.
+- **Result:** the outcome said in a way they can picture, not the activity. "Two belt notches" beats "fitness classes". Stronger still is how they will look in other people's eyes.
+- **Container word:** challenge, sprint, blueprint, intensive.
+
+Example for a bookkeeper: "14-Day Clean Books Sprint".
+
+The name is a title, not a promise. Do not word it as a guaranteed result. The page they land on should repeat the same length and result. Writing the rest of the ad belongs to `hormozi-leads`.
 
 ### Time words
 
@@ -125,6 +149,8 @@ Start at the top. Each step down is more work.
 - Guarantees with no clear condition, or conditions nobody could meet.
 - Mixing an all-sales-final rule with a refund promise.
 - Fake deadlines or fake scarcity.
+- Dropping the guarantee, bonuses, or real deadline because the audience is "too smart for that". Experienced buyers still decide the same way.
+- A name that states a guaranteed result.
 - Small discounts as the hook. They rarely change behavior.
 - Health, income, or result claims without proof, and "free" with hidden conditions.
 

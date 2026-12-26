@@ -23,6 +23,12 @@ Churn is the share of customers who leave each month, written as a decimal. Smal
 
 Steady, predictable income also makes a business worth more to a buyer.
 
+### Ask how recurring, not whether
+
+Do not let the user stop at "my business isn't the recurring type." Over a long enough time, most businesses have repeat buying in them. Ask: "How recurring is it today, and what would make it more so?"
+
+For where the business will stop growing at its current churn, why people leave, and how to keep them, open `parts/retention.md`.
+
 ## Structures
 
 ### Downsell the upsell
@@ -38,6 +44,10 @@ The handoff:
 ### Big head, long tail
 
 A larger payment up front plus a much lower ongoing rate. The up-front cash covers the cost of getting the customer, and people who have paid in tend to stay.
+
+### Clear finish, then ongoing
+
+A first program with a stated end is easier for a buyer to grasp than an open-ended year. In his own test, signing people for a full year up front did worse than a program with a clear finish. So: sell a defined first stretch, then use "Downsell the upsell" above to move people onto the ongoing plan when it ends.
 
 ### One-time value vs ongoing value
 
@@ -138,6 +148,8 @@ Two paths. Pay a one-time setup fee and stay month to month, or commit to a long
 - Hiding how to cancel.
 - Not stating the price after the discount ends.
 - Using a fee to prop up a service people don't like.
+- Deciding the business cannot have repeat income without checking.
+- Cutting the monthly price to stop people leaving, without proof that price is why they leave.
 
 ## Guardrails
 

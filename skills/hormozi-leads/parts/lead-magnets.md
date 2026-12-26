@@ -33,6 +33,8 @@ If lead volume is low, the usual cause is a magnet the right people don't want e
 
 Break the big goal into small problems. Solve one completely.
 
+Pick the problem they want solved today, in their words, not the one an expert thinks they should care about. See `parts/ad-copy.md`, "Advertise what they want".
+
 ### 2. Pick the type
 
 | Type | What it does | Good for |

@@ -1,13 +1,13 @@
 ---
 name: hormozi-money
-description: Everything about making money from each customer and getting paid sooner, using Alex Hormozi's publicly taught money model frameworks. Covers customer math (cost per customer, gross profit, payback, the 3-to-1 rule), building a money model, front-end attraction offers, upsells, downsells, payment plans, and subscriptions. Use when the user says things like "can I afford to advertise", "what's my CAC", "LTV to CAC", "why am I always short on cash", "how do I make more per customer", "what's my front-end offer", "should I offer something free", "run a giveaway", "free trial", "what should I upsell", "they said it's too expensive", "should I offer a payment plan", "should I just lower the price", "how do I get recurring revenue", "how do I reduce churn", "annual or monthly", or "should I charge a setup fee".
+description: Everything about making money from each customer and getting paid sooner, using Alex Hormozi's publicly taught money model frameworks. Covers customer math (cost per customer, gross profit, payback, the 3-to-1 rule), building a money model, front-end attraction offers, upsells, downsells, payment plans, subscriptions, cash flow when money is short, and keeping customers (churn, onboarding, stickiness). Use when the user says things like "can I afford to advertise", "what's my CAC", "LTV to CAC", "why am I always short on cash", "how do I make more per customer", "what's my front-end offer", "should I offer something free", "run a giveaway", "free trial", "what should I upsell", "they said it's too expensive", "should I offer a payment plan", "should I just lower the price", "how do I get recurring revenue", "how do I reduce churn", "annual or monthly", "should I charge a setup fee", "I need cash fast", "I can't make payroll", "should I ask for payment up front", "what should my gross margin be", "how do I grow without a loan or investors", "my business has stopped growing", "customers keep cancelling", "how do I make customers stick", "how do I onboard new customers", or "when should I ask for a testimonial".
 ---
 
 # Hormozi Money
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Not written or endorsed by him or Acquisition.com.
 
-This skill has four parts. **Do not load all of them.** Match what the user said to the table below, open only that part, and go to the section named.
+This skill has six parts. **Do not load all of them.** Match what the user said to the table below, open only that part, and go to the section named.
 
 ## The map
 
@@ -20,7 +20,7 @@ A money model is the ordered set of offers a customer sees. It has four kinds:
 | Downsell | Turn a no into a smaller yes | `parts/upsells-downsells.md` |
 | Continuity | Steady ongoing income | `parts/continuity.md` |
 
-The math and the assembly live in `parts/money-model.md`.
+The math and the assembly live in `parts/money-model.md`. Two more parts support the model: `parts/cash-flow.md` (cash is short, or getting paid sooner) and `parts/retention.md` (keeping customers).
 
 ## Find the right part
 
@@ -28,12 +28,28 @@ The math and the assembly live in `parts/money-model.md`.
 |---|---|---|
 | "What's my CAC?" "What does a customer cost me?" | `parts/money-model.md` | Cost to get a customer |
 | "What's my margin?" "Am I actually profitable?" | `parts/money-model.md` | Gross profit |
+| "What should my gross margin be?" "How much should I pay staff to deliver?" "How many clients per coach?" "I worked all month and nothing's left" | `parts/money-model.md` | Margin for a service business |
+| "Should I cut my price to sell more?" "How many customers can I lose if I raise the price?" | `parts/money-model.md` | Check a price change first |
 | "Is my LTV to CAC good?" "Can I afford to advertise?" | `parts/money-model.md` | The 3-to-1 rule |
 | "Why am I always short on cash?" "Growing but broke" "How long until I get my money back?" | `parts/money-model.md` | Payback period; Three levels; Ways to bring cash forward |
+| "How do I grow without a loan or investors?" "I have no money to advertise" "What is client-financed acquisition?" | `parts/money-model.md` | Client-financed acquisition |
+| "Is my ad spend paying off?" "My leads are junk" | `parts/money-model.md` | Return by day |
+| "What is each person who walks in worth?" "I can't afford my cost per lead" | `parts/money-model.md` | Value per visitor |
+| "How do I increase LTV?" "How do I make more without more customers?" | `parts/money-model.md` | Six levers on lifetime value |
+| "I need cash fast" "I can't make payroll" "Too many things to fix, which first?" | `parts/cash-flow.md` | Triage order; Fast cash comes from current customers |
+| "How do I add a VIP tier quickly?" "How many spots should I open?" | `parts/cash-flow.md` | 1. A few premium places, paid up front; Hold some demand back |
+| "How do I make more from my current customers without ads?" | `parts/cash-flow.md` | 2. A short add-on program; 3. A free trial of a higher tier |
+| "Should I ask for payment up front?" "Clients take forever to pay" "Half up front or all?" | `parts/cash-flow.md` | Payment terms ladder |
+| "Should I give a discount for paying ahead?" "Should I offer financing?" | `parts/cash-flow.md` | Prepay and pay in full |
+| "Should I bill weekly or monthly?" | `parts/cash-flow.md` | Billing cycles |
+| "Sales are up but I have no cash" "I'm getting lots of refunds" "My payment processor froze my money" | `parts/cash-flow.md` | Cash traps |
 | "When should I offer the next thing?" | `parts/money-model.md` | When to offer the next thing |
 | "Build my money model" "What should I sell and in what order?" | `parts/money-model.md` | Part 3: Build the model |
 | "What's my front-end offer?" "How do I get people in the door?" | `parts/attraction-offers.md` | How to choose |
 | "Should I offer something free?" "Should I discount?" "How big a discount?" | `parts/attraction-offers.md` | Free, discount, or full price |
+| "How do I make money from a free offer?" "Can I give the service away and earn on something else?" | `parts/attraction-offers.md` | More ways to use free |
+| "People take the free trial then cancel or dispute the charge" | `parts/attraction-offers.md` | Sell the stay, not just the trial |
+| "Nobody believes my offer" "People don't want what they actually need" | `parts/attraction-offers.md` | Three checks before launch |
 | "Money-back challenge" "Deposit they earn back" | `parts/attraction-offers.md` | 1. Win your money back |
 | "Should I run a giveaway or contest?" | `parts/attraction-offers.md` | 2. Free giveaway |
 | "Cheap version to upgrade people from" | `parts/attraction-offers.md` | 3. Decoy offer |
@@ -42,6 +58,8 @@ The math and the assembly live in `parts/money-model.md`.
 | "Free workshop, webinar, or challenge" "My offer is expensive and people don't trust me yet" | `parts/attraction-offers.md` | 6. Free with consumption |
 | "What should I upsell?" "How do I raise order value?" | `parts/upsells-downsells.md` | Part 1: Upsells |
 | "What add-on goes with this?" | `parts/upsells-downsells.md` | 1. Classic upsell |
+| "What else do my customers buy?" "Upsell or cross-sell?" | `parts/upsells-downsells.md` | Find the add-on |
+| "Nobody takes my add-ons" "How do I offer an extra without being pushy?" | `parts/upsells-downsells.md` | Either/or add-on offer |
 | "I have lots of add-ons, how do I sell them?" | `parts/upsells-downsells.md` | 2. Menu upsell |
 | "Should I have a premium tier?" "People haggle on price" | `parts/upsells-downsells.md` | 3. Anchor upsell |
 | "How do I win back old customers?" "A customer is unhappy" | `parts/upsells-downsells.md` | 4. Rollover upsell |
@@ -49,12 +67,24 @@ The math and the assembly live in `parts/money-model.md`.
 | "Should I offer a payment plan?" "They can't pay it all today" | `parts/upsells-downsells.md` | 1. Payment plans |
 | "Free trial" "Trial that charges if they don't show up" | `parts/upsells-downsells.md` | 2. Trial with penalty |
 | "Cheaper version" "Smaller package" "DIY option" | `parts/upsells-downsells.md` | 3. Feature downsells |
+| "Should I give a discount to close?" "How do I downsell without looking desperate?" "A client found out someone pays less" | `parts/upsells-downsells.md` | 4. Step-down ladder |
+| "What do I do with leads who can't afford me?" | `parts/upsells-downsells.md` | 5. Refer them out |
 | "How do I get recurring revenue?" "Should I offer a subscription?" | `parts/continuity.md` | Structures |
+| "My business isn't the recurring type" | `parts/continuity.md` | Ask how recurring, not whether |
+| "Should I sign people for a year up front or a short program first?" | `parts/continuity.md` | Clear finish, then ongoing |
 | "What's a customer worth?" "How much does churn cost me?" | `parts/continuity.md` | The math |
 | "How do I get people to subscribe today?" | `parts/continuity.md` | 1. Continuity bonus |
 | "Annual or monthly?" "How do I get longer commitments?" "Free months" | `parts/continuity.md` | 2. Continuity discount |
 | "What should my cancellation policy be?" "People keep cancelling" | `parts/continuity.md` | Decide the cancel policy; Fee or feedback |
 | "Should I charge a setup fee?" | `parts/continuity.md` | 3. Waived fee |
+| "How do I work out my churn?" "What's a good churn rate?" | `parts/retention.md` | Churn math |
+| "My business has stopped growing" "We keep selling but revenue is flat" "How big can this get?" "Sales or retention?" | `parts/retention.md` | The growth ceiling |
+| "How do I make customers stick?" "Contracts or month to month?" | `parts/retention.md` | Stickiness checklist |
+| "People quit in the first few weeks" "How do I onboard new customers?" "Customers get results and still complain" | `parts/retention.md` | Onboarding |
+| "Clients leave once they get the result" "Members say the content is stale" | `parts/retention.md` | Keep delivering wins |
+| "When should I ask for a testimonial?" | `parts/retention.md` | Testimonials at the moment of a win |
+| "Some customers are a nightmare" "Should I turn customers away?" "Who is my best customer?" | `parts/retention.md` | Best and worst customer study |
+| "Should I lower my price to keep customers?" "When should I scale my ads?" | `parts/retention.md` | Customer surplus |
 
 ## If it isn't clear which part
 
@@ -62,7 +92,8 @@ Ask: "Is the trouble getting people to buy the first time, getting more from the
 
 - Buying the first time: `parts/attraction-offers.md`
 - More after: `parts/upsells-downsells.md`
-- Keeping them paying: `parts/continuity.md`
+- Keeping them paying: `parts/continuity.md` for the subscription offer, `parts/retention.md` for why they leave
+- Out of cash right now: `parts/cash-flow.md`
 - "I don't know my numbers": `parts/money-model.md`, Part 1
 
 When the user wants a full money model, start with the math in `parts/money-model.md`, then fill one slot at a time. Recommend launching one new offer at a time.
@@ -71,9 +102,12 @@ When the user wants a full money model, start with the math in `parts/money-mode
 
 | They are really asking about... | Use |
 |---|---|
-| The core offer, its price, guarantee, or name | `hormozi-offers` |
+| The core offer, setting or raising its price, guarantee, or name | `hormozi-offers` |
+| What to say on a sales call, closing, or handling objections | `hormozi-sales` |
+| Hiring, pay, training, or running operations | `hormozi-team` |
+| The owner's own money, taking profit out, or mindset | `hormozi-founder` |
 | Getting more people to see the offer | `hormozi-leads` |
-| Referrals, hiring, or growing a channel | `hormozi-scale` |
+| Referrals or growing a channel | `hormozi-scale` |
 | Not sure what the real problem is | `hormozi-mentor` |
 
 ## How to answer

@@ -27,6 +27,12 @@ Start with the smallest group that is profitable, then widen as cash allows.
 - **Filters:** age, income, interests, location. Leave out groups that never buy.
 - **Local businesses:** the area is already tiny. Add one extra filter at most.
 
+**How far out to advertise**
+
+- Reach grows with the area of the circle, not the distance. Doubling the radius covers about four times the ground. A bigger pool usually means cheaper leads.
+- This only helps if distance does not matter to the buyer. When people must travel to the business, they pick the closer option, even a worse one.
+- If the service can be delivered remotely, widen the circle but keep a local identity. "The local place, delivered to you" is trusted more than a faceless national ad.
+
 ### Step 3: Write the ad
 
 Three parts: **call-out**, **value**, **call to action**. Most of the effort belongs in the first few seconds.
@@ -52,12 +58,16 @@ Clear, not clever. Say exactly what to click, call, or type. Write very simply.
 
 Record hooks and value pieces separately and pair them up. A few dozen hooks with a handful of value pieces gives hundreds of versions. Find the best hook first, then the best value under it.
 
+For the headline formula, the order of the written copy, building the ad on one idea, and turning customer results into hooks, open `parts/ad-copy.md`.
+
 ### Step 4: Landing page
 
 Keep it simple: headline, sub-headline, contact fields, button. Optionally one image and three short bullets.
 
 - Match the ad's words, colors, and faces.
 - More fields: fewer leads, better quality. Fewer fields: more leads.
+
+To improve a page that already exists and choose what to test, open `parts/landing-pages.md`. To raise lead quality on purpose, open `parts/lead-quality.md`.
 
 ## Part 2: Make it pay
 
