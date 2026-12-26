@@ -1,13 +1,13 @@
 ---
 name: hormozi-sales
-description: Everything about the live sales conversation, using Alex Hormozi's publicly taught sales frameworks. Covers how to run a sales call (the CLOSER structure), what to say and what not to say, handling objections, honest closing questions, tone and belief, follow-up, and building, training, and managing a sales team. Use when the user says things like "how do I structure a sales call", "give me a sales script", "review my sales script", "I give great advice on calls and they still don't buy", "how do I sell without being pushy", "they said they need to think about it", "they need to ask their spouse", "they said it's too expensive", "someone else is cheaper", "what's a good closing line", "how do I ask for the sale", "my close rate dropped", "how many times should I follow up", "how do I train my sales team", "my rep knows the script but can't close", or "how do I keep salespeople motivated".
+description: Everything about the live sales conversation, using Alex Hormozi's publicly taught sales frameworks. Covers how to run a sales call (the CLOSER structure), what to say and what not to say, handling objections, honest closing questions, tone and belief, follow-up, and building, training, and managing a sales team. Use when the user says things like "how do I structure a sales call", "give me a sales script", "review my sales script", "I give great advice on calls and they still don't buy", "how do I sell without being pushy", "they said they need to think about it", "they need to ask their spouse", "they said it's too expensive", "someone else is cheaper", "what's a good closing line", "how do I ask for the sale", "my close rate dropped", "how many times should I follow up", "how do I train my sales team", "my rep knows the script but can't close", "how do I keep salespeople motivated", "they said it's not a good time", "they say it's not for them", "they just want information", "they said yes and then didn't have their card", "how do I get buyers to trust my recommendations", "how do I persuade without lying", "how do I build a cold calling team", "how do I get setters to become closers", "how do I onboard a new sales rep", "how long should I give a new rep", "what should a sales manager do", "which sales numbers should I track", or "people book and don't show up".
 ---
 
 # Hormozi Sales
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Not written or endorsed by him or Acquisition.com.
 
-This skill has three parts. **Do not load all of them.** Match what the user said to the table below, open only that part, and go to the section named.
+This skill has seven parts. **Do not load all of them.** Match what the user said to the table below, open only that part, and go to the section named.
 
 ## Find the right part
 
@@ -46,14 +46,43 @@ This skill has three parts. **Do not load all of them.** Match what the user sai
 | "How do I keep salespeople motivated?" "Should I run a sales contest?" "Should I have a leaderboard?" | `parts/sales-team.md` | 5. Leaderboards and contests |
 | "What numbers should I track for each rep?" "My top closer gets the most refunds" "How many calls should a rep take a day?" | `parts/sales-team.md` | Numbers for each rep; How many calls the team needs |
 | "Should I fire my worst salesperson?" "What do I do with low performers?" | `parts/sales-team.md` | Low performers |
+| "Why do buyers keep coming up with new excuses?" "I handle one objection and another pops up" "What's the real reason they won't buy?" | `parts/objection-model.md` | The three layers |
+| "How do I close without being pushy?" "Is a no a failure?" "What is the point of closing?" | `parts/objection-model.md` | The aim is a decision |
+| "They said they just want information" "They raise problems before I even pitch" "The reason they give isn't the real one" | `parts/objection-model.md` | Obstacles vs objections |
+| "They don't believe it will work for them" "They like it but don't trust it" "How much proof do I show?" | `parts/objection-model.md` | What the buyer must believe |
+| "They said it's not a good time" "They're too busy right now" "They'll start when things calm down" | `parts/objection-model.md` | Time |
+| "They said it's a lot of money" "More ways to answer the price objection" | `parts/objection-model.md` | Money |
+| "They're not sure it's for them" "They don't like one part of the program" | `parts/objection-model.md` | Fit |
+| "They've been burned before" "They keep putting off the decision" "The think-about-it answer didn't work" | `parts/objection-model.md` | Avoidance: past, present, future |
+| "Is there a close that works for any objection?" "What is the hypothetical close?" "Should I ask them to rate it 1 to 10?" | `parts/objection-model.md` | Three honest all-purpose closes |
+| "Is it manipulative to push for the sale?" "Where is the line between persuading and tricking?" | `parts/trust-and-payment.md` | The help or manipulation test |
+| "How do I get buyers to trust my recommendations?" "Should I tell them what not to buy?" "People buy my service but not the extras" | `parts/trust-and-payment.md` | Steer them away from what they don't need |
+| "How do I recommend a bundle of products?" "They buy it and never use it" | `parts/trust-and-payment.md` | Prescribe, don't list |
+| "They say the extras cost too much" "They're on a budget" "Which items do I take off?" | `parts/trust-and-payment.md` | When they say they are on a budget |
+| "They said they left their wallet at home" "They said yes and then didn't have their card" "They don't get paid till Friday" "How do I take payment at the end?" | `parts/trust-and-payment.md` | Taking payment at the close |
+| "How do I get people to say yes?" "How do I persuade without lying?" "How do I build rapport fast?" "What should I put on my shop walls?" | `parts/trust-and-payment.md` | Six persuasion principles, used honestly |
+| "How do I get more sales practice?" | `parts/trust-and-payment.md` | Getting practice fast |
+| "Should I train or replace a weak rep?" "Where do I find closers?" "How long should I give a new rep?" "Are salespeople born or made?" | `parts/sales-team-system.md` | Selecting vs training |
+| "How do I interview a salesperson?" "What do I test for when hiring a closer?" | `parts/sales-team-system.md` | Four interview tests |
+| "How do I build a cold calling team?" "Should I have setters and closers?" "People book the sales call and don't show after the first call" | `parts/sales-team-system.md` | Three roles |
+| "How do I get setters to become closers?" "My salespeople keep quitting" "My reps keep asking for raises" | `parts/sales-team-system.md` | The promotion ladder |
+| "How do I onboard a new sales rep?" "When can a new rep take real leads?" | `parts/sales-team-system.md` | The first two weeks |
+| "What should a sales manager do all day?" "Should my best closer be the sales manager?" "How do I hire a sales director?" | `parts/sales-management.md` | The manager's job |
+| "How do I coach a rep one to one?" "How much feedback do I give after a call review?" | `parts/sales-management.md` | The coaching hour |
+| "How often should I meet with each rep?" "What does a sales meeting schedule look like?" | `parts/sales-management.md` | Meeting rhythm |
+| "My rep has been under target for weeks" "How do I put a rep on a performance plan?" "My reps aren't getting enough calls" "My top seller breaks the rules" | `parts/sales-management.md` | Standards and improvement plans |
+| "My best closer has gone cold" "How do I get my reps to sell like I do?" "What should we read out in the morning meeting?" | `parts/sales-management.md` | Keeping belief up |
+| "Which sales numbers should I track?" "People book and don't show up" "My close rate is low, where do I look?" "My reps take tiny deposits" | `parts/sales-management.md` | The five numbers |
+| "My sales team is a mess, what do I fix first?" "In what order do I fix sales?" | `parts/sales-management.md` | The fix order |
 
 ## If it isn't clear which part
 
 Ask one question: "Is the trouble in the conversation itself, in what happens when they hesitate or say no, or in getting other people to sell for you?"
 
 - The conversation: `parts/sales-call.md`
-- Hesitation, objections, or the closing question: `parts/objections-and-closes.md`
-- Other people selling: `parts/sales-team.md`
+- Hesitation, objections, or the closing question: `parts/objections-and-closes.md` for first answers, `parts/objection-model.md` for the fuller map
+- Trust, recommending items, or collecting payment: `parts/trust-and-payment.md`
+- Other people selling: `parts/sales-team.md` for the weekly habits, `parts/sales-team-system.md` for roles, hiring, and onboarding, `parts/sales-management.md` for coaching and numbers
 
 If they want the whole thing, go in order: the call, then objections and closes, then the team.
 

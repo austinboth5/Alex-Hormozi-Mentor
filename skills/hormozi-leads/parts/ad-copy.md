@@ -107,6 +107,16 @@ Everyone in a market makes the same promise. The user's own tracked results let 
 
 If the user tracks nothing, the first action is to start recording results. That is the fix, not better wording.
 
+**Claim formula: result + share + time + without**
+
+A strong claim puts four true things in one line: the result, what share of customers got it, how long it took, and the disliked task they avoided. Add the honest condition.
+
+Pattern: "[Share] of [customer type] we work with reach [result] within [time] without [hated task], when they [condition]."
+
+Example: "7 in 10 of the salons we work with fill their weekday slots within 60 days without cold calling, when they post the three offers we give them."
+
+To write it the user must track: the share of customers who reach result X by date Y under condition Z. The line works in ads, emails, pages, and video openings.
+
 ## Admit the downside first
 
 Belief is the real limit on most ads. One way to earn it: say the true costs out loud, then the benefit.

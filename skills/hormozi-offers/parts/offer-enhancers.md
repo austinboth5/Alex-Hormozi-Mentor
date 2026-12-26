@@ -25,6 +25,10 @@ Splitting one big service into a core offer plus named bonuses makes the same th
 - State the price first, then stack the bonuses.
 - Hold one or two back to offer when an objection comes up.
 - A bonus can be limited in number or tied to acting today, if that is true.
+- **Bonus before discount.** When a buyer hesitates, add an item and hold the price. A discount lowers what the offer is worth. A bonus raises it.
+- **Make the stated value true.** The cleanest way is to sell each bonus on its own at a listed price that people really pay.
+- **Leftovers as bonuses.** Look at what the business already produces and throws away or never uses: offcuts, spare stock, recordings, templates made for one client. Something that costs almost nothing can be a welcome gift. His example: a coat shop made small accessories from scraps and gave them away to bring people in.
+- **The add-one-at-a-time test.** State the core offer and price to a few people from the target market. Add one bonus at a time and note the item at which most say "now it's worth it". That item goes near the top of the stack. Items nobody reacts to come out.
 - **Partner bonuses:** other businesses can add value at no cost to you. In rising order: include their product, get a discount for your customers, earn a commission as well, get an exclusive feature. Keep partners replaceable.
 
 ## 2. Guarantees
@@ -47,6 +51,24 @@ A guarantee moves the risk from the buyer to you. Judge it by sales after refund
 Build the conditions from the early actions your successful customers took and the unsuccessful ones skipped. Keep them realistic, or nobody believes the promise.
 
 Ideas for Z: refund more than they paid, keep working free until they get there, continue support at a lighter level, credit toward another program, extra one-to-one time, release from remaining payments, pause the next payment until an early milestone, or no payment until the first result.
+
+### Conditions from your best customers
+
+A way to write the conditions so the guarantee also helps people succeed.
+
+1. List the customers who got the best results.
+2. Write down what each did in the early weeks.
+3. Keep only the few actions they all share. Drop anything only some did.
+4. Make those two or three actions the conditions.
+5. Check a normal, willing customer can meet them. Look at what share of past customers did.
+
+Why it works: the guarantee now pushes every buyer toward the same actions that produced the best results.
+
+- Keep to two or three conditions. Each extra one weakens the promise.
+- Conditions are there to help the customer win. A condition chosen because almost nobody completes it makes the guarantee a trick. If records show very few customers meet it, do not use it.
+- Show the conditions before purchase, in plain words, next to the promise.
+
+**Word it plainly.** "Results guaranteed" gets ignored. Name the exact result, the date, and what the user will do if it is missed. The word "guarantee" is not even needed. Example: "Follow the weekly plan and send your numbers each Friday. If your books are not fully up to date by day 60, we keep working at no charge until they are."
 
 ### The extreme-offer exercise
 
@@ -127,6 +149,28 @@ Example for a bookkeeper: "14-Day Clean Books Sprint".
 
 The name is a title, not a promise. Do not word it as a guaranteed result. The page they land on should repeat the same length and result. Writing the rest of the ad belongs to `hormozi-leads`.
 
+### The claim formula
+
+A believable headline claim can be built from the four parts of the Value Equation plus honest conditions:
+
+> [Share or number] of [customer type] we work with reach [result] within [time] without [the task they hate], when they [condition].
+
+- **Result** is the dream outcome.
+- **Share or number** is the likelihood, shown with real data.
+- **Time** is the time delay.
+- **"Without"** is the effort avoided.
+- **Condition** keeps it honest.
+
+Example for a bookkeeper: "8 in 10 shop owners we work with have clean monthly books within 30 days, without touching a spreadsheet, when they send receipts weekly."
+
+It only works with records. Have the user track, for every customer: did they reach result X, by what date, and did they do the required steps. If the data does not exist yet, start tracking and use a smaller true claim until it does. Never fill the blanks with a guess. Using the claim in ads and pages belongs to `hormozi-leads`.
+
+### Rotate the name, keep the machine
+
+The name of a promotion is wrapping paper. In a small local market that sees the same ad again and again, change the name, the stated length, and the reason through the year. The delivery and the sales process stay the same.
+
+Keep it true: each named promotion must really end when it says it does, and the reason given must be real. Do not present an offer as a one-time chance if the same deal is always available under another name.
+
 ### Time words
 
 Whole programs: days, weeks, months. Bonuses and small pieces: seconds, minutes, hours. Shorter time feels more valuable, so sell reaching the goal sooner rather than more of your time.
@@ -148,6 +192,9 @@ Start at the top. Each step down is more work.
 - Value figures nobody could justify.
 - Guarantees with no clear condition, or conditions nobody could meet.
 - Mixing an all-sales-final rule with a refund promise.
+- A long list of conditions, or a condition picked because few people will meet it.
+- A vague "results guaranteed" with no result, date, or remedy.
+- A claim with a number in it and no records behind the number.
 - Fake deadlines or fake scarcity.
 - Dropping the guarantee, bonuses, or real deadline because the audience is "too smart for that". Experienced buyers still decide the same way.
 - A name that states a guaranteed result.

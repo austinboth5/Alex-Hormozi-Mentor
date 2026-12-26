@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Not written or end
 
 Ask first: who is the person or team, what were they asked to do, what happened, and what number shows it. Then run the matching section.
 
-For managing a sales team in particular (call reviews, leaderboards, contests, removing the weakest sellers), use `hormozi-sales`.
+For managing a sales team in particular (call reviews, leaderboards, contests, removing the weakest sellers), use `hormozi-sales`. For company values, praise versus punishment, and speed, see `parts/culture-and-rewards.md`.
 
 ## Diagnose an under-performer
 
@@ -34,6 +34,25 @@ Use when someone is not doing what the owner wants. Start from the stance that t
 | Checked out, avoids hard talks | Why | Meaning and mission |
 
 He calls the third case the hardest. Only after all three checks come up clean is it a question of whether the person fits the role.
+
+**The manager triangle: sharper versions of the three checks**
+
+- **What.** People read importance from how often you ask. A number raised in every meeting feels vital. A line in a quarterly slide feels minor. Something never mentioned does not get done. So say it, repeat it, write it in more than one place, and put it in a daily or weekly report.
+- **How.** Train four things, not one: the task, how you like it done, how to report that it is done, and how to fit it into their workload. "I was too busy" usually points to the last one. Do the task together a couple of times and record it so they can rewatch.
+- **Why.** Check outside motivation first: is pay or bonus tied to this, or only to other things? Then explain why it matters in layers: for the business, for a named teammate, for the customer, and for the person. Always finish on what is in it for them. Work with no stated purpose feels like punishment.
+
+His example of the layers: sellers logging call notes. The notes give the onboarding team a better first conversation, stop the customer getting less than was promised, and help the seller screen out poor fits so more of their calls are with real buyers.
+
+**Opening the conversation**
+
+1. Start with "this isn't like you". Example: "It's not like you to miss the Friday numbers. What's going on?" It names the behavior and pays the person a compliment.
+2. Offer the three boxes: did I not make it clear, do you not know how, or is something else pulling you more?
+3. Fix the box they name.
+4. If it still does not happen once it is clear and trained, only motivation is left. That opens the honest talk, where the person may say they do not want the job.
+
+**Moving them to another seat.** Tempting when you like the person. He thinks it is usually wrong: for any open role you would want the best candidate you can find, and someone coming off a failure rarely is that. Weigh it case by case.
+
+For rewarding the behavior once it shows up, see `parts/culture-and-rewards.md`, Reward what you want.
 
 Culture is telling people what to do and why. Training is how. Together they let other people decide the way the owner would.
 
@@ -164,7 +183,10 @@ For ongoing recruiting math, see `parts/hiring-and-pay.md`, Recruiting run like 
 ## Mistakes to call out
 
 - Blaming the employee before checking what, how, and why.
-- Spoken-only instructions.
+- Spoken-only instructions, or saying it once and assuming it is obvious.
+- Taking "I was too busy" at face value.
+- Attacking the person when the fix is the process.
+- Shuffling a poor performer into another seat to avoid the hard talk.
 - Managing by a single number.
 - Endless changes to offer, price, or page when execution is the issue.
 - Tolerating a manager who lets things slide.

@@ -68,6 +68,16 @@ How much a person values help is highest right after they get it, and fades from
 
 Fading thanks is normal, not an insult. Build delivery around it.
 
+### Build the ask into the process
+
+Meaning to ask is not a system. Make the ask a fixed step.
+
+1. **Find the moment.** Look at what the longest-staying customers did in their first weeks. The first clear win they share is the moment to ask.
+2. **Write it into onboarding.** Name who asks, when, and with what words. Test: "Show me where the ask sits in your process." If the user cannot point to it, it is not happening.
+3. **Give customers the words.** A customer has a few seconds to describe the business to a friend. Hand them one short plain sentence about what it does and who it is for. If the owner cannot say it simply, the customer will not manage it either.
+4. **Consider a reward that only referrers can get.** A status item or an extra that cannot be bought. Keep it honest: it must truly be reserved for referrers.
+5. **Check the ratio monthly.** Share who referred against share who left, as in "The math" above.
+
 ### Rules
 
 - Ask "who," not "do you know anyone."
@@ -138,6 +148,18 @@ Why long retainers often disappoint: a senior person starts strong, moves to new
 5. Run your own team alongside until it beats the agency.
 6. Switch to consulting, then end it.
 
+### Agency extras
+
+- **Money or time?** Entering a new skill or platform costs one or the other. With little money, learn one platform yourself, get cash coming in, then pay to learn the next one faster.
+- **Two phases.** A basic, cheaper agency for a few months teaches the fundamentals and sets a steady rhythm. When the user wants more than it can give, part on good terms. Then a specialist agency, hired openly as a teacher using the six-month transfer.
+- **Why agencies accept the teaching deal.** They get a fixed commitment up front and an easy consulting fee afterwards. Say this when pitching it.
+- **Expect to pay twice for a while.** During handover the user pays the agency and their own team. Treat that as building a skill the business owns, not renting one that can be repriced or withdrawn.
+- **Work side by side.** Write the agency's choices and reasons into the business's own procedures. Have both teams make the same work and compare. The in-house team has one client and more context, so it should end up ahead.
+- **Count down.** Tell both sides the end date and how many months remain.
+- **If the date arrives and the in-house team is still behind:** either the people are wrong, or the agency is not teaching everything. If the people are right and the skill is simply hard, extend until the team matches the agency, then stop.
+- **Wind down kindly.** Move to light consulting. When the calls stop teaching anything new, end it.
+- **Zero-effort deals are different.** If an agency can reuse what the user already makes with no time from the user, that can be worth keeping without the teaching step.
+
 ### Signs of a good agency
 
 A referral from someone you trust, known clients with results, a waiting list, honest expectations, a long-term plan, clear lists of what they need from you, regular updates, simple reporting tied to results, and a strong offer. Good agencies tend to cost more, but costly doesn't prove good.
@@ -165,6 +187,8 @@ Affiliates are other businesses with audiences who promote your offer for a shar
 6. **Integrate.** Pick one: they give away your free item and you sell the upgrade; they sell your low-cost item and keep the money; or they sell your main offer for a commission.
 
 Start with a small group, refine with their feedback, then widen.
+
+For designing the deal in depth (two offers, rewards that also serve the partner's audience, keeping partners active, placement inside a partner's welcome process) and for the launch timeline, open `parts/partners-and-launches.md`.
 
 People act in their own interest. Set the terms so that what is best for the partner is also what is best for the business.
 
@@ -194,6 +218,8 @@ Whichever part was run:
 - Hiring out lead work the owner has never done.
 - Signing with an expert without checking how their pay lines up with the result.
 - Giving ownership for work that could be paid for by results.
+- A referral ask that lives in the owner's head, not in the process.
+- Hiding from an agency the plan to bring the work in-house.
 
 ## Guardrails
 

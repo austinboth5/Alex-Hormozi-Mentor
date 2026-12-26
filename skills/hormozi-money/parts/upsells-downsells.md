@@ -70,7 +70,7 @@ Show a real premium version first, at many times the main price. Then show the m
 
 Design rule: the **core result stays the same** in both. Only the extras change (brand, access to the owner, speed, packaging, length of warranty). If the core changes, the comparison stops working.
 
-A small bump isn't an anchor. It must be several times the price. If they don't flinch, sell them the premium one.
+A small bump isn't an anchor. It must be several times the price. If they don't flinch, sell them the premium one. For how to build and price that premium option, see `parts/lifetime-value.md`, The premium tier rule.
 
 The premium option must be real, sold, and something you would happily deliver. Don't apologize for the price, and don't let staff skip it because they wouldn't buy it themselves.
 
@@ -117,6 +117,8 @@ A downsell is what you offer after a no. It changes **how they pay** or **what t
 2. **A no rejects one offer, not you.** Learn what they value and offer something different.
 3. **Personalize, don't pressure.** More of what they like, less of what they don't.
 4. **Use what you already sell.** Repackage. Don't invent new products.
+
+Before adding any cheaper option, set the rules that stop it replacing main-offer sales: `parts/lifetime-value.md`, Downsell guard rails.
 
 ### 1. Payment plans (same thing, different terms)
 

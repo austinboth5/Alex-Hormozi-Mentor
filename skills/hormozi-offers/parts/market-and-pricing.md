@@ -46,6 +46,31 @@ All four tests must pass. Three out of four still fails. When a user says "peopl
 | "I can't get in front of the real buyer" | Easy to target | Aiming at surgeons while the ads only reach nurses |
 | "I work harder every year for less" | Growing | A skilled friend selling to newspapers could not grow whatever he did |
 
+Of the four, he ranks growth highest in his talks. A strong operator in a shrinking market still loses to the market.
+
+### Size the opportunity
+
+The four tests ask "will these people buy?" This asks "how big can this get?" Use it when the user compares two ideas, wonders if a market is too crowded, or has worked hard for years and stayed stuck.
+
+Three questions. All three must pass.
+
+1. **How many could buy?** Count the people or businesses that fit. Then name what must stay true for them to keep wanting it, and ask if that will hold.
+2. **How much is left on each sale once it is running at size?** This is what the result is worth to the buyer minus what it costs to deliver. A valuable result that is costly to deliver is less attractive. A small result that costs almost nothing to deliver can still work if very many people buy. Early margins can look worse than they will be later.
+3. **How many want it compared with how many already sell it?** A huge, profitable market can still be a poor pick when a few giant sellers own it and could undercut anyone. Good signs: buyers arriving faster than new sellers, or a corner of the market the big sellers ignore.
+
+**Use it on a business the user already runs:**
+
+- Can this serve more people than it does?
+- Can the result be made worth more, or cheaper to deliver?
+- Can it move to a newer corner, or be described so it is not lined up against everyone else?
+
+Two cautions to give:
+
+- A capable owner who keeps redesigning the business and stays stuck for years may have a weak opportunity, not a weak design. Raise it as a question. Whether to switch is a `hormozi-founder` decision.
+- Market size is a useful guide for the next few years and a poor one over decades, because owners widen what they do. That is not a reason to add a second kind of customer early. One kind of customer can be taken very far first.
+
+Use the user's own counts and costs. Do not supply market figures from memory.
+
 ### Same skill, better market
 
 The user can often keep the core service and point it at a group that passes all four tests. Ask: "Who else has this problem, with more pain, more money, and an easier place to reach them?" His example: a relationship coach serving students versus older adults looking for a partner later in life. Same skill. The second group has more pain, is easier to find, and can pay.
@@ -95,6 +120,24 @@ For people who do not qualify, consider a lighter, cheaper, self-paced version i
 - **Starting out:** a small niche is the right call. It lets the user build skill and a product that works without tailoring. The niche should be a doorway to something bigger, not a ceiling.
 - **Before widening or switching, ask:** "Have you truly hit the ceiling of this market?" The honest answer is often "no, I just don't know how to grow it yet." Switching carries the same skill gap into a new place and splits one owner across two efforts.
 - **Widen only after winning the small one.** His example: he stayed in one niche for years, then applied the same skill to others.
+
+### Five directions to widen
+
+Use this only after the user has truly run out of room. "My market is tapped" usually means one way of reaching buyers has topped out. A quick check: look at how much rivals together spend to reach the same buyers, and at the user's share of total sales in the field. It is often tiny. Adding ways to reach the same market comes first, and that lives in `hormozi-scale`.
+
+When the room really is used up, there are five ways to move. Example: someone who serves owners of single hair salons.
+
+| Direction | Meaning | Example |
+|---|---|---|
+| Up | Fewer, larger buyers who pay more | Salon chains |
+| Down | More, smaller buyers | Individual stylists |
+| Sideways | A similar business with a similar owner | Nail studios |
+| Broader | The whole category | All beauty businesses |
+| Narrower | A smaller group inside the market | Salons with one specialty |
+
+- Narrower is the only move that shrinks the market. It can still raise sales when the user reaches only a small part of the market today, because the message, the offer, and the results all get sharper.
+- To choose, ask: "Of these groups, who do we get the biggest result for?" Go there.
+- Move in one direction at a time, with the same playbook.
 
 ### Output for Part 1
 
@@ -158,6 +201,8 @@ Part 2 covers the thinking. For the working steps, open one of these:
 ## Mistakes to call out
 
 - Strong offer, wrong market.
+- Judging an opportunity on one of the three size questions and skipping the other two.
+- Calling a market tapped after one way of reaching it topped out.
 - Picking a market that passes three of the four tests.
 - Ignoring the edge of having lived the buyer's problem.
 - Taking any customer who will pay, then drowning in support.

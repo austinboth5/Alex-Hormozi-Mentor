@@ -126,6 +126,45 @@ A "best" method that is too complex to carry out loses to a simpler one that act
 2. List the steps. Cut or merge any that an average new hire would get wrong.
 3. Write what remains on one page.
 
+## A process that improves itself
+
+Use when every improvement to the product or method still comes out of the founder's head, or when the team faces a problem nobody inside can solve. The aim is a routine that finds the next improvement without the founder.
+
+1. **Pick the problem.** Ask customers or staff for their biggest problems and let them vote.
+2. **Set a hard bar for "already solved it".** A number, held over time. His example: monthly cancellations under a set level for six months straight.
+3. **Find who clears the bar.** Ask customers, peers, or staff. In a large enough group, someone has already solved it. Aim for ten to twenty people.
+4. **Hold a round table.** Ask each one what exactly they do, how, and why. Give something back, such as the session with their peers.
+5. **Write everything down, then keep only what all of them do.** Treat it like a vote. Something everyone does probably matters. Something only one does probably does not, because the others got the result without it. His example: around 180 ideas came down to 5.
+6. **Package the shared actions** as the fix, delivered the normal way with no extra help.
+7. **Test it** on average and struggling performers for about 30 days, with regular check-ins.
+8. **Measure and publish.** If it worked, roll it out. If it did not, say that too. A failed test saves others the trouble.
+9. **Give the routine an owner** who is not the founder, and a date for the next round.
+
+Roll out only changes worth the cost of changing. A keen former customer can make a strong head of product, because they know the problem from the inside.
+
+**Two questions before any meeting.** What problem are we solving? Who is actually needed to solve it? Everyone else leaves, and the meeting ends when the decision is made. He counts meetings among the largest hidden costs in a company.
+
+## Choose your debts
+
+A shortcut taken early is a debt. It is repaid later with interest, when the company is bigger and the fix costs more. He names four kinds:
+
+- **Money:** loans or outside investors.
+- **Tech:** a weak customer database and patched-together tools.
+- **Bookkeeping:** messy numbers nobody trusts.
+- **Management and culture:** inexperienced or wrong-fit people in key seats.
+
+No business avoids all four. The choice is which to carry and in what order. Paying for strong, experienced people early costs cash and avoids most of the other three. Taking outside money is choosing money debt to avoid the rest.
+
+**Steps**
+
+1. Ask which shortcuts the business runs on today. Sort each into one of the four.
+2. Ask what each would cost to fix now, and what it would cost at double the size.
+3. Pick one debt to pay down this quarter. Name the ones being carried on purpose.
+
+**Hiring top-down.** With enough cash, he would start with department heads who are better than the owner in their area and build beneath them. Without it, hire bottom-up and accept the management debt knowingly.
+
+His examples: he says fixing a customer database or messy books late can cost months of growth, and an inexperienced leadership team far longer. A hard-working manager who had never sized a team once hired several times the support staff needed, and the layoffs hurt the company's name as an employer.
+
 ## When to add structure
 
 **Around the point where a business is large but still run on spreadsheets and the owner's personal touch,** complaints rise because that touch no longer reaches everyone. He places this around $10M a year (his rough marker). What is needed then: proper HR, legal, finance, IT, and experienced operators. Two reasons: delivery becomes the same every time, and a bigger company is a bigger target for disputes, so contracts and compliance matter.
@@ -155,6 +194,8 @@ When the way the business delivers has to change:
 5. A yes or no on a proposed process change, with the two proportion numbers.
 6. The tracking gap and the two or three numbers to watch.
 7. A one-page version of the process.
+8. The shortcuts the business runs on, sorted into the four debts, and the one to pay down first.
+9. For a stuck problem: the bar for "solved it", who clears it, and the date of the round table.
 
 ## Mistakes to call out
 
@@ -169,6 +210,9 @@ When the way the business delivers has to change:
 - Running on spreadsheets too long.
 - Building a process only a top performer can run.
 - Resisting all structure, or swinging into bureaucracy.
+- Every improvement waiting on the founder's ideas.
+- Rolling out one top performer's habit that the others never needed.
+- Meetings with no stated problem and too many people.
 
 ## Guardrails
 
@@ -176,5 +220,6 @@ When the way the business delivers has to change:
 - A time study is for finding what matters, not for catching people out. Say so up front.
 - Customer data must be kept secure and handled under local privacy rules.
 - If prices, billing cycles, or service levels change, tell customers clearly and in advance.
+- Borrowing or taking on investors is a financial decision. Send the user to a qualified adviser.
 - His margins, revenue marks, and examples are his history, not targets the user should expect to hit.
 - This is business education, not legal, tax, or financial advice.

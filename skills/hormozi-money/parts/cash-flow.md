@@ -125,6 +125,39 @@ What lets someone climb is demand and skill. The more wanted the work, the easie
 - **One payment processor.** A processor can hold funds when activity changes suddenly: a jump in refunds, in volume, or in what is being sold. Use an account that fits the business, tell the processor before big changes, keep a backup, and never plan around money that has not reached the bank. Never keep card numbers in files or shared folders. Use the processor's own storage.
 - **Counting promised money.** Plan from what has cleared. If planning ahead is unavoidable, start from last period's collected money, take off known cancellations, then take off a further margin.
 - **Fixed costs bigger than recurring income.** Margin fixes will not close that gap. The business needs cash in ahead, for example by pre-selling a first program to new people before opening, with the prepayment rules above.
+- **One customer is too much of the income.** A customer who brings a fifth or more of revenue can be all of the profit. If they leave, the staff hired to serve them are still on the payroll. His rule of thumb is no single customer above a fifth of revenue, and he prefers far less. When a very large customer appears, decide two things on purpose: whether to take them at all, and if so, whether to go and win more of that size so no one of them dominates. Half-and-half is the weak spot.
+
+## When revenue grows and profit shrinks
+
+This is for a business selling to the general public whose sales keep rising while the share kept as profit keeps falling. He names three forces that press on profit as such a business grows:
+
+1. **Reaching people costs more** each year.
+2. **Audiences get colder.** To grow, the ads reach people less likely to buy, so fewer of them do.
+3. **Overhead grows.** More staff and systems mean more fixed cost.
+
+Better ad buying alone does not beat all three. The force that pushes the other way is word of mouth, because people who have already heard something good cost less to win.
+
+**The word-of-mouth test.** Compare two numbers over the same period: how much the cost to reach people rose, and how much the cost to get a customer rose. If the cost per customer is rising much faster than the cost of reach, people are seeing the ads and holding back. That points at the product or the promise, not the ads.
+
+**What to do**
+
+1. Stop judging the business by revenue. Track profit as a share of revenue each quarter.
+2. Slow the push for new sales and spend a stretch on the product and the customer's experience. He suggests doing this early, around the first few million in yearly sales (his example), though it feels like slowing down.
+3. Give one person the job of customer success. Track time to first value, how likely customers are to recommend the business, and referrals (see `parts/retention-habits.md`, Three delivery numbers).
+4. Promise a little less than the business delivers. Word of mouth comes from the gap between what was promised and what arrived. Raising the promise to win the sale closes that gap.
+
+A product people recommend can also hold a higher price. Setting the price belongs to `hormozi-offers`. Getting referrals belongs to `hormozi-scale`.
+
+## Pre-sell before opening
+
+For a new location or a new program with fixed costs: sell places before the doors open, so the first month starts full instead of empty.
+
+1. Set an opening date that is real.
+2. Spend the weeks before it only on finding buyers and signing them. There are few running costs yet. In his example he pre-sold for about three months.
+3. Work out how many paying customers cover the monthly fixed costs, and aim to pass that number before opening.
+4. Hold prepaid money apart until the service starts (see Prepay and pay in full).
+
+Tell buyers the opening date, what happens if it slips, and how refunds work. If the opening may not happen, do not take the money. Taking payment for a service that does not yet exist has rules that differ by place, so check with a lawyer.
 
 ## What to hand back
 
@@ -148,6 +181,10 @@ What lets someone climb is demand and skill. The more wanted the work, the easie
 - Spending prepaid money before the work is done.
 - Changing how current customers are billed without notice.
 - Planning growth around money that has not arrived.
+- Judging the business by revenue while the profit share thins.
+- Pushing more ad spend at a product people are not recommending.
+- Building the whole company around one large customer.
+- Opening a new location empty when places could have been sold first.
 
 ## Guardrails
 

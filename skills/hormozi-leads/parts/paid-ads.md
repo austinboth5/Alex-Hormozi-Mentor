@@ -19,6 +19,28 @@ Choose one that:
 
 Copy before you invent. Study many winning ads in your niche, note how they open and what they offer, then write your own versions.
 
+**The simplest first ad setup**
+
+For a local or small business with no lead source at all:
+
+1. Run a lead-form ad on one social platform. The form opens inside the app, so no website is needed.
+2. Send the form answers into a spreadsheet automatically.
+3. Target the local area, or a lookalike audience built from the customer list.
+4. Offer something free and useful in exchange for a phone number.
+5. Call or message every lead fast.
+
+Each step can be learned from free tutorials. Many lead-selling companies do exactly this and add a markup.
+
+### Branded search
+
+Branded search means buying search ads on the business's own name and its common misspellings.
+
+- **Why:** rivals can bid on the user's name and sit above them in the results. People searching the name already want this business, so these clicks are cheap and convert well.
+- **How:** one small campaign on the name and its variations, pointing to a very simple contact page.
+- **Who it suits:** any business people already search for by name. With no name searches yet, it does little.
+
+He calls it the easiest high-return ad to set up. That is his experience. Check the user's own numbers after a few weeks.
+
 ### Step 2: Target a puddle first
 
 Start with the smallest group that is profitable, then widen as cash allows.
@@ -104,6 +126,7 @@ A good ratio can still starve you if the money comes back slowly. Fix it by addi
 - Set aside a learning budget you expect to spend on tests.
 - If you can only serve a certain number of new customers a month, spend only enough to get that many.
 - Expect several months to fix every step from click to close.
+- Tell the ad buyer to aim for the lowest cost per sale, not the cheapest lead or booking. Cheap leads that never buy cost more in the end. See `parts/lead-quality.md`.
 
 ## What to hand back
 
@@ -119,7 +142,9 @@ A good ratio can still starve you if the money comes back slowly. Fix it by addi
 - A landing page that doesn't match the ad.
 - Judging by revenue.
 - Quitting before finding a winner, or before fixing the sales step.
+- Letting rivals own the search results for the business's own name.
+- Optimizing ads for cheap leads instead of sales.
 
 ## Guardrails
 
-Claims about weight loss, money, or health, plus before-and-after results and "free" offers, must be true and follow platform rules. Customer videos need permission, and paid or rewarded endorsements need to be disclosed.
+Claims about weight loss, money, or health, plus before-and-after results and "free" offers, must be true and follow platform rules. Customer videos need permission, and paid or rewarded endorsements need to be disclosed. Bidding on another company's name has trademark and platform rules that differ by place; stick to the user's own name unless they have checked.

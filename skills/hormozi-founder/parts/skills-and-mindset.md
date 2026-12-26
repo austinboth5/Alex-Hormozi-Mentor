@@ -1,8 +1,10 @@
 # Skills and Mindset: what the owner needs to build in themselves
 
-Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 and 2021 on skill building, learning, beliefs, expectations, and stress.
+Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 to 2023 on skill building, learning, beliefs, expectations, and stress.
 
 Use this part when the business is stalled and the cause looks like the owner: a missing skill, a habit, or a belief. Every section gives you a question to ask or an exercise to run. Keep it practical. No pep talks.
+
+For exercises on a belief, a fixed label, motivation, routines, or a bad day, open `parts/mindset-exercises.md`.
 
 This is coaching, not therapy. See the guardrails at the end.
 
@@ -19,8 +21,8 @@ Ask: **"Is the block something you can't do, something you won't do consistently
 | Limit | What it sounds like | What to do |
 |---|---|---|
 | Skill | "I can't find good salespeople." "Sales swing every month." | Name the real missing skill (here: recruiting, training, and managing salespeople). Then choose: learn it, or find someone who has it. Go to "How to learn a skill". |
-| Trait | "I keep jumping to new ideas." "I'm not a disciplined person." | Name the trait needed (focus, patience, consistency). Run "Arguments, not affirmations" below. For focus, open `parts/decisions-and-focus.md`. |
-| Belief | "Nobody in my space gets bigger than this." "I'm not good enough to promote this." | Ask "What's the evidence?" Test the belief against facts. Lean on someone trusted who does believe it while acting. |
+| Trait | "I keep jumping to new ideas." "I'm not a disciplined person." | Name the trait needed (focus, patience, consistency). Run "Arguments, not affirmations" below, then `parts/mindset-exercises.md`, section "Traits are actions". For focus, open `parts/decisions-and-focus.md`. |
+| Belief | "Nobody in my space gets bigger than this." "I'm not good enough to promote this." | Ask "What's the evidence?" Test the belief against facts. Lean on someone trusted who does believe it while acting. For the full exercise, open `parts/mindset-exercises.md`, section "Test the belief". |
 
 **Step 3. Apply the rules of thumb.**
 
@@ -74,6 +76,25 @@ Questions and exercises:
 
 Even if a money target is missed, the skills stay. Treat a miss as tuition that raised the floor.
 
+### Ignorance debt
+
+Use for "should I invest or spend on learning?", "is a course worth the money?", "I can't afford to learn right now".
+
+**Ignorance debt** is his name for the gap between what a person earns and what they want to earn. The idea: that gap is a bill paid every year for not yet knowing how. It turns "I can't afford to learn" into "what is not knowing costing me?"
+
+Run it with the user:
+
+1. "What do you earn now, and what do you want to earn?" The difference is the yearly gap.
+2. "Which one skill, if you had it, would close the most of that gap?" Use the pipe exercise in "How to learn a skill".
+3. "What would it cost in money and hours to get good at it, and when will the practice happen?"
+
+His opinion is that early on, spare money does more in skills than anywhere else, because a skill can raise income every year after. Present that as his opinion. It is not investment advice, and he is not saying never to save. Two honest limits to state:
+
+- Paying is not learning. The gain only comes if the hours and the practice follow the money.
+- Results vary. His examples of big income jumps are his examples.
+
+For the money habits that fund this, see `parts/personal-money-habits.md`, section "Accounts and self-investment".
+
 ## How to learn a skill
 
 Use for "which course should I buy?", "I've read a lot and nothing changed", "what should I learn next?"
@@ -95,6 +116,21 @@ A skill can be necessary and still not be enough alone. One course teaches one l
 - **Set a learning budget.** Decide a monthly sum they are willing to lose on trial and error. Treat it as tuition. It takes the sting out of a failed first try.
 - **Turn the gap into a count.** "I'm not good enough at sales yet" becomes "How many sales conversations can you do each day?" Weak at ads: make some every day, run them, study the winners, make more like them.
 - **Expect the shape.** The first twenty hours of practice teach the most. Later gains are smaller but separate the best from the rest.
+- **Double the count while new.** A beginner gets less from each repetition than an expert does. If the standard is 100 calls, do more than the standard, and spend time beside the best performer watching how they work.
+- **Go deep on the best source.** Skim widely and drop most. Re-read the one great book until it can be taught to someone else. The test of learning is doing something differently.
+
+### The timed study block
+
+Use for "I have no skills and no time" and "how do I actually study this?" This is the first-twenty-hours rule turned into a routine.
+
+1. **Pick one skill.** Only one.
+2. **Use a separate timer,** not the phone.
+3. **Set a daily block.** His example is four hours a day for someone starting from zero. The user sets a length they can keep.
+4. **Stop the clock whenever attention leaves the task.** Only focused minutes count.
+5. **Aim for about twenty focused hours.** That is usually enough for the basics and the vocabulary of the field, which is what a first interview or first client conversation needs.
+6. **Then switch to doing,** with a daily count.
+
+Twenty hours makes a beginner who can start, not an expert. Say so.
 
 **Closer or further.** A course or coach rarely builds the whole bridge. It adds some bricks. Replace "did it work?" with "Am I closer to the goal because of this?" Go into any course set on taking one useful thing from it. The last teacher often gets all the credit when earlier ones laid most of the bricks, so do not write off earlier learning.
 
@@ -117,9 +153,17 @@ Then turn the notes into the playbook everyone gets. Copy it exactly before chan
 ### Where to learn, by stage
 
 1. No skills and no money: trade time. Offer free help to a business owner a step or two ahead, in the field, and offer something they need (front desk, admin, cleaning). Do not pitch famous people.
-2. Some money: pay for coaching or a course on the weakest link.
+2. Some money: pay for coaching or a course on the weakest link. What is being bought is time: someone else has done the sorting.
 3. Further on: groups of peers at a similar level.
 4. Any stage: study everything published by people you will never meet.
+
+**Which kind of help for which problem:**
+
+- A specific method to learn (one type of ad, cold calling): a focused course or coaching. The user is buying speed and accountability.
+- Stuck for a long time: a peer group or a mentor. Long-term stuck usually points to strategy or a belief, not a missing tactic. Seeing an ordinary person do what looked out of reach is often the main gain.
+- One-to-one time with someone far ahead: they can spot gaps in skills, traits, and beliefs at once. It costs the most.
+
+**Choosing whom to pay:** follow several people in the field, favor the one whose free material is the most useful and hands-on, pick the teaching style that suits, and set a deadline of about a week to decide. For judging the person, open `parts/people-and-critics.md`, section "Judging advisers".
 
 ## Would it be reasonable to be good yet
 
@@ -160,7 +204,7 @@ His long hours and what he gave up are his history, and he says parts of it cost
 
 ## Stress techniques
 
-Use for "everything feels like a crisis", "I can't stop thinking about a bad review", "how do I handle the pressure?" Offer one or two. Let the user pick.
+Use for "everything feels like a crisis", "I can't stop thinking about a bad review", "how do I handle the pressure?" Offer one or two. Let the user pick. For a step-by-step walk-through when something has just set the user off, or after one terrible day, open `parts/mindset-exercises.md`, sections "The stress practice" and "Bottom-10% days".
 
 1. **Multiply it by a thousand.** For small and medium annoyances. Picture the same thing happening a thousand times in a row. By the end they would shrug. Only the view changed, not the event, so they can take that calm now. If the event points to a real cause, still fix the cause.
 2. **Brace in advance.** For habits and hard tasks. When planning, assume they will be tired and busy when the time comes, and decide now to do it anyway. A good day is a bonus.

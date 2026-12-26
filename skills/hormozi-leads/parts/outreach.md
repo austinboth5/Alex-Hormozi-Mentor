@@ -40,6 +40,26 @@ Offer five free spots in exchange for three things: they use it, they give hones
 
 Why: you are less nervous, early users forgive rough edges, you get practice, and free customers give strong testimonials. Thank critics. Remove hidden hassles, since extra calls and busywork make people quit.
 
+Be honest that the user is new. Take no more than five at once as a beginner. Free clients still pay with time and effort, and they give the three most useful things a new business can get: reviews, referrals, and some become paying customers.
+
+**Invitation patterns.** Fill in the brackets with true details.
+
+- *No results yet:* "Do you know anyone who [struggle] and wants [result] in [time]? I'm taking five people free, which is all I can handle, so I can earn some reviews. Anyone come to mind?"
+- *With one result:* add "I just helped someone get [result] even with [same struggle], and I want to show it works for other people too."
+- *Short version:* "I help [type of person] get [result] in [time] without [thing they hate]."
+
+**After the first results.** Ask each free client to post their result. Message anyone who reacts to that post. Also go where a whole group shares the same need (a team, a club, a class) and bring them in together.
+
+### If nobody takes it even for free
+
+A no to free means there is a hidden cost: time, effort, risk, or hassle. Ask the people who declined why. Remove what they name. An offer with the hidden costs taken out can later charge more than rivals who leave them in.
+
+The strongest free offers need only a yes. Example: "I'll set it up from what you already have. All I need is your OK."
+
+### Moving a free client to paid
+
+When a paying customer wants a spot that a free client holds, tell the free client plainly and ask whether they would like to continue at that price. If not, part on good terms and ask for the review. Only say a paying customer is waiting when one is.
+
 ### Asking for introductions
 
 Ask a happy customer to start a group message with you and the person, instead of handing you a name. The trust carries over.
@@ -87,12 +107,35 @@ Three problems with strangers: you can't reach them, they ignore you, they aren'
 
 Test a few hundred contacts from a source before buying more. Lists competitors haven't worn out work better.
 
+**Choosing a list source: a side-by-side test**
+
+1. Start with list software. It is usually the cheapest way in.
+2. Find the top four or five tools for the target buyer.
+3. Run the same search in each one.
+4. Pull a sample of 100 to 500 contacts from each.
+5. Work every sample the same way, on every channel available.
+6. Keep the source with the best reply rate. Drop the rest.
+
+Have someone check that each business, number, and email is real before the sample is worked. Bad records waste the test.
+
 ### 2. Get attention
 
 - A name buys a second. A real detail buys more.
 - Write very simply. Short, plain messages get more replies.
 - Keep it short: a first message is two or three sentences. A cold email is half a page or less.
-- Lead with **big, fast value**: offer something other companies charge for.
+- Lead with **big, fast value**: offer something other companies charge for. A small piece of a thing with a known price beats "another free guide," which must be far better than every other guide to stand out.
+- If the free thing cannot be delivered at scale yet, deliver it by hand first.
+
+**A cold call opener pattern**
+
+1. Say you have been speaking with similar businesses nearby.
+2. Name the two or three problems they report.
+3. Offer something useful that is normally paid for, free.
+4. Book a set time to walk them through it.
+
+Example: "We've been talking with a few studios near you about empty weekday slots. Could I book you 30 minutes tomorrow with Sam, who'll show you the fix that's working for them?"
+
+Every part must be true: the conversations, the problems, and the free help. If the booked meeting will include an offer, say so. For building a calling team and what happens on the booked call, see `hormozi-sales`.
 
 ### 3. Get volume
 
@@ -117,10 +160,48 @@ Contact people several times across channels in the first days, then daily for a
 - Track every number. Without tracking, cold outreach teams fail.
 - New people should copy the top performer's routine and match their volume before changing anything.
 - Don't give a rep more leads than they can work properly.
+- Cold outreach builds slowly. Judge it over months, not weeks. Keep going while each step (replies, bookings, sales) is improving. Stop and rethink when nothing has improved for a while.
+- Outreach starts from a fixed input (so many contacts a day), so the rest can be worked out as a formula. Use that to see which step is weak.
+
+### Selling to large companies
+
+Getting the lead works the same way. What changes is how many people must agree.
+
+- **Involve the other decision-makers early.** Ask who else is part of the decision in the first meeting and bring them in fast.
+- **Make each person look good at low risk.** People inside big companies fear a mistake that hurts their job more than they want a win. Aim the pitch at that.
+- **Book a meeting from a meeting.** Never leave a meeting without the next one on the calendar. "Waiting to hear back" counts as a miss. (He uses the short name BAMFAM.)
+- **Reframe the timeline.** A long deal is really a fixed number of meetings. Example: "This is about a dozen meetings. We can spread them over a year or over two months. Which suits you?"
+- **Gated reports work at this level.** When someone downloads an industry report, ask what project it was for, what the goal is, and who else is involved. Work across the company from that person.
+- **People from inside the buyer's world help.** One approach he passes on from a friend: hire people who worked in the target department. They bring know-how and relationships. Growth then comes from spreading to the customer's other regions and divisions.
+
+## Part 3: Promotions to your own list
+
+The list is everyone the user can already contact: email, text, messaging contacts, past customers, and old leads. It is the cheapest source and often the most neglected. Work it before buying new leads.
+
+### A list promotion once a quarter
+
+1. Pick one clear offer with a real reason and a real end date.
+2. Promote it to the whole list for about four days, on every channel the list has agreed to.
+3. Close it on the date. Do not quietly extend it.
+4. Go back to giving value until the next quarter.
+
+Between promotions, keep the list warm: check in like a person, and share results and customer stories.
+
+### The one-line check-in
+
+For old leads and past customers who went quiet. Send one short line asking whether they still want help with the specific problem. Nothing else: no pitch, no link.
+
+Example: "Hi Dana, are you still looking for help with your weekday bookings?"
+
+Replies are engaged leads. Answer them using "When they reply" above.
 
 ## What to hand back
 
 **Warm:** contact count and platform, three personalized openers with no pitch, one reply using acknowledge-compliment-ask, the free-spot invitation, the price steps, and a daily time block. For relationship building: the on-the-spot message and one useful thing to send afterward.
+
+**List promotion:** the offer, the true reason and end date, the four-day message plan, and the one-line check-in.
+
+**Large companies:** who else must agree, the next meeting to book, and the timeline reframe line.
 
 **Cold:** the target buyer and list source, a small test plan, one personalization line, the high-value free offer with a short simple opener, manual or automated delivery, the follow-up schedule, daily volume, and the numbers to track weekly.
 
@@ -135,7 +216,13 @@ Contact people several times across channels in the first days, then daily for a
 - One channel only.
 - Changing the script before matching the top performer's volume.
 - Not tracking.
+- Not asking why people turned down a free offer.
+- A generic free guide as the cold offer.
+- Quitting cold outreach after a few slow weeks.
+- Leaving a meeting with a large company with no next meeting booked.
+- Buying new leads while the existing list sits untouched.
+- A "deadline" promotion that never ends.
 
 ## Guardrails
 
-Outreach is regulated. Email, calls, texts, and automated dialing have consent and opt-out rules that differ by country. Honor every opt-out at once, never fake a caller ID, and tell the user to confirm the rules for their region before sending in bulk.
+Outreach is regulated. Email, calls, texts, and automated dialing have consent and opt-out rules that differ by country. Honor every opt-out at once, never fake a caller ID, and tell the user to confirm the rules for their region before sending in bulk. Message only list contacts who agreed to hear from the business on that channel. Deadlines, limited spots, and "a paying customer is waiting" must be true. Opening lines on calls must be true as well. This is not legal advice.

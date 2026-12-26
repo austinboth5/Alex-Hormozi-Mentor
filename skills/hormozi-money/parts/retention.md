@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos on churn, recurring revenue, onboarding, and customer value (logged in `SOURCES.md`).
 
-Retention means customers keep buying. Churn is the share who leave each month. This part covers the math that shows where a business will stop growing, and the work that keeps people. For the design of the subscription offer itself, see `parts/continuity.md`.
+Retention means customers keep buying. Churn is the share who leave each month. This part covers the math that shows where a business will stop growing, and the work that keeps people. For the design of the subscription offer itself, see `parts/continuity.md`. For the weekly routines that keep people (usage follow-up, exit interviews, the first 24 hours, check-ins), see `parts/retention-habits.md`.
 
 ## Ask first
 

@@ -2,6 +2,18 @@
 
 What changed and when. Newest first.
 
+## 0.4.0 (2026-12-26)
+
+- Studied the next 148 YouTube videos (November 2021 to October 2023). 292 videos read so far.
+- `hormozi-sales`: new parts on the objection model, trust and taking payment, the sales-team system, and sales management.
+- `hormozi-founder`: new parts on selling a business, focus tools, leverage and paths, deals and negotiation, mindset exercises, and personal money habits.
+- `hormozi-leads`: new parts on brand, the content system, and writing.
+- `hormozi-offers`: new parts on menus and anchors, and physical products.
+- `hormozi-money`: new parts on retention habits and lifetime value.
+- `hormozi-scale`: new parts on growth walls, and partners and launches.
+- `hormozi-team`: new parts on pay and incentives, and culture and rewards.
+- More test phrases, and more source disagreements written down in `SOURCES.md`.
+
 ## 0.3.0 (2026-12-26)
 
 - Studied the 144 oldest videos on his YouTube channel (2018 to November 2021) and folded the lessons in.

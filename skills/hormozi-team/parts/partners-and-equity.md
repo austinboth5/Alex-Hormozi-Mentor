@@ -73,7 +73,26 @@ Have the hard conversations while both sides still like each other.
 
 **Also agree working style:** hours, weekends, time off, how fast each replies. Most partnerships end over expectations nobody said out loud.
 
+**Partner checklist beyond skills.** The target is different skills and the same everything else. Check each:
+
+- **Mission.** Do you both want to take the business to the same place?
+- **Values.** Do you agree on how to get there and how to treat people?
+- **Lifestyle.** A partner's personal life leaks into the business. A careful saver and a big spender in debt will clash.
+- **Pride test.** Would you be proud to introduce this person as your partner, not just fine with it?
+- **Same-data test.** Given the same information, would the two of you make the same decision? If yes, expect far less conflict.
+- **Fair both ways.** Do not squeeze the best possible deal. Think a few years ahead. If the split will feel unfair once the work is done, fix it now and lean generous. A lopsided deal gets reopened later, in resentment.
+- **Willing to write it down.** The contract exists to force the hard talks early. You hope never to read it again. If someone refuses a written agreement, he would walk away. His order: get the paper right, then trust the person.
+
 **Use lawyers.** Best: each side has their own. On a tight budget: start from a standard template and pay a lawyer to review it and point out what is missing. Going through this step also shows how the other person behaves when you disagree.
+
+## When partners disagree
+
+**No agreement, no action.** His rule with his own partner: even where one of them could decide alone, they wait until both agree. A partner who always says yes adds nothing. Almost nothing is truly urgent, so slow down.
+
+1. Ask first: "What information are you using?" Usually one person has facts the other lacks. With shared values, shared facts tend to lead to the same answer.
+2. **Fast partner, careful partner.** Both are useful. The careful one often carries the daily workload, so growth costs them more. The fast one asks: "What would you need to see to feel good about doing this?"
+3. Turn the answer into a checklist. Confirm that meeting the same list next time also earns a yes.
+4. Work the list. Do not try to out-argue.
 
 ## Pay for results instead of equity
 
@@ -156,6 +175,9 @@ Other tools exist too, such as bonus plans and staff share plans. A professional
 - Skipping the "how do we split up" talk.
 - Avoiding the direct conversation when a partner stops delivering.
 - Mixing the ownership question with the debt question.
+- Ignoring a partner's personal chaos.
+- Squeezing a partner on the split and calling it a win.
+- Pushing a decision through over a partner's no.
 
 ## Guardrails
 

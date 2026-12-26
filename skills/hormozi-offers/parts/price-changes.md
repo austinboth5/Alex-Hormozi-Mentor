@@ -27,6 +27,52 @@ His example, to show the shape: something sells for 100 and costs 60 to deliver,
 
 The general pattern: a price cut removes profit much faster than it adds sales. A price rise adds profit much faster than it loses sales. This is strongest in service businesses, where every extra customer also costs labor. Always run the user's own numbers. Do not promise how many buyers will stay.
 
+## The three wishes comparison
+
+Use this when the user asks "should I get more customers or raise my price?" It shows why price deserves a test before anything else.
+
+Imagine one thing in the business could be doubled. Work each through with the user's own numbers.
+
+1. **Twice the customers.** Sales double, and so does the cost of serving them. Profit about doubles.
+2. **Customers stay twice as long.** Much the same sales as wish 1, with a little more profit, because no extra customers had to be won and set up.
+3. **Twice the price.** Sales double and the cost of serving stays the same. All the extra money is profit.
+
+His example, to show the shape: 100 customers pay 100 a month. That is 10,000 in, 8,000 of cost, 2,000 of profit. Wish 1 gives 4,000 of profit. Wish 3 gives 12,000, six times the start, from one change.
+
+What to say alongside it:
+
+- Wish 3 assumes nobody leaves. Some will. Run the break-even check above to see how many the user can lose and still be ahead.
+- A higher price does not always lower demand, because some buyers read price as a sign of quality. He has seen sales rise after an increase. Treat that as possible, never as promised.
+- Owners test pages, scripts, and ads, and never test the price. Put price on the test list.
+
+## Find out what buyers would pay
+
+A short survey of current customers, done before a price change. Three parts.
+
+1. **Who they are and why they bought.** The main reason, what pushed them to act, what they do, how they found the user.
+2. **Four price questions.** This is a standard method often called a price sensitivity survey. Ask at what price the product would be:
+   - so expensive they would not consider it,
+   - so cheap they would doubt the quality,
+   - a stretch, but still worth it,
+   - a bargain.
+3. **Keep and drop.** List everything in the package. Ask: "If you could keep only one thing, which?" and "Which could we remove without you minding?"
+
+How to read it:
+
+- The "stretch, but still worth it" answers show where a new price could sit. If most sit well above today's price, there is room.
+- The "so cheap I'd doubt it" answers show a floor. A price under it can hurt trust.
+- Keep-and-drop shows what to protect and what to cut before raising the price.
+
+Answers are what people say, not what they do. Use them to pick a price to test, then test it on new buyers first.
+
+## The order for a price rise
+
+1. Survey current customers (above).
+2. Tell the team first: sales, marketing, and delivery hear it before anyone outside.
+3. Tell current customers. A simple shape is past, present, future: what got us here, why this matters now, what the new price lets us build. The full letter is below.
+4. Tell leads and the list, with the real date the old price ends.
+5. Switch, then wait. Sales usually dip straight after, because the deadline pulled buyers forward and emptied the pipeline. Let a full sales cycle pass before judging, then decide on the math.
+
 ## Before you cut price to stop cancellations
 
 When the user or their team says "we're too expensive, that's why people leave":
@@ -125,6 +171,9 @@ For a skilled solo seller or small service: when the calendar is full at the cur
 - Assuming volume will make up for a cut without doing the math.
 - Telling the sales team to "just deal with" a new price.
 - Raising price without warning people already in the pipeline.
+- Chasing more customers and never testing the price.
+- Customers hearing about a rise before the team does.
+- Reversing a rise because of the dip in the first weeks.
 - Even payment splits that leave little cash up front.
 - A blunt price notice that never mentions what the customer gets.
 - Quoting only the small unit and hiding the full amount.

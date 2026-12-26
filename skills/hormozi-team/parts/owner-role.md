@@ -17,6 +17,32 @@ He uses a four-step picture borrowed from a well-known personal finance author: 
 
 **How to place the user:** ask "What would stop if you took no calls for two months?" The list of what would stop is their current rung and their to-do list.
 
+**Player, specialist, coach.** A second picture of the same climb, from team sport:
+
+1. **Player.** The owner does the work across every function.
+2. **Specialist.** The owner settles into the one function they are best at (marketing, sales, or product) and others cover the rest.
+3. **Coach.** The owner recruits leaders, builds the system that develops people under them, and sets the standard.
+
+A side with one star and weak support loses to a balanced one, so hire the missing role, not more of the owner's own skill. Staying a specialist by choice, with a hired chief executive running the rest, is a valid end point for an owner who loves one part of the work. The thing to be proud of shifts from "nobody outworks me" to "nobody recruits, manages, or builds a team better".
+
+## Output is volume times leverage
+
+Output = how much work gets done × how much each piece of work multiplies. Leverage means more result from the same effort.
+
+- Hours run out fast. If the owner is not yet working much, fix that first. After that, only leverage moves the result.
+- The owner does not add hours. They swap what fills them.
+- His example of a leverage trade: selling yourself is one-for-one. Recruiting a seller takes a block of time once, then a few hours a week of support, and frees many more.
+
+**The calendar and org chart audit**
+
+1. List what the owner actually spent time on last week. Use the calendar, not memory.
+2. Mark the low-leverage items: work someone else could do that does not multiply.
+3. Check the org chart (the map of who does what). Is there someone who can take each item? Hand it over.
+4. If many low-leverage items are the same kind of work and nobody on the chart does that work, that is the next role to hire.
+5. Rank what is left from most result per hour to least. Work top down, and start the real work as early in the day as possible.
+
+**How to value a leader.** It is the gap between what a team does with no leader and what it does with a great one. The owner should have the highest return on time in the company and always be working on the next thing holding it back.
+
 ## Buy back your time
 
 Growth is a series of handovers. Each hire buys back time and costs some control.
@@ -27,6 +53,8 @@ Growth is a series of handovers. Each hire buys back time and costs some control
 2. For each task, find what the market charges per hour for that skill.
 3. Hand off the cheapest-to-buy task first, then work upward.
 4. **Refill the freed hours with higher-value work.** This is the step people miss. Handing off and then working less means paying more to earn the same.
+
+**Time study for delegation.** If the owner cannot list their tasks, have them log one week in 15-minute blocks (see `parts/operations.md`, Time study and utilization). Then hand off the single largest block that costs the least to replace. A task does not have to fill a full-time job to be worth handing off. His example: an owner kept a role that took 10 to 15 hours a week because it was not 40. Those hours were still two working days back.
 
 For choosing the very first hire, see `parts/hiring-and-pay.md`, Who to hire first.
 
@@ -40,6 +68,17 @@ For choosing the very first hire, see `parts/hiring-and-pay.md`, Who to hire fir
 6. Running the sales team.
 7. Day-to-day leadership: leading a small group who lead everyone else.
 8. Later still: marketing, the overall message, and all but the few largest decisions.
+
+**What the founder hands over at each stage** (his rough revenue marks, from his own history):
+
+| To get past | The owner stops | And learns to |
+|---|---|---|
+| About $1M a year | Delivering the service | Hire and manage the people who deliver |
+| $1M to $10M | Selling | Recruit, train, and manage sellers |
+| $10M to about $30M | Running marketing | Install and back a marketing leader |
+| Beyond that | Leading day to day | Advise, and supply money and contacts |
+
+The stuck question at any stage: "What am I holding onto that I need to give up?" Giving up means installing a strong leader, not walking away. What got the company most of the way is often the opposite of what the last stretch needs.
 
 **Two questions when the owner is stuck:** "What am I trying to control right now?" and "What part of who I think I am would I give up by letting go of it?" The thing to hand over is usually the thing the owner thinks makes them special.
 
@@ -142,6 +181,21 @@ His example: a business showing $3M profit, where replacing the owner's work wou
 - The sale does not rest on the owner's face or personality. A brand with its own identity is easier to hand on.
 - Getting customers does not depend on the owner being the rainmaker.
 
+**The value picture.** Worth to a buyer rises with the number of customers and the profit each one brings over time, and falls with risk. Risk means: how likely is it that this keeps happening without the owner? Each check below moves one of those three.
+
+**Sellable-business checklist**
+
+- **Operator tests.** With a real operator in place, the owner has more time and headspace than before. An operator who keeps handing the owner new jobs is not working out. A good one adds as few systems as possible and removes something when adding something. For each new process ask: does this cut total work across the company, or only add tasks for one team? Pick an operator with comparable experience, not a friend who has only run something much smaller.
+- **Titles with room.** Start people a title below the one they may grow into. Over-titling loyal early staff leaves no room to hire above them. Expect that most of today's leadership team will not be the team at ten times the size.
+- **Marketing without the owner's face.** Hand over in stages: owner alone, owner and successor together, both in separate ads, successor alone. His took about a year.
+- **Delivery without the owner.** Do not look for one clone. Replace the owner with several people who each cover one part, and build each up in front of customers as the named specialist for that part. An all-rounder becomes a new face who can leave.
+- **More than one reliable way of getting customers.** One platform ban should not take revenue to zero. For when and how to add a channel, use `hormozi-scale`.
+- **Customer concentration rule.** No single customer above about 20% of revenue. He prefers about 5%. A customer worth a quarter of revenue can be all of the profit. When a very large customer appears, decide two things: take it at all, and if yes, go after more like it on purpose or return to smaller ones. Half of each is the weak spot.
+- **Accounting levels.** (1) Books exist, kept by an outside bookkeeper. (2) An accountant, and a move from counting money when it arrives to spreading it over the period it is earned. (3) Audit-ready: an outside party checking the books reaches the same profit figure the owner claims. "I don't know where the profit goes" means the finance function is missing.
+- **Steady growth and enough size.** Buyers project the recent trend forward, up or down. Large institutional buyers rarely look at small companies, and owners tend to overrate theirs because of the years they put in.
+
+For the sale process, deal terms, and what the owner keeps, use `hormozi-founder`.
+
 **If it still depends on the owner at sale,** a buyer will usually ask them to stay for years with part of the price tied to targets (an earn-out). He describes that as doing the same job without owning it.
 
 **The best bargaining position is not needing the deal.** A business that pays well without the owner's effort can walk away from any offer.
@@ -157,7 +211,7 @@ His example: a business showing $3M profit, where replacing the owner's work wou
 3. What the freed hours will go to.
 4. Results of the "runs without you" tests.
 5. The next two handovers in order, each with the person or role needed.
-6. The profit split: ownership return and owner's wage.
+6. The profit split: ownership return and owner's wage. For a sale question: each checklist item marked pass or open, with the largest customer's share of revenue.
 7. A go or wait on stepping out, with the checklist items still open.
 
 ## Mistakes to call out
@@ -174,6 +228,11 @@ His example: a business showing $3M profit, where replacing the owner's work wou
 - Counting the owner's unpaid work as business profit.
 - Starting a second business instead of fixing the gap in the first.
 - Removing yourself fully with no plan for what you will do.
+- Bragging about hours when the fix is leverage.
+- Hiring more of the owner's own skill when a different role is missing.
+- Keeping a part-time task because it does not fill a full-time job.
+- An operator who adds checklists and removes nothing.
+- Building the company around one giant customer.
 
 ## Guardrails
 

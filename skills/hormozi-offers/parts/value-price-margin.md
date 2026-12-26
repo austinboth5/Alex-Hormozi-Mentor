@@ -79,6 +79,42 @@ Each must be true for the user, or it does not apply.
 
 **When buyers "can't afford it".** If the product quickly produces the money or savings that cover its fee, affordability matters less. Ask: "How soon does a typical customer get back what they paid?" Shortening that time is often better than hunting for richer buyers. His clients often paid later installments from money the program helped them earn. That is his history. Never tell a buyer the product will pay for itself unless the user's own records for typical customers show it.
 
+## Four market positions
+
+Every seller sits in one of four places. Pick one on purpose.
+
+| Position | What the buyer gets |
+|---|---|
+| Bargain | The lowest price, and a basic experience |
+| Best value | A fair price for a solid result |
+| Premium | Clearly better, at a clearly higher price |
+| Luxury | The top. The high price is part of what is being bought |
+
+- **Cheapest is a business design, not a price tag.** It only works when the whole company was built for low cost from the start: lean operations, automation, scale. Cutting price later to win customers is not that.
+- **Second-cheapest wins nothing.** The buyer who wants the lowest price goes to the cheapest. Everyone else is choosing on something other than price.
+- A solo craftsperson with more demand than time can move up the positions by raising price, without adding jobs or staff (see "Fill up, raise, repeat" in `parts/price-changes.md`).
+
+Ask: "Which of the four are you now, and which was the business built to be?" If the answer is "a bit cheaper than most", that is the gap to fix.
+
+**Do not judge a price from your own wallet.** A price is high or low compared with what the buyer earns and what the result is worth to them. Something that is easy for the user after years of practice feels cheap to them and is worth a lot to someone who cannot or will not do it. When a high price looks silly, ask who buys it and why it makes sense for them.
+
+### Serving buyers with more money
+
+Buyers with money have the same problems as everyone else. They solve them differently. For them the bottom half of the Value Equation decides: speed and ease. Their time and hassle are the real price.
+
+Ways to earn a premium price from them:
+
+- The same job in half the time.
+- Contact through whatever channel they prefer.
+- Every possible step taken off their side.
+- One named person looking after them from the first moment.
+
+**The same work is worth more to a bigger customer.** His illustration: a 10% lift in sales is worth 100,000 to a business selling a million a year, and a hundred times that to one a hundred times the size. Where the result can be measured, price on a share of what it is worth to that buyer.
+
+Have the user look at which current customers pay several times what the others do, and what they have in common. Then use "Find your best customers" in `parts/market-and-pricing.md`.
+
+Being willing to pay is not the same as being a good fit. If the price is a very large share of what someone has, taking it is often bad for them and for the user.
+
 ## The margin floor
 
 `parts/offer-builder.md` Step 6 gives the rule for services: direct delivery cost at 20% of price or less. This section explains it and shows how to reach it.
@@ -153,6 +189,8 @@ A shorter cycle, such as weekly or every four weeks, brings in a little more per
 
 - Pricing as cost plus a "fair" markup.
 - Under-charging out of guilt.
+- Sitting at "a bit cheaper than most" in a business not built for low cost.
+- Deciding a price is too high because the user would not pay it themselves.
 - Averaging the prices of small competitors who are barely surviving.
 - Raising price until the customer gets almost nothing extra.
 - Pricing so close to cost that nothing is left to reinvest.

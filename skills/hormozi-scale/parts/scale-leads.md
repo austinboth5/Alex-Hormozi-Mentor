@@ -52,7 +52,7 @@ For employees, all hours worked must be recorded and paid under local law.
 
 ### Check the sample size before quitting
 
-A tiny test proves nothing. Before calling a channel dead, ask how much was actually tried. A few hundred flyers is not a test of flyers.
+A tiny test proves nothing. For the fuller check (volume x skill x time), see `parts/growth-walls.md`. Before calling a channel dead, ask how much was actually tried. A few hundred flyers is not a test of flyers.
 
 Swap the yes-or-no verdict for a "how far" question. Not "does this channel work?" but "how far did it work, and at which step did people drop out?" Now the problem has a place and can be fixed.
 
@@ -148,7 +148,7 @@ Customers asking for something else, or easy money sitting to one side, are not 
 
 ### Check you are really saturated
 
-Being on one placement is not the same as having reached the market. Competitors on one platform have not used up all the buyers.
+Being on one placement is not the same as having reached the market. For the full playbook (four levers, then five market directions), open `parts/growth-walls.md`. Competitors on one platform have not used up all the buyers.
 
 | Share of your market reached | What to do |
 |---|---|
@@ -182,6 +182,8 @@ After a new step shows signs of working, go back to More and Better on it.
 A second channel takes months to build from nothing. In his example, adding outbound calling beside ads took about a quarter, grew slower, and ran steadier. Two channels working together are safer than one.
 
 Before starting, list what has to be figured out. For an outbound channel: where the contact data comes from, how the lists get built, what tool is used, the script and opening line, who does it, how they are trained and paid, and how many steps the sale has. Give one person the whole build.
+
+Choose the next channel by looking at where businesses of the user's size in the same field already win customers at a profit, not at what giants do. Judge the new channel one step at a time (clicks, sign-ups, bookings, shows, sales) and fix the first step that fails. Do not let the main channel slip while building it.
 
 For slow channels such as search or content that people find on their own: start now and agree not to judge the return for a set period, for example a year. Ask "if we did this steadily for years, would it be strange for it not to work?" Small steady sources are worth having because several of them stack.
 

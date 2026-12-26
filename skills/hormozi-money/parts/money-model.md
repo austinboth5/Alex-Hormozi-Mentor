@@ -136,6 +136,8 @@ There are two ways to grow: more customers, or each customer worth more. For the
 5. **Cross-sell.** A different thing that meets the next need (see `parts/upsells-downsells.md`).
 6. **Downsell.** Earn something from people who said no, with a lighter version or a referral to a partner.
 
+Worked tools for these levers (comparing them, a premium tier, downsell rules, extra products) are in `parts/lifetime-value.md`.
+
 Do not pull one lever by pushing two others the wrong way. His own example: he cut a price and added costly extras, hoping people would stay longer. They did not stay longer, so all three numbers got worse. Test a belief like "people leave because of price" on a small group before betting the whole customer base on it.
 
 A low price can still give a high lifetime value, but only if people buy again and again. A low price with no repeat buying rarely leaves enough to pay for getting customers.

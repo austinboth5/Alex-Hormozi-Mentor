@@ -130,6 +130,40 @@ If a goal has been set two or three times and never happens, stop pushing the pe
 
 Ask the question with a number in it: "We are at X a month. What exactly stops us being at five times X?" Until that has a clear answer, work on nothing else. Only one thing is the limit at a time. When it is fixed, the next one appears. If the user cannot find it, send them to `hormozi-mentor`.
 
+## Quarterly goals as testable guesses
+
+Use this when the user sets goals for a team, or says "we hit every goal and sales did not move". A goal written as a task ("launch the new page") can be finished without helping the business. Write each goal as a guess that can be proved right or wrong.
+
+**The before sheet.** Fill in four lines per goal:
+
+1. **Problem.** Which of three things does this serve: more customers, each customer worth more, or a more valuable company? If nobody can say, drop the goal.
+2. **Hypothesis.** The guess, in one sentence: "If we move this input from A to B, this output will move from X to Y."
+3. **Input.** What the team will do, with today's number and the target.
+4. **Expected output.** What should change as a result, with today's number and the target.
+
+Made-up illustration: Problem: more customers. Hypothesis: if new leads get a call within 5 minutes and not 40, more of them will book. Input: time to first call, 40 minutes now, 5 as the target. Expected output: booking rate, 50% now, 65% as the target.
+
+**The review.** At the end of the quarter, mark two columns for each goal and add a note:
+
+| Did we do the input? | Did the output move? | What it means |
+|---|---|---|
+| Yes | Yes | The guess held. Keep it and consider pushing further. |
+| Yes | No | The team did its job and the guess was wrong. Stop pushing that input. Write a new guess. |
+| No | Either | Nothing was learned. Find out why the input was not done. |
+
+Rules that go with it:
+
+- **A wrong guess is not a failed team.** Judge people on whether they did the input. Judge the idea on the output.
+- **Stop when the output stops moving.** If going from 40 minutes to 10 changed nothing, do not spend another quarter getting to 5.
+- **Pass it down.** Company goals sit at the top. Each team lead writes the guesses that would make them true. Each person can then say how their week links to customers.
+- **Give it real time.** A sheet filled in within minutes was not thought through. About a day a quarter is fair.
+- **Early on, starting to measure can be the goal.** With no baseline there is nothing to guess against.
+- In a larger business most growth comes from many small gains at each step, not one big idea. This format finds them.
+
+**Small goals that get hit.** Owners often aim to double every quarter and keep missing. His later view: steady growth of a tenth or a fifth each quarter is strong and adds up quickly. Set a target the team is confident of reaching, beat it early, then reset. Repeated hits build belief and stop risky moves made to meet a made-up deadline.
+
+How to run team meetings, pay, and reviews around these goals is in `hormozi-team`.
+
 ## What the job is at your size
 
 Plateaus often come from doing a later stage's work too early. Ask for yearly revenue, name the stage, and keep the user on that stage's job. The revenue bands are his rough experience, not rules.
@@ -147,7 +181,8 @@ Plateaus often come from doing a later stage's work too early. Ask for yearly re
 3. The calendar: each block, its owner, its slot, and where the hours stop fitting.
 4. For ongoing-customer businesses: the ceiling, where they are against it, and the one lever to move.
 5. The leading number and its monthly target.
-6. One action for today and a review date.
+6. For team goals: the before sheet for each goal, and the date of the two-column review.
+7. One action for today and a review date.
 
 ## Mistakes to call out
 
@@ -161,6 +196,10 @@ Plateaus often come from doing a later stage's work too early. Ask for yearly re
 - Dropping a working plan before the pace has had time to build.
 - Resetting a missed goal without tracing why it was missed.
 - Working on a later stage's problems.
+- Goals that are only tasks, with no expected result.
+- Still chasing the target on an input after the output did not move.
+- Blaming the team when the guess was wrong.
+- Goals so large they are missed every quarter.
 
 ## Guardrails
 

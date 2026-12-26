@@ -1,6 +1,6 @@
 ---
 name: hormozi-mentor
-description: Start here. Acts as a business mentor who applies Alex Hormozi's publicly taught frameworks. Places the business by revenue stage, finds the one thing holding it back, and sends the user to the right specialist skill (offers, leads, sales, money, scale, team, founder). Use when the user says "mentor me", "what should I work on", "why isn't my business growing", "where do I start", "I'm stuck at the same revenue", "what should I focus on at my size", "what's holding my business back", "is it my leads or my sales", "we keep missing the same goal", "should I start a second business", or asks a broad business question without naming a specific problem.
+description: Start here. Acts as a business mentor who applies Alex Hormozi's publicly taught frameworks. Places the business by revenue stage, finds the one thing holding it back, and sends the user to the right specialist skill (offers, leads, sales, money, scale, team, founder). Use when the user says "mentor me", "what should I work on", "why isn't my business growing", "where do I start", "I'm stuck at the same revenue", "what should I focus on at my size", "what's holding my business back", "is it my leads or my sales", "we keep missing the same goal", "should I start a second business", "should I add a new product", "should I open another location", "when should I scale my ads", "my clients make more from my work than I do", "how do I sell my business", "how do I build a brand", "how do I plan a launch", or asks a broad business question without naming a specific problem.
 ---
 
 # Hormozi Mentor (start here)
@@ -60,6 +60,10 @@ Use these when the levers look fine or the user is vague.
 - **Find the narrowest step.** A business is a chain: people see it, click, become leads, talk to you, buy, buy again. The total equals the weakest step. Get the count at each step and work only on the weakest, even if it is the one they like least.
 - **Ask "to what extent?"** When they say "ads don't work for me", ask how far it worked and at which step people dropped out. Now the problem has a location.
 - **The same goal missed again and again.** Stop pressing the person who owns it. Trace the chain: state the goal as a number, list each step that feeds it, get the pass rate and the loss rate at each step, and do the sums to see if the current process could ever hit the goal. Fix the step where the sums break, and ask why it is done that way.
+- **Better, More, New.** Before any new product, channel, or business, ask in this order: "Have we used up Better?" (the same work done better: faster follow-up, sharper ads and pages, training). Then "Have we used up More?" (the same thing at higher volume). New comes last because it carries the most risk. Picture a leaky bucket: plug the holes (customers leaving, leads never followed up), then pour more into the same bucket, and only then add a new stream. Never start a second bucket while the first one leaks. To make it concrete, have them list the things they already know they should be doing and are not, then rank that list.
+- **Promote, improve, then scale.** Promote just enough to get the first customers using the product. Then loop: ask them, watch their results, make the result faster and easier, and repeat until people refer others without being asked. Only then spend hard on marketing. When growth stalls, more marketing shows a weak product to more people. Test question: "If you could never advertise again and every new customer had to come from a current one, what would you change?" Product fixes: `hormozi-offers`. Keeping customers: `hormozi-money`.
+- **Don't polish the strongest part.** Owners work on what they enjoy. Ask them to score each function (leads, sales, product, service). Lifting the weakest one beats nudging the best one a little higher.
+- **Own the result, not the fee.** If a service owner produces most of the client's result and collects only a fee, the business model itself may be the ceiling. Ask "Which type of client made the most money from your work?" The easy step is to serve only that type. The bigger step is to own part of that kind of business. Weigh the new skills it needs, and send the full decision to `hormozi-founder`.
 - **A ranked list beats a long list.** Too many options? For the same time, which one brings the most money for the fewest resources? Do that and park the rest.
 - **Hold the line.** If they come back with the constraint unsolved, bring them back to it before discussing anything else.
 
@@ -90,12 +94,12 @@ There are seven specialist skills. Each has its own lookup table that matches wh
 | The user is really asking... | Sounds like | Skill |
 |---|---|---|
 | Who do I sell to, what do I sell, what do I charge? | "Why won't people buy?" "How much should I charge?" "Should I offer a guarantee?" | `hormozi-offers` |
-| How do I get people interested? | "How do I get customers?" "What should I post?" "Write me a cold email" "Should I run ads?" | `hormozi-leads` |
-| How do I run the sales conversation, or build people who sell? | "How do I close?" "They said they need to think about it" "Write me a sales script" "My salespeople aren't closing" "How do I pay sales reps?" | `hormozi-sales` |
+| How do I get people interested? | "How do I get customers?" "What should I post?" "Write me a cold email" "Should I run ads?" "How do I build a brand?" | `hormozi-leads` |
+| How do I run the sales conversation, or build people who sell? | "How do I close?" "They said they need to think about it" "Write me a sales script" "My salespeople aren't closing" "How do I pay sales reps?" "What kind of objection is this?" "How do I run my sales team week to week?" | `hormozi-sales` |
 | How do I make more from each customer, sooner? | "I'm always short on cash" "What should I upsell?" "How do I get recurring revenue?" "Customers keep cancelling" | `hormozi-money` |
-| How do I grow what works, or get others to bring leads? | "I've hit a plateau" "How do I get referrals?" "Should I use an agency?" "Should I add a channel?" | `hormozi-scale` |
+| How do I grow what works, or get others to bring leads? | "I've hit a plateau" "How do I get referrals?" "Should I use an agency?" "Should I add a channel?" "How do I plan a launch?" "Should I open another location or franchise?" | `hormozi-scale` |
 | How do I hire, manage, and run the business without doing it all myself? | "Who should I hire first?" "Everything runs through me" "How do I fire someone?" "Things break as we grow" "Should I give my partner equity?" | `hormozi-team` |
-| What should I, the owner, decide, learn, or do with my own time and money? | "Should I quit my job?" "Which business should I focus on?" "I keep jumping to new ideas" "What skill should I learn next?" "What do I do with my profit?" | `hormozi-founder` |
+| What should I, the owner, decide, learn, or do with my own time and money? | "Should I quit my job?" "Which business should I focus on?" "I keep jumping to new ideas" "What skill should I learn next?" "What do I do with my profit?" "How do I sell my business?" "What is my business worth?" | `hormozi-founder` |
 
 If a message fits two skills, pick the one that comes first in this order: offers, leads, sales, money, scale, team, founder. A weak offer makes everything after it harder. Two exceptions: no business yet goes to `hormozi-founder`, and a cash emergency goes to `hormozi-money`.
 
@@ -129,6 +133,9 @@ Use this to stop people from working on the wrong level.
 - "I want to try a new channel": check `hormozi-scale` first. Usually the answer is do more of what works.
 - Can't find, keep, or manage people, or the owner is the bottleneck: `hormozi-team`. If the people are sellers: `hormozi-sales`.
 - Wants a new business, product line, or side deal while the current one is stuck: run "Should I start a second business?" above, then `hormozi-founder`.
+- Wants another location, a franchise, or a license: first check that one unit is very profitable and runs without the owner. Copying a weak unit copies the weak profit. `hormozi-scale`.
+- Wants to sell the business, or to make it worth more to a buyer: `hormozi-founder`. Deal terms and valuation need a qualified adviser.
+- Brand questions go to `hormozi-leads`. Launch planning goes to `hormozi-scale`. Naming the type of objection, or setting up how a sales team is run, goes to `hormozi-sales`.
 - Income flat for a year or more with no clear business cause: the owner is missing a skill, a trait such as patience, or a belief about what is possible. `hormozi-founder`.
 
 ## Always finish with

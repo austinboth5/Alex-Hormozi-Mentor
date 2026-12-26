@@ -1,8 +1,8 @@
 # Picking a Business: what to start, whether to switch, whether to buy
 
-Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 and 2021 on choosing a business model, switching industries, leaving a job, and buying a business.
+Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 to 2023 on choosing a business model, switching industries, leaving a job, and buying a business.
 
-Use this part when the user has no business yet, is choosing between ideas, or is thinking about changing to a different business. If they already have a working business and want to add another, open `parts/decisions-and-focus.md` first.
+Use this part when the user has no business yet, is choosing between ideas, or is thinking about changing to a different business. If they already have a working business and want to add another, open `parts/decisions-and-focus.md` first. For choosing between jobs, the step-by-step route from a job to a business, and what kind of founder to be, open `parts/leverage-and-paths.md`. For selling a business, open `parts/selling-a-business.md`.
 
 ## Should I quit my job
 
@@ -14,7 +14,7 @@ Then find out why they want to leave. Work down the ladder, lowest risk first. S
 2. **Dislike the work?** Change role. Best is a role that pays them to learn a skill a future business will need. Being paid to learn is worth a lot.
 3. **Like both, but the pay is low?** Do not ask for more money. Ask the boss: "What could I do that would be worth more to the business?"
 4. **Still want out?** Start on the side. Use spare hours to learn the missing skills and do the real thing: some outreach, a little ad spend, a first few customers.
-5. **Quit only when** three things are true: there are savings to live on, there is a tested way to make money, and other people are already succeeding at that exact thing.
+5. **Quit only when** three things are true: there are savings to live on, there is a tested way to make money, and other people are already succeeding at that exact thing. For the stricter version with numbers, use `parts/leverage-and-paths.md`, section "The three gates before quitting".
 
 Questions to ask along the way:
 
@@ -86,11 +86,36 @@ Ask: "Which of these does the business use?" Leverage means getting more out of 
 3. Software. One more user costs almost nothing.
 4. Media (content and an audience). One more viewer costs nothing.
 
-A person selling their own hours is capped. Ask whether delivery could move toward something that costs little extra per customer. For redesigning delivery, use `hormozi-offers`.
+A person selling their own hours is capped. Ask whether delivery could move toward something that costs little extra per customer. For redesigning delivery, use `hormozi-offers`. For using the four kinds as a scorecard, see `parts/leverage-and-paths.md`, section "Output is volume times leverage".
 
 ### A checklist for the next move
 
 Is it a large market? Is it one thing? Is it high margin and high value to the buyer? Can it be built so the owner is not the bottleneck?
+
+## Idea risk or execution risk
+
+Use for "should I go for a big idea or a boring business?" and "how do I know if it's me or the idea?"
+
+Two kinds of risk sit in any new business. **Idea risk:** will people want this at all? **Execution risk:** can I run it well? His rule is to remove the first kind by only selling things people already clearly want. Then if it fails, the cause is skill, and skill can be fixed. With an unproven idea, a beginner cannot tell whether the idea or their own work was the problem, so they cannot tell when to push on and when to change.
+
+Questions to ask:
+
+1. "Are people already paying for this, from someone?" If yes, idea risk is low.
+2. "How many attempts can your working life afford, if each takes several years?" Long shots suit investors who spread money over many companies. A founder gets a handful of tries.
+3. "Between these two options with a similar payoff, which is more likely to work?" Take that one, even with a lower ceiling. Near-certain modest wins, strung together, compound.
+4. Run "Assume everything goes wrong" in `parts/deals-and-negotiation.md`.
+
+Balance: he also says most people give up too early. This is a rule for choosing, not a reason to quit.
+
+## The three-factor opportunity test
+
+Use for "is this even worth pursuing?" and to compare two ideas by size. Estimate each factor with the user. Do not invent numbers.
+
+1. **Units at full scale.** How many could be sold if it all went well?
+2. **Profit per unit at scale.** What is left on each sale once delivery is running smoothly? Early margins can look worse than they will be later.
+3. **Supply against demand.** How many people want it, compared with how many already sell it? A huge, profitable market full of entrenched sellers is a poor pick. Good signs: demand growing faster than new sellers arrive, or a corner of the market with few sellers.
+
+Then one fit question: "Does this suit your skills and who you can reach?" A modest business can be right for one person and wrong for another. When comparing options, also line them up on effort needed, odds of working, upside, and number of unknowns. With similar effort and upside, pick the one with better odds and fewer unknowns. That is usually the thing the user already does well.
 
 ## Market beats operator
 
@@ -152,6 +177,18 @@ Other checks:
 - **Is it the skill or the packaging?** Sometimes the skill is fine and the way it is sold and delivered is the limit. His own skills changed little across three different models, each with better margins than the last (his history). Ask: "Same skill, same customer: is there a better container?"
 - **Sunk cost.** A lease or build-out already paid for does not decide what comes next. Ask: "With the same next sum of money, which option earns more?"
 
+## When to quit or switch
+
+Use for "when should I give up on this?" and "I've been at it for years and I'm still stuck." Run the viability test above first.
+
+His rule: change course when enough new information should change your mind. Past commitments are not a reason to stay, and a hard month is not a reason to go. In order:
+
+1. **Do only this.** Split effort makes every path look like it does not work. Until the user has given it full focus, there is no answer yet.
+2. **After a fair period of real focus, ask the vehicle question.** "Is this the best use of my current skills and contacts? Is there an option with more buyers, more profit per sale, and less competition?" Use the three-factor test.
+3. **If yes, switch on a chosen date.** Do not run the old and new side by side as a "bridge". Then neither gets enough.
+
+Counterweights to say out loud: a new field resets the clock, and later years in one field usually pay more than early years in a new one. A capable owner who keeps redesigning the model for years may have the wrong opportunity. One who hops every year never finds out. If the stall is in the "valley" of a new thing, open `parts/focus-tools.md`, section "The valley of despair". Before leaving a whole industry, see `parts/leverage-and-paths.md`, section "Switch the role before the industry".
+
 ## Replicate before you iterate
 
 Use when someone bought a course, template, or method and wants to adjust it, or has a mentor's process and is "making it their own".
@@ -202,13 +239,14 @@ Questions to ask:
 - Blaming the market while holding a tiny share of it.
 - Switching fields when others are succeeding in the current one.
 - Changing a proven method before matching its results.
+- Picking an unproven idea as a first business, or straddling an old business and a new one.
 - Negotiating price and terms together, or rushing into a purchase out of excitement.
 
 ## What to hand back
 
 1. For job questions: which rung of the ladder they are on, and the conditions that must be true before they move up one.
 2. For model questions: the scores, the weakest item, and whether you would proceed.
-3. For switching: the answer to the viability question and what follows from it.
+3. For switching: the answer to the viability question, the three factors for the current and the new option, and what follows.
 4. For buying: a list of what to find out and which professionals to hire before any offer.
 5. One action for this week.
 

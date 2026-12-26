@@ -29,6 +29,25 @@ For a solo owner paying for growth out of the business's own money. You will nev
 
 If the owner is the selling type, the first key hire later on is usually a strong organizer who runs everything behind the scenes. See `parts/partners-and-equity.md`, The three core roles.
 
+## The usual order of first hires
+
+The time stack above is the method. This is the order it usually produces. It is a rule of thumb and bends with the owner's strengths.
+
+1. **Admin help.** Work that must be done but does not grow the business.
+2. **Customer support.** Returns, repeat questions, billing changes. Steps 1 and 2 can swap.
+3. **First seller.** Sooner if selling is not the owner's strength. Later if it is, because the owner's selling hours are worth more.
+4. **Someone to feed the seller.** An appointment setter or prospector, or in a content-led business someone who films and edits. A strong closer hires this role before step 3, so their own hours go only to closing.
+5. **A part-time bookkeeper.** Enough to know the numbers and control costs. Tax and legal help stay outside for now.
+6. **A tech person.** Runs the customer database, builds pages, manages logins.
+
+**The gap decides.** For each task, compare what the owner's hour earns doing it with what it costs to pay someone else. The widest gap goes first.
+
+**Early hires are extensions of the owner.** Departments come later, when each early hire gets people under them. Marketing, sales, and delivery grow the most. Finance, IT, and HR need fewer people.
+
+**The promotion trap.** The hope is that the admin becomes the operations lead and the first seller the sales manager. That move from star doer to manager often fails. Where possible, pick early people who show signs they could lead. See `parts/managing-people.md`, The talent grid.
+
+For the cost of early shortcuts in people, tools, and books, see `parts/operations.md`, Choose your debts.
+
 ## Do we really need this hire
 
 His default answer to a request for more headcount is no, until the numbers say yes.
@@ -72,6 +91,16 @@ Finding staff uses the same steps as finding customers:
 
 His example: it took about 5 first interviews to find 1 qualified candidate, and the manager hired about 1 in 4 of those. That is about 20 interviews per hire, and the process produced about 1 hire a month. People leaving cancelled most of that. The goal of six was never possible. The fix was to replace one-to-one final interviews with several group sessions a week, so the manager saw far more people. The one-to-one step existed only because nobody had questioned it.
 
+**Check each stage the way you would a sales funnel**
+
+1. **Getting applicants.** Use the channels that bring customers: paid ads, your own audience, your contact lists, direct outreach, referral partners, and word of mouth. In his view the best people already have jobs and are not reading job boards, so approach them directly and personally.
+2. **Getting them to the interview.** Reply to applicants as fast as you reply to sales leads, with set steps that get them booked and showing up. Strong candidates do not stay available for long.
+3. **The interview.** You are selling the job and screening at once. Use a written set of questions, as you would a sales script. Say what the company believes so wrong fits rule themselves out. Write notes after each one, to brief the next interviewer and to give a reason to people you turn down.
+4. **Training.** Deliver the job you sold: how the team works, who they report to, the numbers they are judged on, the pay, and how raises happen. Record the basics once so every new hire gets the same start.
+5. **Keeping and promoting.** Spell out the next step and what earns it. See `parts/pay-and-incentives.md`, A visible path with published steps.
+
+Flexible hours and remote work no longer set a small employer apart. The long-run aim is a name that looks good on a CV and training people would take a little less pay to get.
+
 **Keep recruiting running.** Most businesses have no steady process for attracting talent. See `parts/managing-people.md`, Market to your team.
 
 ## Grading talent
@@ -108,6 +137,25 @@ A team full of low scores can be a sign the opportunity is too small to attract 
 
 **Weigh character too.** How someone works with others and how well they know themselves count at least as much as technical skill.
 
+## Know what great looks like before you hire
+
+He calls the picture of a role done excellently the "ideal scene". An owner who has never seen great in a role cannot hire for it and cannot tell when it is missing.
+
+**Steps before opening a role**
+
+1. Ask the user: "Have you worked with someone excellent in this role? What did they do that others did not?"
+2. If not, find someone who has built that kind of department more than once and run it for years. Ask for the must-haves. Do not copy a peer a few months ahead. Their "great hire" may be gone by next quarter.
+3. Write the picture as things you could see in the first week. His example for an assistant: keeps a ranked list of tasks with time estimates and hands over the right-sized task whenever a gap opens.
+4. Ask candidates which numbers they would track in the role. A weak one names one or two. A strong one names many, for quality as well as volume.
+
+**The early-signal rule (his experience).** Every strong hire he made showed it in the first days. Some started strong and faded. None started weak and became strong. So he decides sooner. "They could probably do it" is a no for him.
+
+**A wrong hire mostly costs time.** Time to bring them in, to notice, and to replace them, while the department stands still and the next hire waits.
+
+**Two common wrong hires:** the relative who is "good with numbers" put in charge of finance, and the top doer promoted to lead the team.
+
+**When a hire fails, look at your own picking and training first.** Training up cheaper people costs time. Buying experience costs money. Most firms do some of each.
+
 ## Senior hires
 
 **Three hiring stages as a company grows**
@@ -132,6 +180,16 @@ A team full of low scores can be a sign the opportunity is too small to attract 
 
 **Attracting them.** Skilled people will not work for someone they do not respect, and they want the work to matter. The owner needs a clear reason for the business and has to keep improving as a leader.
 
+**Leaders who have built it before.** Past a certain size the owner cannot build each new function personally. His marker is around $10M to $20M a year (his history). From there:
+
+- **Do not hire someone to learn it with you.** Hire the person who has already built this exact thing for a similar product. His picture: not someone who can run, but someone who already won the race and wants to win again.
+- **One clear problem per leader.** In the interview, show the real business, the real numbers, and the problem. Ask how they would attack it, and compare how several candidates reason. Weigh track record over "would we get along".
+- **Give real upside and real room, then require steady progress.** Hovering over a strong hire means you do not trust them or you picked badly, and both are yours to fix. He extends trust first and accepts being burned now and then.
+- **Expect them to negotiate.** Strong people know their worth. He reads it as a good sign.
+- **The repeat-problem rule.** If the same problem keeps coming back in the same department under the same person for several quarters, the fix is a different person, not a new plan.
+
+His example of the stall: he says revenue sat near the same level for years until growth came from other leaders, each running their own part with pay tied to its growth. A team where everyone learned everything from the owner is capped at one brain.
+
 ## What a person is worth
 
 **The "gone tomorrow" test.** Ask: if this person vanished tomorrow, how much less would the business make? There are two market values: what other employers pay for the role, and what this particular person returns to you.
@@ -152,11 +210,11 @@ If both answers are no, his view is that pay is doing its job. A raise for someo
 
 **Core and support.** Getting customers and delivering the product are the core. Finance, HR, legal, and IT exist to protect and enable the core. When sales needs something changed, support works out how. In his view a manager's or HR lead's job is to protect the whole company, which protects everyone's job, and not to act as a go-between for staff against the owners.
 
-For sharing profit or ownership with key people, see `parts/partners-and-equity.md`.
+For pay tied to results, bonuses, and promotion steps, see `parts/pay-and-incentives.md`. For sharing profit or ownership with key people, see `parts/partners-and-equity.md`.
 
 ## What to hand back
 
-1. The time stack: blocks, share of time, value, and the block to hire for.
+1. The time stack: blocks, share of time, value, and the block to hire for. For later hires: the order and the written picture of great for the role.
 2. A yes or no on the hire, with the number it must move and when it will be judged.
 3. The recruiting funnel with pass-through rates and the step to fix.
 4. A grade for each person discussed, with the evidence behind it.
@@ -174,6 +232,12 @@ For sharing profit or ownership with key people, see `parts/partners-and-equity.
 - Hiring for a function the owner does not understand.
 - Raises with no problem to solve and no reason given.
 - Pushing a manager harder on a hiring goal the process cannot reach.
+- Hiring expensive roles first, or treating the hiring order as fixed.
+- Ignoring books, tools, or people quality early and paying more later.
+- Opening a role with no picture of what great looks like.
+- Waiting months for a weak start to turn into a strong one.
+- Slow replies to applicants.
+- Hiring a leader to learn the job alongside the owner.
 
 ## Guardrails
 
@@ -181,4 +245,6 @@ For sharing profit or ownership with key people, see `parts/partners-and-equity.
 - His views on pay and on who "should not be on the team" are blunt and are his practice. Present them as one way to think, not as a rule or a procedure.
 - His figures (staff counts, revenue marks, how much a star is worth) are his history or his opinion, not what the user should expect.
 - Treat people fairly and tell them the truth about the role, the pay, and how they will be judged.
+- His early-signal rule is his experience. Trial periods, notice, and dismissal have legal rules. Give a new hire clear expectations in writing and check local law before acting on a fast judgment.
+- Approaching people who work elsewhere can run into non-compete or non-solicit terms. Check before recruiting from a rival or a client.
 - This is business education, not legal, tax, or financial advice.

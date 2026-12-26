@@ -90,6 +90,34 @@ When a done-for-you service is proven but costly or risky to deliver, the method
 
 **Same skills, better package.** If a skilled owner earns little, the limit may be how the skill is packaged and delivered, more than the skill. Ask of any offer: could delivery move from selling hours toward something that costs almost nothing extra per customer, such as recorded training, licensed materials, or software?
 
+## The small-group version
+
+A middle step between one-to-one and a big class. One person serves a small group at once, his example being about eight.
+
+1. Set the group price per person well under the one-to-one rate. His example is around two thirds of it or less.
+2. Check the sum: group size times the group price should be several times the one-to-one rate for the same hour.
+3. Keep it personal. People take turns getting direct help while the rest watch and learn.
+4. Sell blocks paid ahead, not single sessions.
+5. Tie the block to the result: "to get from here to there takes about this much practice, which is this many sessions." Only use a rule like that if the user's own records support it.
+6. Run the same session on two different days, and keep a spare slot for catching up, so nobody falls behind.
+
+Sell the outcome, not the hours. A tutor sells the score and the school place, not tutoring.
+
+For what to pay the person running the group, see "One person serving many" in `parts/value-price-margin.md`.
+
+## What makes a course or program legitimate
+
+Use this when the user sells teaching and worries about looking like a scam, or asks whether to let anyone in, use income stories, or certify people. His model is how a respected school behaves.
+
+1. **Turn people down.** If the only entry test is the ability to pay, that is the first warning sign. Define a qualified buyer as someone with a high chance of succeeding, and screen for it. Buyers who were never likely to succeed become the angry ones.
+2. **Publish data, not income stories.** Do not sell on one person's big result or a promised timeline. Track what share of buyers reach the result at 30, 60, and 90 days and at a year. Report the average, the middle result, and the top group. Lead the marketing with the experience, the people they will meet, and what they will become able to do.
+3. **Give away the teaching, sell the doing.** Put the lessons out for free. Charge for the hands-on part: reviewing the student's real work, giving feedback, tracking their numbers until they are good. Strong free material also shows what the paid part must be like, and builds more demand than there are places.
+4. **Not everyone passes.** Keep the stamp of approval separate from the payment. Someone can pay, take part, and still not earn it. That is what keeps the stamp worth something.
+
+How it builds: fewer, better-chosen students get better results. Their results bring both new applicants and the people who want to hire or work with graduates. More demand than places supports the price (see `parts/capacity-and-demand.md`).
+
+Tell the user plainly: this is harder to sell at first and takes a year or more to pay off. And the old rule still stands. Do not teach something only weeks after first doing it (see "Teach it instead of doing it" above).
+
 ## Who carries the refund
 
 Do not be on the hook for refunds on a service someone else delivers. If the user sells and a partner delivers, the buyer's experience is out of the user's hands, but the refund is not.
@@ -106,7 +134,15 @@ Have a lawyer read any agreement like this.
 - **A clear finish.** A program with a defined end is easier for buyers to grasp than an open-ended commitment. It also makes clear what skill or result they will have by the end. In his test, a long upfront commitment sold worse than a program with a finish line.
 - **A model, not a method.** A method is one technique. Once learned, the customer has no reason to stay. A model is an ongoing way of running things that the seller keeps updating as tactics change. If customers buy once and leave, ask whether the offer is a single method, and what ongoing thing could sit around it.
 
+- **Split one-time parts from repeat-use parts.** A skill is used up once it is learned, which is why teaching businesses lose customers fast. Community, being held to account, and help with the next problem get used again every month. Build the ongoing offer around those.
+- **Each solved problem shows the next one.** A customer who fixes one thing meets a new problem. That next problem is the natural next thing to offer.
+- **No free forever.** Unlimited free support or community after a paid program is an open-ended cost against one payment. With no end in sight, customers also act more slowly. Give the included support a clear end, and a paid way to stay.
+
 Retention mechanics live in `hormozi-money`.
+
+## Ask customers before building something new
+
+Before adding a new product line or a new high-priced level, survey current customers with two choices: the new thing, or more of what they already buy. His example: a large majority asked for more of the same. Build what they pick, not what is exciting to build. If the core work feels dull, that is often a sign the user is good at it.
 
 ## Three product questions
 
@@ -144,6 +180,10 @@ If growth only continues with heavy marketing spend, read that as a sign the pro
 - Building the scalable course before earning hands-on depth.
 - Teaching a method the user has barely done.
 - Carrying refunds for a service someone else delivers.
+- A course anyone with a card can join, sold on one person's income story.
+- Passing or certifying everyone who pays.
+- Free lifetime access thrown in to sweeten the sale.
+- Building a new line because it is exciting, without asking customers.
 - Blaming awareness when the product is not worth talking about.
 - Chasing "different" in place of "better".
 
@@ -153,5 +193,7 @@ If growth only continues with heavy marketing spend, read that as a sign the pro
 - A new level must be a real difference in what the customer gets, not the same thing with a new label.
 - Refund terms and partner agreements need a lawyer's review.
 - Results claims for a taught method must come from real, typical outcomes.
+- Income and earnings claims for courses are regulated in many places. Published results must be real, complete, and include the people who did not succeed. Have them checked.
+- A certificate or stamp must be described as what it is. An in-house certificate is not an outside qualification.
 - His examples are his history. Test with the user's own customers.
 - This is coaching, not legal, tax, or financial advice.

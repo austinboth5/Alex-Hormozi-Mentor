@@ -27,6 +27,31 @@ It works because asking for a little time is easier than asking for money. More 
 
 If lead volume is low, the usual cause is a magnet the right people don't want enough.
 
+**Lead magnet or core offer?** The core offer is whatever makes the most money. The lead magnet is the thing before it. If the magnet starts earning more, it has become the core offer.
+
+**A complete fix, never half of one.** Giving half a video and locking the rest costs trust.
+
+### Why a magnet that loses money can still pay
+
+Do the sum with the user's own numbers, not guesses:
+
+1. How many people in 100 say yes to the main offer when asked cold?
+2. How many in 100 say yes to the free or cheap first step?
+3. Of those, what share go on to buy the main offer?
+4. What does each free or cheap first step cost to deliver?
+
+Cost per customer = (takers x cost of each first step) / customers won. If that is lower than the cost of winning a customer by asking cold, the magnet pays even while each one loses a little. If the user has no numbers yet, run a small test to get them.
+
+### Solve the first step, sell the next
+
+Solving one problem shows the next one.
+
+1. Map the customer's path: before, during, and after the result.
+2. Solve the first step or two for free, completely.
+3. The step they hit next is what gets sold.
+
+Example for a meal-planning coach: a free shopping list by goal, then how to prep it all in under an hour, then how to store and portion it. Making several versions is one-time work.
+
 ## Build one in seven steps
 
 ### 1. Pick the person and the small problem
@@ -54,6 +79,8 @@ Mixing two is common.
 
 Three types times four formats gives twelve options to brainstorm.
 
+**What costs you something is valued more.** A free download is common, so people rate it low. Free real work, or a small piece of something with a known price, draws more takers. Choose the format the buyer will value most and that leads the most people to the next step.
+
 ### 4. Name it
 
 The headline decides whether anyone looks. Spend real time here. Test names before building:
@@ -75,7 +102,7 @@ No filler. Give steps they can use right away. Give away the how; sell the doing
 
 ### 7. End with a clear next step
 
-Plain words, not clever ones. Give a true reason to act now: limited quantity, limited time, or both.
+Plain words, not clever ones. Give a true reason to act now: limited quantity, limited time, or both. Offer more than one way to take the step (a link, a phone number, a code to scan).
 
 ## The closeness rule
 
@@ -106,6 +133,8 @@ The magnet must lead straight to the main offer. A giveaway that anyone would wa
 - No reason to act now.
 - Pitching the main offer cold to people who don't trust you yet.
 - Counting clicks or silent followers as leads.
+- A teaser that solves half the problem.
+- Judging the magnet by its own profit instead of the total cost per customer.
 
 ## Guardrails
 

@@ -47,6 +47,29 @@ Use this when the user asks why a competing option sells easily at a high price 
 
 His example: a long training program and a quick medical procedure promise a similar result. The procedure wins on sureness, time, and effort, so it sells fast at a high price. He uses it to show the scoring, not to recommend either.
 
+### Early wins and fewer steps
+
+Time delay has two clocks: the wait for the final result, and the wait for the first win the buyer can feel. The first clock often cannot be shortened. The second nearly always can.
+
+1. Ask: "What is the first moment a customer feels they got something?" and "How many days after paying does it happen?"
+2. Design an earlier one. His example: a firm that helps people write books added a one-week sprint, so clients hold a short finished piece long before the full book.
+3. Show progress in small, frequent pieces. The same work reported as a short daily note gives many more good moments than one report every two weeks.
+4. To cut effort, list every step repeated with each customer, then merge or remove steps. Three setup calls become one. One call becomes a checklist. Do the step for them where possible.
+5. A simple target: deliver what rivals deliver in half the time.
+
+### Signs the offer is the weak point
+
+Look at the offer before the ads or the sales team when:
+
+- ads get few clicks or sign-ups,
+- most people who hear it do not want it,
+- those who do want it compare the price with someone else's,
+- new sellers take a long time to start closing.
+
+A better offer lifts three numbers together: how many respond, how many buy, and what they pay. Those multiply, so a modest gain in each adds up to a large one. His example: an agency swapped a monthly fee for a one-time setup charge plus payment only for results delivered. With the same ads and spend, replies, close rate, and price all rose, and cash collected rose many times over. That is his history. Any claim built on a change like this must come from the user's own before and after numbers.
+
+The real rival is usually the buyer doing nothing. A strong offer lowers the bar to act.
+
 ### Audit mode
 
 When the user shares an existing offer:
@@ -71,6 +94,8 @@ If the answer is no, questions about scale, delivery load, or a ladder of offers
 2. **Add, don't discount.** When someone says no, hold the price and add value until it is a yes. The offer does the work, so the user does not need to be a skilled closer yet.
 3. **Welcome the overload.** Being too busy is the right problem. It comes with cash and real information.
 4. **Trim after delivering.** Keep what buyers valued and was easy to deliver. Cut what cost a lot of time and buyers did not care about. Only real customers can show which is which. Then use Step 5 below.
+
+**When people say no even to free.** A free offer still costs the taker time, effort, risk, and hassle. Ask the people who declined what put them off. Remove those hidden costs. An offer that asks only for a yes can later be priced above rivals who leave the costs in.
 
 Do not over-polish the list of inclusions. Buyers rarely remember it. They remember whether the user understood their problem and whether the fix seemed clear and believable.
 

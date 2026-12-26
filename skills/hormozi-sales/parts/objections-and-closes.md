@@ -21,7 +21,7 @@ This part covers what to say live. What a downsell, payment plan, or add-on shou
 - **A concern is not an attack.** Sensible people have concerns before spending money. A question after an offer usually means interest. Brushing it off kills the sale.
 - **Ask for the sale on every call.** Then be quiet and wait.
 - **Find the real one.** Ask: "What's your main concern?" Handle that one, then ask again.
-- **He sorts concerns into three kinds:** price, stall, and decision-maker. Prepare an answer for each.
+- **He sorts concerns into three kinds:** price, stall, and decision-maker. Prepare an answer for each. His fuller map, with time and fit added and the reasons behind each, is in `parts/objection-model.md`.
 - **Prepare the answers ahead.** The closing moment is a bad time to invent words. The seller should know two things by heart: the short stories from the pitch and the answers to the common concerns. Drill them until they come without thinking.
 - **Let the buyer do the talking.** The strongest answers are questions that let the buyer reason it through. Do not argue.
 - **The decision check.** A chain of simple yes or no questions shows what is really in the way:
@@ -43,7 +43,7 @@ This part covers what to say live. What a downsell, payment plan, or add-on shou
 4. Ask the decision check questions to see whether it is value or true lack of money.
 5. If it is truly money, go to "Trade, don't drop".
 
-Note for the coach: his fullest talk on this framework has the price answer cut from the recording. What is above is what survives across his other lessons. Do not invent more and call it his.
+Note for the coach: his fullest talk on this framework has the price answer cut from the recording. What is above is what survives across his other lessons. Do not invent more and call it his. Later lessons add more angles. They are under "Money" in `parts/objection-model.md`.
 
 ### 2. Stall
 
@@ -153,6 +153,8 @@ For small, simple extras that go with what was just bought. Not for the main off
 5. If they ask which you would pick, tell them truthfully.
 6. Confirm the total and how it will be charged. Using a card already on file needs their clear OK for this charge.
 7. Then stop selling. More choices after a yes invite second thoughts.
+
+For recommending several items at once, or when the payment step goes wrong, open `parts/trust-and-payment.md`.
 
 **What is left out on purpose.** He says plainly that some versions of this work because the buyer does not notice they are being sold, and one of his stories folds a paid extra into the standard description of a service. Do not teach that. A buyer who finds a charge they did not knowingly agree to will ask for refunds, dispute the payment, and stop trusting the business. The honest version still sells, because the timing and the simple wording do most of the work.
 

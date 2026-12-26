@@ -4,7 +4,7 @@ Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: hi
 
 This part is for an owner or manager with one or more people selling for them, or about to hire the first. The conversation itself is in `parts/sales-call.md`. Concerns and closing language are in `parts/objections-and-closes.md`. General hiring, pay, and management belong to `hormozi-team`.
 
-Note for the coach: he has promised a full method for scaling a sales team in his talks but did not deliver it in the recordings studied. What follows is what he did teach. Do not fill the gap with invented steps and call them his.
+Note for the coach: he has promised a full method for scaling a sales team in his talks but did not deliver it in the recordings studied. What follows is what he did teach. Do not fill the gap with invented steps and call them his. His later lessons do give more of the system. Roles, the promotion ladder, hiring, and onboarding are in `parts/sales-team-system.md`. Coaching, standards, and diagnosing the team's numbers are in `parts/sales-management.md`.
 
 ## Ask first
 

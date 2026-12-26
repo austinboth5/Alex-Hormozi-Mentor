@@ -1,8 +1,10 @@
 # Decisions and Focus: how to choose, and what to say no to
 
-Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 and 2021 on decision-making, risk, focus, and side opportunities.
+Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 to 2023 on decision-making, risk, focus, and side opportunities.
 
 Use this part when the owner is stuck on a choice, keeps changing direction, or is spread across too many things. Every section gives you a question to ask or an exercise to run. Run the tool with the user's real situation. Do not lecture.
+
+For exercises that clear the calendar and cut the list (a season of no, the 25/5 list, the magic-wand question), open `parts/focus-tools.md`. For checking a deal someone has offered, open `parts/deals-and-negotiation.md`.
 
 ## Start with the problem
 
@@ -31,6 +33,8 @@ How to run it:
 - **Check the hidden cost of change.** A common pattern: the owner announces a new way of working, the team is half trained, several other things change in the same weeks, and two months later nobody can tell whether it worked. The company paid for the change and did not even get an answer. Ask: "If we change this, what else stays frozen so we can read the result?"
 - **Watch for optimism.** The trait that makes someone start a business also makes them overrate the odds. It is strongest when cash is short and they are reaching for a rescue. Say so.
 - Fewer changes let the team get a little better at the same process every week. Constant resets throw that away. Prefer few bets, sized properly, on things that look close to certain.
+
+For a bet that could end the business, or a plan that needs several things to go right, also run `parts/deals-and-negotiation.md`, sections "Assume everything goes wrong" and "Company-sized risks".
 
 ## Judge the decision, not the outcome
 
@@ -94,6 +98,44 @@ Use when someone "has to decide today", keeps flipping, or is acting out of ange
 - **Say "assumption", not "expectation".** "My assumption is we can double by spring. What am I missing?" invites correction. "I expect us to double" does not.
 - **Fast on small, slow on big.** A handful of choices (which business, which partner, which city, which co-founders) drive most results. Spend thinking time there and move quickly on the rest. A new owner who is frozen needs to shorten the gap between thinking and acting. An experienced owner who reacts to everything often needs to lengthen it. Sometimes the best response to a rival's move is none.
 - **Turn repeat decisions into rules.** If the same choice keeps coming up, decide once and write an "if this, then that" rule. Example: "If we have not checked the facts ourselves, we do not sign."
+
+## Set up a one-way decision
+
+Use only for choices that are hard to undo and have long effects: who to partner with, where to live, what to work on, a major change of direction. First size the decision with two questions: "How easily could you undo this?" and "How long will the effects last?" Easy to undo and short-lived: decide fast and skip this section.
+
+The belief underneath: every decision carries feeling, including the ones that seem purely logical. Feelings cannot be removed. Their pull can be lowered. Two traps to name:
+
+- The mood picks the answer that feels safe, then the mind collects reasons for it.
+- The more someone wants a result, the less clearly they see the odds. Wanting it does not make it likelier. This is easy to spot in others and hard to spot in oneself.
+
+Have the user set up four conditions before deciding:
+
+1. **Rested.** Decide on a day after very good sleep.
+2. **Fed.** Not hungry.
+3. **Away.** Somewhere other than the usual desk or office, which carries old stress. A different room is enough.
+4. **Needing nothing.** Ask: "If you already had enough, and did not need this choice to rescue you, how would you weigh it?"
+
+Check it by flipping it: "How would you guarantee a terrible decision?" Tired, hungry, rushed, in the place that stresses them, and desperate for one outcome. Do the opposite of each.
+
+Then boil the choice down to one sentence, such as: "Four years from now, counting the full cost of each, which path leaves me better placed for what I want?" Full cost includes what the other path would have earned or built in the same time.
+
+If they have done the work and still waver, more information is not what is missing. Not choosing is also a choice. Ask: **"Which future are you ending by waiting?"**
+
+## The eighty-five-year-old test
+
+Use for big trade-offs, and when fear or other people's opinions are driving the choice. He calls it the decision tool he uses most.
+
+Ask: "Picture yourself at eighty-five, looking back at this moment. What would that person tell you to do?"
+
+What it tends to show:
+
+- Most choices matter less than they feel today, which lowers the pressure.
+- For the few that matter, the answer is often already known. The block is fear, not missing knowledge.
+- An older self has nothing to prove and would not trade something lasting for a quick gain.
+
+**The written version.** People give better advice on someone else's problem than on their own. Have the user write a chat: type the question, answer as the older self, reply as themselves, and keep switching. Writing it out works better than thinking it through. Offer to play the older self using only what the user has told you, and hand the conclusions back to them.
+
+Do not use this to push anyone toward a life choice. It is a way for them to hear their own answer.
 
 ## Inversion
 
@@ -182,7 +224,7 @@ Use when monthly ups and downs are driving the owner's mood, or they want everyt
 - **Steer by a leading number.** Ask: "What one thing, other than revenue, would make it unreasonable for the business not to triple if that thing tripled?" Often it is qualified leads. Watch that number as the trend and treat monthly sales as the wiggle around it. (For growing it, use `hormozi-scale`.)
 - **Learn the yearly rhythm.** Many businesses have slow months every year. Know the pattern, warn the team, and do not panic in the slow season.
 - **Fresh-eyes question:** "If you bought this business today, what would you change first?"
-- **Old-age test:** "Looking back at eighty-five, which choice would you be proud of?" Use it before reacting out of spite or fear.
+- **Old-age test:** "Looking back at eighty-five, which choice would you be proud of?" Use it before reacting out of spite or fear. The full exercise is in "The eighty-five-year-old test" above.
 
 ## Mistakes to call out
 
@@ -196,6 +238,9 @@ Use when monthly ups and downs are driving the owner's mood, or they want everyt
 - Adding a product or business because customers asked or money was "on the table".
 - Continuing because of what was already spent.
 - Starting something new because the working thing got boring.
+- Giving a one-way decision the same quick treatment as a small one, or making it tired, rushed, and needing one outcome.
+- Betting the company when it was not in danger.
+- Leaving a big decision open for months.
 
 ## What to hand back
 

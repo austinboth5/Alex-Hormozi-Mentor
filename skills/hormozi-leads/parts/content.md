@@ -53,6 +53,43 @@ Deliver at least what the hook promised. Judge by value per second. The audience
 - Start short and build up, the way a comedian builds from one joke to an hour.
 - Make every piece for a stranger. Add one line of context so new viewers aren't lost.
 
+### Earn the right to speak
+
+Every viewer silently asks: "Why should I listen to you?" If the user has no answer, the viewer has none either. Early content often flops for this reason, not because it is bad. The same sentence lands differently depending on who says it.
+
+- **Only teach what you have done.** Do things, then talk about what you did. If the source is other people's content, do not make the piece. It would be a weaker copy.
+- **Say "how I," not "how to."** Speak from what the user did or what their clients did. Example: "Here is what I changed for three clients who kept losing leads at the booking step." Nobody can argue with a person's own experience. "You should" claims authority the user may not have.
+- **Small proof counts.** "I have seven clients and this worked for them" is real and cannot be disputed.
+- **Say "this is what I've seen," not "this is how it is."** Flat rules are easy to attack. Honest experience is not.
+- **Answer a buyer's doubt with a real client story,** not a lecture. Change names and get permission.
+- **Pick a topic narrow enough to be the clear best,** with proof. Then widen a step at a time: the task, running that kind of business, local business, and so on.
+- **Beginners:** the true material is what you are trying and what happened. Document each step as you go.
+- **No story yet? Go earn one.** His client example: an agency owner selling leads to a trade he had never worked in kept losing clients. Doing the customer's job himself showed him what was wrong with his own leads. Do the customer's work before selling to them.
+
+### When they freeze or have nothing to say
+
+- **Record when it is fresh.** Right after a real conversation with a client or team member, or right after working something out. Make several pieces in that burst. Blocked-out "filming time" often produces a blank mind.
+- **Know the one person the piece is for.** Often it is the person just spoken with, made anonymous.
+- **Make it as if nobody will see it.** Expect no views early on and make it anyway. The making improves the maker.
+- **Nothing worth saying today? Don't post filler.** A time-waster costs more than silence. This pulls against high-volume advice in `parts/content-system.md`. Settle it this way: keep the routine, but fill it from real work. If the well is dry, the fix is to go do more interesting work, not to repeat others.
+
+### Stand out by being hard to predict
+
+People stop paying attention once they can predict the next line. If the look, sayings, and opinions match a known type in the field, viewers file the user under that type and move on.
+
+- Share the two to four real beliefs or interests that do not fit the usual "uniform," and any odd background that is true.
+- Take in less of competitors' material. What goes in becomes what comes out.
+- Copy skills, not identities. Sit beside the best caller and copy how they call. Do not copy someone's story, look, or pages. Copying a person means accepting second place at being them.
+- His short test, "one of one": say what only you can say, and show what only you can show.
+
+### Score the action, not the result
+
+Audiences take years. His own show ran weekly for years before it took off (his history, not a forecast). The first year is mostly for learning how to speak and teach.
+
+- Score each day on what the user controls: "Did I make the post? Did I do my reach-outs?"
+- **The stop-start cycle:** post and reach out, sales come in, ease off, money dries up, panic, start again. The cause is watching sales in place of the routine. The fix is to keep the same activity whether things go well or badly.
+- Set the horizon up front. Judge the channel in years and ask only for progress along the way.
+
 ## Part 2: Turn the audience into customers
 
 ### Giving and asking
@@ -88,6 +125,28 @@ Most followers will never buy. Giving them real help still builds goodwill and w
 
 - **Built in:** a short ask inside a long piece, or a P.S. at the end.
 - **Now and then:** many pure-value posts, then one ask post.
+
+Built-in asks suit long pieces (videos, podcasts, articles). Keep them to a tiny share of the running time and go straight back to the topic. Separate ask posts suit short-form. For a bank of short spoken asks, see `parts/content-system.md`, "Calls to action that rotate".
+
+### How much asking is too much
+
+- **The ceiling.** Big media settled on roughly three parts content to one part ads. Treat that as the most an audience will bear, never as a target.
+- **More asks do not mean more money.** Each extra ask earns less than the one before, and past a point the audience shrinks. An ask spends goodwill. It does not create it.
+- **If income is needed now,** still ask, but far below the ceiling. He suggests around thirty gives for each ask.
+- **Give until they ask.** When people start asking how to work with the user, note the most common request. Ask "If I built this, would you want it?" or run a poll. Then build that.
+
+### The first post: say what you do now
+
+For someone new who already has friends and contacts online.
+
+1. Greet the people who know them from different parts of life.
+2. Say what they are doing now and who it helps.
+3. Offer something free that is truly useful.
+4. Say more posts on this are coming.
+
+Example: "Some of you know me from school or my old job. I've started helping small shops fix their bookkeeping. I have three free spots this month. Message me if that would help you or someone you know."
+
+With no track record yet, first show the work being done, then make the light ask. For the free-spot terms, see `parts/outreach.md`, "The first five are free".
 
 ### What to ask for
 
@@ -138,7 +197,13 @@ Compare only with your own past. Keep the amount you post steady, or the numbers
 - Shallow teaser content that hides the useful part.
 - Spreading across platforms before one works.
 - Comparing yourself with creators who started years ago.
+- Teaching things the user has not done, or "you should" language.
+- Copying a popular creator's look and lines.
+- Stopping the routine as soon as some money arrives.
+- Learning "more asks, more money."
 
 ## Guardrails
 
-Never promise more than the piece delivers. Speak from real experience, not borrowed claims.
+Never promise more than the piece delivers. Speak from real experience, not borrowed claims. Client stories need permission and changed details. Free spots and limits in any ask must be real.
+
+For running content as an operation (phases, testing, cost), open `parts/content-system.md`. For stories and plain writing, open `parts/writing.md`. For brand, open `parts/brand.md`.

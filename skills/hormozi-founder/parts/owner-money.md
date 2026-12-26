@@ -1,10 +1,10 @@
 # Owner Money: what the owner takes out, keeps, and puts back
 
-Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 and 2021 on owner earnings, taking money out, spending, and how business size is described.
+Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos from 2020 to 2023 on owner earnings, taking money out, spending, and how business size and value are described.
 
 **Not financial, tax, or investment advice.** This part helps an owner think and ask better questions. It does not say what to invest in, how to borrow or lend, or how to handle tax. Those need a licensed adviser and an accountant who know the user's country and situation. Say this to the user whenever the conversation turns to moving real money.
 
-This part is about the owner's own money. For customer math, pricing, payment plans, and getting paid up front, use `hormozi-money`.
+This part is about the owner's own money. For customer math, pricing, payment plans, and getting paid up front, use `hormozi-money`. For early-stage personal habits (living cheap, tracking, saving to learn) and the questions to ask before any debt, investing, or tax move, open `parts/personal-money-habits.md`.
 
 ## Net free cash flow
 
@@ -43,6 +43,9 @@ Why do it:
 - **Risk.** Any business can be hit by a rule change, a forced move, or a surprise. Money left inside is exposed to that. Money taken out is not.
 - **Feedback.** The owner can feel whether this month beat last month by what arrived. Cash sitting in the business account hides that.
 - **Fair reward.** The owner carries the risk of working a month, not being paid, and losing savings too.
+- **A cushion for the business.** Cash held outside can prop the business up in a bad stretch. Cash that never left cannot.
+
+"Reinvest everything" can also be a way to avoid caring about profit. He says it is occasionally the right call and rarely (his view).
 
 Things to check with the user's accountant before starting: tax owed on money taken out, any loan terms that limit withdrawals, what partners have agreed, and upcoming bills such as tax and payroll. The floor must cover those.
 
@@ -138,6 +141,29 @@ Do not quote sale prices or multiples. What a business is worth depends on size,
 
 A caution on "passive income" as the goal: he says he reached a business that ran without him and found doing nothing dull (his experience). Freedom means being able to choose the role. Ask: "What do you want your own job to be once this works?" And note: once leaders have grown into the owner's seat, stepping back in pushes them out.
 
+## Business value as a multiple of profit
+
+Use for "is it worth pushing profit up a bit more?", "why would anyone pay that much for a business?", "should I build income on the side?"
+
+The idea: an owner is paid for what they do and gains from what they own. A business is usually valued as its yearly profit times a number, called a **multiple**. So a change in profit changes two things at once.
+
+Show it with round, made-up numbers:
+
+> Profit of 100 a year at a multiple of 4 is a value of 400.
+> Raise profit to 120 and the value is 480.
+> The owner gained 20 a year in income and 80 in what the business is worth.
+
+What follows from that:
+
+1. **A small profit gain in the main business is a larger gain in value.** That value is only on paper until someone pays it, and many businesses never sell. So this adds to "Don't bank on an exit". It does not replace it.
+2. **Side income competes with it.** Ask: "What would the same hours add to the main business's profit, and what is that worth at any multiple at all?" See "The attention test".
+3. **Take-home pay is not the only score.** Track profit and what would make the business worth more to a buyer: less dependence on the owner, steadier income, more than one source of customers.
+4. **Value is future profit marked down for risk.** More profit raises it. Less risk raises it too.
+
+Do not tell the user what multiple their business would get, and do not present his figures as typical. The multiple depends on size, industry, growth, risk, and the year. That is for a broker or adviser who can see the numbers. Tax on a sale or on money taken out is for an accountant.
+
+For turning value into cash without a sale, as a concept, open `parts/personal-money-habits.md`, section "Borrowing against versus selling". For the sale process, open `parts/selling-a-business.md`.
+
 ## Ways people state a business's size
 
 Use for "this person says they built a huge business, is that real?", "what is EBITDA?", "what is the difference between revenue, profit, and cash flow?"
@@ -179,6 +205,7 @@ Turn it around too: when the user describes their own business in marketing or t
 - Spending to look successful.
 - Treating a bumpy income as a dangerous one, or a dangerous bet as merely bumpy.
 - Being impressed by lifetime revenue or contract totals.
+- Measuring progress by take-home pay alone, or quoting a multiple as if it were a promise.
 
 ## What to hand back
 
@@ -187,7 +214,8 @@ Turn it around too: when the user describes their own business in marketing or t
 3. For a reinvestment: the return-on-capital sum, the comparison, and the bad case.
 4. Their ratio and runway, in months and years.
 5. For a claim about business size: the questions to ask.
-6. A list of what a licensed adviser or accountant needs to decide.
+6. For the multiple idea: the sum in round numbers, and what would lower a buyer's risk.
+7. A list of what a licensed adviser or accountant needs to decide.
 
 ## Guardrails
 

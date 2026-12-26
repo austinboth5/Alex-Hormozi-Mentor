@@ -10,6 +10,19 @@ Use this part when the user sells labor or know-how (a salon, a gym, a clinic, a
 2. **Is the first unit maxed?** More locations is a "New" move. Run "Before adding anything new" in `parts/scale-leads.md` first.
 3. **Does it work without the owner's hands?** If results depend on the owner's personal skill, a second unit will copy the name and not the results.
 
+## Prove one location before copying it
+
+More sites multiply whatever one site earns. Thin profit per site, copied, becomes thin profit with more leases, more staff, and more problems. Use this when the user wants another site, or says "I made more with one site than I do with three".
+
+1. **Get profit per site, not total sales.** Ask for each site's profit and its profit as a share of sales. His benchmark is about 30% or more before copying. That is his rule of thumb, not a standard.
+2. **If profit fell as sites were added, find what stopped.** Ask: "What were you doing at one site that you no longer do?" Often the owner used to work in it, or sold a higher-priced service on top of the basic one. Bring that back.
+3. **Consider shrinking first.** Folding a weak site into a strong one loses some customers and removes a whole set of fixed costs. Check when each lease ends and what leaving it costs before deciding.
+4. **Set the bar for expanding again.** One site back at its best profit, holding there with the owner absent, run by a team with a reason to care. This can take a year or two.
+5. **Ask the honest question.** "Do you want more locations so you can say you have them, or do you want more money?" The two can point in opposite directions.
+6. **Small towns.** Costs and competition are low, and leads can dry up after a strong start. So keeping customers and word of mouth matter most. If the user has worked out small towns, the next site belongs in another small town, not in a big city full of strong operators.
+
+Once one site is very profitable without the owner, the user has a real asset and real choices: keep it, sell it, or copy it by one of the four ways.
+
 ## Productize before you multiply
 
 This is the requirement under all four ways. To productize a service means to turn it into the same defined thing every time, so someone else can deliver the same result.
@@ -54,6 +67,7 @@ For training people to deliver it, see "Train with document, demonstrate, duplic
 - **Good:** the highest possible value if it works.
 - **Hard:** the slowest, the most expensive, and the least cash while building. Not possible for hands-on work.
 - **Fits when:** the service really can be done by software, and there is a technical co-founder inside the business who can build it and lead a team. He says handing the build to an outside firm cost him heavily. Without that person, do not pick this one.
+- **Do not bolt software onto a service to look like a tech company.** Buyers check real usage, so the label alone earns nothing. Use the "buy, use, tell" test: people pay for the software on its own, use it without being told, and recommend the software itself. If they only get it with the service and cancel both together, it is part of the service. A service that keeps its customers and grows what they spend is valuable as it is. If customers need a tool, see "Sell their product first" in `parts/partners-and-launches.md`.
 
 ## The decision rule
 
@@ -75,6 +89,20 @@ Then weigh these six things with the user's real numbers:
 - How easy the know-how is to protect.
 - How much risk the user wants to carry.
 
+## Own or franchise: four checks with numbers
+
+When the choice is between owning more sites and franchising, run four checks with the user's own numbers. His figures below are examples only. Check every sum with an accountant.
+
+1. **Return on the cash to open a site.** Yearly profit of a site ÷ cost to open it. His rule of thumb: if a new site returns less than its opening cost within a year, growing on your own cash is slow and franchising looks better. If it returns several times its cost, owning is very attractive.
+2. **What each site adds to company value.** Work out both:
+   - Owned site: its yearly profit × the multiple a buyer might pay for a local chain.
+   - Franchised site: the yearly royalty (a small share of that site's sales), minus the cost of supporting it, × the multiple a buyer might pay for a franchise company.
+   Franchise companies often sell for a higher multiple, yet the profit per site is far smaller, so an owned site can add several times more value. Multiples vary widely. Ask a broker or accountant for real ones.
+3. **Effort and speed, against the end goal.** Turn the goal into a site count for each model. A value goal may need a few dozen owned sites or a few hundred franchised ones. Then ask who does the work of opening. If the franchisee does most of it, many can open for the effort of one owned site. If head office does most of it, owning often wins. Compare honestly how many of each can open in a month. Selling franchises is its own hard sales job.
+4. **The founder's type.** Founders who love selling lean toward franchising. Founders who love product and operations lean toward owning. If the numbers point one way and the taste the other, follow the numbers and hire for the part the founder dislikes: a seasoned multi-site operator, or a strong franchise seller.
+
+Build it as something a buyer could take over, whether or not a sale is planned.
+
 ## The franchise and license line
 
 As he describes the US rules, a franchise is three things together: the brand name, the business systems, and a fee. A license uses only two of the three, for example name plus fee with no required systems, or systems plus fee under the operator's own name. Using all three and calling it a license can be treated as an illegal franchise.
@@ -83,9 +111,9 @@ This is a rough picture, not legal advice. The rules are technical and differ by
 
 ## What to hand back
 
-1. The first unit's numbers: profit, cost to open another, and how long payback would take.
+1. The first unit's numbers: profit, profit as a share of sales, cost to open another, and how long payback would take.
 2. The productize check: what still depends on the owner, and what to fix.
-3. The answers to the four decision questions and the way chosen.
+3. The answers to the four decision questions and the way chosen. For own versus franchise, the four checks with the user's numbers.
 4. The main downside of that way, said plainly.
 5. The first step this month.
 6. Who to speak to first (a lawyer for franchise or license, an accountant for the funding).
@@ -99,6 +127,10 @@ This is a rough picture, not legal advice. The rules are technical and differ by
 - Building software with no technical leader inside the business.
 - Choosing by what sounds biggest instead of by cost, certainty, and cash.
 - Adding sites to escape a problem in the first one. The problem comes along.
+- Opening a site to rescue weak ones, or because getting in looks easy.
+- Franchising a business whose sites pay back fast, just to grow quicker.
+- Choosing own or franchise by taste without the per-site sums.
+- Wanting more locations for the status of it.
 
 ## Guardrails
 
