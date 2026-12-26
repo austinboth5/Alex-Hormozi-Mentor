@@ -4,6 +4,7 @@ What changed and when. Newest first.
 
 ## 0.8.0 (2026-12-26)
 
+- README: the sources section is now a simple list of what was read (courses, lesson counts, YouTube date range) and what has not been read yet.
 - Works in more AI tools. New `install.sh` links the skills into `~/.agents/skills` (read by Codex, Gemini CLI and GitHub Copilot) and `~/.claude/skills`. New `AGENTS.md` for tools that read it.
 - One-file copies of each skill in `dist/` for chat apps such as Grok, Perplexity, ChatGPT and Gemini. Built by `scripts/build_bundles.py`.
 - Update notices. A new `VERSION` file, a Claude Code plugin hook that shows a one-line note at session start when a newer version is out, and an "Updates" section in each skill for other tools. `scripts/update.sh` gets the newest version. The check reads a version number only, never updates without a yes, and can be turned off with `HORMOZI_MENTOR_NO_UPDATE_CHECK=1`.

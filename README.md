@@ -100,24 +100,35 @@ The check only reads a version number. It sends nothing about you, changes nothi
 | `VERSION` | The current version number |
 | `LICENSE` | MIT. Use, change, and share it; keep the notice |
 
-## Where the material comes from
+## What it has learned from
 
-Two kinds of official, public material so far:
+Only official, public Alex Hormozi material. Here is the full list.
 
-**The free courses**, published by Acquisition.com (one for each book, plus the scaling roadmap):
+**Read in full**
 
-- [$100M Offers course](https://www.acquisition.com/training/offers)
-- [$100M Leads course](https://www.acquisition.com/training/leads)
-- [$100M Money Models course](https://www.acquisition.com/training/money/context)
-- [$100M Scaling Roadmap course](https://www.acquisition.com/training/scalingstart)
+| What | How much | Covers up to |
+|---|---|---|
+| [$100M Offers course](https://www.acquisition.com/training/offers) | All 9 lessons | Read 2026-12-26 |
+| [$100M Leads course](https://www.acquisition.com/training/leads) | All 16 lessons | Read 2026-12-26 |
+| [$100M Money Models course](https://www.acquisition.com/training/money/context) | All 31 lessons | Read 2026-12-26 |
+| [$100M Scaling Roadmap course](https://www.acquisition.com/training/scalingstart) | All 11 lessons | Read 2026-12-26 |
+| [His YouTube channel](https://www.youtube.com/@AlexHormozi/videos) (long videos) | 526 of 535 videos | Videos posted 2018-07-20 to 2026-12-20 |
 
-Every lesson in these four courses has been read in full, from the written transcript on the lesson page.
+The four courses are free trainings from Acquisition.com. Each lesson was read from the written transcript on its page. The nine YouTube videos that were skipped had no captions or would not load.
 
-**His YouTube channel**: every video on the Videos tab up to 2026-12-20 that has captions (526 of 535). See `SOURCES.md` for the video-by-video list.
+**Not read yet**
 
-A note on the books: the three free courses above teach the same frameworks as the books *$100M Offers*, *$100M Leads*, and *$100M Money Models*, lesson by lesson, and those courses were the first thing studied. The printed books themselves have not been read, because there is no legal free copy. They can be added from copies the repo owner has bought.
+- The printed books: *$100M Offers*, *$100M Leads*, *$100M Money Models*, and *$100M Lost Chapters*
+- The audiobooks
+- YouTube videos posted after 2026-12-20
+- YouTube Shorts and live streams
+- The Game podcast
+- The $100M Sales Teams course (video only, with no written transcript)
+- Worksheets and PDF downloads linked from the lessons
 
-Not covered yet: the printed books and audiobooks, YouTube Shorts and live streams, podcast episodes, the Sales Teams course (video only, with no written transcript), and the Lost Chapters book.
+A note on the books: the Offers, Leads, and Money Models courses teach the same frameworks as the books of the same names, lesson by lesson. So the ideas in those books are covered, but the printed books themselves have not been read, because there is no legal free copy. They can be added from copies the repo owner has bought.
+
+See `SOURCES.md` for the lesson-by-lesson and video-by-video list.
 
 ## Please read
 
