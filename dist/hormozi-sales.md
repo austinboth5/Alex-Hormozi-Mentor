@@ -1,12 +1,12 @@
-<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.0. -->
+<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.1. -->
 
-# hormozi-sales, version 0.8.0 (one-file copy)
+# hormozi-sales, version 0.8.1 (one-file copy)
 
 How to use this file, for the AI reading it:
 
 - This is one skill from the unofficial Hormozi Mentor set. The first section is the guide and lookup table. The sections after it, each starting with a line like `# FILE: parts/<name>.md`, are the part files the lookup table points to. When the guide says to open a part, read that section of this file.
 - When the guide sends the user to another `hormozi-*` skill, that skill is a separate file in https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist. If it has not been uploaded, say which file to add.
-- Updates: this copy is version 0.8.0. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
+- Updates: this copy is version 0.8.1. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
 
 ---
 
@@ -63,6 +63,7 @@ Once per conversation, before your first answer: if you can run commands and the
 | "They said it's too expensive" "How do I handle the price objection?" | `parts/objections-and-closes.md` | 1. Price |
 | "They said they need to think about it" "They want to sleep on it" | `parts/objections-and-closes.md` | 2. Stall |
 | "They need to ask their spouse" "They have to check with their business partner" | `parts/objections-and-closes.md` | 3. Decision-maker |
+| "They have to run it past their boss" "I'm not the one who signs off" "They need approval from head office" | `parts/objections-and-closes.md` | 3. Decision-maker |
 | "Someone else is cheaper" "I keep losing deals to cheaper competitors" "Should I match their price?" | `parts/objections-and-closes.md` | Cheaper competitor |
 | "They said they can't afford it" "Should I give a discount to close?" "A client found out someone pays less" | `parts/objections-and-closes.md` | Trade, don't drop |
 | "What's a good closing line?" "How do I ask for the sale?" "People go quiet when I ask if they're ready" | `parts/objections-and-closes.md` | How to word the closing question |
@@ -178,6 +179,7 @@ Once per conversation, before your first answer: if you can run commands and the
 | "What do I text after someone books?" "They booked and went silent" "Should I cancel unconfirmed appointments?" | `parts/pipeline-and-follow-up.md` | Book, pull forward, confirm or release |
 | "What do I do with no-shows?" "They missed the call, do I chase them?" | `parts/pipeline-and-follow-up.md` | No-shows |
 | "They went quiet after the call" "What do I say in a follow-up message?" "Give me a follow-up sequence" | `parts/pipeline-and-follow-up.md` | The four-rung follow-up |
+| "A lead ghosted me" "They stopped answering my texts" "They read my message and never replied" | `parts/pipeline-and-follow-up.md` | The four-rung follow-up |
 | "How do I ask for referrals without being awkward?" "My reps never ask for referrals" "How do I get an introduction from a new customer?" | `parts/pipeline-and-follow-up.md` | Ask for a referral right after payment |
 | "My closers wait for leads to be handed to them" "My closer has gotten lazy" "Should closers still prospect?" | `parts/pipeline-and-follow-up.md` | The outbound block |
 | "My setters make calls and book nothing" "Nobody picks up" "How many times should we call a new lead?" | `parts/setting-and-qualifying.md` | Setter numbers: cause and fix |

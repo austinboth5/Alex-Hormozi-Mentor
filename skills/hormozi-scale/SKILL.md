@@ -93,6 +93,7 @@ Once per conversation, before your first answer: if you can run commands and the
 | "How do I go from 5 locations to 50?" "Franchisees aren't buying" "Our sites make money but not much" | `parts/scale-service.md` | From a handful of sites to many |
 | "Is it worth opening another location?" "How do I know if expansion will pay off?" "My new site is filling slowly" | `parts/scale-service.md` | Return on the money put into expanding |
 | "Why don't my customers refer anyone?" "If more people just knew about us" "How do I grow without ads?" | `parts/lead-getters.md` | Why word of mouth is the one channel that compounds |
+| "All my customers come from word of mouth" "How do I get more word of mouth?" "Is word of mouth enough to grow?" | `parts/lead-getters.md` | Why word of mouth is the one channel that compounds |
 | "When should I ask for a testimonial?" "Clients forget how much I helped them" | `parts/lead-getters.md` | When to ask |
 | "How do I get more referrals?" "Nobody refers me" "Customers keep leaving" | `parts/lead-getters.md` | Part 1: Customers (referrals) |
 | "How do I make people want to refer?" "How do I improve retention?" | `parts/lead-getters.md` | Six ways to make the product worth referring |
@@ -208,6 +209,7 @@ Once per conversation, before your first answer: if you can run commands and the
 | "Everything in my product is cracking, what do I fix first?" "I'm busy with small fixes and nothing changes" (1 to 4 staff) | `parts/stage-3-stabilize.md` | Fix one big product problem |
 | "I pay for tools nobody uses" "How do I set up payroll for my first staff?" | `parts/stage-3-stabilize.md` | The other functions at stage 3 |
 | "Customers owe me money and nobody chases it" "I keep forgetting to pay bills" | `parts/stage-3-stabilize.md` | Money in, money out |
+| "Clients pay their invoices late" "How do I get paid on time?" "I have a pile of unpaid invoices" | `parts/stage-3-stabilize.md` | Money in, money out |
 | "I have 5 to 9 employees and we serve everyone" | `parts/stage-4-prioritize.md` | Stage 4: Narrow to your best customers |
 | "How do I niche down a business that already has customers and a team?" "Clients keep asking us to do extra things" | `parts/stage-4-prioritize.md` | Choose, then re-aim everything |
 | "Should my small team work on show rate or close rate first?" "Which sales numbers should a small team track by hand?" | `parts/stage-4-prioritize.md` | Work on attendance before closing skill |

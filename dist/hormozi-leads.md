@@ -1,12 +1,12 @@
-<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.0. -->
+<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.1. -->
 
-# hormozi-leads, version 0.8.0 (one-file copy)
+# hormozi-leads, version 0.8.1 (one-file copy)
 
 How to use this file, for the AI reading it:
 
 - This is one skill from the unofficial Hormozi Mentor set. The first section is the guide and lookup table. The sections after it, each starting with a line like `# FILE: parts/<name>.md`, are the part files the lookup table points to. When the guide says to open a part, read that section of this file.
 - When the guide sends the user to another `hormozi-*` skill, that skill is a separate file in https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist. If it has not been uploaded, say which file to add.
-- Updates: this copy is version 0.8.0. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
+- Updates: this copy is version 0.8.1. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
 
 ---
 
@@ -194,6 +194,7 @@ A lead magnet is what you offer through any of them.
 | "How do I stop unqualified people booking calls?" "What should I ask on my form?" "Too many tyre-kickers on my calendar" | `parts/lead-quality.md` | Score leads on four things |
 | "How do I bring up my service without being pushy?" "I don't know how to start the conversation" | `parts/first-customer-plays.md` | The time bridge |
 | "They already have someone who does this" "I got a yes then they backed out" "How do I phrase the ask?" | `parts/first-customer-plays.md` | When they already have someone |
+| "They're happy with who they use now" "We already work with someone" "They have a guy for that" | `parts/first-customer-plays.md` | When they already have someone |
 | "Nobody I help for free does the work" "I'm scared to charge" "Should I give a discount to get the first sale?" | `parts/first-customer-plays.md` | Free must still cost them something |
 | "What do I say when I knock on a door?" "How do I get my first local customers?" "People slam the door on me" | `parts/first-customer-plays.md` | One free customer opens the street |
 | "I've run out of people I know" "Who do I even message?" "No audience, what do I do every day?" | `parts/first-customer-plays.md` | The Rule of 300 |

@@ -56,6 +56,7 @@ Once per conversation, before your first answer: if you can run commands and the
 | "They said it's too expensive" "How do I handle the price objection?" | `parts/objections-and-closes.md` | 1. Price |
 | "They said they need to think about it" "They want to sleep on it" | `parts/objections-and-closes.md` | 2. Stall |
 | "They need to ask their spouse" "They have to check with their business partner" | `parts/objections-and-closes.md` | 3. Decision-maker |
+| "They have to run it past their boss" "I'm not the one who signs off" "They need approval from head office" | `parts/objections-and-closes.md` | 3. Decision-maker |
 | "Someone else is cheaper" "I keep losing deals to cheaper competitors" "Should I match their price?" | `parts/objections-and-closes.md` | Cheaper competitor |
 | "They said they can't afford it" "Should I give a discount to close?" "A client found out someone pays less" | `parts/objections-and-closes.md` | Trade, don't drop |
 | "What's a good closing line?" "How do I ask for the sale?" "People go quiet when I ask if they're ready" | `parts/objections-and-closes.md` | How to word the closing question |
@@ -171,6 +172,7 @@ Once per conversation, before your first answer: if you can run commands and the
 | "What do I text after someone books?" "They booked and went silent" "Should I cancel unconfirmed appointments?" | `parts/pipeline-and-follow-up.md` | Book, pull forward, confirm or release |
 | "What do I do with no-shows?" "They missed the call, do I chase them?" | `parts/pipeline-and-follow-up.md` | No-shows |
 | "They went quiet after the call" "What do I say in a follow-up message?" "Give me a follow-up sequence" | `parts/pipeline-and-follow-up.md` | The four-rung follow-up |
+| "A lead ghosted me" "They stopped answering my texts" "They read my message and never replied" | `parts/pipeline-and-follow-up.md` | The four-rung follow-up |
 | "How do I ask for referrals without being awkward?" "My reps never ask for referrals" "How do I get an introduction from a new customer?" | `parts/pipeline-and-follow-up.md` | Ask for a referral right after payment |
 | "My closers wait for leads to be handed to them" "My closer has gotten lazy" "Should closers still prospect?" | `parts/pipeline-and-follow-up.md` | The outbound block |
 | "My setters make calls and book nothing" "Nobody picks up" "How many times should we call a new lead?" | `parts/setting-and-qualifying.md` | Setter numbers: cause and fix |

@@ -1,12 +1,12 @@
-<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.0. -->
+<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.1. -->
 
-# hormozi-money, version 0.8.0 (one-file copy)
+# hormozi-money, version 0.8.1 (one-file copy)
 
 How to use this file, for the AI reading it:
 
 - This is one skill from the unofficial Hormozi Mentor set. The first section is the guide and lookup table. The sections after it, each starting with a line like `# FILE: parts/<name>.md`, are the part files the lookup table points to. When the guide says to open a part, read that section of this file.
 - When the guide sends the user to another `hormozi-*` skill, that skill is a separate file in https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist. If it has not been uploaded, say which file to add.
-- Updates: this copy is version 0.8.0. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
+- Updates: this copy is version 0.8.1. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
 
 ---
 

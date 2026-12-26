@@ -187,6 +187,7 @@ A lead magnet is what you offer through any of them.
 | "How do I stop unqualified people booking calls?" "What should I ask on my form?" "Too many tyre-kickers on my calendar" | `parts/lead-quality.md` | Score leads on four things |
 | "How do I bring up my service without being pushy?" "I don't know how to start the conversation" | `parts/first-customer-plays.md` | The time bridge |
 | "They already have someone who does this" "I got a yes then they backed out" "How do I phrase the ask?" | `parts/first-customer-plays.md` | When they already have someone |
+| "They're happy with who they use now" "We already work with someone" "They have a guy for that" | `parts/first-customer-plays.md` | When they already have someone |
 | "Nobody I help for free does the work" "I'm scared to charge" "Should I give a discount to get the first sale?" | `parts/first-customer-plays.md` | Free must still cost them something |
 | "What do I say when I knock on a door?" "How do I get my first local customers?" "People slam the door on me" | `parts/first-customer-plays.md` | One free customer opens the street |
 | "I've run out of people I know" "Who do I even message?" "No audience, what do I do every day?" | `parts/first-customer-plays.md` | The Rule of 300 |

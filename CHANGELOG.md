@@ -2,6 +2,11 @@
 
 What changed and when. Newest first.
 
+## 0.8.1 (2026-12-26)
+
+- More phrases open the right part. Added lookup rows for wording people commonly use that the tables did not have: limiting beliefs, "what's holding me back", perfectionism, procrastination, overthinking, fear of failure, self-doubt, not feeling qualified, and recession worries (`hormozi-founder`); a lead who ghosts, and a buyer who needs a boss's approval (`hormozi-sales`); "happy with who they use now" (`hormozi-leads`); word of mouth and late-paying clients (`hormozi-scale`). No new teaching: each row points at a section that already existed.
+- 15 new routing test phrases.
+
 ## 0.8.0 (2026-12-26)
 
 - New `docs/adding-material.md`: how to get video captions and course transcripts, and the read, sort, write steps for turning them into skills.

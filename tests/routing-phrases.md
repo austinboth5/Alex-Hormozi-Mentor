@@ -529,6 +529,21 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 514 | A client cancelled halfway through the build and wants all their money back | `hormozi-money` | `parts/cancellations-and-complaints.md` | When a full refund does not fit cleanly |
 | 515 | My worst performer just went on medical leave, can I end it now? | `hormozi-team` | `parts/hard-conversations.md` | Stop and get that advice first |
 | 516 | I want software to reject weak CVs automatically | `hormozi-team` | `parts/ai-and-automation.md` | AI and people decisions |
+| 517 | I think my own head is the thing capping my business | `hormozi-founder` | `parts/mindset-exercises.md` | Test the belief |
+| 518 | Nobody from my background ever makes real money | `hormozi-founder` | `parts/mindset-exercises.md` | Test the belief |
+| 519 | I keep polishing the product and never release it | `hormozi-founder` | `parts/mindset-exercises.md` | Test the belief |
+| 520 | Part of me thinks I have no right to earn this much | `hormozi-founder` | `parts/skills-and-mindset.md` | Diagnose the owner |
+| 521 | I never went to business school so I can't run a company | `hormozi-founder` | `parts/skills-and-mindset.md` | The "yet" swap |
+| 522 | I second-guess every single thing I do | `hormozi-founder` | `parts/toughness-and-trade-offs.md` | The proof stack |
+| 523 | I put off the important task every single day | `hormozi-founder` | `parts/lessons-ideas-and-pace.md` | The two fear questions |
+| 524 | I've researched this choice for a month and still can't pick | `hormozi-founder` | `parts/decision-drills.md` | The undo-cost rule |
+| 525 | I'm terrified this will blow up in my face | `hormozi-founder` | `parts/hard-seasons.md` | Spell out the downside |
+| 526 | Everyone says a downturn is coming, do I pull back? | `hormozi-founder` | `parts/hard-seasons.md` | Hard times move share to those who stay |
+| 527 | The buyer says her manager has the final say | `hormozi-sales` | `parts/objections-and-closes.md` | 3. Decision-maker |
+| 528 | He was keen on the call and now he won't reply to anything | `hormozi-sales` | `parts/pipeline-and-follow-up.md` | The four-rung follow-up |
+| 529 | She told me she's satisfied with her current supplier | `hormozi-leads` | `parts/first-customer-plays.md` | When they already have someone |
+| 530 | Every new client hears about us from a friend, is that a problem? | `hormozi-scale` | `parts/lead-getters.md` | Why word of mouth is the one channel that compounds |
+| 531 | Half my customers are weeks overdue on what they owe | `hormozi-scale` | `parts/stage-3-stabilize.md` | Money in, money out |
 
 ## Tricky ones (two skills could claim it)
 

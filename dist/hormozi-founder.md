@@ -1,12 +1,12 @@
-<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.0. -->
+<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.1. -->
 
-# hormozi-founder, version 0.8.0 (one-file copy)
+# hormozi-founder, version 0.8.1 (one-file copy)
 
 How to use this file, for the AI reading it:
 
 - This is one skill from the unofficial Hormozi Mentor set. The first section is the guide and lookup table. The sections after it, each starting with a line like `# FILE: parts/<name>.md`, are the part files the lookup table points to. When the guide says to open a part, read that section of this file.
 - When the guide sends the user to another `hormozi-*` skill, that skill is a separate file in https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist. If it has not been uploaded, say which file to add.
-- Updates: this copy is version 0.8.0. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
+- Updates: this copy is version 0.8.1. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
 
 ---
 
@@ -199,6 +199,15 @@ Once per conversation, before your first answer: if you can run commands and the
 | "Should I invest or spend on learning?" "Is a course worth the money?" "I can't afford to learn right now" | `parts/skills-and-mindset.md` | Ignorance debt |
 | "How do I actually study a new skill?" "I have no skills and no time" "Should I join a mastermind or buy a course?" | `parts/skills-and-mindset.md` | The timed study block; Where to learn, by stage |
 | "I'm just an anxious person" "I'm all or nothing" "I'm not a details person" "Why does it have to take a year?" | `parts/mindset-exercises.md` | Test the belief |
+| "Help me with my limiting beliefs" "What's holding me back?" "I don't believe I can do it" "People like me don't build big businesses" | `parts/mindset-exercises.md` | Test the belief |
+| "I'm a perfectionist" "I can't launch until it's perfect" "It's not ready to show anyone yet" | `parts/mindset-exercises.md` | Test the belief |
+| "I'm not good enough" "I don't deserve to be successful" "Who am I to charge that much?" | `parts/skills-and-mindset.md` | Diagnose the owner |
+| "I'm not qualified to do this" "I don't have enough experience" "I'm no good with numbers" | `parts/skills-and-mindset.md` | The "yet" swap |
+| "I have no confidence in myself" "I doubt myself all the time" | `parts/toughness-and-trade-offs.md` | The proof stack |
+| "I keep procrastinating" "I know what to do, I just don't do it" | `parts/lessons-ideas-and-pace.md` | The two fear questions |
+| "I'm overthinking this" "I have analysis paralysis" "I can't make up my mind" | `parts/decision-drills.md` | The undo-cost rule |
+| "What if I fail?" "I have a fear of failure" "I'm afraid to take the leap" | `parts/hard-seasons.md` | Spell out the downside |
+| "Is a recession going to sink my business?" "The economy is bad, should I wait it out?" | `parts/hard-seasons.md` | Hard times move share to those who stay |
 | "That's just not who I am" "People keep describing the old me" | `parts/mindset-exercises.md` | The identity question |
 | "How do I become more disciplined?" "I'm not a patient person" "I keep changing things just to feel better" | `parts/mindset-exercises.md` | Traits are actions |
 | "I hit my goal and feel nothing" "I ease off when things go well" "What's the point of working this hard?" "I'm doing my best and it's not working" | `parts/mindset-exercises.md` | Score the effort, not the result |

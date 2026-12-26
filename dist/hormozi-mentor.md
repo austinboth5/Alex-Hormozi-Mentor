@@ -1,12 +1,12 @@
-<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.0. -->
+<!-- Built by scripts/build_bundles.py. Do not edit. Version 0.8.1. -->
 
-# hormozi-mentor, version 0.8.0 (one-file copy)
+# hormozi-mentor, version 0.8.1 (one-file copy)
 
 How to use this file, for the AI reading it:
 
 - This is one skill from the unofficial Hormozi Mentor set. The first section is the guide and lookup table. The sections after it, each starting with a line like `# FILE: parts/<name>.md`, are the part files the lookup table points to. When the guide says to open a part, read that section of this file.
 - When the guide sends the user to another `hormozi-*` skill, that skill is a separate file in https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist. If it has not been uploaded, say which file to add.
-- Updates: this copy is version 0.8.0. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
+- Updates: this copy is version 0.8.1. If you can browse the web, read https://raw.githubusercontent.com/austinboth5/Alex-Hormozi-Mentor/main/VERSION once per conversation. If the number there is higher, tell the user in one sentence that a newer copy is at https://github.com/austinboth5/Alex-Hormozi-Mentor/tree/main/dist, then carry on. If you cannot browse, skip this.
 
 ---
 
@@ -166,7 +166,7 @@ There are seven specialist skills. Each has its own lookup table that matches wh
 | How do I make more from each customer, sooner? | "I'm always short on cash" "What should I upsell?" "How do I get recurring revenue?" "Customers keep cancelling" | `hormozi-money` |
 | How do I grow what works, or get others to bring leads? | "I've hit a plateau" "How do I get referrals?" "Should I use an agency?" "Should I add a channel?" "How do I plan a launch?" "Should I open another location or franchise?" "What stage is my business at?" "What should I fix at my team size?" | `hormozi-scale` |
 | How do I hire, manage, and run the business without doing it all myself? | "Who should I hire first?" "Everything runs through me" "How do I fire someone?" "Things break as we grow" "Should I give my partner equity?" | `hormozi-team` |
-| What should I, the owner, decide, learn, or do with my own time and money? | "Should I quit my job?" "Which business should I focus on?" "I keep jumping to new ideas" "What skill should I learn next?" "What do I do with my profit?" "How do I sell my business?" "What is my business worth?" | `hormozi-founder` |
+| What should I, the owner, decide, learn, or do with my own time and money? | "Should I quit my job?" "Which business should I focus on?" "I keep jumping to new ideas" "I have limiting beliefs" "What's holding me back?" "What skill should I learn next?" "What do I do with my profit?" "How do I sell my business?" "What is my business worth?" | `hormozi-founder` |
 
 If a message fits two skills, pick the one that comes first in this order: offers, leads, sales, money, scale, team, founder. A weak offer makes everything after it harder. Two exceptions: no business yet goes to `hormozi-founder`, and a cash emergency goes to `hormozi-money`.
 
