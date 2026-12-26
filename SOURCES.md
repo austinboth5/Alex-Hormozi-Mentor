@@ -648,13 +648,12 @@ Used in: all eight skills. The "Used in" column shows the main skills each video
 
 | Source | Status |
 |---|---|
-| The books themselves ($100M Offers, Leads, Money Models) | Not read. No legal free copies. Can be added from copies the repo owner has bought. |
+| The printed books ($100M Offers, Leads, Money Models) | Not read. No legal free copies. The free course for each book was read in its place (see the three course sections above). The books can be added from copies the repo owner has bought. |
 | $100M Lost Chapters | Not read |
 | The free audiobooks | Not used (audio; sign-up required) |
 | $100M Sales Teams course | Not read |
 | The Scaling Roadmap course | Not read |
 | YouTube videos posted after 2026-12-20 | Not read yet |
-| YouTube Shorts, live streams, and his podcast feed | Not read |
 | YouTube Shorts and live streams | Not started |
 | The Game podcast | Not started |
 | Worksheets and PDF downloads linked from lessons | Not opened |

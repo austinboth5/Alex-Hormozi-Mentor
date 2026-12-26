@@ -14,6 +14,8 @@ What changed and when. Newest first.
 - `hormozi-team`: new parts on AI and automation, picking people, recruiting budget and sources, leaders and standards, hard conversations, training and instructions, calendar and meetings, structure and projects, handing over, and vendors and weak points.
 - `hormozi-founder`: new parts on opportunity filters, choosing a model, push or pivot, business value, lessons and pace, learning and practice, buying skills, hard seasons, toughness and trade-offs, self-talk tools, attacks and circles, and competitive advantage.
 - Where his later teaching differs from his earlier teaching, both are kept with a note on when each fits. The list is in `SOURCES.md`.
+- README and `SOURCES.md` now say plainly that the free course for each book was studied, and the printed books were not.
+- Fixed `.claude-plugin/plugin.json`, which was empty in 0.4.0.
 
 ## 0.4.0 (2026-12-26)
 

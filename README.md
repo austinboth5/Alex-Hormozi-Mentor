@@ -1,6 +1,6 @@
 # Alex Hormozi Mentor
 
-Regularly updated Alex Hormozi skills that mentor you in building a business. Based on his YouTube videos, books, websites, and podcasts.
+Regularly updated Alex Hormozi skills that mentor you in building a business. Based on the free courses he publishes for each of his books and on his YouTube channel.
 
 > **Unofficial.** This project is not affiliated with, endorsed by, or sponsored by Alex Hormozi or Acquisition.com.
 
@@ -87,7 +87,9 @@ Two kinds of official, public material so far:
 
 **His YouTube channel**: every video on the Videos tab up to 2026-12-20 that has captions (526 of 535). See `SOURCES.md` for the video-by-video list.
 
-Not covered yet: the books themselves, YouTube Shorts and live streams, podcast episodes, the Sales Teams and Scaling Roadmap courses, and the Lost Chapters book.
+A note on the books: the three free courses above teach the same frameworks as the books *$100M Offers*, *$100M Leads*, and *$100M Money Models*, lesson by lesson, and those courses were the first thing studied. The printed books themselves have not been read, because there is no legal free copy. They can be added from copies the repo owner has bought.
+
+Not covered yet: the printed books, YouTube Shorts and live streams, podcast episodes, the Sales Teams and Scaling Roadmap courses, and the Lost Chapters book.
 
 ## Please read
 
