@@ -2,7 +2,7 @@
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: his public YouTube videos (logged in the repo's SOURCES.md).
 
-Use this part when the user wants other businesses or people with audiences to send them customers, when partners have signed up and gone quiet, or when the user is planning a launch (a product, an event, or a new location). The six basic affiliate steps are in "Part 4: Affiliates" in `parts/lead-getters.md`. This part goes deeper on designing the deal, keeping partners active, and timing a launch. Two neighbours: `parts/partner-deals.md` covers what to pay a referral partner and how to get more from each one, and `parts/audience-partners.md` covers deals with creators and other people with audiences.
+Use this part when the user wants other businesses or people with audiences to send them customers, when partners have signed up and gone quiet, or when the user is planning a launch (a product, an event, or a new location). The six basic affiliate steps are in `parts/affiliates.md`. This part goes deeper on designing the deal, keeping partners active, and timing a launch. Two neighbours: `parts/partner-deals.md` covers what to pay a referral partner and how to get more from each one, and `parts/audience-partners.md` covers deals with creators and other people with audiences.
 
 ## Start with three questions
 
@@ -73,7 +73,7 @@ Partners also hold the user to a higher standard than customers do. They expect 
 
 ## Two reward tiers
 
-For a campaign or contest, use two levels. This sits beside the three payout tiers in `parts/lead-getters.md`, which cover ongoing commission.
+For a campaign or contest, use two levels. This sits beside the three payout tiers in `parts/affiliates.md`, which cover ongoing commission.
 
 | Tier | Who it is for | What it looks like |
 |---|---|---|
@@ -104,7 +104,7 @@ Prize draws are regulated. Check local rules and publish the terms.
 
 - People who join only for money leave for a higher payer. People who believe in the product stay. Recruit believers first.
 - Be careful with "I will promote you if you promote me". The user's audience trusts their recommendations. Only promote what is truly good.
-- For commission levels, see "Six steps" in `parts/lead-getters.md`, and check the numbers with `hormozi-money`.
+- For commission levels, see "Set the commission" in `parts/affiliates.md`, and check the numbers with `hormozi-money`.
 
 ## Make signing up easy
 

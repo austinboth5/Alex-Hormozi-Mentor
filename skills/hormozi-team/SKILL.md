@@ -223,7 +223,7 @@ If "everything depends on me" is all they say, start with `parts/owner-role.md`,
 | They are really asking about... | Use |
 |---|---|
 | Running a sales call, sales scripts, objections, or building and managing a sales team | `hormozi-sales` |
-| Hiring and training people whose job is to get leads, payroll measured like ad spend, agencies, affiliates, referrals | `hormozi-scale` (part `lead-getters.md`) |
+| Hiring and training people whose job is to get leads, payroll measured like ad spend, agencies, affiliates, referrals | `hormozi-scale` (parts `lead-getters.md`, `agencies.md`, `affiliates.md`) |
 | Mindset, hard decisions, handling critics, choosing a business, the owner's personal money, the process and deal terms of selling a company | `hormozi-founder` |
 | What to sell and what to charge | `hormozi-offers` |
 | Getting people to see the offer | `hormozi-leads` |

@@ -93,7 +93,7 @@ When a promoter is paid in ownership, split it into three buckets:
 2. **Some earned by results,** such as a set share per thousand customers brought, up to a cap.
 3. **Some earned over time,** so the promotion keeps going, and lost if the two part ways.
 
-His example split is a quarter up front, a quarter on results, and half over four years. That is one example, not a standard. First ask whether a share of the sales they bring would do the job. See "When a lead partner asks for ownership" in `parts/lead-getters.md`.
+His example split is a quarter up front, a quarter on results, and half over four years. That is one example, not a standard. First ask whether a share of the sales they bring would do the job. See "When a lead partner asks for ownership" in `parts/affiliates.md`.
 
 **Define "promote".** Write down who, what, where, when, and how. Example of clear terms: link in the bio one week a month, one long piece and five short ones mentioning it each month, and one recorded ad a month for the business to run. A vague "I'll promote it" goes badly. The creator also needs limits that protect their audience from being sold to too often.
 

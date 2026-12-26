@@ -48,8 +48,8 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 33 | My customers love me but never tell their friends | `hormozi-scale` | `parts/lead-getters.md` | Part 1: Customers (referrals) |
 | 34 | What should I give people for sending me business? | `hormozi-scale` | `parts/lead-getters.md` | Seven ways to ask |
 | 35 | I need to get sales off my plate | `hormozi-scale` | `parts/lead-getters.md` | Part 2: Employees |
-| 36 | I'm paying a marketing firm $5k a month and seeing nothing | `hormozi-scale` | `parts/lead-getters.md` | Part 3: Agencies |
-| 37 | Can I pay other businesses to recommend me? | `hormozi-scale` | `parts/lead-getters.md` | Part 4: Affiliates |
+| 36 | I'm paying a marketing firm $5k a month and seeing nothing | `hormozi-scale` | `parts/agencies.md` | Part 3: Agencies |
+| 37 | Can I pay other businesses to recommend me? | `hormozi-scale` | `parts/affiliates.md` | Part 4: Affiliates |
 | 38 | How much does it cost me to land one client? | `hormozi-money` | `parts/money-model.md` | Cost to get a customer |
 | 39 | We're selling more than ever and the bank account is empty | `hormozi-money` | `parts/money-model.md` | Payback period |
 | 40 | Is a customer worth more than I pay to get them? | `hormozi-money` | `parts/money-model.md` | The 3-to-1 rule |
@@ -468,11 +468,11 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 453 | is $50 off enough to get people to bring someone | `hormozi-scale` | `parts/lead-getters.md` | Size the reward from what a customer costs now |
 | 454 | can each person who signs up get a voucher to pass on to a mate | `hormozi-scale` | `parts/lead-getters.md` | The gift card at sign-up |
 | 455 | we need more callers but it takes forever to bring one on | `hormozi-scale` | `parts/lead-getters.md` | Both sides must grow together |
-| 456 | agencies want five grand a month and I don't have that | `hormozi-scale` | `parts/lead-getters.md` | Who should use an agency at all |
-| 457 | what percentage should beginner and top affiliates get | `hormozi-scale` | `parts/lead-getters.md` | Set the commission |
-| 458 | should partners give my workshop away or charge for it | `hormozi-scale` | `parts/lead-getters.md` | Three ways to integrate |
-| 459 | I spent $500 signing up each promoter, is that paying off | `hormozi-scale` | `parts/lead-getters.md` | Is an affiliate worth it? |
-| 460 | if I add ten promoters a month, does revenue climb forever | `hormozi-scale` | `parts/lead-getters.md` | The limit on stacking |
+| 456 | agencies want five grand a month and I don't have that | `hormozi-scale` | `parts/agencies.md` | Who should use an agency at all |
+| 457 | what percentage should beginner and top affiliates get | `hormozi-scale` | `parts/affiliates.md` | Set the commission |
+| 458 | should partners give my workshop away or charge for it | `hormozi-scale` | `parts/affiliates.md` | Three ways to integrate |
+| 459 | I spent $500 signing up each promoter, is that paying off | `hormozi-scale` | `parts/affiliates.md` | Is an affiliate worth it? |
+| 460 | if I add ten promoters a month, does revenue climb forever | `hormozi-scale` | `parts/affiliates.md` | The limit on stacking |
 | 461 | It's me and three contractors, so where does that put me on the growth map? | `hormozi-scale` | `parts/stage-roadmap.md` | Place the business |
 | 462 | Walk me through each phase a company goes through as headcount rises | `hormozi-scale` | `parts/stage-roadmap.md` | The ten stages |
 | 463 | Should I set up department budgets now even though there are only four of us? | `hormozi-scale` | `parts/stage-roadmap.md` | Fix the stage you are in before the next one |
@@ -481,48 +481,48 @@ A `-` in the Part column means the skill's own `SKILL.md` should handle it.
 | 466 | Which growth stage am I in if I've had a name and logo for months but nobody has tried it? | `hormozi-scale` | `parts/stages-0-2-starting.md` | Stage 0: Improvise |
 | 467 | Ten friends love my free version, what stage is that and what comes next? | `hormozi-scale` | `parts/stages-0-2-starting.md` | Stage 1: Monetize |
 | 468 | One month I'm slammed and the next I'm empty, and it's only me | `hormozi-scale` | `parts/stages-0-2-starting.md` | Stage 2: Advertise |
-| 469 | My job listing has been up three weeks and only two people replied | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Write the job post like an ad |
-| 470 | I've got 100 CVs, how do I decide who to call | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Sort applications against a written list |
-| 471 | We keep forgetting to send invoices and some people never pay | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Money in, money out |
-| 472 | There are seven of us and every client wants something different | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Choose, then re-aim everything |
-| 473 | Half the people who book a call never come, should I train my closers | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Work on attendance before closing skill |
-| 474 | How do I turn 0 to 10 survey answers into one score | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Three simple customer scores |
-| 475 | What policies do I need to write down for my team of eight | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Write the rules down |
-| 476 | We made a profit but the bank account went down | `hormozi-scale` | `parts/stages-3-5-first-team.md` | See the money two ways |
-| 477 | There are fifteen of us, customers love us, and there's nothing left to sell them | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Find the second product: eight ways |
-| 478 | They said no to the upgrade once, can I ask again later | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Plan up to five moments to offer it |
-| 479 | My best technician wants to be team lead, how do I test that | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Promote on proof, not convenience |
-| 480 | We're 35 people, busier than ever, and profit hasn't moved | `hormozi-scale` | `parts/stages-6-7-systems.md` | Stage 6: Optimize (about 20 to 49 people) |
-| 481 | More members are quitting since spring, how do I find the cause? | `hormozi-scale` | `parts/stages-6-7-systems.md` | Customer service: find out exactly who is leaving |
-| 482 | Someone quit yesterday, how do I make sure they're locked out of everything? | `hormozi-scale` | `parts/stages-6-7-systems.md` | IT: control who can get into what |
-| 483 | The regional manager I want is happily employed elsewhere | `hormozi-scale` | `parts/stages-6-7-systems.md` | Recruiting: go and get people who are not looking |
-| 484 | Senior candidates turn us down because we have no health cover | `hormozi-scale` | `parts/stages-6-7-systems.md` | HR: benefits and leader pay |
-| 485 | Money keeps going out and I can't tell which team is worth it | `hormozi-scale` | `parts/stages-6-7-systems.md` | Finance: see the return on each part |
-| 486 | We hit 80 staff and half of them don't know what systems we use | `hormozi-scale` | `parts/stages-6-7-systems.md` | Stage 7: Categorize (about 50 to 99 people) |
-| 487 | Where do I find the cash to try a new ad platform? | `hormozi-scale` | `parts/stages-6-7-systems.md` | Marketing: pay for a second channel before starting it |
-| 488 | My service team only ever reacts to complaints | `hormozi-scale` | `parts/stages-6-7-systems.md` | Customer service: from putting out fires to a planned path |
-| 489 | I've lost track of who is at which interview | `hormozi-scale` | `parts/stages-6-7-systems.md` | Recruiting: one pipeline for candidates |
-| 490 | My managers message me every time they need to buy something | `hormozi-scale` | `parts/stages-6-7-systems.md` | Finance: rules for spending without asking |
-| 491 | We're at 180 staff and nobody is really excellent at anything | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | Stage 8: Specialize (about 100 to 249 people) |
-| 492 | People who buy both our services get onboarded twice and it annoys them | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | Customer service: untangle the customer paths |
-| 493 | We coded a scheduling app for our own crews and rivals want to pay for it | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | IT: tools and tech help by department |
-| 494 | Four recruiters, four different ideas of a good candidate | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | Recruiting: one hiring standard |
-| 495 | Nobody has checked what software we pay for in years | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | Finance: stop overpaying, guard the cash |
-| 496 | 280 people, our flagship has stopped growing, where do we put our money next? | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | Product: leave the earner alone and pick the next one |
-| 497 | We need a mobile product, do we acquire a small firm or make our own? | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | Buy it or build it |
-| 498 | Map out the roles we'll need by the end of next year | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | HR: the 12 to 18 month people plan |
-| 499 | I don't want to sell, but I want the books clean enough that someone could buy us | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | Finance: get sale-ready, even if you keep it |
+| 469 | My job listing has been up three weeks and only two people replied | `hormozi-scale` | `parts/stage-3-stabilize.md` | Write the job post like an ad |
+| 470 | I've got 100 CVs, how do I decide who to call | `hormozi-scale` | `parts/stage-3-stabilize.md` | Sort applications against a written list |
+| 471 | We keep forgetting to send invoices and some people never pay | `hormozi-scale` | `parts/stage-3-stabilize.md` | Money in, money out |
+| 472 | There are seven of us and every client wants something different | `hormozi-scale` | `parts/stage-4-prioritize.md` | Choose, then re-aim everything |
+| 473 | Half the people who book a call never come, should I train my closers | `hormozi-scale` | `parts/stage-4-prioritize.md` | Work on attendance before closing skill |
+| 474 | How do I turn 0 to 10 survey answers into one score | `hormozi-scale` | `parts/stage-4-prioritize.md` | Three simple customer scores |
+| 475 | What policies do I need to write down for my team of eight | `hormozi-scale` | `parts/stage-4-prioritize.md` | Write the rules down |
+| 476 | We made a profit but the bank account went down | `hormozi-scale` | `parts/stage-4-prioritize.md` | See the money two ways |
+| 477 | There are fifteen of us, customers love us, and there's nothing left to sell them | `hormozi-scale` | `parts/stage-5-productize.md` | Find the second product: eight ways |
+| 478 | They said no to the upgrade once, can I ask again later | `hormozi-scale` | `parts/stage-5-productize.md` | Plan up to five moments to offer it |
+| 479 | My best technician wants to be team lead, how do I test that | `hormozi-scale` | `parts/stage-5-productize.md` | Promote on proof, not convenience |
+| 480 | We're 35 people, busier than ever, and profit hasn't moved | `hormozi-scale` | `parts/stage-6-optimize.md` | Stage 6: Optimize (about 20 to 49 people) |
+| 481 | More members are quitting since spring, how do I find the cause? | `hormozi-scale` | `parts/stage-6-optimize.md` | Customer service: find out exactly who is leaving |
+| 482 | Someone quit yesterday, how do I make sure they're locked out of everything? | `hormozi-scale` | `parts/stage-6-optimize.md` | IT: control who can get into what |
+| 483 | The regional manager I want is happily employed elsewhere | `hormozi-scale` | `parts/stage-6-optimize.md` | Recruiting: go and get people who are not looking |
+| 484 | Senior candidates turn us down because we have no health cover | `hormozi-scale` | `parts/stage-6-optimize.md` | HR: benefits and leader pay |
+| 485 | Money keeps going out and I can't tell which team is worth it | `hormozi-scale` | `parts/stage-6-optimize.md` | Finance: see the return on each part |
+| 486 | We hit 80 staff and half of them don't know what systems we use | `hormozi-scale` | `parts/stage-7-categorize.md` | Stage 7: Categorize (about 50 to 99 people) |
+| 487 | Where do I find the cash to try a new ad platform? | `hormozi-scale` | `parts/stage-7-categorize.md` | Marketing: pay for a second channel before starting it |
+| 488 | My service team only ever reacts to complaints | `hormozi-scale` | `parts/stage-7-categorize.md` | Customer service: from putting out fires to a planned path |
+| 489 | I've lost track of who is at which interview | `hormozi-scale` | `parts/stage-7-categorize.md` | Recruiting: one pipeline for candidates |
+| 490 | My managers message me every time they need to buy something | `hormozi-scale` | `parts/stage-7-categorize.md` | Finance: rules for spending without asking |
+| 491 | We're at 180 staff and nobody is really excellent at anything | `hormozi-scale` | `parts/stage-8-specialize.md` | Stage 8: Specialize (about 100 to 249 people) |
+| 492 | People who buy both our services get onboarded twice and it annoys them | `hormozi-scale` | `parts/stage-8-specialize.md` | Customer service: untangle the customer paths |
+| 493 | We coded a scheduling app for our own crews and rivals want to pay for it | `hormozi-scale` | `parts/stage-8-specialize.md` | IT: tools and tech help by department |
+| 494 | Four recruiters, four different ideas of a good candidate | `hormozi-scale` | `parts/stage-8-specialize.md` | Recruiting: one hiring standard |
+| 495 | Nobody has checked what software we pay for in years | `hormozi-scale` | `parts/stage-8-specialize.md` | Finance: stop overpaying, guard the cash |
+| 496 | 280 people, our flagship has stopped growing, where do we put our money next? | `hormozi-scale` | `parts/stage-9-capitalize.md` | Product: leave the earner alone and pick the next one |
+| 497 | We need a mobile product, do we acquire a small firm or make our own? | `hormozi-scale` | `parts/stage-9-capitalize.md` | Buy it or build it |
+| 498 | Map out the roles we'll need by the end of next year | `hormozi-scale` | `parts/stage-9-capitalize.md` | HR: the 12 to 18 month people plan |
+| 499 | I don't want to sell, but I want the books clean enough that someone could buy us | `hormozi-scale` | `parts/stage-9-capitalize.md` | Finance: get sale-ready, even if you keep it |
 | 500 | I work nine to five, so a hundred messages a day is impossible for me | `hormozi-scale` | `parts/scale-leads.md` | When the full 100 does not fit |
 | 501 | I'm a physiotherapist, can I give patients a reward for sending friends? | `hormozi-scale` | `parts/lead-getters.md` | Check the field before offering any reward |
-| 502 | The marketing firm set up the ad account under their own login | `hormozi-scale` | `parts/lead-getters.md` | Keep ownership in the user's name |
+| 502 | The marketing firm set up the ad account under their own login | `hormozi-scale` | `parts/agencies.md` | Keep ownership in the user's name |
 | 503 | Three of us bring in a few million a year, which phase does that make us? | `hormozi-scale` | `parts/stage-roadmap.md` | High sales, tiny team, or a crowd of freelancers |
 | 504 | We went from twelve staff down to six after a bad year | `hormozi-scale` | `parts/stage-roadmap.md` | A team that shrank |
-| 505 | My first hire starts Monday, what paperwork should be sorted? | `hormozi-scale` | `parts/stages-3-5-first-team.md` | Before the first employee starts |
+| 505 | My first hire starts Monday, what paperwork should be sorted? | `hormozi-scale` | `parts/stage-3-stabilize.md` | Before the first employee starts |
 | 506 | A client on instalments skipped this month and went quiet | `hormozi-money` | `parts/upsells-downsells.md` | When a payment is missed |
 | 507 | I have zero followers and no budget, how do I choose a title for my free guide? | `hormozi-leads` | `parts/lead-magnets.md` | No audience and no ad money? |
 | 508 | Am I allowed to text business owners I have never spoken to? | `hormozi-leads` | `parts/outreach.md` | Before the first cold message |
 | 509 | This ad has only spent a few dollars, do I kill it yet? | `hormozi-leads` | `parts/paid-ads.md` | First check each ad had a fair run |
-| 510 | Our 300-person firm is about to pour money into a new division, how do we decide when to pull out? | `hormozi-scale` | `parts/stages-8-9-leaders-and-exit.md` | Set the stop rule before the money moves |
+| 510 | Our 300-person firm is about to pour money into a new division, how do we decide when to pull out? | `hormozi-scale` | `parts/stage-9-capitalize.md` | Set the stop rule before the money moves |
 
 ## Tricky ones (two skills could claim it)
 

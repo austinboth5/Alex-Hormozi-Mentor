@@ -1,8 +1,8 @@
-# Lead Getters: referrals, employees, agencies, affiliates
+# Lead Getters: referrals and employees
 
 Unofficial. Applies frameworks Alex Hormozi teaches publicly. Source lessons: the free $100M Leads course, "Referral Playbook", "Employees", "Agencies", and "Affiliate Playbook" (acquisition.com/training/leads), plus his public YouTube videos (logged in the repo's SOURCES.md).
 
-Only two groups can advertise for you: you, and other people. Other people come in four kinds. Ask which one the user needs and run that part.
+Only two groups can advertise for you: you, and other people. Other people come in four kinds: customers who refer, employees, agencies, and affiliates. Ask which one the user needs. Customers and employees are below. Agencies are in `parts/agencies.md` and affiliates are in `parts/affiliates.md`.
 
 **The leverage ladder.** Leverage means getting more out for each hour put in. Ask which rung the user is on, then help with the next one only:
 
@@ -198,153 +198,12 @@ Ask: do the leads have the problem and the money?
 | Yes, but they don't buy | Sales. |
 | Cost within the usual range, still losing money | The business model. |
 
-## Part 3: Agencies
-
-Treat an agency as a teacher for a limited time, not a permanent vendor.
-
-Why long retainers often disappoint: a senior person starts strong, moves to newer clients, a junior takes over, results slide, and the cycle repeats with the next agency.
-
-### The six-month transfer
-
-1. Decide whether you have the cash and a specific new channel in mind. With no spare cash, learn it yourself. A small solo business is better off learning to market and sell before paying anyone else to do it.
-2. Talk to five to ten agencies.
-3. Tell them openly: you want to learn how they do it, for about six months, you'll pay extra for explanations, then you'll move to lighter consulting.
-4. Set a firm internal deadline.
-5. Run your own team alongside until it beats the agency.
-6. Switch to consulting, then end it.
-
-### Who should use an agency at all
-
-- **Best use:** entering a new platform or method, where mistakes are costly and the agency already knows the basics.
-- **No spare cash:** learn it yourself.
-- **Tiny budget:** add the agency fee, the ad spend, and the fee for teaching, times six months. If losing all of it would hurt the business or the household, do not sign. A business making a few hundred dollars a month is in this group.
-- **Too little for a retainer, some cash to spend:** pay a specialist by the hour. They explain each choice while the user does the clicking in their own account. Once the user can do it unaided for a couple of sessions, stop. See "Buy how-to by the hour" in `hormozi-founder` (`parts/learning-and-practice.md`).
-- **The owner never wants to learn it, or the company is very large:** a normal done-for-you agency can be right. Then lean harder on the checks below.
-
-### Agency extras
-
-- **Money or time?** Entering a new skill or platform costs one or the other. With little money, learn one platform yourself, get cash coming in, then pay to learn the next one faster.
-- **Two phases.** A basic, cheaper agency for a few months teaches the fundamentals and sets a steady rhythm. When the user wants more than it can give, part on good terms. Then a specialist agency, hired openly as a teacher using the six-month transfer.
-- **Why agencies accept the teaching deal.** They get a fixed commitment up front and an easy consulting fee afterwards. Say this when pitching it.
-- **Expect to pay twice for a while.** During handover the user pays the agency and their own team. Treat that as building a skill the business owns, not renting one that can be repriced or withdrawn.
-- **Work side by side.** Write the agency's choices and reasons into the business's own procedures. Have both teams make the same work and compare. The in-house team has one client and more context, so it should end up ahead.
-- **Count down.** Tell both sides the end date and how many months remain.
-- **If the date arrives and the in-house team is still behind:** either the people are wrong, or the agency is not teaching everything. If the people are right and the skill is simply hard, extend until the team matches the agency, then stop.
-- **Wind down kindly.** Move to light consulting. When the calls stop teaching anything new, end it.
-- **Zero-effort deals are different.** If an agency can reuse what the user already makes with no time from the user, that can be worth keeping without the teaching step.
-
-### Signs of a good agency
-
-A referral from someone you trust, known clients with results, a waiting list, honest expectations, a long-term plan, clear lists of what they need from you, regular updates, simple reporting tied to results, and a strong offer. Good agencies tend to cost more, but costly doesn't prove good.
-
-Three more checks:
-
-- **Do they want what you want?** An agency chasing viral views will not protect a brand, and one built on quick tricks has no plan for later. Ask: "What would you be proud of after a year?"
-- **Can you do your part?** Get their list of what they need, when, and why. If the user cannot keep it up, do not sign.
-- **Ask the good ones for names.** When a strong agency does not offer what the user needs, ask who they rate as highly for it.
-
-### Two tests before signing
-
-**Keep ownership in the user's name.** Before work starts, get it in writing that the user owns the ad accounts, pages, website, tracking data, customer lists, and finished ads, with the agency given access. Also agree the notice period, what is handed over at the end, and who approves spending. Otherwise leaving the agency can mean starting from nothing.
-
-The same two tests work for any outside expert. Both must pass.
-
-1. **Intent: are they working for your result?** Ask how they get paid, then work out what they earn under each outcome. A fee that looks tied to your results often is not. If their pay barely changes whether you do well or badly, ask to change the terms so more of it depends on the result you care about.
-2. **Skill: can they deliver?** You cannot judge the first one you meet. Speak to several. Read a little on the topic first so you can follow the answers. Take what one says to the next ("someone else told me this, what do you make of it?"). The ones with real depth show quickly.
-
-If forced to choose, solid intent with good skill beats top skill with doubtful intent.
-
-**Choosing an agency: talk to about ten.** Picking from two is an uninformed choice. Keep going until the calls stop teaching anything new.
-
-- **Good sign:** without being asked, they talk about what happens after the lead. Which page and offer the lead sees, how fast to call, the script, how to get more people to show up. Some will work the leads for the user. One that never raises this is a warning.
-- **State the deal up front.** If nothing shows in the first month, the user leaves. Agree what "something" means, because search ranking and long sales take more than a month to show. For those, judge the first month on work delivered and early signs. Say truthfully whether the user plans to stay or to learn and take over, and that a handover would be paid for. Never promise years while planning to leave in six months. If they refuse, ask the next one.
-- **By channel, for a local firm.** His view in 2024, and platforms change: use a vendor first for search ads and search ranking. Bring local social ads in-house early, with a keen junior on an incentive, because local ads wear out within weeks and vendors rarely refresh them fast enough for small accounts.
-
-**Give an agency a target number.** Agencies tend to set ad budgets by what a typical client in the trade can afford. If the user's customer is worth far more than the trade average, for example because they sell packages where others sell single visits, the agency will underspend unless told otherwise.
-
-1. Give a target cost per customer or per lead and say: "Spend as much as you can while staying under this."
-2. Keep two numbers: the one told to the agency and the true limit, with a cushion between, because spend tends to overshoot. Narrow the cushion as trust grows.
-3. Ask them to widen the search terms or audiences.
-
-Being able to pay more per customer than rivals can raise volume by much more than the extra cost, since the user now outbids most of them. While returns are strong and the agency is doing the work well, bringing it in-house can wait. This is the exception to the six-month transfer: keep learning, but do not break a channel that pays just to meet a date. The limit must come from real customer value and cash timing. Work it out in `hormozi-money`.
-
-## Part 4: Affiliates
-
-Affiliates are other businesses with audiences who promote your offer for a share. Adding new ones each month stacks, where one-off customers level off.
-
-**The limit on stacking.** It lasts only while affiliates keep selling. Active affiliates level off at about new ones per month × months each stays active. Made-up example: five new a month who each stay active for ten months levels off near 50. So keeping them active matters as much as signing them.
-
-Expect a slow start. Affiliates need time to learn the offer and begin selling, so judge the program on how many have made a first sale, not on revenue in the first weeks.
-
-### Six steps
-
-1. **Find them.** Who already sells to your buyers? Ask what buyers purchase, where they go, what they enjoy, and who employs them. Start with businesses the user already knows, then reach out to the rest.
-2. **Make them an offer.** Either a new way to earn or a new free thing to give their audience. A strong pitch covers four points: more income from customers they already have, a product those customers already want, nothing to build or support, and a quick start. Then remove hidden work: list every task the affiliate would face and do it for them.
-3. **Qualify them.** Have them try the product at a low price and learn it with a short training or test. Using it lets them recommend it honestly. The training stops them promising things the user cannot deliver. Keep the bar low enough to clear quickly, because an early win keeps them going. A free sample or loan is safer than a required purchase, for the reasons in Guardrails.
-4. **Pay in three tiers.** Every tier is a rate on real sales to customers, not a payment for joining. See "Set the commission" below.
-5. **Launch.** Hint without revealing, then reveal with a date, then build up loudly as it nears.
-6. **Integrate.** Make the offer a fixed part of what they sell. See "Three ways to integrate" below.
-
-Start with 10 to 20 affiliates, refine the terms, launch, and integration with their feedback, then widen. Use what the first group did, and their true results, as the free material that attracts the next group.
-
-### Set the commission
-
-1. **Find the ceiling.** Work out the most the business can pay to win one sale. His guide is about a third of the gross profit on that customer. The cost of recruiting affiliates comes on top, so check "Is an affiliate worth it?" below.
-2. **Tier one, everyone who qualifies:** about a quarter of the ceiling.
-3. **Tier two, active:** about half. Base it on actions the affiliate controls, such as finishing the training and running one launch. Choose the actions the best affiliates took early.
-4. **Tier three, steady sellers:** the full ceiling, for holding a set sales level for a few months, and only while it holds.
-
-Made-up example: gross profit of $90 a sale gives a ceiling of $30, so the tiers pay $7.50, $15, and $30.
-
-**Before promising a rate:** pay only after the customer has paid and the refund period is over. If customers pay monthly, pay a share of each payment as it arrives, so commission never runs ahead of cash. Write down the rate, the payment date, how a sale is tracked, what affiliates may claim, and how either side can end it.
-
-Keep it to three tiers so anyone can follow it. At the lowest tier, product can replace cash: it is worth its full price to someone who uses it and costs the user less. One simple version is a free monthly supply for anyone who makes a small number of sales. Public recognition, such as a listing on the user's site, adds standing. As sales grow, most affiliates prefer money.
-
-### Three ways to integrate
-
-After the launch, build the offer into what the affiliate sells every week, so it does not depend on remembering to post.
-
-| Way | Affiliate does | User does | Fits |
-|---|---|---|---|
-| **Gives it away** | Bundles the user's free item with their own service | Delivers it, then offers the main service | A free first step that shows a need |
-| **Sells the small item** | Sells a low-cost workshop or trial and keeps all the money | Delivers it, then offers the main service | Affiliates who want income now |
-| **Sells the main offer** | Sells it alone or in a package | Delivers it and pays the commission | Simple offers with trusted affiliates |
-
-Made-up example: a bookkeeper offers a tax-readiness check. A business coach can include it free for every new client, sell it as a paid workshop, or sell the yearly bookkeeping package.
-
-Test one against another, because the best one differs by business. Tell customers who will deliver the item and that it may lead to an offer. In regulated work, check first whether a partner may sell, bundle, or share fees for the service at all. Another help: let affiliates put their own logo on the user's guides and templates to win leads of their own.
-
-### Is an affiliate worth it?
-
-Treat an affiliate as a customer with a cost and a lifetime value.
-
-```
-value of an affiliate = (their monthly sales x months active) - cost of goods - commission
-return                = value of an affiliate / cost to sign one up
-```
-
-Made-up example: a pet food brand spends $500 to sign up a groomer, who sells $1,000 a month for ten months. Of that $10,000, goods cost $4,000 and commission is $1,800. That leaves $4,200, a return of 8.4 to 1. Use real averages that include the affiliates who never sell.
-
-If the return is under about three to one, work on these in order:
-
-1. **Get more of them active.** This helps both sides of the sum. Use a launch, a clear first task, and tier two.
-2. **Keep them selling longer** with better integration.
-3. **Lower the cost of signing one up** with a better offer to affiliates.
-
-For designing the deal in depth (two offers, rewards that also serve the partner's audience, keeping partners active, placement inside a partner's welcome process) and for the launch timeline, open `parts/partners-and-launches.md`. For what to pay a referral partner and how to get more from each one, open `parts/partner-deals.md`. For deals with creators and people with audiences, open `parts/audience-partners.md`.
-
-People act in their own interest. Set the terms so that what is best for the partner is also what is best for the business.
-
-**When a lead partner asks for ownership.** Someone who will bring leads or run marketing may ask for a share of the company. Ask what they really want. Usually it is a share of what they create. That can be paid as a percentage of the sales their work brings in, written into a performance agreement, without handing over ownership. Anything involving ownership needs a lawyer.
-
 ## What to hand back
 
 Whichever part was run:
 
 - **Referrals:** the refer-minus-leave number, traits of the best customers, the first-days plan, the top complaint and fix, one way to ask, the reward.
 - **Employees:** the role and daily target, where to find them, the training sequence, the payroll scoreboard.
-- **Agencies:** budget, the one channel, the pitch, a shortlist, the internal deadline.
-- **Affiliates:** ideal partner, the offer to them, the qualification step, the commission ceiling and three tiers, launch outline, integration model, and the return per affiliate.
 
 ## Mistakes to call out
 
@@ -353,22 +212,14 @@ Whichever part was run:
 - Selling best-case stories as typical.
 - Ignoring payroll in lead cost.
 - Blaming staff for a business-model problem.
-- Hiring the first agency met, with no end date.
-- Affiliate terms with hidden work.
-- Counting affiliates signed up, not affiliates selling.
-- Paying affiliates for joining or for recruiting others.
 - Leaving wages out of the cost of paid ads.
 - Believing the problem is awareness when customers are not talking.
 - Asking for a testimonial or referral months after the win.
 - Expecting hires to match the founder.
 - Hiring out lead work the owner has never done.
-- Signing with an expert without checking how their pay lines up with the result.
 - Giving ownership for work that could be paid for by results.
 - A referral ask that lives in the owner's head, not in the process.
-- Hiding from an agency the plan to bring the work in-house.
 - Adding ad spend while far fewer customers refer than leave.
-- Choosing between only two agencies.
-- Letting an agency set the budget by the trade average.
 - Teaching recruits a method that depends on the owner's contacts.
 
 ## Guardrails

@@ -76,16 +76,16 @@ This skill has several parts. **Do not load them all.** Match what the user said
 | "Should I hire someone for sales or marketing?" "How do I find them?" | `parts/lead-getters.md` | Part 2: Employees |
 | "How do I train a new hire?" "Nobody does it as well as me" | `parts/lead-getters.md` | Train with document, demonstrate, duplicate |
 | "Is my team worth what I pay?" "My cost per customer is too high" | `parts/lead-getters.md` | Measure payroll like ad spend |
-| "Should I hire an agency?" "My agency isn't delivering" "How do I pick one?" | `parts/lead-getters.md` | Part 3: Agencies |
-| "How do I know if I can trust this agency or consultant?" "How should I pay them so they work for me?" | `parts/lead-getters.md` | Two tests before signing |
-| "How do I bring marketing in-house?" "How do I negotiate with an agency?" "My team is still worse than the agency" | `parts/lead-getters.md` | Agency extras |
+| "Should I hire an agency?" "My agency isn't delivering" "How do I pick one?" | `parts/agencies.md` | Part 3: Agencies |
+| "How do I know if I can trust this agency or consultant?" "How should I pay them so they work for me?" | `parts/agencies.md` | Two tests before signing |
+| "How do I bring marketing in-house?" "How do I negotiate with an agency?" "My team is still worse than the agency" | `parts/agencies.md` | Agency extras |
 | "My new hire isn't as good as me" "An employee wants to start a new channel" | `parts/lead-getters.md` | Who to hire; When a team member wants to build a channel |
-| "Someone wants equity to do my marketing" | `parts/lead-getters.md` | When a lead partner asks for ownership |
-| "Affiliate program" "How do I get partners to promote me?" "How much commission?" | `parts/lead-getters.md` | Part 4: Affiliates |
+| "Someone wants equity to do my marketing" | `parts/affiliates.md` | When a lead partner asks for ownership |
+| "Affiliate program" "How do I get partners to promote me?" "How much commission?" | `parts/affiliates.md` | Part 4: Affiliates |
 | "How do I know if my product will grow without ads?" "We need cheaper leads" "Should I spend more on ads?" | `parts/lead-getters.md` | The referral-to-churn ratio |
 | "Should I recruit more agents or get more leads for the ones I have?" "New reps can't generate their own business" | `parts/lead-getters.md` | Teach recruits the method most of them can do |
-| "I've been burned by three agencies" "In-house or agency for marketing?" | `parts/lead-getters.md` | Choosing an agency: talk to about ten |
-| "My agency says my budget is fine, should I spend more?" "What number should I give my media buyer?" "How do I manage my ad agency?" | `parts/lead-getters.md` | Give an agency a target number |
+| "I've been burned by three agencies" "In-house or agency for marketing?" | `parts/agencies.md` | Choosing an agency: talk to about ten |
+| "My agency says my budget is fine, should I spend more?" "What number should I give my media buyer?" "How do I manage my ad agency?" | `parts/agencies.md` | Give an agency a target number |
 | "My referral programme isn't working" "Nobody refers me even though I pay 20%" | `parts/referral-plays.md` | Three mistakes with referral programmes |
 | "How do I get referrals without being awkward?" "A customer asked for a discount" "My staff forget to ask for referrals" | `parts/referral-plays.md` | Sharper wording for each ask |
 | "What can I run over the holidays?" "I ran a referral promo and nobody new came in" | `parts/referral-plays.md` | The gift card play |
@@ -157,15 +157,15 @@ This skill has several parts. **Do not load them all.** Match what the user said
 | "How big should my referral reward be?" "How much can I pay for a referral from a customer?" | `parts/lead-getters.md` | Size the reward from what a customer costs now |
 | "Can I give new customers a gift card for a friend?" | `parts/lead-getters.md` | The gift card at sign-up |
 | "We keep missing our goal because we can't hire fast enough" | `parts/lead-getters.md` | Both sides must grow together |
-| "Is an agency right for my size?" "I can't afford an agency retainer" | `parts/lead-getters.md` | Who should use an agency at all |
-| "How should I set up commission tiers?" "How much should I pay affiliates?" | `parts/lead-getters.md` | Set the commission |
-| "What should my affiliates actually sell?" "How do I keep affiliates selling after the launch?" | `parts/lead-getters.md` | Three ways to integrate |
-| "Are affiliates worth it?" "What does it cost to get an affiliate?" | `parts/lead-getters.md` | Is an affiliate worth it? |
-| "Will affiliates keep growing my business?" "My affiliates haven't sold anything yet" | `parts/lead-getters.md` | The limit on stacking |
+| "Is an agency right for my size?" "I can't afford an agency retainer" | `parts/agencies.md` | Who should use an agency at all |
+| "How should I set up commission tiers?" "How much should I pay affiliates?" | `parts/affiliates.md` | Set the commission |
+| "What should my affiliates actually sell?" "How do I keep affiliates selling after the launch?" | `parts/affiliates.md` | Three ways to integrate |
+| "Are affiliates worth it?" "What does it cost to get an affiliate?" | `parts/affiliates.md` | Is an affiliate worth it? |
+| "Will affiliates keep growing my business?" "My affiliates haven't sold anything yet" | `parts/affiliates.md` | The limit on stacking |
 | "Should I set up referrals or affiliates before I have customers?" | `parts/lead-getters.md` | Too early for this part? |
 | "Is it allowed to pay for referrals in my field?" "Can a clinic or broker reward referrals?" | `parts/lead-getters.md` | Check the field before offering any reward |
 | "Can I afford to hire someone to get leads?" | `parts/lead-getters.md` | Can the user afford the first hire? |
-| "Who owns the ad account if I leave my agency?" "My agency won't give me my data" | `parts/lead-getters.md` | Keep ownership in the user's name |
+| "Who owns the ad account if I leave my agency?" "My agency won't give me my data" | `parts/agencies.md` | Keep ownership in the user's name |
 | "What stage is my business at?" "Where am I on the scaling roadmap?" "Do freelancers count as my team size?" | `parts/stage-roadmap.md` | Place the business |
 | "What are the stages of growing a business?" "What changes for me as we hire more people?" | `parts/stage-roadmap.md` | The ten stages |
 | "Should I be preparing for the next stage?" "I keep learning about things for bigger companies" | `parts/stage-roadmap.md` | Fix the stage you are in before the next one |
@@ -177,71 +177,71 @@ This skill has several parts. **Do not load them all.** Match what the user said
 | "What does the roadmap say to do before I have any customers?" "What stage am I at with just an idea and no money?" "What comes first when nothing is happening yet?" | `parts/stages-0-2-starting.md` | Stage 0: Improvise |
 | "What stage am I at if people use it free but nobody pays?" "What does the roadmap say about going from free users to a first paying customer?" "What do I agree with a freelancer before they start?" | `parts/stages-0-2-starting.md` | Stage 1: Monetize |
 | "I work alone and customers come in bursts" "I stop marketing when I get busy" "Is my freelancer really an employee?" | `parts/stages-0-2-starting.md` | Stage 2: Advertise |
-| "I just hired my first employee, now what?" "I have more work than I can handle and 1 to 4 staff" | `parts/stages-3-5-first-team.md` | Stage 3: First employees |
-| "How do I write a job description?" "Nobody good applies to my job post" | `parts/stages-3-5-first-team.md` | Write the job post like an ad |
-| "How do I sort through resumes?" "Is this candidate overqualified for a small company?" | `parts/stages-3-5-first-team.md` | Sort applications against a written list |
-| "Everything in my product is cracking, what do I fix first?" "I'm busy with small fixes and nothing changes" (1 to 4 staff) | `parts/stages-3-5-first-team.md` | Fix one big product problem |
-| "I pay for tools nobody uses" "How do I set up payroll for my first staff?" | `parts/stages-3-5-first-team.md` | The other functions at stage 3 |
-| "Customers owe me money and nobody chases it" "I keep forgetting to pay bills" | `parts/stages-3-5-first-team.md` | Money in, money out |
-| "I have 5 to 9 employees and we serve everyone" | `parts/stages-3-5-first-team.md` | Stage 4: Narrow to your best customers |
-| "How do I niche down a business that already has customers and a team?" "Clients keep asking us to do extra things" | `parts/stages-3-5-first-team.md` | Choose, then re-aim everything |
-| "Should my small team work on show rate or close rate first?" "Which sales numbers should a small team track by hand?" | `parts/stages-3-5-first-team.md` | Work on attendance before closing skill |
-| "How do I calculate NPS from survey answers?" "What is CSAT?" "How do I work out revenue churn?" | `parts/stages-3-5-first-team.md` | Three simple customer scores |
-| "Customers have to repeat themselves to my staff" "What shared tools does a small team need?" | `parts/stages-3-5-first-team.md` | One memory for the whole company |
-| "What interview process should a small company use?" "Should I check references?" | `parts/stages-3-5-first-team.md` | Two-step interviews and real reference checks |
-| "What goes in an employee handbook?" "Staff don't know the rules on time off" | `parts/stages-3-5-first-team.md` | Write the rules down |
-| "What's the difference between a P&L and cash flow?" "Random one-off expenses keep hitting us" | `parts/stages-3-5-first-team.md` | See the money two ways |
-| "I have 10 to 19 employees and customers buy once and leave" | `parts/stages-3-5-first-team.md` | Stage 5: Give customers a second thing to buy |
-| "What is the crazy eight?" "What second product should I make?" | `parts/stages-3-5-first-team.md` | Find the second product: eight ways |
-| "How many times should I offer the upgrade?" "What is an ascension path?" | `parts/stages-3-5-first-team.md` | Plan up to five moments to offer it |
-| "How much more can I spend on ads now I have an upsell?" | `parts/stages-3-5-first-team.md` | Reset what you can pay for a customer |
-| "Sales promises things we can't deliver" "How do I run a game tape meeting across departments?" | `parts/stages-3-5-first-team.md` | Fix promises that delivery cannot keep |
-| "Customers get different answers from different staff" "How do I make a customer service playbook?" | `parts/stages-3-5-first-team.md` | Same question, same answer |
-| "Should I buy laptops for my staff?" "An employee left with our files" | `parts/stages-3-5-first-team.md` | Company-owned tools |
-| "Should I promote from within?" "How do I trial someone as a manager?" | `parts/stages-3-5-first-team.md` | Promote on proof, not convenience |
-| "What's the process for firing someone on a team of 10 to 19?" | `parts/stages-3-5-first-team.md` | A fair process for letting someone go |
-| "How do I budget for big expenses coming up?" "How much can I put back into growth?" | `parts/stages-3-5-first-team.md` | Know what you can reinvest |
-| "What do I need in place before my first employee starts?" | `parts/stages-3-5-first-team.md` | Before the first employee starts |
-| "We have 30 employees and growth has stalled" "We keep adding people and nothing improves" | `parts/stages-6-7-systems.md` | Stage 6: Optimize (about 20 to 49 people) |
-| "Both our products have a long list of problems" "I want every department to be perfect" | `parts/stages-6-7-systems.md` | Product: one repair list for both products |
-| "All our ads look the same and they're tiring out" "Cold traffic isn't converting any more" (20 to 49 staff) | `parts/stages-6-7-systems.md` | Marketing: more kinds of ads, not only more ads |
-| "My reps hate call reviews" "Close rate is all over the place between reps" | `parts/stages-6-7-systems.md` | Sales: train the team, not just the new hire |
-| "Churn went up and I don't know why" "How do I read churn by cohort?" "Is one rep causing the cancellations?" | `parts/stages-6-7-systems.md` | Customer service: find out exactly who is leaving |
-| "An employee left and still has our logins" "A supplier emailed us new bank details" "Basic security for a small team" | `parts/stages-6-7-systems.md` | IT: control who can get into what |
-| "How do I headhunt a director?" "What do I write to someone who already has a job?" "How many interviews for a manager?" | `parts/stages-6-7-systems.md` | Recruiting: go and get people who are not looking |
-| "Should we offer benefits?" "How do I pick a health plan for staff?" "How do I structure pay for directors?" | `parts/stages-6-7-systems.md` | HR: benefits and leader pay |
-| "We spend to grow but I can't see the return" "Which department makes us money?" "What insurance should we think about?" | `parts/stages-6-7-systems.md` | Finance: see the return on each part |
-| "We have 70 staff and everything is a mess" "Nobody knows where anything is" "Which founder should be CEO?" | `parts/stages-6-7-systems.md` | Stage 7: Categorize (about 50 to 99 people) |
-| "We have executives now, can we run five goals?" | `parts/stages-6-7-systems.md` | Do one bigger thing, not five things |
-| "We sell too many different packages" "New reps can't learn our whole product list" | `parts/stages-6-7-systems.md` | Shrink the menu to two choices |
-| "How do I pay for a second marketing channel?" "Which channel is the least risky to add?" "Who should run the new channel?" | `parts/stages-6-7-systems.md` | Marketing: pay for a second channel before starting it |
-| "How do I set shifts for a big sales team?" "Booked leads all get treated differently" | `parts/stages-6-7-systems.md` | Sales: stop wasting the leads you have |
-| "Support is always firefighting" "What should trigger a review or upsell request?" | `parts/stages-6-7-systems.md` | Customer service: from putting out fires to a planned path |
-| "Our files are everywhere" "Do we need a backup?" | `parts/stages-6-7-systems.md` | IT: one home for files, with a spare copy |
-| "Do we need an ATS?" "Good candidates take other jobs before we decide" "How do I choose a recruiting firm?" | `parts/stages-6-7-systems.md` | Recruiting: one pipeline for candidates |
-| "Do we need an HR system?" "Our culture is slipping as we grow" | `parts/stages-6-7-systems.md` | HR: one record for every employee |
-| "I approve every expense" "How do I set department budgets?" "Should my directors have company cards?" | `parts/stages-6-7-systems.md` | Finance: rules for spending without asking |
-| "We have 150 employees and it's getting messy" "We just passed 100 people" | `parts/stages-8-9-leaders-and-exit.md` | Stage 8: Specialize (about 100 to 249 people) |
-| "Our product has too many features now" "Customers are overwhelmed by everything we added" (100+ staff) | `parts/stages-8-9-leaders-and-exit.md` | Product: cut back to the core |
-| "Our brand message is getting watered down" "Every campaign says something different" (100+ staff) | `parts/stages-8-9-leaders-and-exit.md` | Marketing: one message, many wrappings |
-| "How do I route leads across a big sales team?" "My top closers are lost among average reps" (100+ staff) | `parts/stages-8-9-leaders-and-exit.md` | Sales: match reps to leads |
-| "Customers with two of our products get conflicting messages" "Which product should we sell first?" "Can people skip straight to our premium product?" | `parts/stages-8-9-leaders-and-exit.md` | Customer service: untangle the customer paths |
-| "Every department wants its own software" "IT is swamped with requests" "Should we sell our internal tool as software?" | `parts/stages-8-9-leaders-and-exit.md` | IT: tools and tech help by department |
-| "Every recruiter has a different standard" "How do I set up interview panels and scoring?" "Should the founder still interview everyone?" | `parts/stages-8-9-leaders-and-exit.md` | Recruiting: one hiring standard |
-| "I can't see how each team is doing any more" "How do I keep the culture past 100 people?" | `parts/stages-8-9-leaders-and-exit.md` | HR: see every team's health |
-| "We're paying too much for vendors and subscriptions" "Should we audit our own books?" | `parts/stages-8-9-leaders-and-exit.md` | Finance: stop overpaying, guard the cash |
-| "We have 300 employees and growth has flattened" "What does a chairman do?" | `parts/stages-8-9-leaders-and-exit.md` | Stage 9: Capitalize (about 250 to 499 people) |
-| "Our main product is mature, what's next?" "How do we pick our next big product?" | `parts/stages-8-9-leaders-and-exit.md` | Product: leave the earner alone and pick the next one |
-| "Should we buy a company or build it ourselves?" "Build versus acquire" | `parts/stages-8-9-leaders-and-exit.md` | Buy it or build it |
-| "We can't tell which channel the sale came from any more" "How much should a big company spend on brand?" | `parts/stages-8-9-leaders-and-exit.md` | Marketing: brand first, one combined number |
-| "How do we check ads are compliant before they go out?" "Do we need a compliance person?" | `parts/stages-8-9-leaders-and-exit.md` | Marketing compliance checklist |
-| "Reps can't learn all our products" "Should I split sales by territory or product?" | `parts/stages-8-9-leaders-and-exit.md` | Sales: teams by product, lead, and process |
-| "Customers keep getting passed around support" "How do I set up support tiers?" | `parts/stages-8-9-leaders-and-exit.md` | Customer service: support tiers |
-| "Do we need an ERP?" "We've outgrown our CRM" | `parts/stages-8-9-leaders-and-exit.md` | IT: a tech team per line, and bigger software |
-| "Top executives ignore our recruiters" "How do I win over a star who already has a great job?" | `parts/stages-8-9-leaders-and-exit.md` | Recruiting: the founder courts rare people |
-| "Who do we need to hire over the next 18 months?" "Workforce planning" "RACI chart" | `parts/stages-8-9-leaders-and-exit.md` | HR: the 12 to 18 month people plan |
-| "We have 250+ staff, how do I get the company sale-ready even if I keep it?" "What is a banker audit?" "How do I get ready to raise money or borrow for a big bet?" | `parts/stages-8-9-leaders-and-exit.md` | Finance: get sale-ready, even if you keep it |
-| "How much should we risk on a new product line?" "When do we give up on a big bet?" (250+ staff) | `parts/stages-8-9-leaders-and-exit.md` | Set the stop rule before the money moves |
+| "I just hired my first employee, now what?" "I have more work than I can handle and 1 to 4 staff" | `parts/stage-3-stabilize.md` | Stage 3: First employees |
+| "How do I write a job description?" "Nobody good applies to my job post" | `parts/stage-3-stabilize.md` | Write the job post like an ad |
+| "How do I sort through resumes?" "Is this candidate overqualified for a small company?" | `parts/stage-3-stabilize.md` | Sort applications against a written list |
+| "Everything in my product is cracking, what do I fix first?" "I'm busy with small fixes and nothing changes" (1 to 4 staff) | `parts/stage-3-stabilize.md` | Fix one big product problem |
+| "I pay for tools nobody uses" "How do I set up payroll for my first staff?" | `parts/stage-3-stabilize.md` | The other functions at stage 3 |
+| "Customers owe me money and nobody chases it" "I keep forgetting to pay bills" | `parts/stage-3-stabilize.md` | Money in, money out |
+| "I have 5 to 9 employees and we serve everyone" | `parts/stage-4-prioritize.md` | Stage 4: Narrow to your best customers |
+| "How do I niche down a business that already has customers and a team?" "Clients keep asking us to do extra things" | `parts/stage-4-prioritize.md` | Choose, then re-aim everything |
+| "Should my small team work on show rate or close rate first?" "Which sales numbers should a small team track by hand?" | `parts/stage-4-prioritize.md` | Work on attendance before closing skill |
+| "How do I calculate NPS from survey answers?" "What is CSAT?" "How do I work out revenue churn?" | `parts/stage-4-prioritize.md` | Three simple customer scores |
+| "Customers have to repeat themselves to my staff" "What shared tools does a small team need?" | `parts/stage-4-prioritize.md` | One memory for the whole company |
+| "What interview process should a small company use?" "Should I check references?" | `parts/stage-4-prioritize.md` | Two-step interviews and real reference checks |
+| "What goes in an employee handbook?" "Staff don't know the rules on time off" | `parts/stage-4-prioritize.md` | Write the rules down |
+| "What's the difference between a P&L and cash flow?" "Random one-off expenses keep hitting us" | `parts/stage-4-prioritize.md` | See the money two ways |
+| "I have 10 to 19 employees and customers buy once and leave" | `parts/stage-5-productize.md` | Stage 5: Give customers a second thing to buy |
+| "What is the crazy eight?" "What second product should I make?" | `parts/stage-5-productize.md` | Find the second product: eight ways |
+| "How many times should I offer the upgrade?" "What is an ascension path?" | `parts/stage-5-productize.md` | Plan up to five moments to offer it |
+| "How much more can I spend on ads now I have an upsell?" | `parts/stage-5-productize.md` | Reset what you can pay for a customer |
+| "Sales promises things we can't deliver" "How do I run a game tape meeting across departments?" | `parts/stage-5-productize.md` | Fix promises that delivery cannot keep |
+| "Customers get different answers from different staff" "How do I make a customer service playbook?" | `parts/stage-5-productize.md` | Same question, same answer |
+| "Should I buy laptops for my staff?" "An employee left with our files" | `parts/stage-5-productize.md` | Company-owned tools |
+| "Should I promote from within?" "How do I trial someone as a manager?" | `parts/stage-5-productize.md` | Promote on proof, not convenience |
+| "What's the process for firing someone on a team of 10 to 19?" | `parts/stage-5-productize.md` | A fair process for letting someone go |
+| "How do I budget for big expenses coming up?" "How much can I put back into growth?" | `parts/stage-5-productize.md` | Know what you can reinvest |
+| "What do I need in place before my first employee starts?" | `parts/stage-3-stabilize.md` | Before the first employee starts |
+| "We have 30 employees and growth has stalled" "We keep adding people and nothing improves" | `parts/stage-6-optimize.md` | Stage 6: Optimize (about 20 to 49 people) |
+| "Both our products have a long list of problems" "I want every department to be perfect" | `parts/stage-6-optimize.md` | Product: one repair list for both products |
+| "All our ads look the same and they're tiring out" "Cold traffic isn't converting any more" (20 to 49 staff) | `parts/stage-6-optimize.md` | Marketing: more kinds of ads, not only more ads |
+| "My reps hate call reviews" "Close rate is all over the place between reps" | `parts/stage-6-optimize.md` | Sales: train the team, not just the new hire |
+| "Churn went up and I don't know why" "How do I read churn by cohort?" "Is one rep causing the cancellations?" | `parts/stage-6-optimize.md` | Customer service: find out exactly who is leaving |
+| "An employee left and still has our logins" "A supplier emailed us new bank details" "Basic security for a small team" | `parts/stage-6-optimize.md` | IT: control who can get into what |
+| "How do I headhunt a director?" "What do I write to someone who already has a job?" "How many interviews for a manager?" | `parts/stage-6-optimize.md` | Recruiting: go and get people who are not looking |
+| "Should we offer benefits?" "How do I pick a health plan for staff?" "How do I structure pay for directors?" | `parts/stage-6-optimize.md` | HR: benefits and leader pay |
+| "We spend to grow but I can't see the return" "Which department makes us money?" "What insurance should we think about?" | `parts/stage-6-optimize.md` | Finance: see the return on each part |
+| "We have 70 staff and everything is a mess" "Nobody knows where anything is" "Which founder should be CEO?" | `parts/stage-7-categorize.md` | Stage 7: Categorize (about 50 to 99 people) |
+| "We have executives now, can we run five goals?" | `parts/stage-7-categorize.md` | Do one bigger thing, not five things |
+| "We sell too many different packages" "New reps can't learn our whole product list" | `parts/stage-7-categorize.md` | Shrink the menu to two choices |
+| "How do I pay for a second marketing channel?" "Which channel is the least risky to add?" "Who should run the new channel?" | `parts/stage-7-categorize.md` | Marketing: pay for a second channel before starting it |
+| "How do I set shifts for a big sales team?" "Booked leads all get treated differently" | `parts/stage-7-categorize.md` | Sales: stop wasting the leads you have |
+| "Support is always firefighting" "What should trigger a review or upsell request?" | `parts/stage-7-categorize.md` | Customer service: from putting out fires to a planned path |
+| "Our files are everywhere" "Do we need a backup?" | `parts/stage-7-categorize.md` | IT: one home for files, with a spare copy |
+| "Do we need an ATS?" "Good candidates take other jobs before we decide" "How do I choose a recruiting firm?" | `parts/stage-7-categorize.md` | Recruiting: one pipeline for candidates |
+| "Do we need an HR system?" "Our culture is slipping as we grow" | `parts/stage-7-categorize.md` | HR: one record for every employee |
+| "I approve every expense" "How do I set department budgets?" "Should my directors have company cards?" | `parts/stage-7-categorize.md` | Finance: rules for spending without asking |
+| "We have 150 employees and it's getting messy" "We just passed 100 people" | `parts/stage-8-specialize.md` | Stage 8: Specialize (about 100 to 249 people) |
+| "Our product has too many features now" "Customers are overwhelmed by everything we added" (100+ staff) | `parts/stage-8-specialize.md` | Product: cut back to the core |
+| "Our brand message is getting watered down" "Every campaign says something different" (100+ staff) | `parts/stage-8-specialize.md` | Marketing: one message, many wrappings |
+| "How do I route leads across a big sales team?" "My top closers are lost among average reps" (100+ staff) | `parts/stage-8-specialize.md` | Sales: match reps to leads |
+| "Customers with two of our products get conflicting messages" "Which product should we sell first?" "Can people skip straight to our premium product?" | `parts/stage-8-specialize.md` | Customer service: untangle the customer paths |
+| "Every department wants its own software" "IT is swamped with requests" "Should we sell our internal tool as software?" | `parts/stage-8-specialize.md` | IT: tools and tech help by department |
+| "Every recruiter has a different standard" "How do I set up interview panels and scoring?" "Should the founder still interview everyone?" | `parts/stage-8-specialize.md` | Recruiting: one hiring standard |
+| "I can't see how each team is doing any more" "How do I keep the culture past 100 people?" | `parts/stage-8-specialize.md` | HR: see every team's health |
+| "We're paying too much for vendors and subscriptions" "Should we audit our own books?" | `parts/stage-8-specialize.md` | Finance: stop overpaying, guard the cash |
+| "We have 300 employees and growth has flattened" "What does a chairman do?" | `parts/stage-9-capitalize.md` | Stage 9: Capitalize (about 250 to 499 people) |
+| "Our main product is mature, what's next?" "How do we pick our next big product?" | `parts/stage-9-capitalize.md` | Product: leave the earner alone and pick the next one |
+| "Should we buy a company or build it ourselves?" "Build versus acquire" | `parts/stage-9-capitalize.md` | Buy it or build it |
+| "We can't tell which channel the sale came from any more" "How much should a big company spend on brand?" | `parts/stage-9-capitalize.md` | Marketing: brand first, one combined number |
+| "How do we check ads are compliant before they go out?" "Do we need a compliance person?" | `parts/stage-9-capitalize.md` | Marketing compliance checklist |
+| "Reps can't learn all our products" "Should I split sales by territory or product?" | `parts/stage-9-capitalize.md` | Sales: teams by product, lead, and process |
+| "Customers keep getting passed around support" "How do I set up support tiers?" | `parts/stage-9-capitalize.md` | Customer service: support tiers |
+| "Do we need an ERP?" "We've outgrown our CRM" | `parts/stage-9-capitalize.md` | IT: a tech team per line, and bigger software |
+| "Top executives ignore our recruiters" "How do I win over a star who already has a great job?" | `parts/stage-9-capitalize.md` | Recruiting: the founder courts rare people |
+| "Who do we need to hire over the next 18 months?" "Workforce planning" "RACI chart" | `parts/stage-9-capitalize.md` | HR: the 12 to 18 month people plan |
+| "We have 250+ staff, how do I get the company sale-ready even if I keep it?" "What is a banker audit?" "How do I get ready to raise money or borrow for a big bet?" | `parts/stage-9-capitalize.md` | Finance: get sale-ready, even if you keep it |
+| "How much should we risk on a new product line?" "When do we give up on a big bet?" (250+ staff) | `parts/stage-9-capitalize.md` | Set the stop rule before the money moves |
 
 ## If it isn't clear which part
 

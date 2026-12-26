@@ -49,8 +49,8 @@ Used in: `hormozi-leads`, `hormozi-scale`
 | 9 More Better New | Full | scale / scale-leads |
 | 10 Referral Playbook | Full | scale / lead-getters |
 | 11 Employees | Full | scale / lead-getters |
-| 12 Agencies | Full | scale / lead-getters |
-| 13 Affiliate Playbook | Full | scale / lead-getters |
+| 12 Agencies | Full | scale / agencies |
+| 13 Affiliate Playbook | Full | scale / affiliates |
 | 14 Open To Goal | Full | scale / scale-leads |
 | 15 The Roadmap | Full | scale / scale-leads, mentor |
 | 16 Recap | Full | mentor |
@@ -99,7 +99,7 @@ Used in: `hormozi-money`
 ## $100M Scaling Roadmap course
 
 Source: https://www.acquisition.com/training/scalingstart
-Used in: `hormozi-scale` (five stage parts). Read on 2026-12-26 from the full written transcript on each lesson page. The pages themselves leave out a few short promotional passages and mark them as omitted.
+Used in: `hormozi-scale` (the roadmap part and eight stage parts). Read on 2026-12-26 from the full written transcript on each lesson page. The pages themselves leave out a few short promotional passages and mark them as omitted.
 
 | Lesson | Coverage | Part |
 |---|---|---|
@@ -108,13 +108,13 @@ Used in: `hormozi-scale` (five stage parts). Read on 2026-12-26 from the full wr
 | Stage 0 Improvise | Full | stages-0-2-starting |
 | Stage 1 Monetize | Full | stages-0-2-starting |
 | Stage 2 Advertise | Full | stages-0-2-starting |
-| Stage 3 Stabilize | Full | stages-3-5-first-team |
-| Stage 4 Prioritize | Full | stages-3-5-first-team |
-| Stage 5 Productize | Full | stages-3-5-first-team |
-| Stage 6 Optimize | Full | stages-6-7-systems |
-| Stage 7 Categorize | Full | stages-6-7-systems |
-| Stage 8 Specialize | Full | stages-8-9-leaders-and-exit |
-| Stage 9 Capitalize | Full | stages-8-9-leaders-and-exit |
+| Stage 3 Stabilize | Full | stage-3-stabilize |
+| Stage 4 Prioritize | Full | stage-4-prioritize |
+| Stage 5 Productize | Full | stage-5-productize |
+| Stage 6 Optimize | Full | stage-6-optimize |
+| Stage 7 Categorize | Full | stage-7-categorize |
+| Stage 8 Specialize | Full | stage-8-specialize |
+| Stage 9 Capitalize | Full | stage-9-capitalize |
 | Free Bonus | Empty | - |
 
 ## YouTube: Alex Hormozi channel

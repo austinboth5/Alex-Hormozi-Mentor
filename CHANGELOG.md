@@ -6,14 +6,15 @@ What changed and when. Newest first.
 
 - Read the 23 course lessons that were only half read before. The full written transcript is on each lesson page, so every lesson in the Offers, Leads and Money Models courses is now read in full.
 - Studied the free $100M Scaling Roadmap course for the first time (the overview and all ten stages).
-- `hormozi-scale`: five new parts on the scaling roadmap by team size: placing a business on the map, stages 0 to 2 (starting), 3 to 5 (first team), 6 to 7 (systems), and 8 to 9 (leaders and getting sale-ready). `hormozi-mentor` now hands stage and team-size questions to it.
+- `hormozi-scale`: nine new parts on the scaling roadmap by team size: placing a business on the map, stages 0 to 2 (starting), and one part each for stages 3 to 9, so a question about one stage opens only that stage. `hormozi-mentor` now hands stage and team-size questions to it.
 - `hormozi-scale`: `scale-leads` and `lead-getters` filled out from the full lessons: setting an Open to Goal target, knowing when a channel is used up, test rules, what a referral costs the customer, sizing a referral reward, when an agency fits, affiliate commissions and their limits.
 - `hormozi-offers`: `offer-builder` and `offer-enhancers` filled out: the coverage check, where to spend costly delivery, partner bonuses, limits on bonuses, the guarantee sum, conditional guarantees, stacking two guarantees, all-sales-final, naming.
 - `hormozi-leads`: `lead-magnets`, `outreach`, `content` and `paid-ads` filled out: finding where a magnet breaks, warm and cold outreach line by line, voicemail, benchmarks, why a post falls flat, where an ask goes, studying ads before writing, what to do when a test loses money, and whether the ads or the business model is the problem.
 - `hormozi-money`: `upsells-downsells` and `continuity` filled out: building an add-on menu, payment plans and missed payments, trials with conditions, feature downsells, the continuity bonus, and discount structures.
 - Reviewers then checked every new section for gaps and edge cases (no money, no customers, local versus online, regulated fields, outside the US) and fixed what they found.
 - Where a lesson's wording could mislead a buyer, the skills teach an honest version and say why. New source disagreements are listed in `SOURCES.md`.
-- About 150 new lookup rows and 100 new test phrases.
+- `hormozi-scale`: agencies and affiliates moved out of `lead-getters` into their own parts, `agencies` and `affiliates`, to keep each part short.
+- About 165 new lookup rows and 110 new test phrases.
 
 ## 0.5.0 (2026-12-26)
 

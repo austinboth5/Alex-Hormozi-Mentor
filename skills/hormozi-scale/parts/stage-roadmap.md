@@ -114,9 +114,13 @@ When they disagree, do not average them. Use team size for questions about peopl
 | Stage | Open |
 |---|---|
 | 0, 1, 2 | `parts/stages-0-2-starting.md` |
-| 3, 4, 5 | `parts/stages-3-5-first-team.md` |
-| 6, 7 | `parts/stages-6-7-systems.md` |
-| 8, 9 | `parts/stages-8-9-leaders-and-exit.md` |
+| 3 | `parts/stage-3-stabilize.md` |
+| 4 | `parts/stage-4-prioritize.md` |
+| 5 | `parts/stage-5-productize.md` |
+| 6 | `parts/stage-6-optimize.md` |
+| 7 | `parts/stage-7-categorize.md` |
+| 8 | `parts/stage-8-specialize.md` |
+| 9 | `parts/stage-9-capitalize.md` |
 
 Open one. If the user sits on a border, open the lower stage and check that it is finished.
 
