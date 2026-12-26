@@ -39,7 +39,20 @@ hormozi-offers/
 
 ## Install
 
-Copy the skill folders into your Claude skills folder:
+**As a plugin (easiest).** In Claude Code, run:
+
+```
+/plugin install hormozi-mentor --marketplace austinboth5/Alex-Hormozi-Mentor
+```
+
+On older versions of Claude Code, do it in two steps:
+
+```
+/plugin marketplace add austinboth5/Alex-Hormozi-Mentor
+/plugin install hormozi-mentor@alex-hormozi-mentor
+```
+
+**By hand.** Copy the skill folders into your Claude skills folder:
 
 ```bash
 git clone https://github.com/austinboth5/Alex-Hormozi-Mentor.git
@@ -48,15 +61,26 @@ cp -r Alex-Hormozi-Mentor/skills/* ~/.claude/skills/
 
 Then ask Claude something like "mentor me on my business" or "audit my offer."
 
+## Other files in this repo
+
+| File | What it is |
+|---|---|
+| `SOURCES.md` | Everything that has been read to build the skills, and what is still missing |
+| `CHANGELOG.md` | What changed and when |
+| `CLAUDE.md` | The rules for adding to this repo |
+| `tests/routing-phrases.md` | Test phrases and where each should land |
+| `scripts/check_routing.py` | Checks the lookup tables point at real sections |
+| `LICENSE` | MIT. Use, change, and share it; keep the notice |
+
 ## Where the material comes from
 
-Version 1 was built from the free official courses that go with each book, published by Acquisition.com:
+So far, the free official courses that go with each book, published by Acquisition.com:
 
 - [$100M Offers course](https://www.acquisition.com/training/offers)
 - [$100M Leads course](https://www.acquisition.com/training/leads)
 - [$100M Money Models course](https://www.acquisition.com/training/money/context)
 
-Not covered yet: his YouTube videos, podcast episodes, the Sales Teams and Scaling Roadmap courses, and the Lost Chapters book.
+Not covered yet: the books themselves, his YouTube videos, podcast episodes, the Sales Teams and Scaling Roadmap courses, and the Lost Chapters book. See `SOURCES.md` for the lesson-by-lesson list.
 
 ## Please read
 

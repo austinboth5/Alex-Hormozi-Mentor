@@ -1,0 +1,11 @@
+{
+  "name": "alex-hormozi-mentor",
+  "owner": { "name": "austinboth5" },
+  "plugins": [
+    {
+      "name": "hormozi-mentor",
+      "source": "./",
+      "description": "Unofficial business mentor skills that apply Alex Hormozi's publicly taught frameworks: offers, leads, scaling, and money models."
+    }
+  ]
+}
